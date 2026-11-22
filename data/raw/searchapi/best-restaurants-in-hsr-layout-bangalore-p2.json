@@ -3,43 +3,330 @@
  "ll": "@12.9121,77.6446,14z",
  "page": 2,
  "engine": "google_maps",
- "fetchedAt": "2026-10-04T18:31:06.036Z",
+ "fetchedAt": "2026-11-22T08:37:22.501Z",
  "results": [
   {
    "position": 1,
-   "place_id": "ChIJP-xMj3oVrjsRBGWYBhgd1lw",
-   "data_id": "0x3bae157a8f4cec3f:0x5cd61d1806986504",
-   "title": "Andhra Vilas",
-   "address": "Ground Floor, Andhra vilas 245, 245, 19th Main Rd, Sector 4, HSR Layout, Bengaluru, Karnataka 560102",
+   "place_id": "ChIJD1N5qMoVrjsRT4ytQFYZaUs",
+   "data_id": "0x3bae15caa879530f:0x4b69195640ad8c4f",
+   "title": "The Dreaming Tree Restaurant",
+   "address": "4th Floor, Shabari Arcade, Nos 39, 14th Main Rd, 7th Sector, HSR Layout, Bengaluru, Karnataka 560102",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "rating": 4.4,
-   "reviews": 4038,
+   "phone": "098458 47650",
+   "rating": 4.7,
+   "reviews": 519,
+   "website": "https://thedreamingtreebangalore.com/",
+   "domain": "thedreamingtreebangalore.com",
    "gps_coordinates": {
-    "latitude": 12.9140017,
-    "longitude": 77.6445705
+    "latitude": 12.9113799,
+    "longitude": 77.63799949999999
    },
-   "type": "South Indian restaurant",
+   "type": "Vegetarian restaurant",
    "types": [
-    "South Indian restaurant",
-    "Family restaurant"
+    "Vegetarian restaurant",
+    "Cafe",
+    "Fine dining restaurant",
+    "Ice cream shop",
+    "Pizza restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10:30 PM",
    "open_hours": {
-    "monday": "12–4 pm, 7–11 pm",
-    "tuesday": "12–4 pm, 7–11 pm",
-    "wednesday": "12–4 pm, 7–11 pm",
-    "thursday": "12–4 pm, 7–11 pm",
-    "friday": "12–4 pm, 7–11 pm",
-    "saturday": "12–4 pm, 7–11 pm",
-    "sunday": "12–4 pm, 7–11 pm"
+    "sunday": "12:30–10:30 PM",
+    "monday": "12:30–10:30 PM",
+    "tuesday": "12:30–10:30 PM",
+    "wednesday": "12:30–10:30 PM",
+    "thursday": "12:30–10:30 PM",
+    "friday": "12:30–10:30 PM",
+    "saturday": "12:30–10:30 PM"
    },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOcIl55hamIJob8P7_sJHy_UQmO7vA0r_uAUzMPGcDKGjuni9WGR1kEjPZOTeqCTixzpc75ICt3e1N64feNLEy6HFMQZPJcvO5cMi45ESB8vekXtW1b0dYC3RMUOR1G1MzuxiQO=w122-h92-k-no"
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12:30–10:30 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/the-dreaming-tree-hsr-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYad7vX3JyHfQJ9hzU75Zmid7tjw8pxr8LEwigAT7mZfzqyPM1WiuN1pVPzgl2sSZbqISpeI2FCVVdBUUdcLife7_tebOY3_wBSt8Jl4cZG63g5KEGw%3D",
+    "source": "district.in"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLczBDRNYNabaf_9lKQoZD3lERUVwiZBX9ku9VFsYaKtJ21eThAG6cLqDAKy_TktsIQkMBeE9_FlCbnf8U8OJU-lp9dBVPgp5DGTvZ14Ql2JUCK9wDH7jZYj-f3eQGbd_XlYirP-jPWkp_RK=w123-h92-k-no"
   },
   {
    "position": 2,
+   "place_id": "ChIJ3e66wpEUrjsRFqtn3deRr-M",
+   "data_id": "0x3bae1491c2baeedd:0xe3af91d7dd67ab16",
+   "title": "Once Upon A Flame",
+   "address": "No.36, 1st Floor, 80 Feet Road, 14th Main Rd, beside Mc Donald's, 7th Sector, HSR Layout, Bengaluru, Karnataka 560102",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "077605 33337",
+   "rating": 4.3,
+   "reviews": 3730,
+   "gps_coordinates": {
+    "latitude": 12.9118926,
+    "longitude": 77.6379403
+   },
+   "type": "Steak house",
+   "types": [
+    "Steak house",
+    "Hamburger restaurant",
+    "Italian restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 4:30 PM · Reopens 7 PM",
+   "open_hours": {
+    "sunday": "12–4:30 PM, 7–10:45 PM",
+    "monday": "12–3:30 PM, 7–10:45 PM",
+    "tuesday": "12–3:30 PM, 7–10:45 PM",
+    "wednesday": "12–3:30 PM, 7–10:45 PM",
+    "thursday": "12–3:30 PM, 7–10:45 PM",
+    "friday": "12–3:30 PM, 7–10:45 PM",
+    "saturday": "12–4:30 PM, 7–10:45 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3:30 PM, 7–10:45 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      },
+      {
+       "title": "Assistive hearing loop",
+       "value": "Does not have assistive hearing loop"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe5ORoctcJiAiX4gRYB8gowFlclJ-bZuUix2lUMCuCzwT_VZDUmEIWvnM9cmoHGLfc5mY6Cj8893XvKwtCkn_OzYQeJjgJf036IJ9DzEwyylAD3lhVtJ1CtTWv9pdUUx_Dyelfw=w201-h92-k-no"
+  },
+  {
+   "position": 3,
+   "place_id": "ChIJZ_7TSoAVrjsRsWSn2_kyLnI",
+   "data_id": "0x3bae15804ad3fe67:0x722e32f9dba764b1",
+   "title": "BLR Brewing Co - HSR Layout",
+   "address": "1st Floor, 450, 17th Cross Rd, Sector 4, HSR Layout, Bengaluru, Karnataka 560102",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "080 6850 7771",
+   "rating": 4.5,
+   "reviews": 3742,
+   "website": "https://www.blrbrewing.com/",
+   "domain": "blrbrewing.com",
+   "gps_coordinates": {
+    "latitude": 12.9123236,
+    "longitude": 77.64160389999999
+   },
+   "type": "Brewery",
+   "types": [
+    "Brewery",
+    "Bar",
+    "Fine dining restaurant",
+    "Restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 12:30 AM",
+   "open_hours": {
+    "sunday": "12 PM–12:30 AM",
+    "monday": "12–11:30 PM",
+    "tuesday": "12–11:30 PM",
+    "wednesday": "12 PM–1 AM",
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/blr-brewing-co-hsr-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcxsL83IDyPc0lp-b_6gURJI4S2M-4zKadgwlHoyQr9TyTQsCmCggcTAL7SEvzT3bFSKwYxlvOO3ZkXdMxuQjMBq7lOssyGa3w-o1QohsRzMArbpTU2O5-7p1pBJS8SyKYkHFg=w122-h92-k-no"
+  },
+  {
+   "position": 4,
+   "place_id": "ChIJMX1sg3UVrjsRg4gboDJhY1g",
+   "data_id": "0x3bae1575836c7d31:0x58636132a01b8883",
+   "title": "The Spicy Plate - HSR Layout | Authentic North Indian Food",
+   "address": "4th Floor, 95, 17th Cross Rd, Sector 4, HSR Layout, Bengaluru, Karnataka 560102",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "094801 04000",
+   "rating": 4.5,
+   "reviews": 1031,
+   "website": "https://www.thespicyplate.com/",
+   "domain": "thespicyplate.com",
+   "gps_coordinates": {
+    "latitude": 12.9124667,
+    "longitude": 77.63929209999999
+   },
+   "type": "North Indian restaurant",
+   "types": [
+    "North Indian restaurant",
+    "Chinese restaurant",
+    "Family restaurant",
+    "Indian restaurant",
+    "Restaurant",
+    "Vegetarian restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
+   "open_hours": {
+    "sunday": "1 PM–12 AM",
+    "monday": "1 PM–12 AM",
+    "tuesday": "1 PM–12 AM",
+    "wednesday": "1 PM–12 AM",
+    "thursday": "1 PM–12 AM",
+    "friday": "1 PM–12 AM",
+    "saturday": "1 PM–12 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "1 PM–12 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/the-spicy-plate-hsr-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLewaF2AjeaUpWJ3bMKm-DRB_ya5ky5m_Z5IR41z1IGGU3Hybden8X2TKp_fLrtY1rFzBdlLyJiVz1If7FdU6nHqFMjcccPyQBW0aLe0B-WjlPapxWHoM8Rt0ACTS-prlKA6XFOgQMiFAxl3=w137-h92-k-no"
+  },
+  {
+   "position": 5,
+   "place_id": "ChIJrXhQqREVrjsRc9g8JVcJwTc",
+   "data_id": "0x3bae1511a95078ad:0x37c10957253cd873",
+   "title": "KAILASH PARBAT HSR Layout Veg Restaurant",
+   "address": "5th Main Rd, 7th Sector, HSR Layout, Bengaluru, Karnataka 560102",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "087923 26999",
+   "rating": 4.4,
+   "reviews": 3749,
+   "website": "http://www.kailashparbatgroup.com/",
+   "domain": "kailashparbatgroup.com",
+   "gps_coordinates": {
+    "latitude": 12.9103646,
+    "longitude": 77.63234109999999
+   },
+   "type": "Vegetarian restaurant",
+   "types": [
+    "Vegetarian restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "11 AM–11 PM",
+    "monday": "11 AM–11 PM",
+    "tuesday": "11 AM–11 PM",
+    "wednesday": "11 AM–11 PM",
+    "thursday": "11 AM–11 PM",
+    "friday": "11 AM–11 PM",
+    "saturday": "11 AM–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/kailash-parbat-layout-hsr-bangalore-552551/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdYHXgwB-6X3FyMo7YXCzZVJDCCJ8fBOMylLufYIx5MpVU8-XZPG3715KEFQ9f3RlzBUtH6EUCvs9jruVpEI0n2kW30uKcrJv_woJGJgNN7N6aYQc0Fk9zjjN2hW_JhVq-pgyeTAg=w122-h92-k-no"
+  },
+  {
+   "position": 6,
    "place_id": "ChIJrYKBzo0UrjsRJCJqXQdSsZg",
    "data_id": "0x3bae148dce8182ad:0x98b152075d6a2224",
    "title": "Empire Restaurant- HSR LAYOUT",
@@ -49,7 +336,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "080 4041 4141",
    "rating": 4.2,
-   "reviews": 38634,
+   "reviews": 39094,
    "website": "http://www.hotelempire.in/",
    "domain": "hotelempire.in",
    "gps_coordinates": {
@@ -61,16 +348,24 @@
     "Non Vegetarian Restaurant"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 1 am · Reopens 11 am",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "11 am–1 am",
-    "monday": "11 am–1 am",
-    "tuesday": "11 am–1 am",
-    "wednesday": "11 am–1 am",
-    "thursday": "11 am–1 am",
-    "friday": "11 am–1 am",
-    "saturday": "11 am–1 am"
+    "sunday": "11 AM–1 AM",
+    "monday": "11 AM–1 AM",
+    "tuesday": "11 AM–1 AM",
+    "wednesday": "11 AM–1 AM",
+    "thursday": "11 AM–1 AM",
+    "friday": "11 AM–1 AM",
+    "saturday": "11 AM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–1 AM"
+    }
+   ],
    "reservation": {
     "link": "https://www.swiggy.com/restaurants/hotel-empire-layout-hsr-bangalore-426/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
     "source": "swiggy.com"
@@ -94,166 +389,64 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOFAZusREWPePkU1BTRtgW_imtqDvj5bGASQDYEeBAUez0HW1LphZWz-GQxUJAGG5fvwRFNJqzvrUkfcfmXgbZtsy_Qz9l_erGVJMn6KsOOBxRLfbq_8pSuF7X38MMvupwLetM=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdRYO7e3NhjAZdMBsgLftacfTgT5RC-XfS5fYS2mNk63_EbEsO1TFdwPNf_JEBCjBihQ5UUA-81iVbqcToRbDYFVwO2ZaJSGwzrAZvpWCf9O9S2sh0M46OBMnsUD9lUHlGL4fA=w138-h92-k-no"
   },
   {
-   "position": 3,
-   "place_id": "ChIJs9eXAwAVrjsRxc8J6XjdWbg",
-   "data_id": "0x3bae15000397d7b3:0xb859dd78e909cfc5",
-   "title": "HSR Coastal Curry",
-   "address": "172, 9th Main Rd, 7th Sector, HSR, Bengaluru, Karnataka 560102",
+   "position": 7,
+   "place_id": "ChIJWbFN05YVrjsRC3xqZhjpjfo",
+   "data_id": "0x3bae1596d34db159:0xfa8de918666a7c0b",
+   "title": "Suku - HSR Layout",
+   "address": "3nd Floor, Building, 1329, 24th Main Rd, 2nd Sector, BDA Layout, HSR Layout, Bengaluru, Karnataka 560102",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "096320 82153",
+   "phone": "099721 62777",
    "rating": 4.4,
-   "reviews": 206,
+   "reviews": 1362,
    "gps_coordinates": {
-    "latitude": 12.9110545,
-    "longitude": 77.63530469999999
+    "latitude": 12.9039127,
+    "longitude": 77.64899179999999
    },
-   "type": "Fine dining restaurant",
+   "type": "Japanese restaurant",
    "types": [
+    "Japanese restaurant",
+    "Asian restaurant",
+    "Family restaurant",
     "Fine dining restaurant",
-    "North Indian restaurant",
-    "Seafood restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
-   "open_hours": {
-    "monday": "12 pm–12 am",
-    "tuesday": "12 pm–12 am",
-    "wednesday": "12 pm–12 am",
-    "thursday": "12 pm–12 am",
-    "friday": "12 pm–12 am",
-    "saturday": "12 pm–12 am",
-    "sunday": "12 pm–12 am"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/hsr-coastal-curry-3-hsr-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_gHB0Uf0T_QYD7SVOyz0CtDUltOBfpz8s3AOG-zF41zxvkzNLNa1tDtQ467NaAJlOybXgsiMCWnhShgwWI_VgXCdlhEp43mRdxGlVcCGgCLkuyh0ws%3D",
-    "source": "district.in"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNzqbBh29cWRQP57VdnpqVY2Ck_p6HoIk33mm2NOWUHdlVVF_TLs1l2CnK5VR1i6cCCJEQiqmDq-fkothynlzR8BKKe_Hj9_x_SmiXnsd_n0BZbyFOeUE20RHsBQUKWDCJS3Tg8PXRytbwP=w122-h92-k-no"
-  },
-  {
-   "position": 4,
-   "place_id": "ChIJ_R2Vf7wTrjsRaN4pbGMdhaM",
-   "data_id": "0x3bae13bc7f951dfd:0xa3851d636c29de68",
-   "title": "Nivys Resto Cafe & Garden Centre",
-   "address": "SY No. 98/1, 98/4, Haralur Main Rd, opposite to PNR Felicity / Reliance / Cinephile Birla Circle, HSR Extension, Lakedew Residency, HSR Layout, Bengaluru, Karnataka 560102",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "082178 23201",
-   "rating": 4.6,
-   "reviews": 4018,
-   "gps_coordinates": {
-    "latitude": 12.89592,
-    "longitude": 77.6582736
-   },
-   "type": "Restaurant",
-   "types": [
+    "Authentic Japanese restaurant",
+    "Japanese curry restaurant",
+    "Ramen restaurant",
     "Restaurant",
-    "Banquet hall",
-    "Cafe",
-    "Children's party buffet",
-    "Children's party service",
-    "Continental restaurant",
-    "Event management company",
-    "Garden center",
-    "Party planner",
-    "Plant nursery"
+    "Sushi restaurant",
+    "Thai restaurant"
    ],
-   "highlights": [
-    "LGBTQ+ friendly",
-    "Identifies as women-owned"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 10:30 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "monday": "10:30 am–11 pm",
-    "tuesday": "9 am–11 pm",
-    "wednesday": "9 am–11 pm",
-    "thursday": "9 am–11 pm",
-    "friday": "9 am–11 pm",
-    "saturday": "9 am–11 pm",
-    "sunday": "9 am–11 pm"
+    "sunday": "12–11 PM",
+    "monday": "12–11 PM",
+    "tuesday": "12–11 PM",
+    "wednesday": "12–11 PM",
+    "thursday": "12–11 PM",
+    "friday": "12–11 PM",
+    "saturday": "12–11 PM"
    },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/nivys-resto-cafe-4-hsr-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_hOiyKQw04fawT9aM3sH-BUhEEZybNbxsSvtHsSzwXLxOZ3SO3Pym-N5BsJBnlVCl0uL8EK7iswMNlDywca1-3jnUsHuTaDsU6fEOBvVxMMpiC0I_A%3D",
-    "source": "district.in"
-   },
-   "extensions": [
+   "holiday_hours": [
     {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      }
-     ]
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–11 PM"
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMlYc32nAymYd0u8Op3JkyMbCGd0PZ7y5y63UxnoiIhmKRKhgEge46keLbWdwTAmWPsC-XSNAiJ1X5WsKHgdEjjnaF3S3WuEi19AE3Co_YBO13d5RCUqMxNmLO3xva-rd1mzdiu_w=w122-h92-k-no"
-  },
-  {
-   "position": 5,
-   "place_id": "ChIJ82f0WWUVrjsRjrkZpmxO1xU",
-   "data_id": "0x3bae156559f467f3:0x15d74e6ca619b98e",
-   "title": "The Chill House - Restaurant | HSR Layout",
-   "address": "Rooftop # 1329, 24th Main Rd, opp. indiqube orion, Sector 2, HSR Layout, Bengaluru, Karnataka 560102",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "097419 74129",
-   "rating": 4.3,
-   "reviews": 326,
-   "website": "https://www.thechillhouseblr.in/",
-   "domain": "thechillhouseblr.in",
-   "gps_coordinates": {
-    "latitude": 12.9038487,
-    "longitude": 77.64898579999999
-   },
-   "type": "Pub",
-   "types": [
-    "Pub",
-    "Family restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly",
-    "Identifies as women-owned"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11:30 am",
-   "open_hours": {
-    "monday": "11:30 am–12 am",
-    "tuesday": "11:30 am–12 am",
-    "wednesday": "11:30 am–12 am",
-    "thursday": "11:30 am–12 am",
-    "friday": "11:30 am–12 am",
-    "saturday": "11:30 am–12 am",
-    "sunday": "11:30 am–12 am"
-   },
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/the-chill-house-hsr-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jCSt30biExHRIY_8K-Yf-4Z6T-KB_-g2UZ7JDc92EJ8I6_HQrvf2Hhz80BQiCkZT2DThkSNKlIsKtbK4bNexjUk1cZi2lpjZVxz8IZWDQ0jJU1Brc%3D",
-    "source": "district.in"
+    "link": "https://www.zomato.com/bangalore/suku-japanese-and-thai-restaurant-hsr-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
-      {
-       "title": "Assistive hearing loop",
-       "value": "Does not have assistive hearing loop"
-      },
       {
        "title": "Wheelchair-accessible car park",
        "value": "No wheelchair-accessible car park"
@@ -269,10 +462,72 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmN3KfTn4ozJD610HFSTAkBZ1K3X32RYxRn-dehyQxrPt4zQk7umRWtWLADC2Pw_E9Pd1oNUV-XuaG_FDGSu2FDfc_mOZ3VEotG6e7SoP2cFCyHnk8tlbLlEVt4BUk0RGH_b_aZQNw=w115-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfjVSOsQb-jEEqKPWa90oqcWz7fmnY0EWlCSuuBYqnJH97XmXo6B1JSufL3ZkHK7xYhy3JRgKM48QRJSldUDp428cLmL51l0AQVINhQHT6KMTsiwyX20r09HNlJ1mfo4ppNKd0N=w122-h92-k-no"
   },
   {
-   "position": 6,
+   "position": 8,
+   "place_id": "ChIJkRN5LeEVrjsR8PuiL60qy3g",
+   "data_id": "0x3bae15e12d791391:0x78cb2aad2fa2fbf0",
+   "title": "Sadda Punjabi Dhaba - Veg (HSR Layout)",
+   "address": "4th Floor, Sadda Punjabi Dhaba, 2631, 1st Sector, HSR Layout, Bengaluru, Karnataka 560102",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "085278 44455",
+   "rating": 4.4,
+   "reviews": 4020,
+   "website": "https://saddapunjabicafe.in/",
+   "domain": "saddapunjabicafe.in",
+   "gps_coordinates": {
+    "latitude": 12.9153432,
+    "longitude": 77.65163729999999
+   },
+   "type": "Vegetarian restaurant",
+   "types": [
+    "Vegetarian restaurant",
+    "Chinese restaurant",
+    "Fine dining restaurant",
+    "North Indian restaurant",
+    "Punjabi restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "11 AM–11 PM",
+    "monday": "11 AM–11 PM",
+    "tuesday": "11:30 AM–11 PM",
+    "wednesday": "11 AM–11 PM",
+    "thursday": "11 AM–11 PM",
+    "friday": "11 AM–11 PM",
+    "saturday": "11 AM–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/sadda-punjabi-dhaba-3-hsr-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcPOTlvecNvFAhDXit3rpNhvpII118eyH_ukm-3ueqZ_ZZ6nrZDdOl0kxrdiqpEPr_h3wWqD8A_w8CUe375sKRTLi2uCtTtE8sHJ_4L6Qyr74HewHyOZ0YVzeEmEhcYyK82F5AL=w122-h92-k-no"
+  },
+  {
+   "position": 9,
    "place_id": "ChIJKROxXIIUrjsRjRi-nsXaj9M",
    "data_id": "0x3bae14825cb11329:0xd38fdac59ebe188d",
    "title": "Mughal Treat - HSR Layout",
@@ -282,7 +537,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "096208 60013",
    "rating": 4.1,
-   "reviews": 11914,
+   "reviews": 11929,
    "gps_coordinates": {
     "latitude": 12.9037314,
     "longitude": 77.64952389999999
@@ -293,17 +548,25 @@
     "Mughlai restaurant",
     "Non Vegetarian Restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
    "open_hours": {
-    "monday": "12 pm–12 am",
-    "tuesday": "12 pm–12 am",
-    "wednesday": "12 pm–12 am",
-    "thursday": "12 pm–12 am",
-    "friday": "12 pm–12 am",
-    "saturday": "12 pm–12 am",
-    "sunday": "12 pm–12 am"
+    "sunday": "12 PM–12 AM",
+    "monday": "12 PM–12 AM",
+    "tuesday": "12 PM–12 AM",
+    "wednesday": "12 PM–12 AM",
+    "thursday": "12 PM–12 AM",
+    "friday": "12 PM–12 AM",
+    "saturday": "12 PM–12 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12 AM"
+    }
+   ],
    "reservation": {
     "link": "https://www.swiggy.com/restaurants/mughal-treat-layout-hsr-bangalore-5770/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
     "source": "swiggy.com"
@@ -331,96 +594,64 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe8xg04-3XUXgPQ7QhvHk9zxUwNpwHEsYXYrp3MHn4zlz8NVuas17mattLcgEeJoQDcvVzIxtjviJTWx91HcmVOogFMFPlWrLnoQoVLsx6I0PnaAbrVWciGd0ew2z0YQyqotgSj=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe3h5QL0zgsmi0pJUh1_G3cXE-mycFmoWwFB4BUCg0_m6Vap5uD6WhWuFY4ZRi-nc56S8m28OxkqFHulH-b6EElmrXElRABCXfLrK4W20t-K93nq6ZvjUF2_QbrM4y7NelY_m-low=w122-h92-k-no"
   },
   {
-   "position": 7,
-   "place_id": "ChIJ_VVRNmEVrjsRIYhA3RN_wqM",
-   "data_id": "0x3bae1561365155fd:0xa3c27f13dd408821",
-   "title": "Xin Den",
-   "address": "10, 14th Main Rd, Jakkasandra, 1st Block Koramangala, HSR Layout 5th Sector, Bengaluru, Karnataka 560102",
+   "position": 10,
+   "place_id": "ChIJLx3B02cVrjsRoik-WW8W0Lk",
+   "data_id": "0x3bae1567d3c11d2f:0xb9d0166f593e29a2",
+   "title": "The Pet People Cafe",
+   "address": "19th Main Rd, Sector 4, HSR Layout, Bengaluru, Karnataka 560102",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "096069 91560",
+   "phone": "099007 03009",
    "rating": 4.7,
-   "reviews": 407,
-   "website": "https://www.xinbymindescapes.com/",
-   "domain": "xinbymindescapes.com",
+   "reviews": 1487,
+   "website": "http://www.thepetpeoplecafe.com/",
+   "domain": "thepetpeoplecafe.com",
    "gps_coordinates": {
-    "latitude": 12.9174394,
-    "longitude": 77.638033
+    "latitude": 12.9124858,
+    "longitude": 77.6444174
    },
-   "type": "Pan-Asian restaurant",
+   "type": "Restaurant",
    "types": [
-    "Pan-Asian restaurant"
+    "Restaurant",
+    "American restaurant",
+    "Bakery and Cake Shop",
+    "Breakfast restaurant",
+    "Coffee roastery",
+    "Coffee shop",
+    "Dog cafe",
+    "Cafe",
+    "Vegan restaurant",
+    "Vegetarian restaurant"
    ],
    "highlights": [
-    "LGBTQ+ friendly",
     "Identifies as women-owned"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 10 PM",
    "open_hours": {
-    "monday": "11 am–11 pm",
-    "tuesday": "11 am–11 pm",
-    "wednesday": "11 am–11 pm",
-    "thursday": "11 am–11 pm",
-    "friday": "11 am–11 pm",
-    "saturday": "11 am–11 pm",
-    "sunday": "11 am–11 pm"
+    "sunday": "10 AM–10 PM",
+    "monday": "10 AM–10 PM",
+    "tuesday": "10 AM–10 PM",
+    "wednesday": "10 AM–10 PM",
+    "thursday": "10 AM–10 PM",
+    "friday": "10 AM–10 PM",
+    "saturday": "10 AM–10 PM"
    },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/xin-den-2-hsr-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_i_sVS1IQCP57Nqc8Ps6yb07lWp_UdPmAHWmrfVNtjfUPWls17cDMk6-uabAxAHd-rrM-2OXOoea0joJPFta0zE8IfXZOSi89k_U6EeIFOkLQ4ovP0%3D",
-    "source": "district.in"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmObps1-OYLs-zW0A8VKIgLBhLV0eQ9P2no1Pg9Gk7kLs0HQ4WG2oDacsGhmRUigvHRpBpsGUV75fLcVtxL03-WyKaa548wEj9avBssPK2H1kbg6-WpKLlryNfqcPp7KgbLW8dobLsz3Bkng=w122-h92-k-no"
-  },
-  {
-   "position": 8,
-   "place_id": "ChIJWbFN05YVrjsRC3xqZhjpjfo",
-   "data_id": "0x3bae1596d34db159:0xfa8de918666a7c0b",
-   "title": "Suku - HSR Layout",
-   "address": "3nd Floor, Building, 1329, 24th Main Rd, 2nd Sector, BDA Layout, HSR Layout, Bengaluru, Karnataka 560102",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "099721 62777",
-   "rating": 4.4,
-   "reviews": 1328,
-   "website": "https://suku.co.in/",
-   "domain": "suku.co.in",
-   "gps_coordinates": {
-    "latitude": 12.9039127,
-    "longitude": 77.64899179999999
-   },
-   "type": "Japanese restaurant",
-   "types": [
-    "Japanese restaurant",
-    "Asian restaurant",
-    "Family restaurant",
-    "Fine dining restaurant",
-    "Authentic Japanese restaurant",
-    "Japanese curry restaurant",
-    "Ramen restaurant",
-    "Restaurant",
-    "Sushi restaurant",
-    "Thai restaurant"
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10 AM–10 PM"
+    }
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
-   "open_hours": {
-    "monday": "12–11 pm",
-    "tuesday": "12–11 pm",
-    "wednesday": "12–11 pm",
-    "thursday": "12–11 pm",
-    "friday": "12–11 pm",
-    "saturday": "12–11 pm",
-    "sunday": "12–11 pm"
-   },
    "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/suku-hsr-south-bengaluru-688332",
-    "source": "eazydiner.com"
+    "link": "https://www.zomato.com/bangalore/the-pet-people-cafe-hsr-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -441,153 +672,143 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmPOue2FZRltnJE5ipBcwdYabEDavtywoRRKOAJ4VqGlHfxpWlZGd6qJPzEzPF5ZulYeDiMNs9E3uxsd2h71HE0cwNemmSsXpGlpvbu7G6Kzq-bbE4buFo0FqXwzeymJIoOVevS9=w122-h92-k-no"
-  },
-  {
-   "position": 9,
-   "place_id": "ChIJkdugVUMVrjsRDsGTSPhAP34",
-   "data_id": "0x3bae154355a0db91:0x7e3f40f84893c10e",
-   "title": "Hatari Since 1966 l Best Indo-Chinese Restaurant",
-   "address": "711/811, 27th Main Rd, 1st Sector, HSR Layout, Bengaluru, Karnataka 560102",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "rating": 4.5,
-   "reviews": 496,
-   "gps_coordinates": {
-    "latitude": 12.9175905,
-    "longitude": 77.6516049
-   },
-   "type": "Restaurant",
-   "types": [
-    "Restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11:30 am",
-   "open_hours": {
-    "monday": "11:30 am–11 pm",
-    "tuesday": "11:30 am–11 pm",
-    "wednesday": "11:30 am–11 pm",
-    "thursday": "11:30 am–11 pm",
-    "friday": "11:30 am–11 pm",
-    "saturday": "11:30 am–11 pm",
-    "sunday": "11:30 am–11 pm"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/hatari-restaurant-hsr-layout-koramangala-bangalore-1357229/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmN0CftKVpEkLGSpcgObBhaqrO_vGlNBivR1aNj6cWkqQ5tbuGiC7sQv_GJBBV8gfHxpQeFFKF5DOjDAvKHGb-FGF51Vcui6LNWwLKtfOhF3xcIwQVjrpA_sJqOt8H2uKpHudlBQBfFmUuAf=w122-h92-k-no"
-  },
-  {
-   "position": 10,
-   "place_id": "ChIJD1N5qMoVrjsRT4ytQFYZaUs",
-   "data_id": "0x3bae15caa879530f:0x4b69195640ad8c4f",
-   "title": "The Dreaming Tree Restaurant",
-   "address": "4th Floor, Shabari Arcade, Nos 39, 14th Main Rd, 7th Sector, HSR Layout, Bengaluru, Karnataka 560102",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "098458 47650",
-   "rating": 4.7,
-   "reviews": 476,
-   "website": "https://thedreamingtreebangalore.com/",
-   "domain": "thedreamingtreebangalore.com",
-   "gps_coordinates": {
-    "latitude": 12.9113799,
-    "longitude": 77.63799949999999
-   },
-   "type": "Vegetarian restaurant",
-   "types": [
-    "Vegetarian restaurant",
-    "Cafe",
-    "Fine dining restaurant",
-    "Ice cream shop",
-    "Pizza restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12:30 pm",
-   "open_hours": {
-    "monday": "12:30–11 pm",
-    "tuesday": "12:30–11 pm",
-    "wednesday": "12:30–11 pm",
-    "thursday": "12:30–11 pm",
-    "friday": "12:30–11 pm",
-    "saturday": "12:30–11 pm",
-    "sunday": "12:30–11 pm"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/the-dreaming-tree-hsr-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_iZBWiDqncHfo-MxECxW8qOvzbvyDLKN__DXRCKFdAlzaF6SKqUaw4FvkCRHooiihIj3lkN4JLOLCGh5qkzEUc-LvUqOQFrpP1KsLcXZkKcluOMVxo%3D",
-    "source": "district.in"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmP53VbiaFN8-z0nEAFYcLlffFlq89fYJHhsVUShqKMyOiTaZcrBZw5qAHJV_uB912JQ2d3bmdmNT-EdKR9MdWDdsRL-yhriK-UxBYyaWcerE5cC-N7mhqBGkNynSozg5ssM-_YFPZxf8So-=w123-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnnhPAvNl2wL0z7onf07-C89QSlSKNGCDb3-JzMZiWvQQZoXRT5CF56Y-VpmgNYLbnuRW8q6PvKDf3v7iB_olehNb2sUwpRifc8KNYe2rKiMOSKOfGHFePdpOoZnHWdoi5TPtw=w115-h92-k-no"
   },
   {
    "position": 11,
-   "place_id": "ChIJrXhQqREVrjsRc9g8JVcJwTc",
-   "data_id": "0x3bae1511a95078ad:0x37c10957253cd873",
-   "title": "KAILASH PARBAT HSR Layout Veg Restaurant",
-   "address": "5th Main Rd, 7th Sector, HSR Layout, Bengaluru, Karnataka 560102",
+   "place_id": "ChIJ_VVRNmEVrjsRIYhA3RN_wqM",
+   "data_id": "0x3bae1561365155fd:0xa3c27f13dd408821",
+   "title": "Xin Den",
+   "address": "10, 14th Main Rd, Jakkasandra, 1st Block Koramangala, HSR Layout 5th Sector, Bengaluru, Karnataka 560102",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "087923 26999",
-   "rating": 4.4,
-   "reviews": 3704,
-   "website": "http://www.kailashparbatgroup.com/",
-   "domain": "kailashparbatgroup.com",
+   "phone": "096069 91560",
+   "rating": 4.6,
+   "reviews": 417,
+   "website": "https://www.xinbymindescapes.com/",
+   "domain": "xinbymindescapes.com",
    "gps_coordinates": {
-    "latitude": 12.9103646,
-    "longitude": 77.63234109999999
+    "latitude": 12.9174394,
+    "longitude": 77.638033
    },
-   "type": "Vegetarian restaurant",
+   "type": "Pan-Asian restaurant",
    "types": [
-    "Vegetarian restaurant"
+    "Pan-Asian restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly",
+    "Identifies as women-owned"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "11 AM–11 PM",
+    "monday": "11 AM–11 PM",
+    "tuesday": "11 AM–11 PM",
+    "wednesday": "11 AM–11 PM",
+    "thursday": "11 AM–11 PM",
+    "friday": "11 AM–11 PM",
+    "saturday": "11 AM–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/xin-den-2-hsr-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfh2lj5bfQuP3f1OstISzFxwm4C_WFStTUAX-V07gESNU73CPLKK7EXDRwMsVxfIVHrZGJRKNGqDCPQGVjfluUWVQ_X5MvK-77F35grUPTcSoLF9kyrJVAptSdLg-cahorHJle5UnJlJbK4=w122-h92-k-no"
+  },
+  {
+   "position": 12,
+   "place_id": "ChIJx57KuDwVrjsRog6ENmI07Gc",
+   "data_id": "0x3bae153cb8ca9ec7:0x67ec346236840ea2",
+   "title": "Gochick, HSR Layout",
+   "address": "495, 17th Cross Rd, Parangi Palaya, Sector 2, HSR Layout, Bengaluru, Karnataka 560102",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "072041 58555",
+   "rating": 4.4,
+   "reviews": 474,
+   "website": "https://gochickindia.com/",
+   "domain": "gochickindia.com",
+   "gps_coordinates": {
+    "latitude": 12.9116823,
+    "longitude": 77.6495233
+   },
+   "type": "American restaurant",
+   "types": [
+    "American restaurant",
+    "Burrito restaurant",
+    "Dessert restaurant",
+    "Dessert shop",
+    "Fast food restaurant",
+    "Fried chicken takeaway",
+    "Italian restaurant",
+    "Lunch restaurant",
+    "Pasta shop",
+    "Salad shop"
    ],
    "highlights": [
     "LGBTQ+ friendly"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 4 AM",
    "open_hours": {
-    "monday": "11 am–11 pm",
-    "tuesday": "11 am–11 pm",
-    "wednesday": "11 am–11 pm",
-    "thursday": "11 am–11 pm",
-    "friday": "11 am–11 pm",
-    "saturday": "11 am–11 pm",
-    "sunday": "11 am–11 pm"
+    "sunday": "10 AM–4 AM",
+    "monday": "10 AM–4 AM",
+    "tuesday": "10 AM–4 AM",
+    "wednesday": "10 AM–4 AM",
+    "thursday": "10 AM–4 AM",
+    "friday": "10 AM–4 AM",
+    "saturday": "10 AM–4 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10 AM–4 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/kailash-parbat-hsr-south-bengaluru-699804",
-    "source": "eazydiner.com"
+    "link": "https://www.district.in/dining/bangalore/gochick-hsr-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYaX40GkFdKjpWqalbcBAJp3-2MiVyV91Fxbb5azwSRldixE0K46ntfsL5b38UGxJ-onwFfmXGG5rKzG6vrUQTFyMtC7L5pIG7pj96g19_BC2YswhUU%3D",
+    "source": "district.in"
    },
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
       {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
       },
       {
        "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
+       "value": "Has wheelchair-accessible entrance"
       },
       {
        "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmO4zF7DI3oNaSFTwBrUhYfSzcBaRZW_-j5sVRzeIeVNjEPz29z4Z4sOYiYTt-NU-70b3-XSSqwZH0XNyAByT9Pw13rSWO-iQxbVKWzlaU5EhQhK2K4dsE6IoWBsjRBy4y_gf-ybIw=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLce1-4-_7GYup6mOtAnZGEWbGDVF0u4pjn-d_G9TSkocYBdLCYu2-_fCTtO1VVfvQnBhOHGGyZG_3m90yBU59F0DPTlHVRp_woHnvXUaXx27W4S8PctWuPIvHJkV1o3x0bbOqt0zw=w163-h92-k-no"
   },
   {
-   "position": 12,
+   "position": 13,
    "place_id": "ChIJSc8hzMYVrjsRZVwXTUUcZwE",
    "data_id": "0x3bae15c6cc21cf49:0x1671c454d175c65",
    "title": "Kebarbiq",
@@ -597,7 +818,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "098447 48748",
    "rating": 4.3,
-   "reviews": 10543,
+   "reviews": 10617,
    "gps_coordinates": {
     "latitude": 12.912415,
     "longitude": 77.64247089999999
@@ -617,19 +838,27 @@
    "highlights": [
     "LGBTQ+ friendly"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
    "open_hours": {
-    "monday": "12 pm–12 am",
-    "tuesday": "12 pm–12 am",
-    "wednesday": "12 pm–12 am",
-    "thursday": "12 pm–12 am",
-    "friday": "12 pm–12 am",
-    "saturday": "12 pm–12 am",
-    "sunday": "12 pm–12 am"
+    "sunday": "12 PM–12 AM",
+    "monday": "12 PM–12 AM",
+    "tuesday": "12 PM–12 AM",
+    "wednesday": "12 PM–12 AM",
+    "thursday": "12 PM–12 AM",
+    "friday": "12 PM–12 AM",
+    "saturday": "12 PM–12 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/kebarbiq-restaurant-hsr-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_g6l4NGilw93MjLr0p7gw6C9dDIbcrIIx66tWHwkQUqU1R2gBlxdQfr4gICXvRr_fmI2Lymnz_ywSZry4IIkEqubYv4MSzgwIpkKhl5dYT1Hj7vuuM%3D",
+    "link": "https://www.district.in/dining/bangalore/kebarbiq-restaurant-hsr-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYZGV-1SERO3iCTRnuYCA_oniaRmKebL7gZYnLQPXiLOsgHqfRutQjvy2mWFCYb_Z-K4tSrRhDIjUbfLWNZPDDNrPoHF0Yf5yCtGnpQG42sduanKBJU%3D",
     "source": "district.in"
    },
    "extensions": [
@@ -655,57 +884,68 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmPf8IAvHAZPp833U278yzdqY8WJt66ebKdW345tIxGHevE8bcZdhnsbovfJaveNs6L7FVDNRAmVWCQUQRVacdGlGwWtuqP6cOXFbHRlrYBTdc9WbZPftVbauan2Qjb3E4-VzaLM=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe26D4CrBAPYbwlwBwc56QEE0Jqn0hW68FGRxQrMUar3Wty98py_OkhYeAkis_oBsFamO3-XhBezPuTYQN48NtQ-Yo_hb8tM5dNrSlbccITh_YRCW8EMr2F0BskU83pRpDoh-2z=w122-h92-k-no"
   },
   {
-   "position": 13,
-   "place_id": "ChIJp_lBrbAVrjsR4QlnHFexCHU",
-   "data_id": "0x3bae15b0ad41f9a7:0x7508b1571c6709e1",
-   "title": "CoalSpark Restaurant",
-   "address": "Link Rd, BDA Layout, HSR Layout, Bengaluru, Karnataka 560068",
+   "position": 14,
+   "place_id": "ChIJ85cIXUsVrjsRixdjo1sh9xA",
+   "data_id": "0x3bae154b5d0897f3:0x10f7215ba363178b",
+   "title": "Atlantis Brewery",
+   "address": "SY NO 38, 38/5, Sarjapur Rd, Agara Village, 1st Block Koramangala, HSR Layout, Bengaluru, Karnataka 560034",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "097430 36444",
-   "rating": 4.6,
-   "reviews": 7818,
-   "website": "https://coalspark.com/",
-   "domain": "coalspark.com",
+   "phone": "096069 50700",
+   "rating": 4.4,
+   "reviews": 4304,
+   "website": "http://www.bengaluruatlantis.com/",
+   "domain": "bengaluruatlantis.com",
    "gps_coordinates": {
-    "latitude": 12.9037071,
-    "longitude": 77.6499663
+    "latitude": 12.9239421,
+    "longitude": 77.6403078
    },
-   "type": "Restaurant",
+   "type": "Pan-Asian restaurant",
    "types": [
-    "Restaurant",
-    "Arab restaurant",
-    "Barbecue restaurant"
+    "Pan-Asian restaurant",
+    "Brewery",
+    "European restaurant",
+    "North Indian restaurant",
+    "Pub"
    ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11:40 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 12:30 AM",
    "open_hours": {
-    "monday": "11:40 am–11:40 pm",
-    "tuesday": "11:40 am–11:40 pm",
-    "wednesday": "11:40 am–11:40 pm",
-    "thursday": "11:40 am–11:40 pm",
-    "friday": "11:40 am–11:40 pm",
-    "saturday": "11:40 am–11:40 pm",
-    "sunday": "11:40 am–11:40 pm"
+    "sunday": "12 PM–12:30 AM",
+    "monday": "12 PM–12:30 AM",
+    "tuesday": "12 PM–12:30 AM",
+    "wednesday": "12 PM–12:30 AM",
+    "thursday": "12 PM–12:30 AM",
+    "friday": "12 PM–12:30 AM",
+    "saturday": "12 PM–12:30 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12:30 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/coal-spark-hsr-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_ir9Mo7JiB2XQKe7B9rEStPGId-RqxNEkGFp7MTg_ZrD41P68NTGAc6E0KFN9GAFCW6wfA_BGFYXWBPH7ZXpveUgGeuu4tuleQ44LA9gbV0TsVoUVU%3D",
-    "source": "district.in"
+    "link": "https://www.eazydiner.com/bengaluru/atlantis-brewpub-cocktails-kitchen-hsr-south-bengaluru-700785",
+    "source": "eazydiner.com"
    },
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
       {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
+       "title": "Assistive hearing loop",
+       "value": "Does not have assistive hearing loop"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
       },
       {
        "title": "Wheelchair-accessible entrance",
@@ -714,14 +954,62 @@
       {
        "title": "Wheelchair-accessible seating",
        "value": "No wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "No wheelchair-accessible toilet"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMBVc55DT-Bs_fV3OgtPOgQxkKF4s82CDQL-Kqz71L6I2b5MBylsXt7RkGkSgACqjBhEJJvygl3cy9nsZ6dgG_oIPUAH1DXVrUhJoz1sJI-oy0yZkRJYFic163SnKwIKdHIMbO-=w137-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeVRMPpQzH78W-6gCmJXAHh-39dkKep-A9_mQ0FynMC4dCybD0aF3QSqyBVFVWGZT-Kis1P6MITf3nBa3143lTWFU7BDiuRKM5iHMF8IixRh_-aO2XfbFbr7G0rtH1rD8vdRAiEuVuwTs4E=w138-h92-k-no"
   },
   {
-   "position": 14,
+   "position": 15,
+   "place_id": "ChIJkdugVUMVrjsRDsGTSPhAP34",
+   "data_id": "0x3bae154355a0db91:0x7e3f40f84893c10e",
+   "title": "Hatari Since 1966 l Best Indo-Chinese Restaurant",
+   "address": "711/811, 27th Main Rd, 1st Sector, HSR Layout, Bengaluru, Karnataka 560102",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "rating": 4.4,
+   "reviews": 559,
+   "gps_coordinates": {
+    "latitude": 12.9175905,
+    "longitude": 77.6516049
+   },
+   "type": "Restaurant",
+   "types": [
+    "Restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "11:30 AM–11 PM",
+    "monday": "11:30 AM–11 PM",
+    "tuesday": "11:30 AM–11 PM",
+    "wednesday": "11:30 AM–11 PM",
+    "thursday": "11:30 AM–11 PM",
+    "friday": "11:30 AM–11 PM",
+    "saturday": "11:30 AM–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:30 AM–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/hatari-restaurant-hsr-layout-koramangala-bangalore-1357229/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdYEWmtTeEKZW1-y2awUec0rEOETqE9nvipeH_6hiWX2Nty-HPDy_0f6eFWmY74cRAjY6e32OG7nyOXoPXSxc11CAirfTWn34FFoulwP-LNtA3p7Cbj27y5Bxe13S6W5ZBpA5579p1BrXEG=w122-h92-k-no"
+  },
+  {
+   "position": 16,
    "place_id": "ChIJxalH0JEUrjsR9ZZLrQDrQdg",
    "data_id": "0x3bae1491d047a9c5:0xd841eb00ad4b96f5",
    "title": "House of Commons",
@@ -732,7 +1020,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "078990 59410",
    "rating": 4.2,
-   "reviews": 19524,
+   "reviews": 19589,
    "website": "https://houseofcommons.in/",
    "domain": "houseofcommons.in",
    "gps_coordinates": {
@@ -746,19 +1034,27 @@
     "Restaurant"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 1 am · Reopens 10 am",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "10 am–1 am",
-    "monday": "10 am–1 am",
-    "tuesday": "10 am–1 am",
-    "wednesday": "10 am–1 am",
-    "thursday": "10 am–1 am",
-    "friday": "10 am–1 am",
-    "saturday": "10 am–1 am"
+    "sunday": "10 AM–1 AM",
+    "monday": "10 AM–1 AM",
+    "tuesday": "10 AM–1 AM",
+    "wednesday": "10 AM–1 AM",
+    "thursday": "10 AM–1 AM",
+    "friday": "10 AM–1 AM",
+    "saturday": "10 AM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10 AM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://houseofcommons.in/book-a-table/",
-    "source": "houseofcommons.in"
+    "link": "https://www.zomato.com/bangalore/house-of-commons-hsr-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -779,10 +1075,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMLqMXoa3eyLbLoqcdcbQyXV1jCrOwO6uBG_vRT6-DI8yf9qh56C74VeU9rFUihhqcqdcAdVuvhZrOmKoWOtLjaN_MJCQuOaYpkbLReoc9NF2PIp15h1BX-OWS7YCkoOOcp6lvcXw=w151-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeyNwvcu_SCS1hcY8eb5lgksUGDu5pS-Z1f6uDLCdDPzQnCG311G6bx3kRgB2Dfc5iq9FkNFbuurtwJfbeSEkl7jDUk2wS1NsDFPd0BJf-tIopuBlPURBYycJtnDp5JyshUkJI=w122-h92-k-no"
   },
   {
-   "position": 15,
+   "position": 17,
    "place_id": "ChIJ2cTTofQVrjsRhdG7UJ_kSxE",
    "data_id": "0x3bae15f4a1d3c4d9:0x114be49f50bbd185",
    "title": "Arodda Fusion Cafe - Pure Veg (Satvik, Jain and Vaishnav Options available)",
@@ -792,7 +1088,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "099999 85600",
    "rating": 4.8,
-   "reviews": 585,
+   "reviews": 620,
    "website": "https://www.arodda.cafe/",
    "domain": "arodda.cafe",
    "gps_coordinates": {
@@ -815,17 +1111,25 @@
    "highlights": [
     "Identifies as women-owned"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 10 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 10 PM",
    "open_hours": {
-    "monday": "10 am–10 pm",
-    "tuesday": "10 am–10 pm",
-    "wednesday": "10 am–10 pm",
-    "thursday": "10 am–10 pm",
-    "friday": "10 am–10 pm",
-    "saturday": "10 am–10 pm",
-    "sunday": "10 am–10 pm"
+    "sunday": "10 AM–10 PM",
+    "monday": "10 AM–10 PM",
+    "tuesday": "10 AM–10 PM",
+    "wednesday": "10 AM–10 PM",
+    "thursday": "10 AM–10 PM",
+    "friday": "10 AM–10 PM",
+    "saturday": "10 AM–10 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10 AM–10 PM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -841,10 +1145,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmM5t-tepxEb0IuBd26laVwPZSbd3pJy9AMlkCIhLPYpxFdF-Kw4Qj-xeyt1zmtn-i7bZualypklYJO9P4dg9kATR19i4QGWFUpgt9xSsfF2wNprwxgdSLgdgf506kdMJeXfAibzDw=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcDyKGWd8LtD_DjpN8mIX2muiBGPQAwMAisTGArw0jlHJodRX-3Tyfrz81cN-b82KKQidsIi7prTsEtH6zpja_O_xZcK0IvP-sAjpgClfseWaCtFtRhLLMIe8INFTIEYQs9kq02gA=w122-h92-k-no"
   },
   {
-   "position": 16,
+   "position": 18,
    "place_id": "ChIJL4iI0HwTrjsRvs6L6BiUBcs",
    "data_id": "0x3bae137cd088882f:0xcb059418e88bcebe",
    "title": "Roxie",
@@ -854,7 +1158,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "080 4736 0000",
    "rating": 4.3,
-   "reviews": 9069,
+   "reviews": 9211,
    "website": "https://www.instagram.com/roxie.bengaluru/",
    "domain": "instagram.com",
    "gps_coordinates": {
@@ -873,16 +1177,24 @@
     "Identifies as women-owned"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 1 am · Reopens 12 pm",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "12 pm–1 am",
-    "monday": "12 pm–1 am",
-    "tuesday": "12 pm–1 am",
-    "wednesday": "12 pm–1 am",
-    "thursday": "12 pm–1 am",
-    "friday": "Closed",
-    "saturday": "12 pm–1 am"
+    "sunday": "12 PM–1 AM",
+    "monday": "12 PM–1 AM",
+    "tuesday": "12 PM–1 AM",
+    "wednesday": "12 PM–1 AM",
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
    "reservation": {
     "link": "https://widget.reservego.co/reserveOutlets/64c7fe6fc879e3b3d4ce835f?source=6",
     "source": "reservego.co"
@@ -910,10 +1222,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOkUbHChyw5TaF_79P5nGv-LyqcPx-0qgawz1goJm5ueFhItujQGr1wcP7hFnlZr3Ll-ztxe2Eu43RmhPe-af5IMDHpl_IGcsHvxViobYNfXY1NvWMIOL3WGDSVPwVtEVNEgIfD=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeJDZ4tIF7m7-cYoGC5kiOpr0UOJb_2AuaPNB8tSfMNHCMT__Yl2Saglup5KyO1ZgeXLMFpFqY7ZPSZu-Ybr-rdW6bwtu0TxwSRbOaPD6dVX_VOtnz8DOLdKFyXz85WZqW6SzJ4=w163-h92-k-no"
   },
   {
-   "position": 17,
+   "position": 19,
    "place_id": "ChIJn1So13AVrjsRD_XRfph-ED0",
    "data_id": "0x3bae1570d7a8549f:0x3d107e987ed1f50f",
    "title": "Aligarh House Restaurant - HSR",
@@ -922,7 +1234,7 @@
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "rating": 4.2,
-   "reviews": 1735,
+   "reviews": 1803,
    "gps_coordinates": {
     "latitude": 12.9083954,
     "longitude": 77.6351413
@@ -931,17 +1243,25 @@
    "types": [
     "Biryani restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "open_state": "Open",
+   "hours": "Open · Closes 5 PM · Reopens 6:30 PM",
    "open_hours": {
-    "monday": "12–5 pm, 6:30–11 pm",
-    "tuesday": "12–5 pm, 6:30–11 pm",
-    "wednesday": "12–5 pm, 6:30–11 pm",
-    "thursday": "12–5 pm, 6:30–11 pm",
-    "friday": "12–5 pm, 6:30–11 pm",
-    "saturday": "12–5 pm, 6:30–11 pm",
-    "sunday": "12–5 pm, 6:30–11 pm"
+    "sunday": "12–5 PM, 6:30–11 PM",
+    "monday": "12–5 PM, 6:30–11 PM",
+    "tuesday": "12–5 PM, 6:30–11 PM",
+    "wednesday": "12–5 PM, 6:30–11 PM",
+    "thursday": "12–5 PM, 6:30–11 PM",
+    "friday": "12–5 PM, 6:30–11 PM",
+    "saturday": "12–5 PM, 6:30–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–5 PM, 6:30–11 PM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -953,99 +1273,74 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd4w9gp7gIGpxYZ3stjH9S2irkNcfmGcQwsg3_jxOOxdK2s0feQ8Rs7dM3t_nrFqQExgZ_V9jza_2xtVuExreWZ9GTfCIcE-OkN-O-nRcPnEVTWI8XiC9r7ePvuHbM_bZQrvi4cftUiJ5ls=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdmT3B3y98JuP-IU0PZlNGhBKpDYmcxf2aZg9iIYJgrf54cJS-t6q1tWguf-Fv5abj0q7vV0m6mdaN5Y_vqihzTjeLssnMiSsNTTjE_An3uiuCXrnqHYnUnrxb6bcWTaEHIvm7Ao-wlYmCe=w163-h92-k-no"
   },
   {
-   "position": 18,
-   "place_id": "ChIJjeB_xe0VrjsRTJB_J00XISk",
-   "data_id": "0x3bae15edc57fe08d:0x2921174d277f904c",
-   "title": "Bhadra's Kitchen",
-   "address": "2713, 31st Main Rd, behind PWD Complex, near NIFT college, PWD Quarters, 1st Sector, HSR Layout, Bengaluru, Karnataka 560102",
+   "position": 20,
+   "place_id": "ChIJiYt8EzQVrjsRx0MMG_iklCo",
+   "data_id": "0x3bae1534137c8b89:0x2a94a4f81b0c43c7",
+   "title": "Iris Cafe HSR",
+   "address": "17/J, 18th Cross Rd, Sector 3, HSR Layout, Bengaluru, Karnataka 560102",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "085588 45845",
-   "rating": 4.7,
-   "reviews": 246,
+   "phone": "080 4156 6935",
+   "rating": 4.2,
+   "reviews": 3464,
+   "website": "http://www.iriscafe.in/",
+   "domain": "iriscafe.in",
    "gps_coordinates": {
-    "latitude": 12.9130091,
-    "longitude": 77.6536782
+    "latitude": 12.9117913,
+    "longitude": 77.6428146
    },
-   "type": "North Indian restaurant",
+   "type": "Restaurant",
    "types": [
-    "North Indian restaurant",
-    "Bengali restaurant",
-    "Tiffin Service Provider",
-    "Brunch restaurant",
-    "Cafe",
-    "Restaurant"
+    "Restaurant",
+    "Breakfast restaurant",
+    "Coffee shop",
+    "Family restaurant",
+    "Pizza restaurant",
+    "Cafe"
    ],
    "highlights": [
-    "Identifies as women-owned"
+    "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 12:30 am · Reopens 9 am",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "sunday": "9 am–12:30 am",
-    "monday": "9 am–12:30 am",
-    "tuesday": "9 am–12:30 am",
-    "wednesday": "9 am–12:30 am",
-    "thursday": "9 am–12:30 am",
-    "friday": "9 am–12:30 am",
-    "saturday": "9 am–12:30 am"
+    "sunday": "9 AM–11 PM",
+    "monday": "9 AM–11 PM",
+    "tuesday": "9 AM–11 PM",
+    "wednesday": "9 AM–11 PM",
+    "thursday": "9 AM–11 PM",
+    "friday": "9 AM–11 PM",
+    "saturday": "9 AM–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–11 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/bhadras-kitchen-hsr-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_g7LJxxnrQMe2RcaAga5zA0cM_-oh4dx1IK1xtPIWIc0SariWP_ySeYFR0rlKbCvcohP__Ms2VDAAXqeuUP6uBVgVeJbZ_YyFRhquGM1gHK_tcoHMU%3D",
+    "link": "https://www.district.in/dining/bangalore/iris-cafe-hsr-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYa_caLEpiYobmS-0XHeO3eG9lqwwW0_hFpzQx3qB_WTqfjz5Fhwwebpz2z1NsBoY0iCBzbhL7D1CTZ6uXeaoLb1AdS-Pt3pl8TQEH_R5E5_1EadMg0%3D",
     "source": "district.in"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOL7vMh84pTsKHCEivfjsBeYgPCWNsbtTdWH4HiDxvKPa7sPlmH0fk_tfgR9beGSuhmvONvXMBVsRGmVhSokI2p6G_xsjwsg4MRVCdCZGB5h4udHTQf6_uVZicMK_Wk4Pc43msA5hpmuLK3=w80-h106-k-no"
-  },
-  {
-   "position": 19,
-   "place_id": "ChIJ6aRHd4IVrjsR7ONtbkfEv2A",
-   "data_id": "0x3bae15827747a4e9:0x60bfc4476e6de3ec",
-   "title": "Babai Tiffins, HSR Layout",
-   "address": "8, 19th Main Rd, 4th Sector, HSR Layout, Bengaluru, Karnataka 560102",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "rating": 4.4,
-   "reviews": 5047,
-   "website": "https://www.babaitiffins.com/",
-   "domain": "babaitiffins.com",
-   "gps_coordinates": {
-    "latitude": 12.9182413,
-    "longitude": 77.6446943
-   },
-   "type": "Vegetarian restaurant",
-   "types": [
-    "Vegetarian restaurant",
-    "Restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 1 am · Reopens 7 am",
-   "open_hours": {
-    "sunday": "7 am–1 am",
-    "monday": "7 am–1 am",
-    "tuesday": "7 am–1 am",
-    "wednesday": "7 am–1 am",
-    "thursday": "7 am–1 am",
-    "friday": "7 am–1 am",
-    "saturday": "7 am–1 am"
    },
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
       {
        "title": "Wheelchair-accessible toilet",
        "value": "Has wheelchair-accessible toilet"
       },
       {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
        "title": "Wheelchair-accessible entrance",
        "value": "No wheelchair-accessible entrance"
       },
@@ -1056,62 +1351,7 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmPWS-TKSiXlBBUv0Oq4QxVuB40SXiVCdclbqz8wwExdDUFMmUv6xfzgmTwE67dd6FWbR2z0_IpxuxbCvFkX72jMPEzzCSWG5aIXuSolTJBvXMGRtr9lxSbhQnEbXPJ0t8_NfsnTrl3NiQGp=w80-h106-k-no"
-  },
-  {
-   "position": 20,
-   "place_id": "ChIJS4E5jbkVrjsRIxtwjQxhiVc",
-   "data_id": "0x3bae15b98d39814b:0x5789610c8d701b23",
-   "title": "UCV HSR",
-   "address": "2733, 16th Cross Rd, opposite nifd college, PWD Quarters, 1st Sector, HSR Layout, Bengaluru, Karnataka 560102",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "078382 06617",
-   "rating": 4.5,
-   "reviews": 1019,
-   "gps_coordinates": {
-    "latitude": 12.9127266,
-    "longitude": 77.6525358
-   },
-   "type": "Fast food restaurant",
-   "types": [
-    "Fast food restaurant"
-   ],
-   "highlights": [
-    "Identifies as women-owned"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 2 am · Reopens 11 am",
-   "open_hours": {
-    "sunday": "11 am–2 am",
-    "monday": "11 am–2 am",
-    "tuesday": "11 am–2 am",
-    "wednesday": "11 am–2 am",
-    "thursday": "11 am–2 am",
-    "friday": "11 am–2 am",
-    "saturday": "11 am–2 am"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/ucv-hsr-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_j94D0jeuqc6jXUrpdj5loBsZ0q_lsSgYqag_mXsYbSQYBSTxV_qZztEZ89xL3oFCDt9RYm-qsM0td6yFXmd9nfz6boBVZ76_o4K7rnFYfjoAdoBNU%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMQYe5Q7L9Fn6qUqWjtZJzMNu_tfivSbbs8gR5Le5-GevBe7RD1C2J2HK8UexE5AmlFhbY-R0_hgJ8X7J3pB_Eto8KDQGadn63oH05I5RnlwVzOGQQ0BPJQamWbRw1VAt4M4gE=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeT52c9ZYBr2rWILQY0PmpHltegF3syRCO0f9MmAhi1GbUngRdAfHofEvUGsJu_4Osx1q08r0YSXHNJL_XwCocUMV35f1IyfG05SzQCi6KK0mC3iBlUW-s3MaQ-TnExr3zcTwEO=w122-h92-k-no"
   }
  ]
 }

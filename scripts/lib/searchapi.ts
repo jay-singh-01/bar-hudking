@@ -8,6 +8,9 @@ export const CACHE_DIRS: Record<Engine, string> = {
   google_local: "data/raw/searchapi-local",
 };
 
+/** Self-hosted, permanent place photos (Google's links expire): <place_id>.webp */
+export const PHOTOS_DIR = "public/photos/g";
+
 /** Thumbnails google_local returns inline (base64); named <place_id>.jpg. */
 export const LOCAL_IMAGES_DIR = "data/raw/searchapi-local-images";
 

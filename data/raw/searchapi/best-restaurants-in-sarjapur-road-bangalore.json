@@ -2,7 +2,7 @@
  "q": "best restaurants in Sarjapur Road Bangalore",
  "ll": "@12.901,77.687,14z",
  "engine": "google_maps",
- "fetchedAt": "2026-10-04T16:42:50.086Z",
+ "fetchedAt": "2026-11-22T08:41:21.459Z",
  "results": [
   {
    "position": 1,
@@ -16,7 +16,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "096063 04222",
    "rating": 4.3,
-   "reviews": 8146,
+   "reviews": 8187,
    "website": "http://masalamandi.com/",
    "domain": "masalamandi.com",
    "gps_coordinates": {
@@ -30,152 +30,26 @@
     "Fine dining restaurant"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 11:30 pm",
+   "hours": "Open · Closes 3:30 PM · Reopens 6:30 PM",
    "open_hours": {
-    "sunday": "11:30 am–3:30 pm, 6:30–11:30 pm",
-    "monday": "11:30 am–3:30 pm, 6:30–11:30 pm",
-    "tuesday": "11:30 am–3:30 pm, 6:30–11:30 pm",
-    "wednesday": "11:30 am–3:30 pm, 6:30–11:30 pm",
-    "thursday": "11:30 am–3:30 pm, 6:30–11:30 pm",
-    "friday": "11:30 am–3:30 pm, 6:30–11:30 pm",
-    "saturday": "11:30 am–3:30 pm, 6:30–11:30 pm"
+    "sunday": "11:30 AM–3:30 PM, 6:30–11:30 PM",
+    "monday": "11:30 AM–3:30 PM, 6:30–11:30 PM",
+    "tuesday": "11:30 AM–3:30 PM, 6:30–11:30 PM",
+    "wednesday": "11:30 AM–3:30 PM, 6:30–11:30 PM",
+    "thursday": "11:30 AM–3:30 PM, 6:30–11:30 PM",
+    "friday": "11:30 AM–3:30 PM, 6:30–11:30 PM",
+    "saturday": "11:30 AM–3:30 PM, 6:30–11:30 PM"
    },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/masala-mandi-sarjapur-road-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_gpcYoZ_hxeSrqZE02H4FbLUCdRdkgT-mUTJ0GUSm3WIwrVuHWriH2eyjv3znHyrVamFQAmAg6v-1YzMlY-ZYnZQuQGSQj_4a4SF_dtQCeNBxb4q-M%3D",
-    "source": "district.in"
-   },
-   "extensions": [
+   "holiday_hours": [
     {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:30 AM–3:30 PM, 6:30–11:30 PM"
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn_Vof2EClzCjGqIlGz0t80b6S3r3HeZICukuIAeNOK6W5Rx2AQeXoZqLBeaC_8qZEWSYMOosgN3v3YRzyu31qhfAQ9ZhqfXi3KM9GVVuH7pT8Q_sjOfbmWgXOfO7M1pB3litdd=w138-h92-k-no"
-  },
-  {
-   "position": 2,
-   "place_id": "ChIJjy3YH3ATrjsRm2pRI8P87bM",
-   "data_id": "0x3bae13701fd82d8f:0xb3edfcc323516a9b",
-   "title": "The Fisherman's Wharf",
-   "description": "Alfresco bar & Goan seafood restaurant. Goan seafood & global-inspired dishes served in a casual alfresco dining area with bar.",
-   "address": "Hobli, FWB- #26, Opp. Shub Enclave Harulur Road, Ambalipura Village, Varthur, Off Sarjapur Rd, Bengaluru, Karnataka 560102",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "098440 80000",
-   "rating": 4.2,
-   "reviews": 22224,
-   "website": "https://www.thefishermanswharf.in/",
-   "domain": "thefishermanswharf.in",
-   "gps_coordinates": {
-    "latitude": 12.9144452,
-    "longitude": 77.6662817
-   },
-   "type": "Goan restaurant",
-   "types": [
-    "Goan restaurant",
-    "Buffet restaurant",
-    "Continental restaurant",
-    "Indian restaurant",
-    "Mediterranean restaurant",
-    "Seafood restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 11:30 pm",
-   "open_hours": {
-    "sunday": "12–11:30 pm",
-    "monday": "12–11 pm",
-    "tuesday": "12–11 pm",
-    "wednesday": "12–11 pm",
-    "thursday": "12–11 pm",
-    "friday": "12–11 pm",
-    "saturday": "12–11:30 pm"
-   },
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/the-fishermans-wharf-sarjapur-road-bellandur-bangalore-82156/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlnHvPz8dKONlEJB3mYCRpEUQtfBM5zQW8xAU4vfJHVylKS6ANF6xWWBWVxKcaNDvXkv7_ckYeA0SBuM33B5KB2u1HfYSZ_G_Uc8R9fqyi6bIWQc-G7Ro261H5_M5JkwoV5SSCP=w166-h92-k-no"
-  },
-  {
-   "position": 3,
-   "place_id": "ChIJo9YQrPUTrjsRiBqlGeSMzd8",
-   "data_id": "0x3bae13f5ac10d6a3:0xdfcd8ce419a51a88",
-   "title": "Big Pitcher Sarjapur",
-   "description": "Spacious brewpub with entertainment. Cocktails & global bites served in a multilevel hangout with music, dancing & a rooftop patio.",
-   "address": "Doddakannelli, 116/9, Ambalipura - Sarjapur Rd, Kaikondrahalli, Bengaluru, Karnataka 560035",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "095909 05000",
-   "rating": 4.5,
-   "reviews": 11995,
-   "website": "https://www.bigpitcher.co.in/sarjapur-best-pub-in-bangalore/index.html",
-   "domain": "bigpitcher.co.in",
-   "gps_coordinates": {
-    "latitude": 12.9097938,
-    "longitude": 77.68851769999999
-   },
-   "type": "Brewery",
-   "types": [
-    "Brewery",
-    "Bar",
-    "Bar & grill",
-    "Barbecue restaurant",
-    "Brewpub",
-    "Cocktail bar",
-    "Dance club",
-    "Lounge bar",
-    "Night club",
-    "Pub"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 1 am",
-   "open_hours": {
-    "sunday": "11 am–1 am",
-    "monday": "11 am–1 am",
-    "tuesday": "11 am–1 am",
-    "wednesday": "11 am–1 am",
-    "thursday": "11 am–1 am",
-    "friday": "11 am–1 am",
-    "saturday": "11 am–1 am"
-   },
-   "reservation": {
-    "link": "https://www.zomato.com/bangalore/big-pitcher-sarjapur-road-bangalore/book?utm_source=rwg&dineIn-st={availability_slot_start_seconds}&ctx_covers={resources_party_size}",
+    "link": "https://www.zomato.com/bangalore/masala-mandi-sarjapur-road-bangalore/book?utm_source=rwg",
     "source": "zomato.com"
    },
    "extensions": [
@@ -201,22 +75,105 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlmsYEniSdnIyh8Ibkuc4Yvguwb-Amvy0FNMDpLGIQ2JLHwCCABooshwre1mHm1aCRYVTayjmR8he0fcQ9D5Ztmz7HDBqIFulVExKLfx2E0z8sK6HcCVQicaNFL36CiZM7VT6k=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcP5f-ylP-g_QQ-hGaffCG5_plhLegRa2IUY6ohot2-praz5wSMuEEs7pP00IEeB047m3yNuLj4qYAsFDEM3nocFOUsG5ynsck0qLW-vIKnkn_T4HGTO2AeMJMWDGrhAdi6v50=w122-h92-k-no"
   },
   {
-   "position": 4,
+   "position": 2,
+   "place_id": "ChIJo9YQrPUTrjsRiBqlGeSMzd8",
+   "data_id": "0x3bae13f5ac10d6a3:0xdfcd8ce419a51a88",
+   "title": "Big Pitcher Sarjapur",
+   "description": "Spacious brewpub with entertainment. Cocktails & global bites served in a multilevel hangout with music, dancing & a rooftop patio.",
+   "address": "Doddakannelli, 116/9, Ambalipura - Sarjapur Rd, Kaikondrahalli, Bengaluru, Karnataka 560035",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "095909 05000",
+   "rating": 4.6,
+   "reviews": 12318,
+   "website": "https://www.bigpitcher.co.in/sarjapur-best-pub-in-bangalore/index.html",
+   "domain": "bigpitcher.co.in",
+   "gps_coordinates": {
+    "latitude": 12.9097938,
+    "longitude": 77.68851769999999
+   },
+   "type": "Brewery",
+   "types": [
+    "Brewery",
+    "Bar",
+    "Bar & grill",
+    "Barbecue restaurant",
+    "Brewpub",
+    "Cocktail bar",
+    "Dance club",
+    "Lounge bar",
+    "Night club",
+    "Pub"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
+   "open_hours": {
+    "sunday": "11 AM–1 AM",
+    "monday": "11 AM–1 AM",
+    "tuesday": "11 AM–1 AM",
+    "wednesday": "11 AM–1 AM",
+    "thursday": "11 AM–1 AM",
+    "friday": "11 AM–1 AM",
+    "saturday": "11 AM–1 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–1 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/big-pitcher-sarjapur-road-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdkbALs1erRaNH9ZZpi9D_b44sxXqSnA_UWw1GqnPkQYJNniBBSKentjNSFZ1hAhWGyKknYdmK4ECM-vF3M_Uj5PvCCnoZ_BjhL7VlwfxSYCrl0Q1B3zn-H5NFjQgPwoVlumCY=w163-h92-k-no"
+  },
+  {
+   "position": 3,
    "place_id": "ChIJhTKgXZkTrjsRFNLSdAsX25Y",
    "data_id": "0x3bae13995da03285:0x96db170b74d2d214",
    "title": "Street 1522",
-   "address": "Carmelaram Rd, Carmelaram, Hadosiddapura, Chikkakannalli, Karnataka 560035",
-   "city": "Chikkakannalli, Karnataka",
+   "address": "Survey 31/1, Chikkakannalli,Carmelaram Road, Sarjapur Main Rd, Hadosiddapura, Bengaluru, Karnataka 560035",
+   "city": "Bengaluru, Chikkakannalli, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "rating": 4.2,
-   "reviews": 8673,
+   "reviews": 8675,
    "gps_coordinates": {
-    "latitude": 12.9031455,
-    "longitude": 77.7044603
+    "latitude": 12.9030658,
+    "longitude": 77.7044295
    },
    "type": "North Indian restaurant",
    "types": [
@@ -226,16 +183,24 @@
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 12:30 am",
+   "hours": "Open · Closes 12:30 AM",
    "open_hours": {
-    "sunday": "11:30 am–12:30 am",
-    "monday": "11:30 am–12:30 am",
-    "tuesday": "11:30 am–12:30 am",
-    "wednesday": "11:30 am–12:30 am",
-    "thursday": "11:30 am–12:30 am",
-    "friday": "11:30 am–12:30 am",
-    "saturday": "11:30 am–12:30 am"
+    "sunday": "11:30 AM–12:30 AM",
+    "monday": "11:30 AM–12:30 AM",
+    "tuesday": "11:30 AM–12:30 AM",
+    "wednesday": "11:30 AM–12:30 AM",
+    "thursday": "11:30 AM–12:30 AM",
+    "friday": "11:30 AM–12:30 AM",
+    "saturday": "11:30 AM–12:30 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:30 AM–12:30 AM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -255,7 +220,74 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn8ClLqNeCDk2vDstHiFqCE4cpGBcoUg5z-KtKUDDvfINq1d3-X4Mvmuq27uoW3doX3CjhlHLge2dMhtpS0ZqvGYcNvX5OUbZFBYPR-Ayp_PgcPiWgT2lc4ZW_Shc98FlcmRQ9CDA=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf4mTnSubifks_ViqH47-uqe8ShUoC0kgdKuDlUBM0jXPbB97yokR7JCGUml93QrEitV4z0xTr5_0XGhLCK74DMzsCniMXx-4tDbgd337Hj7Y6K_YBYB2K7r-AOvIfsRI8_nVpe7g=w122-h92-k-no"
+  },
+  {
+   "position": 4,
+   "place_id": "ChIJjy3YH3ATrjsRm2pRI8P87bM",
+   "data_id": "0x3bae13701fd82d8f:0xb3edfcc323516a9b",
+   "title": "The Fisherman's Wharf",
+   "description": "Alfresco bar & Goan seafood restaurant. Goan seafood & global-inspired dishes served in a casual alfresco dining area with bar.",
+   "address": "Hobli, FWB- #26, Opp. Shub Enclave Harulur Road, Ambalipura Village, Varthur, Off Sarjapur Rd, Bengaluru, Karnataka 560102",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "098440 80000",
+   "rating": 4.2,
+   "reviews": 22502,
+   "website": "https://www.thefishermanswharf.in/",
+   "domain": "thefishermanswharf.in",
+   "gps_coordinates": {
+    "latitude": 12.9144452,
+    "longitude": 77.6662817
+   },
+   "type": "Goan restaurant",
+   "types": [
+    "Goan restaurant",
+    "Buffet restaurant",
+    "Continental restaurant",
+    "Indian restaurant",
+    "Mediterranean restaurant",
+    "Seafood restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11:30 PM",
+   "open_hours": {
+    "sunday": "12–11:30 PM",
+    "monday": "12–11 PM",
+    "tuesday": "12–11 PM",
+    "wednesday": "12–11 PM",
+    "thursday": "12–11 PM",
+    "friday": "12–11 PM",
+    "saturday": "12–11:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/the-fishermans-wharf-sarjapur-road/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcjdd8QMg-nErlgqsjaNQzeDfJMwWYKQgvWUN18EnnScIkzkq1oX6-_omrxvhXJTg9KfegKrRojWh4ycv5Z6W8-0TTWDmHAs0URfhTH8MFiFzB_S8UKdRVh1Oc6gtsM48vqPizj0w=w122-h92-k-no"
   },
   {
    "position": 5,
@@ -269,7 +301,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "080 4716 6245",
    "rating": 4.3,
-   "reviews": 46052,
+   "reviews": 46109,
    "website": "http://www.bygbrewski.com/",
    "domain": "bygbrewski.com",
    "gps_coordinates": {
@@ -281,19 +313,27 @@
     "Brewpub"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 1 am",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "12 pm–1 am",
-    "monday": "12 pm–1 am",
-    "tuesday": "12 pm–1 am",
-    "wednesday": "12 pm–1 am",
-    "thursday": "12 pm–1 am",
-    "friday": "12 pm–1 am",
-    "saturday": "12 pm–1 am"
+    "sunday": "12 PM–1 AM",
+    "monday": "12 PM–1 AM",
+    "tuesday": "12 PM–1 AM",
+    "wednesday": "12 PM–1 AM",
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/byg-brewski-brewing-company-sarjapur-sarjapur-road-south-bengaluru-330210",
-    "source": "eazydiner.com"
+    "link": "https://www.district.in/dining/bangalore/byg-brewski-brewing-company-sarjapur-road-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYYPOCic-vyvVTtpUD_I7gMTe2OCiSOxgOW8YRrF3B4d9F2LmJZv2TD7TEYEAGCo8Y4r4KSHqSyO4niah1Al8jL9B2pcag%3D%3D",
+    "source": "district.in"
    },
    "extensions": [
     {
@@ -314,7 +354,7 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmIiDLeuTrAMo8Kj66VkjV6Pj6dKHsEKyxNAMIBmRcFH_RXJoEb2-n5z44YcIdo-uLt-UY0A5vj7hNgfFOSLAzCYaeIfIHMF1mKL10tGCOpi4Q1WFzuW7XmEsDFFdN2-ZmLAK5t=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdnQpfA84msOeQ5a2HRWW8sy7P_gWzvyev4qikaWvolkNQDRlHWeMksJ1HzWWKrQ-UFJhIk0vXRsFaTKWmvEh9jjx3kjqSjnvQl7SX4G_0IPGxM0NixymJc4JIUyPJ-4PnP_Jhr=w122-h92-k-no"
   },
   {
    "position": 6,
@@ -328,7 +368,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "076194 03434",
    "rating": 4.2,
-   "reviews": 3255,
+   "reviews": 3296,
    "website": "http://zoma.to/r/19609629",
    "domain": "zoma.to",
    "gps_coordinates": {
@@ -353,19 +393,27 @@
     "Identifies as women-owned"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 11 pm · Opens 12 pm Mon",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "sunday": "12–11 pm",
-    "monday": "12–11 pm",
-    "tuesday": "12–11 pm",
-    "wednesday": "12–11 pm",
-    "thursday": "12–11 pm",
-    "friday": "12–11 pm",
-    "saturday": "12–11 pm"
+    "sunday": "12–11 PM",
+    "monday": "12–11 PM",
+    "tuesday": "12–11 PM",
+    "wednesday": "12–11 PM",
+    "thursday": "12–11 PM",
+    "friday": "12–11 PM",
+    "saturday": "12–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–11 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/thyme-whisk-sarjapur-road-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_hdbfuC4fvuwxE7TG_76U8xYMdYIJEbIZrm3-KKO7DaLDtm_byzvEW-QGdMc-Vjkbs_gg1d6oujY9NxeZC3hr54oZquJyQgeKZyu2OkYGHovv2rQf8%3D",
-    "source": "district.in"
+    "link": "https://www.zomato.com/bangalore/thyme-whisk-sarjapur-road-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -394,23 +442,23 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnEythRL2pn21G_a5w2XqfjRwuVH344QbUkSabcUV3bYQ5Yj4HHwr2GQu57pNfqAwD6htAnQrn0Prdrtz1eqAQ08pEhzWLVUTLomwcmrcp5Z7J1oPhiwbDc1SI96kx6cD9uCsOUAw=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfHe2PMFH5fsbCMeqKbPC3C_KXZk4oS1xCZ-DChYN7Q6u2jnSx6Ev7iMsPibMpQC8Bb-S0sBtijvnvg6dnMWtoH5HIn7JSySZoW-c87WH2i4eGLrQsBxvbs5Gp8JwztoEpfg7US=w92-h92-k-no"
   },
   {
    "position": 7,
    "place_id": "ChIJp-P_fzwTrjsR3Ctu6DxKWAk",
    "data_id": "0x3bae133c7fffe3a7:0x9584a3ce86e2bdc",
-   "title": "Hoot Craftworks 2.0",
+   "title": "Hoot Craftworks 2.0 Brewery and Kitchen",
    "description": "Hip indoor-outdoor brewpub with dancing. Stylish venue with outdoor space offering housemade beers, global comfort eats, DJs & a dance floor.",
    "address": "Block 2, Village, Varthur, BBMP, 2034/69, Ambalipura - Sarjapur Rd, Kaikondrahalli, Bengaluru, Karnataka 560035",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "phone": "081234 69007",
-   "rating": 4.2,
-   "reviews": 22620,
-   "website": "https://www.hootcraftworks.in/",
-   "domain": "hootcraftworks.in",
+   "rating": 4.1,
+   "reviews": 22658,
+   "website": "https://www.instagram.com/hootsarjapura_blr?rpxt=MWsxZ2VkdGtwbTBtOA==",
+   "domain": "instagram.com",
    "gps_coordinates": {
     "latitude": 12.9140861,
     "longitude": 77.6785882
@@ -425,19 +473,27 @@
     "Pub"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 12:30 am",
+   "hours": "Open · Closes 12:30 AM",
    "open_hours": {
-    "sunday": "12 pm–12:30 am",
-    "monday": "12 pm–12:30 am",
-    "tuesday": "12 pm–12:30 am",
-    "wednesday": "12 pm–12:30 am",
-    "thursday": "12 pm–12:30 am",
-    "friday": "12 pm–12:30 am",
-    "saturday": "12 pm–12:30 am"
+    "sunday": "12 PM–12:30 AM",
+    "monday": "12 PM–12:30 AM",
+    "tuesday": "12 PM–12:30 AM",
+    "wednesday": "12 PM–12:30 AM",
+    "thursday": "12 PM–12:30 AM",
+    "friday": "12 PM–12:30 AM",
+    "saturday": "12 PM–12:30 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12:30 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/hoot-craftwork-2-0-1-sarjapur-road-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_hExz144-OLZ633l0F--41rp7_P3mX91Hfn24ZUi2aqXeDWBU7zUGOe8aM0rfsGpVktefEsUVcqUG_6guVH98GBQ9394R93uq2qAjEb8JGErnkzBPU%3D",
-    "source": "district.in"
+    "link": "https://www.zomato.com/bangalore/hoot-craftwork-2-0-1-sarjapur-road-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -462,7 +518,7 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkto6z1DW9xqwQaOsGSSYfpGphk3rZTS7UO6Poijmz2ajWl0YBLxslZ_SPbCLhWjvh7pnQJh5R9b1MWJjq__YLtCzVI16mnkKKfZ2tzGKwFNJE0mfCY4KjQ49-BWfhe9yr0pPfx=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeZiJcuHqL5XDdL_KEpCmT_uYDdN702SoDCmbcJYcR9Wb_XYfIpuioXdFX7ulrQJmWrGgrOeuGU8EJcEzqoOXWcDOqR6jSZXZGSGuGW5Lb6NZLqSvAZauhSPUwPr5YvdX_kXHjhDA=w122-h92-k-no"
   },
   {
    "position": 8,
@@ -475,12 +531,12 @@
    "timezone": "Asia/Calcutta",
    "phone": "073497 38049",
    "rating": 4.4,
-   "reviews": 10090,
-   "website": "http://www.chulhachaukidadhaba.com/",
+   "reviews": 10330,
+   "website": "https://www.chulhachaukidadhaba.com/our-branches/sarjapur-road/",
    "domain": "chulhachaukidadhaba.com",
    "gps_coordinates": {
-    "latitude": 12.9099328,
-    "longitude": 77.6854604
+    "latitude": 12.9098605,
+    "longitude": 77.68543749999999
    },
    "type": "North Indian restaurant",
    "types": [
@@ -496,16 +552,24 @@
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 10:30 pm · Opens 12 pm Mon",
+   "hours": "Open · Closes 3:30 PM · Reopens 6:45 PM",
    "open_hours": {
-    "sunday": "12–3:30 pm, 6:45–10:30 pm",
-    "monday": "12–3:30 pm, 6:45–10:30 pm",
-    "tuesday": "12–3:30 pm, 6:45–10:30 pm",
-    "wednesday": "12–3:30 pm, 7–10:30 pm",
-    "thursday": "12–3:30 pm, 6:45–10:30 pm",
-    "friday": "12–3:30 pm, 6:45–10:30 pm",
-    "saturday": "12–3:30 pm, 6:45–10:30 pm"
+    "sunday": "12–3:30 PM, 6:45–10:30 PM",
+    "monday": "12–3:30 PM, 6:45–10:30 PM",
+    "tuesday": "12–3:30 PM, 6:45–10:30 PM",
+    "wednesday": "12–3:30 PM, 7–10:30 PM",
+    "thursday": "12–3:30 PM, 6:45–10:30 PM",
+    "friday": "12–3:30 PM, 6:45–10:30 PM",
+    "saturday": "12–3:30 PM, 6:45–10:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3:30 PM, 6:45–10:30 PM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -521,7 +585,7 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlTYwhFKYlVcLERs_4UV9qaCErWcbwBESTiyAmD6a2RaVTAT6eIP0y1b6BJK8SDrFQOcVnNP4qSKxcPNKMJSFpQ4WCBte1cHJHZ4cGR4qsHyCKIF_YT54oquHceLtgiSkG0PGHV=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf0PnYYHCjMjJIMfEUuH4AfKbXxNR4kpU7VWWooXXyKbrUdMbNY_fBd2OJwn8KTnRyH4jTMBnKcNmVS3VMVVKxKIGH1vz8srhVAs6ycpvmYFRBZEjkHcXVLAkxMqTn6TGz6azjx=w138-h92-k-no"
   },
   {
    "position": 9,
@@ -534,7 +598,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "092280 35641",
    "rating": 4.2,
-   "reviews": 12793,
+   "reviews": 12934,
    "website": "https://socialoffline.in/restaurant/sarjapur-social/",
    "domain": "socialoffline.in",
    "gps_coordinates": {
@@ -554,16 +618,24 @@
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 12:30 am",
+   "hours": "Open · Closes 12:30 AM",
    "open_hours": {
-    "sunday": "11 am–12:30 am",
-    "monday": "11 am–12:30 am",
-    "tuesday": "11 am–12:30 am",
-    "wednesday": "11 am–12:30 am",
-    "thursday": "11 am–12:30 am",
-    "friday": "11 am–12:30 am",
-    "saturday": "11 am–12:30 am"
+    "sunday": "11 AM–12:30 AM",
+    "monday": "11 AM–12:30 AM",
+    "tuesday": "11 AM–12:30 AM",
+    "wednesday": "11 AM–12:30 AM",
+    "thursday": "11 AM–12:30 AM",
+    "friday": "11 AM–12:30 AM",
+    "saturday": "11 AM–12:30 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–12:30 AM"
+    }
+   ],
    "reservation": {
     "link": "https://widget.reservego.co/reserveOutlets/64c4881bfeb22296eea2fd2c?source=6",
     "source": "reservego.co"
@@ -595,10 +667,73 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlbbxa86nDufIWITWAUoF2DBR5FyQkVo9MbRp61zM3JDSpMDborxZT-7JbinyoikEWpazFlqwVMcdP_3vICSQe3_a-eSvKNN5iHGeEye4-iiV49alKK-3iw_vUXw_2DbVuhDmFi1Q=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdv2Q60sdkLHihvOZ6Oa99OxJyhHb_6OpCokB09Zby-1S0qgXe7U7Cjeg7vxqAZ7k1zSbImJPIOMCRfpvvE7kAgrb8GfJ8-F8R6DEm2XMR_7ZWax5hVf9RY6bCPyI6nNpg29KstRQ=w122-h92-k-no"
   },
   {
    "position": 10,
+   "place_id": "ChIJFy8A8WgTrjsRLQ0eGicymuM",
+   "data_id": "0x3bae1368f1002f17:0xe39a32271a1e0d2d",
+   "title": "Yuki - Cocktail Bar and Kitchen | Sarjapur",
+   "address": "3rd Floor, PLR Square, Sarjapur Main Rd, Kasavanahalli, Kaikondrahalli, Bengaluru, Karnataka 560035",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "063649 33971",
+   "rating": 4.6,
+   "reviews": 1244,
+   "website": "https://www.zomato.com/bangalore/yuki-sarjapur-road-bangalore",
+   "domain": "zomato.com",
+   "gps_coordinates": {
+    "latitude": 12.9127506,
+    "longitude": 77.6800501
+   },
+   "type": "Cocktail bar",
+   "types": [
+    "Cocktail bar",
+    "Pan-Asian restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11:30 PM",
+   "open_hours": {
+    "sunday": "11:30 AM–11:30 PM",
+    "monday": "11:30 AM–11:30 PM",
+    "tuesday": "11:30 AM–11:30 PM",
+    "wednesday": "11:30 AM–11:30 PM",
+    "thursday": "11:30 AM–11:30 PM",
+    "friday": "11:30 AM–11:30 PM",
+    "saturday": "11:30 AM–11:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:30 AM–11:30 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/yuki-sarjapur-road-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd6vA8CWYkfQOf4sqc6jQzYHfuhs4IG1TQv_2fK_1wt-iTOV039-rxQyFeXKCXxPlKXLIvNDXtkdqhOzRTMRrG53clyUxJCBK5SQcjVrHW-FwmoyGb3otd-SfTAtVVug0WqsX8Ue4TUaNY=w138-h92-k-no"
+  },
+  {
+   "position": 11,
    "place_id": "ChIJTaPb6esTrjsR7oWu5bRlclE",
    "data_id": "0x3bae13ebe9dba34d:0x517265b4e5ae85ee",
    "title": "Barbeque Nation- Sarjapur Road",
@@ -608,7 +743,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "080 6405 8001",
    "rating": 4.1,
-   "reviews": 6611,
+   "reviews": 6641,
    "website": "https://www.barbequenation.com/restaurants/bangalore/sarjapur?utm_source=GMB&utm_medium=Sarjapur&utm_campaign=GMB_Sarjapur",
    "domain": "barbequenation.com",
    "gps_coordinates": {
@@ -623,16 +758,24 @@
     "Restaurant supply store"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 10:45 pm · Opens 12 pm Mon",
+   "hours": "Open · Closes 3:45 PM · Reopens 6:30 PM",
    "open_hours": {
-    "sunday": "12–3:45 pm, 6:30–10:45 pm",
-    "monday": "12–3:45 pm, 6:30–10:45 pm",
-    "tuesday": "12–3:45 pm, 6:30–10:45 pm",
-    "wednesday": "12–3:45 pm, 6:30–10:45 pm",
-    "thursday": "12–3:45 pm, 6:30–10:45 pm",
-    "friday": "12–3:45 pm, 6:30–10:45 pm",
-    "saturday": "12–3:45 pm, 6:30–10:45 pm"
+    "sunday": "12–3:45 PM, 6:30–10:45 PM",
+    "monday": "12–3:45 PM, 6:30–10:45 PM",
+    "tuesday": "12–3:45 PM, 6:30–10:45 PM",
+    "wednesday": "12–3:45 PM, 6:30–10:45 PM",
+    "thursday": "12–3:45 PM, 6:30–10:45 PM",
+    "friday": "12–3:45 PM, 6:30–10:45 PM",
+    "saturday": "12–3:45 PM, 6:30–10:45 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3:45 PM, 6:30–10:45 PM"
+    }
+   ],
    "reservation": {
     "link": "https://www.barbequenation.com/restaurants/bangalore/sarjapur?utm_source=GMB&utm_medium=Sarjapur&utm_campaign=GMB_Sarjapur",
     "source": "barbequenation.com"
@@ -656,65 +799,71 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnnXQsdALYgB8J746aMbli99c6RideCegQbJov0EbjSGy8_FbdjXAuIP1rCfnboFrFxwfD555pwvJ-IvvPNKxVgcLaC2C1UMrUFtZqqauyLEWSWgIcvKhmQhbhgjcelIjPtGoYMIQ=w160-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfGxHQKLNlhYGK9IXW4Q7IZbQVmGaxAVmKDWyTQl9bXB7qm_dIIUXH5NkXZUud1nCbGajsqKi8IqqET9FE2qHL50aFVfbwc6qw96AxAYiiUBXs0J9EaAaLobXnqaVvh0hS2PEzS7g=w160-h92-k-no"
   },
   {
-   "position": 11,
-   "place_id": "ChIJFy8A8WgTrjsRLQ0eGicymuM",
-   "data_id": "0x3bae1368f1002f17:0xe39a32271a1e0d2d",
-   "title": "Yuki - Cocktail Bar and Kitchen | Sarjapur",
-   "address": "3rd Floor, PLR Square, Sarjapur Main Rd, Kasavanahalli, Kaikondrahalli, Bengaluru, Karnataka 560035",
+   "position": 12,
+   "place_id": "ChIJ9xwllIQTrjsR5T7jkeK6PNs",
+   "data_id": "0x3bae138494251cf7:0xdb3cbae291e33ee5",
+   "title": "Meghana Foods Sarjapur Road",
+   "address": "SY No 1st Floor, GRS Tower, 18/2A, Sarjapur - Marathahalli Rd, Bellandur, Bengaluru, Karnataka 560102",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "063649 33971",
-   "rating": 4.6,
-   "reviews": 1186,
-   "website": "https://www.zomato.com/bangalore/yuki-sarjapur-road-bangalore",
-   "domain": "zomato.com",
+   "phone": "096630 63031",
+   "rating": 4.5,
+   "reviews": 4770,
    "gps_coordinates": {
-    "latitude": 12.9127506,
-    "longitude": 77.6800501
+    "latitude": 12.9186716,
+    "longitude": 77.6703351
    },
-   "type": "Cocktail bar",
+   "type": "Hyderabadi restaurant",
    "types": [
-    "Cocktail bar",
-    "Pan-Asian restaurant"
+    "Hyderabadi restaurant",
+    "South Indian restaurant"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 11:30 pm",
+   "hours": "Open · Closes 1:30 AM",
    "open_hours": {
-    "sunday": "11:30 am–11:30 pm",
-    "monday": "11:30 am–11:30 pm",
-    "tuesday": "11:30 am–11:30 pm",
-    "wednesday": "11:30 am–11:30 pm",
-    "thursday": "11:30 am–11:30 pm",
-    "friday": "11:30 am–11:30 pm",
-    "saturday": "11:30 am–11:30 pm"
+    "sunday": "11:30 AM–1:30 AM",
+    "monday": "11:30 AM–1:30 AM",
+    "tuesday": "11:30 AM–1:30 AM",
+    "wednesday": "11:30 AM–1:30 AM",
+    "thursday": "11:30 AM–1:30 AM",
+    "friday": "11:30 AM–1:30 AM",
+    "saturday": "11:30 AM–1:30 AM"
    },
-   "reservation": {
-    "link": "https://www.zomato.com/bangalore/yuki-sarjapur-road-bangalore/book?utm_source=rwg&dineIn-st={availability_slot_start_seconds}&ctx_covers={resources_party_size}",
-    "source": "zomato.com"
-   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:30 AM–1:30 AM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
       {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
       },
       {
        "title": "Wheelchair-accessible toilet",
        "value": "Has wheelchair-accessible toilet"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlgc4IiBGcRV53o45LF1dLS7TYN2dwsIishHTbunkhyFvS6quyO-CL2nJZWRmGL-F5sCS5eg0hTIKomdvdD1z9CRDlyrjayHB6f-uI7G4BrF_14n5caDx9qyM4_X9FjF1Vsvt3Ruq0vgV0=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfKQkZr6Rhk1Rs_CnDpVja9Gojq3s6QOsxP6M-RGHkEOSyzQOCpq6xWlOzKUp6UwTrFdN-JJh5wjJW80VVjrwRHQM5Vl6zMeY6f0SojF_tda5CsxJWZDQDlwBq0hZscB54sXzimDw=w122-h92-k-no"
   },
   {
-   "position": 12,
+   "position": 13,
    "place_id": "ChIJL4iI0HwTrjsRvs6L6BiUBcs",
    "data_id": "0x3bae137cd088882f:0xcb059418e88bcebe",
    "title": "Roxie",
@@ -724,7 +873,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "080 4736 0000",
    "rating": 4.3,
-   "reviews": 9069,
+   "reviews": 9211,
    "website": "https://www.instagram.com/roxie.bengaluru/",
    "domain": "instagram.com",
    "gps_coordinates": {
@@ -743,16 +892,24 @@
     "Identifies as women-owned"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 1 am",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "12 pm–1 am",
-    "monday": "12 pm–1 am",
-    "tuesday": "12 pm–1 am",
-    "wednesday": "12 pm–1 am",
-    "thursday": "12 pm–1 am",
-    "friday": "Closed",
-    "saturday": "12 pm–1 am"
+    "sunday": "12 PM–1 AM",
+    "monday": "12 PM–1 AM",
+    "tuesday": "12 PM–1 AM",
+    "wednesday": "12 PM–1 AM",
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
    "reservation": {
     "link": "https://widget.reservego.co/reserveOutlets/64c7fe6fc879e3b3d4ce835f?source=6",
     "source": "reservego.co"
@@ -780,181 +937,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWltXRtKO_tJFYdoFO5pfMZRvNXYys4U2GjmI4hzVxlhu4haPKIMvf0s-oAMc_OdRmZX8tcJobpzRhfP71LfNkbXzhuK3_pm-HNHbc0L6_pN1Ool_t-r-vpLWEv11-fcK9UIzxjs=w163-h92-k-no"
-  },
-  {
-   "position": 13,
-   "place_id": "ChIJ9xwllIQTrjsR5T7jkeK6PNs",
-   "data_id": "0x3bae138494251cf7:0xdb3cbae291e33ee5",
-   "title": "Meghana Foods Sarjapur Road",
-   "address": "SY No 1st Floor, GRS Tower, 18/2A, Sarjapur - Marathahalli Rd, Bellandur, Bengaluru, Karnataka 560102",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "096630 63031",
-   "rating": 4.5,
-   "reviews": 4652,
-   "gps_coordinates": {
-    "latitude": 12.9186716,
-    "longitude": 77.6703351
-   },
-   "type": "Hyderabadi restaurant",
-   "types": [
-    "Hyderabadi restaurant",
-    "South Indian restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 1:30 am",
-   "open_hours": {
-    "sunday": "11:30 am–1:30 am",
-    "monday": "11:30 am–1:30 am",
-    "tuesday": "11:30 am–1:30 am",
-    "wednesday": "11:30 am–1:30 am",
-    "thursday": "11:30 am–1:30 am",
-    "friday": "11:30 am–1:30 am",
-    "saturday": "11:30 am–1:30 am"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnTHnPX0K6UqSLduJjKNzjc1GxXVJw6hY5MJmJsldfOZ62zm8LimetqavbLGd3v4y3mQo-Yp2IKwgfXdI4LdIlLzTvHstxYa-gNXoEV1UvqgRbrFfQUae--JSpFoxZwYKPrIIXnSQ=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeYBqA1VNHVCaoDBjpl0o6ulGnNHIIJS8woP8wOXNQsDgZYNN97trt8tTbgKiiE8ZiFGfYDxVEwgdL-zJc9YgSEn4pfeyHxoXgG-li99uWGxd4F__LP8baAPzRd_BUETPoCsnMo=w163-h92-k-no"
   },
   {
    "position": 14,
-   "place_id": "ChIJwSXQpRITrjsRMR9USpPyAg8",
-   "data_id": "0x3bae1312a5d025c1:0xf02f2934a541f31",
-   "title": "Vapour Brewpub and Diner",
-   "description": "Chic lounge bar & international dining. This glamour-filled nightspot features a terrace with a DJ booth, a lounge and a global restaurant.",
-   "address": "7th Bren Mercury, Sarjapur - Marathahalli Rd, Above Reliance Digital, Kaikondrahalli, Bengaluru, Karnataka 560035",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "099000 99716",
-   "rating": 4.1,
-   "reviews": 18352,
-   "website": "http://www.vapour.in/",
-   "domain": "vapour.in",
-   "gps_coordinates": {
-    "latitude": 12.9143406,
-    "longitude": 77.6773528
-   },
-   "type": "Brewpub",
-   "types": [
-    "Brewpub",
-    "Beer garden",
-    "Cocktail bar",
-    "Pub",
-    "Restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 12:30 am",
-   "open_hours": {
-    "sunday": "12 pm–12:30 am",
-    "monday": "12 pm–12:30 am",
-    "tuesday": "12 pm–12:30 am",
-    "wednesday": "12 pm–12:30 am",
-    "thursday": "12 pm–12:30 am",
-    "friday": "12 pm–12:30 am",
-    "saturday": "12 pm–12:30 am"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/vapour-sarjapur-road-bellandur-bangalore-341385/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk-OuVcPp-UhUNU_ACuP8b0lr-Rr0g_gboi6pEeG1K2Wjc_7IZO5iG_ACTUTUcFm6P-hjExvWgKd8w9lLwsUO0TU_nLYjDrOPDgrZ16X4MH3rIEZ6laD_oHi_3tbyDuCMGhW6sR=w138-h92-k-no"
-  },
-  {
-   "position": 15,
-   "place_id": "ChIJrVu91BATrjsRvP4nB9_zcA8",
-   "data_id": "0x3bae1310d4bd5bad:0xf70f3df0727febc",
-   "title": "The Punjabi Rasoi Sarjapur Road",
-   "address": "4th Floor, Saket Callipolis 404, Doddakannhalli, 3, Sarjapur - Marathahalli Rd, opposite WIpro Corporate Office, Kaikondrahalli, Bengaluru, Karnataka 560035",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "084315 08578",
-   "rating": 4.1,
-   "reviews": 4369,
-   "website": "https://the-punjabi-rasoi.grexa.site/",
-   "domain": "the-punjabi-rasoi.grexa.site",
-   "gps_coordinates": {
-    "latitude": 12.9098661,
-    "longitude": 77.6857802
-   },
-   "type": "Punjabi restaurant",
-   "types": [
-    "Punjabi restaurant",
-    "North Indian restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 10:45 pm · Opens 12 pm Mon",
-   "open_hours": {
-    "sunday": "12–3:30 pm, 7–10:45 pm",
-    "monday": "12–3:30 pm, 7–10:45 pm",
-    "tuesday": "12–3:30 pm, 7–10:45 pm",
-    "wednesday": "12–3:30 pm, 7–10:45 pm",
-    "thursday": "12–3:30 pm, 7–10:45 pm",
-    "friday": "12–3:30 pm, 7–10:45 pm",
-    "saturday": "12–3:30 pm, 7–10:45 pm"
-   },
-   "reservation": {
-    "link": "https://www.zomato.com/bangalore/the-punjabi-rasoi-sarjapur-road-bangalore/book?utm_source=rwg&dineIn-st={availability_slot_start_seconds}&ctx_covers={resources_party_size}",
-    "source": "zomato.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm0mRyKtiHtTdrT2u6AmqdUoHNiHVvwXkgHyS7GT1SaAQZjJX3wHSEoBrMNTQx4eKE8FcUFXzTXtfTt_AI_OT1tBT7_KFXPwqzqvTkw-7kz0zMEAmNb18WpggAmQDo5RkAlMAe_MQ=w163-h92-k-no"
-  },
-  {
-   "position": 16,
    "place_id": "ChIJ73GiNBYTrjsRthTP3BBlYoc",
    "data_id": "0x3bae131634a271ef:0x87626510dccf14b6",
    "title": "Paakashala",
@@ -964,7 +950,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "081233 68282",
    "rating": 4.3,
-   "reviews": 2921,
+   "reviews": 3012,
    "website": "https://paakashala.com/restaurants-in-sarjapura-road/",
    "domain": "paakashala.com",
    "gps_coordinates": {
@@ -987,16 +973,24 @@
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 11 pm · Opens 6 am Mon",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "sunday": "6 am–11 pm",
-    "monday": "6 am–11 pm",
-    "tuesday": "6 am–11 pm",
-    "wednesday": "6 am–11 pm",
-    "thursday": "6 am–11 pm",
-    "friday": "6 am–11 pm",
-    "saturday": "6 am–11 pm"
+    "sunday": "6 AM–11 PM",
+    "monday": "6 AM–11 PM",
+    "tuesday": "6 AM–11 PM",
+    "wednesday": "6 AM–11 PM",
+    "thursday": "6 AM–11 PM",
+    "friday": "6 AM–11 PM",
+    "saturday": "6 AM–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "6 AM–11 PM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -1012,104 +1006,81 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkPNmC-5Te2y6L8jWeneCrE-BR8wx6ZTOFTFy-MxcqIEdY3kGOr2GgFSyUGFmMmIqmT9W6_LwEgjQNTWJsT7LVEXIz6cnjuLISPCrifvhwHO-FagwT6KlV9KkuQnbUx9SWzCDnOj41EwpxC=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfHd7T5sTbUuq5iPySrnJEDYXpWStOEqhu-_WolD-tg5qvOo2AU_FhYL817Fn2zZ4ckHn-z62iO1rqlFQoE6Ew_9COKbVNaT_1aB2rkY1ON6927ebFZe5FccGDgZJPRv3fWf0y_OhFwVC_U=w122-h92-k-no"
   },
   {
-   "position": 17,
-   "place_id": "ChIJ_RjZZ3ITrjsREiWD2D2VAKE",
-   "data_id": "0x3bae137267d918fd:0xa100953dd8832512",
-   "title": "Zoey's: Good Vibes Only",
-   "description": "Serene open-air cafe with global bites. Airy, rustic-chic option with a garden serving international fare, plus breakfast & snacks.",
-   "address": "103/1, Sarjapur - Marathahalli Rd, next to Floating Walls, Kodathi, Kodathi JHC, Karnataka 560035",
-   "city": "Kodathi JHC, Karnataka",
+   "position": 15,
+   "place_id": "ChIJwSXQpRITrjsRMR9USpPyAg8",
+   "data_id": "0x3bae1312a5d025c1:0xf02f2934a541f31",
+   "title": "Vapour Brewpub and Diner",
+   "description": "Chic lounge bar & international dining. This glamour-filled nightspot features a terrace with a DJ booth, a lounge and a global restaurant.",
+   "address": "7th Bren Mercury, Sarjapur - Marathahalli Rd, Above Reliance Digital, Kaikondrahalli, Bengaluru, Karnataka 560035",
+   "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "084949 42112",
-   "rating": 4.3,
-   "reviews": 5342,
-   "website": "https://zoeys.co.in/",
-   "domain": "zoeys.co.in",
+   "phone": "099000 99716",
+   "rating": 4.1,
+   "reviews": 18389,
+   "website": "http://www.vapour.in/",
+   "domain": "vapour.in",
    "gps_coordinates": {
-    "latitude": 12.8975742,
-    "longitude": 77.717483
+    "latitude": 12.9143406,
+    "longitude": 77.6773528
    },
-   "type": "Restaurant",
+   "type": "Brewpub",
    "types": [
-    "Restaurant",
-    "Coffee shop",
-    "Cafe"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly",
-    "Identifies as women-owned"
+    "Brewpub",
+    "Beer garden",
+    "Cocktail bar",
+    "Pub",
+    "Restaurant"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 11 pm · Opens 11 am Tue",
+   "hours": "Open · Closes 12:30 AM",
    "open_hours": {
-    "sunday": "8:30 am–11 pm",
-    "monday": "Closed",
-    "tuesday": "11 am–11 pm",
-    "wednesday": "8:30 am–11 pm",
-    "thursday": "8:30 am–11 pm",
-    "friday": "8:30 am–11 pm",
-    "saturday": "8:30 am–11 pm"
+    "sunday": "12 PM–12:30 AM",
+    "monday": "12 PM–12:30 AM",
+    "tuesday": "12 PM–12:30 AM",
+    "wednesday": "12 PM–12:30 AM",
+    "thursday": "12 PM–12:30 AM",
+    "friday": "12 PM–12:30 AM",
+    "saturday": "12 PM–12:30 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12:30 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/zoeys-sarjapur-road/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_gXpprUzKN4tEnSm2isFpWvdrkVBLg9XtOF6Af9R-rfEezLUx7GjW_NAMje5i6C4AlrLOzjB9Tk88XbqVEn_eLlDv9OztSbAoEAkXTQHjHdjMrvoAk%3D",
-    "source": "district.in"
+    "link": "https://www.zomato.com/bangalore/vapour-brewpub-and-diner-sarjapur-road-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
       {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
        "title": "Wheelchair-accessible entrance",
        "value": "Has wheelchair-accessible entrance"
       },
       {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlzhSWOjnLSiz2RoXoTYG3CGZbpVIX2NFPDX6pGhEEMLXxlV3BRK31G5ytyuDAvddjxi9FsNx-Ci-c4hJkiMIlEbJxIJ6J5cniA3ja6ceBuxs-JBfwKyfehwSFjRuEIt4YlVClcjA=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc33siLq4BlHOVWDCMx5us2rca3sBwjc25LbzYjAw2XOFrVvQfPu911flCCC5tj60N2rVFCqzxYyw5mnBK0G98doSCSB5mtouq3Ggyfk0jvk19kbqt4Kwd6bitspKl0q7F9cpc5=w138-h92-k-no"
   },
   {
-   "position": 18,
-   "place_id": "ChIJY-tVi88TrjsRzqFYGqLisjw",
-   "data_id": "0x3bae13cf8b55eb63:0x3cb2e2a21a58a1ce",
-   "title": "Khanna's Sarjapur",
-   "address": "65/1C, Sarjapur Main Rd, Carmelaram, Post, Kaikondrahalli, Bengaluru, Karnataka 560035",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "091086 12504",
-   "rating": 4.3,
-   "reviews": 793,
-   "gps_coordinates": {
-    "latitude": 12.9130202,
-    "longitude": 77.6803376
-   },
-   "type": "North Indian restaurant",
-   "types": [
-    "North Indian restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 10:35 pm · Opens 12 pm Mon",
-   "open_hours": {
-    "sunday": "12 am–10:35 pm",
-    "monday": "12–10:30 pm",
-    "tuesday": "12–10:30 pm",
-    "wednesday": "12–10:30 pm",
-    "thursday": "12–10:30 pm",
-    "friday": "12–10:30 pm",
-    "saturday": "12–10:30 pm"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlXdS4aqILb6COX3ifTIZ6Njf7G4RrcqGJUnCJNwWc_AE8wj2IqIolIEDNO9YFHq7wya3WENpeskilmztJcPyFIh5YxCmYzvCfww9x-Qdpx8hJ4HLxMSNPbdK5muif76RiKHavX5w=w204-h92-k-no"
-  },
-  {
-   "position": 19,
+   "position": 16,
    "place_id": "ChIJq5kcSAATrjsRZi-NchRSyrQ",
    "data_id": "0x3bae1300481c99ab:0xb4ca5214728d2f66",
    "title": "Badmaash Sarjapur",
@@ -1119,7 +1090,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "096202 06140",
    "rating": 4,
-   "reviews": 1922,
+   "reviews": 1977,
    "is_unclaimed_listing": true,
    "website": "https://badmaashrestaurant.com/",
    "domain": "badmaashrestaurant.com",
@@ -1133,19 +1104,27 @@
     "Pub"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 1 am",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "1 pm–1 am",
-    "monday": "4 pm–1 am",
-    "tuesday": "4 pm–1 am",
-    "wednesday": "4 pm–1 am",
-    "thursday": "4 pm–1 am",
-    "friday": "1 pm–1 am",
-    "saturday": "1 pm–1 am"
+    "sunday": "1 PM–1 AM",
+    "monday": "4 PM–1 AM",
+    "tuesday": "4 PM–1 AM",
+    "wednesday": "4 PM–1 AM",
+    "thursday": "4 PM–1 AM",
+    "friday": "1 PM–1 AM",
+    "saturday": "1 PM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "1 PM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/badmaash-sarjapur-sarjapur-road-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_gaBDrLMacc5DMI2MtYPelQJcR8gXIV0VHLVhylWnbCQN7UqItaHszrTPxNyUoHOnrAfOL9uqs22M4B-czlsdInZljDkNdI_tEsGCwwg0MGldGNC6I%3D",
-    "source": "district.in"
+    "link": "https://www.zomato.com/bangalore/badmaash-sarjapur-sarjapur-road-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -1158,10 +1137,88 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlLCB3-FZ_Wxj1jwbKX_wV6knuPToERhmsCwNUN7UUOxOP0ClQPAPJCG22YXIW1aVsbToVixxuaAGpmmd2VgDXP824FIaNwM8EhSGGqaEJEFpI0BeOGp7q5xgDH7dMycDZfiw9mhw=w80-h106-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfvCMs06warMc-Cr4M88dcaCYyWnmbL6ndyrvipLnhRBnEd5Mm8vo24tcMJ0cvETIYG55DHnpV-K30T1MSzzMIUv0c73YOiHUU_6D77NL7iLAEsG5cU5z8HsBin7pvv1BFdYluwFA=w80-h106-k-no"
   },
   {
-   "position": 20,
+   "position": 17,
+   "place_id": "ChIJjwkxUQATrjsRdYOLuoXNjQo",
+   "data_id": "0x3bae13005131098f:0xa8dcd85ba8b8375",
+   "title": "Pind Balluchi Bengaluru - Sarjapur Road",
+   "address": "2nd Floor, KGPR Square, Bus Stop, Sarjapur Main Rd, Kaikondrahalli, Bengaluru, Karnataka 560035",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "093240 59598",
+   "rating": 4.5,
+   "reviews": 985,
+   "website": "https://pindballuchibengaluru.in/",
+   "domain": "pindballuchibengaluru.in",
+   "gps_coordinates": {
+    "latitude": 12.9144037,
+    "longitude": 77.6766846
+   },
+   "type": "North Indian restaurant",
+   "types": [
+    "North Indian restaurant",
+    "Chinese restaurant",
+    "Event venue",
+    "Family restaurant",
+    "Non Vegetarian Restaurant",
+    "Party planner",
+    "Punjabi restaurant",
+    "Restaurant",
+    "Vegetarian restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "12–11 PM",
+    "monday": "12–11 PM",
+    "tuesday": "12–11 PM",
+    "wednesday": "12–11 PM",
+    "thursday": "12–11 PM",
+    "friday": "12–11 PM",
+    "saturday": "12–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–11 PM",
+     "is_special_hours": true
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/pind-balluchi-1-sarjapur-road-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "No wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeAGsDhsDyWPbdsPHYPrfj6kBK1nre7DIGAPzg-rKDPsuzlxtgwePLtwP_W0QsBDzBfO-z3C4LQWeRuy9yqG3QQD111UMafo8vtPxGPyZc5aYOBBma3x-7-A4qKFn_sXBCpMJqFWQkJ21w=w122-h92-k-no"
+  },
+  {
+   "position": 18,
    "place_id": "ChIJnYamnhcTrjsRURO9MixRyLA",
    "data_id": "0x3bae13179ea6869d:0xb0c8512c32bd1351",
    "title": "URBAN DYNE MULTICUISINE",
@@ -1171,7 +1228,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "091470 67220",
    "rating": 4.7,
-   "reviews": 1494,
+   "reviews": 1549,
    "website": "https://www.urbandyne.in/",
    "domain": "urbandyne.in",
    "gps_coordinates": {
@@ -1196,19 +1253,27 @@
     "Identifies as women-owned"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 11 pm · Opens 12 pm Mon",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "sunday": "12–11 pm",
-    "monday": "12–11 pm",
-    "tuesday": "12–11 pm",
-    "wednesday": "12–11 pm",
-    "thursday": "12–11 pm",
-    "friday": "12–11 pm",
-    "saturday": "12–11 pm"
+    "sunday": "12–11 PM",
+    "monday": "12–11 PM",
+    "tuesday": "12–11 PM",
+    "wednesday": "12–11 PM",
+    "thursday": "12–11 PM",
+    "friday": "12–11 PM",
+    "saturday": "12–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–11 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/urban-dyne-mahadevapura-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_iQQW6y4Xwfb9M54naZ20jkk8tFYf4zNmo1Wic6iK94sRCK9xuLOpQWKjN8dZFWCxfP1a75E1Oks6kM8j0-QgvV2Fldxq4GebEffsWej1QrbDJE9GA%3D",
-    "source": "district.in"
+    "link": "https://www.zomato.com/bangalore/urban-dyne-mahadevapura-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -1233,7 +1298,130 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl1vC-f5qJkaeycVtxSwC5z4V6xXpWLmjfaM12_JN6o5FpwnnfrkORUIS9SCZN8FqzkXOMOn_NYv6u77nbps7CyA0T4EDB4RWaqsx9t3V1T5gYWNIk2Ulj7Xc4XSq-sS5tYQRjQgMfe5Fo=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcXZg6_XmIy8sZ6lTPR0c0QLJhgE3OPalN63hVAF_RhQLiXXJXKi_tJ64fSu2bxi9-94Z_o5RDrW0ODpabL6WfuntUx2wY1fjqWM5n-4Z5bF5in2MUH7Jn3WMlQsCD7QAQ5VSQ152_wJbBK=w80-h106-k-no"
+  },
+  {
+   "position": 19,
+   "place_id": "ChIJaVMr0FVzrjsRKSB4XnoNH9Y",
+   "data_id": "0x3bae7355d02b5369:0xd61f0d7a5e782029",
+   "title": "Kairali Kitchen & Restaurant, Sarjapur",
+   "address": "Sarjapura - Attibele Rd, near Police Station, Sarjapura, Bengaluru, Sarjapura, Karnataka 562125",
+   "city": "Bengaluru, Sarjapura, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "097429 11888",
+   "rating": 4.4,
+   "reviews": 2812,
+   "website": "https://order.kairalikitchensarjapura.com/",
+   "domain": "kairalikitchensarjapura.com",
+   "gps_coordinates": {
+    "latitude": 12.8561848,
+    "longitude": 77.7824155
+   },
+   "type": "Kerala restaurant",
+   "types": [
+    "Kerala restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10 PM",
+   "open_hours": {
+    "sunday": "8 AM–10 PM",
+    "monday": "8 AM–10 PM",
+    "tuesday": "8 AM–10 PM",
+    "wednesday": "8 AM–10 PM",
+    "thursday": "8 AM–10 PM",
+    "friday": "8 AM–10 PM",
+    "saturday": "8 AM–10 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–10 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLejvZ60zOoFwjHkadJUbJnnUdvFjA7vLS0nPcs8XYneYouXFxJnihEpceyYa0QqLzsaUw5WnH08Mjo1fE-8z6kN7fRI-h719NXeVcoatn4_JBPIgmJV-5svdmoVmXCoZ30P7gEd=w122-h92-k-no"
+  },
+  {
+   "position": 20,
+   "place_id": "ChIJ_RjZZ3ITrjsREiWD2D2VAKE",
+   "data_id": "0x3bae137267d918fd:0xa100953dd8832512",
+   "title": "Zoey's: Good Vibes Only",
+   "description": "Serene open-air cafe with global bites. Airy, rustic-chic option with a garden serving international fare, plus breakfast & snacks.",
+   "address": "103/1, Sarjapur - Marathahalli Rd, next to Floating Walls, Kodathi, Kodathi JHC, Karnataka 560035",
+   "city": "Kodathi JHC, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "084949 42112",
+   "rating": 4.3,
+   "reviews": 5497,
+   "website": "https://zoeys.co.in/",
+   "domain": "zoeys.co.in",
+   "gps_coordinates": {
+    "latitude": 12.8975742,
+    "longitude": 77.717483
+   },
+   "type": "Restaurant",
+   "types": [
+    "Restaurant",
+    "Coffee shop",
+    "Cafe"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly",
+    "Identifies as women-owned"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "8:30 AM–11 PM",
+    "monday": "Closed",
+    "tuesday": "11 AM–11 PM",
+    "wednesday": "8:30 AM–11 PM",
+    "thursday": "8:30 AM–11 PM",
+    "friday": "8:30 AM–11 PM",
+    "saturday": "8:30 AM–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8:30 AM–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/zoeys-sarjapur-road/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYY3Fffj6GD8LgRhJSukkNZr6RXGMbX6u0yF_Bg5bkmjNN0lo-I5CZdMRM9gpjbwTXyEsjnnF04uLJrKRM92NJCaOPzRNwHuuckLWV99gjSiWANN3r0%3D",
+    "source": "district.in"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcaHv64osk4L_DmzdO94FxZu5Sb6ocB75b2BJYPvCK37Ngcyoj4Gnj-PIrnPEqiNfcgLgnLiEnNrtAjqWY04mKB-_B-9NqbMT2eFTMXODgnOQK46MEUEpk4ACG9Ac2HK3VTbX1sbQ=w163-h92-k-no"
   }
  ]
 }

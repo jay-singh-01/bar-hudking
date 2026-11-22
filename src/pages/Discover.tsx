@@ -33,9 +33,9 @@ import { usePersisted } from "../lib/usePersisted";
 import { useFilterContext } from "../lib/useFilterContext";
 import { haversineKm } from "../lib/geo";
 import { formatMinutes, minutesUntilClose } from "../lib/hours";
-import { PLACE_TYPES } from "../lib/types";
+import { PLACE_TYPES, type Place } from "../lib/types";
 import { describeAnchors } from "../lib/superSuggest";
-import { buildTaste, closestSeed, suggestForYou } from "../lib/taste";
+import { buildTaste, closestSeed, suggestForYou, tasteScore } from "../lib/taste";
 import { clearRecentSearches, rememberSearch, SEARCH_IDEAS, useRecentPlaces, useRecentSearches } from "../lib/recent";
 
 function greeting(now: Date) {
@@ -49,6 +49,23 @@ function greeting(now: Date) {
 function isEvening(now: Date) {
   const h = now.getHours();
   return h >= 17 || h < 3;
+}
+
+const DRINKS = new Set(["bar", "pub", "brewery", "nightclub"]);
+
+/** What the first Discover row should be right now. */
+function momentRow(now: Date): { title: string; minOpen: number; fits: (p: Place) => boolean } {
+  const h = now.getHours();
+  if (h >= 6 && h < 11)
+    return {
+      title: "Breakfast & coffee",
+      minOpen: 45,
+      fits: (p) => p.type === "cafe" || (p.cuisine ?? []).some((c) => /breakfast|south indian|udupi|coffee/i.test(c)),
+    };
+  if (h >= 11 && h < 16) return { title: "Lunch, open now", minOpen: 60, fits: (p) => p.type === "restaurant" || p.type === "cafe" };
+  if (h >= 16 && h < 19) return { title: "This evening", minOpen: TONIGHT_MIN_MINUTES, fits: () => true };
+  if (h >= 19 || h < 3) return { title: "Open tonight", minOpen: TONIGHT_MIN_MINUTES, fits: (p) => DRINKS.has(p.type) || p.type === "restaurant" };
+  return { title: "Still open", minOpen: 30, fits: () => true };
 }
 
 function Section({ title, link, children }: { title: string; link?: ReactNode; children: ReactNode }) {
@@ -99,6 +116,10 @@ export default function Discover() {
   const sheetFilterCount = filterCount - (filters.superSuggest ? 1 : 0) - (filters.tonight ? 1 : 0);
   const browsing = !query.trim() && filterCount === 0;
 
+  const taste = useMemo(() => (index ? buildTaste(userData, index.byId) : null), [index, userData]);
+  /** Filter context plus a gentle nudge toward this person's taste for "Recommended". */
+  const rctx = useMemo(() => (taste ? { ...ctx, tasteBoost: (p: Place) => tasteScore(p, taste) * 0.15 } : ctx), [ctx, taste]);
+
   // Everything matching, split into complete places (rating + photo) and the
   // rest, which only appear on request.
   const { results, limitedCount } = useMemo(() => {
@@ -107,20 +128,20 @@ export default function Discover() {
     const all = index.places.filter((p) => (!q || searchScore(p, q) > 0) && matchesFilters(p, filters, ctx));
     const complete = all.filter(isComplete);
     return {
-      results: sortPlaces(showLimited ? all : complete, effectiveSort, ctx, q),
+      results: sortPlaces(showLimited ? all : complete, effectiveSort, rctx, q),
       limitedCount: all.length - complete.length,
     };
-  }, [index, query, filters, ctx, effectiveSort, showLimited]);
+  }, [index, query, filters, ctx, rctx, effectiveSort, showLimited]);
 
   const usable = useMemo(() => (index ? index.places.filter((p) => isComplete(p) && !ctx.hiddenIds.has(p.id)) : []), [index, ctx.hiddenIds]);
 
+  // The first row fits the moment: breakfast, lunch, the evening or late night.
+  const moment = useMemo(() => momentRow(ctx.now), [ctx.now]);
   const tonight = useMemo(() => {
     if (!browsing) return [];
-    const open = usable.filter((p) => openForAtLeast(p, ctx.now, TONIGHT_MIN_MINUTES));
-    return sortPlaces(open, ctx.coords ? "recommended" : "rating", ctx, "").slice(0, 12);
-  }, [usable, ctx, browsing]);
-
-  const taste = useMemo(() => (index ? buildTaste(userData, index.byId) : null), [index, userData]);
+    const open = usable.filter((p) => openForAtLeast(p, ctx.now, moment.minOpen) && moment.fits(p));
+    return sortPlaces(open, "recommended", rctx, "").slice(0, 12);
+  }, [usable, ctx.now, rctx, browsing, moment]);
   const forYou = useMemo(
     () => (taste && browsing ? suggestForYou(usable, taste, (p) => !ctx.hiddenIds.has(p.id)) : []),
     [taste, usable, ctx.hiddenIds, browsing],
@@ -309,7 +330,7 @@ export default function Discover() {
 
             {tonight.length > 0 && (
               <Section
-                title={evening ? "Open tonight" : "Open for a while"}
+                title={moment.title}
                 link={
                   <button className="text-[13px] text-muted underline-offset-4 hover:underline" onClick={() => set({ tonight: true })}>
                     See all
@@ -488,7 +509,7 @@ export default function Discover() {
               ? sortPlaces(
                   usable.filter((p) => !p.hours || matchesFilters(p, { ...EMPTY_FILTERS, openNow: true }, ctx)),
                   "recommended",
-                  ctx,
+                  rctx,
                   "",
                 )
               : results.filter(isComplete)

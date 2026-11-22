@@ -2,7 +2,7 @@
  "q": "bars and pubs in Marathahalli Bangalore",
  "ll": "@12.9591,77.6974,14z",
  "engine": "google_maps",
- "fetchedAt": "2026-10-04T16:39:28.047Z",
+ "fetchedAt": "2026-11-22T08:39:54.175Z",
  "results": [
   {
    "position": 1,
@@ -15,7 +15,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "073968 48489",
    "rating": 4.6,
-   "reviews": 3646,
+   "reviews": 3669,
    "website": "https://rebootthepub.com/",
    "domain": "rebootthepub.com",
    "gps_coordinates": {
@@ -30,18 +30,26 @@
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 1 am",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "12 pm–1 am",
-    "monday": "12 pm–1 am",
-    "tuesday": "12 pm–1 am",
-    "wednesday": "12 pm–1 am",
-    "thursday": "12 pm–1 am",
-    "friday": "12 pm–1 am",
-    "saturday": "12 pm–1 am"
+    "sunday": "12 PM–1 AM",
+    "monday": "12 PM–1 AM",
+    "tuesday": "12 PM–1 AM",
+    "wednesday": "12 PM–1 AM",
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.zomato.com/bangalore/reboot-the-pub-1-marathahalli-bangalore/book?utm_source=rwg&dineIn-st={availability_slot_start_seconds}&ctx_covers={resources_party_size}",
+    "link": "https://www.zomato.com/bangalore/reboot-the-pub-1-marathahalli-bangalore/book?utm_source=rwg",
     "source": "zomato.com"
    },
    "extensions": [
@@ -55,10 +63,71 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkjVcpjyH1JcCXWQTrU6fEJln2JCB7B-TnUMv9uV7WBYnwgyXWvHLzC-0sCS0YnjmHatxVHt6QSIq72HXZsacFqFy0udWXaQfch9cH_iHTDRcGv3Acx7i2L4hfdb1nWdN0YEo_3=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcx7fBec-YiLui_bc47Cze317k3zC0_mElRPfdYGK08SBC9BoX_YGiJ7X4rdIyk455kvXeZhC086W8bX4CDWjMCmddikIn_7dnxNM9PjafPiM7K8S13ErRkvgTyWHOtAJSFnuig=w122-h92-k-no"
   },
   {
    "position": 2,
+   "place_id": "ChIJ52ZEEPATrjsRQfUkS8Is89U",
+   "data_id": "0x3bae13f0104466e7:0xd5f32cc24b24f541",
+   "title": "The Big Baadshaah",
+   "address": "2nd Floor, 88, Outer Ring Rd, near More Supermarket, Marathahalli Village, Marathahalli, Bengaluru, Karnataka 560037",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "096061 15362",
+   "rating": 4.3,
+   "reviews": 4427,
+   "website": "https://www.thebigbaadshaah.com/",
+   "domain": "thebigbaadshaah.com",
+   "gps_coordinates": {
+    "latitude": 12.9484311,
+    "longitude": 77.6987728
+   },
+   "type": "Pub",
+   "types": [
+    "Pub",
+    "Bar & grill",
+    "DJ service",
+    "Pan-Asian restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
+   "open_hours": {
+    "sunday": "11:30 AM–1 AM",
+    "monday": "11:30 AM–1 AM",
+    "tuesday": "11:30 AM–1 AM",
+    "wednesday": "11:30 AM–1 AM",
+    "thursday": "11:30 AM–1 AM",
+    "friday": "11:30 AM–1 AM",
+    "saturday": "11:30 AM–1 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:30 AM–1 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/the-big-baadshaah-marathahalli-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYbLfC_8-E2w5BFE9FmfO0PdFgKzTi8v0e3_nwDJ1tULBCVOaP4jfdQUmMrOZdN4W7tS6aweOkF_7yT5N_dokqkjj8UdzOvvUxuZ7FZmLfv2S5ZcOd8%3D",
+    "source": "district.in"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcdkeCi_2p6xwmDBrPnZ9J1eno8D55umV0jDcmL20H_q-N2xuH2tEBRUMAl7gIZn5VJ-6HmqvuDhQewzMObCGZelynef8old3twHarkd4D3fugJDa93HpQJ68wWYeNa08ME4UFA=w122-h92-k-no"
+  },
+  {
+   "position": 3,
    "place_id": "ChIJvVOtScMTrjsR9EAtYMc3RoA",
    "data_id": "0x3bae13c349ad53bd:0x804637c7602d40f4",
    "title": "Hashtag 88 – Restobar & Pub",
@@ -68,7 +137,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "099000 16666",
    "rating": 4.4,
-   "reviews": 4912,
+   "reviews": 5034,
    "website": "https://hashtag88.com/",
    "domain": "hashtag88.com",
    "gps_coordinates": {
@@ -87,16 +156,24 @@
     "Identifies as women-owned"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 1 am",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "12 pm–1 am",
-    "monday": "12 pm–12 am",
-    "tuesday": "12 pm–12 am",
-    "wednesday": "12 pm–12 am",
-    "thursday": "12 pm–12 am",
-    "friday": "12 pm–1 am",
-    "saturday": "12 pm–1 am"
+    "sunday": "12 PM–1 AM",
+    "monday": "12 PM–12 AM",
+    "tuesday": "12 PM–12 AM",
+    "wednesday": "12 PM–12 AM",
+    "thursday": "12 PM–12 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
    "reservation": {
     "link": "https://hashtag88.com/reservations/",
     "source": "hashtag88.com"
@@ -128,104 +205,25 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmU-fVNE30IOVb_hV8_UK2XRloeuLgDn_BxPg-aaADYZYIvW8cw6NbqA0wCR5QBUg0yiL9bv5WtNEMr4MHx8i4OBDHhIRGEyaHGij_ERAYN7tF55fjdRMyMyrLRf2EJzb8D5vI=w148-h92-k-no"
-  },
-  {
-   "position": 3,
-   "place_id": "ChIJFawcQ5MTrjsROOK5c7_rIMQ",
-   "data_id": "0x3bae1393431cac15:0xc420ebbf73b9e238",
-   "title": "Tight Tiger Resto Pub Marathahalli",
-   "address": "185, Near, Marathalli Brg, above Bhagini sprits, above Bhagini spirits, Aswath Nagar, Marathahalli, Bengaluru, Karnataka 560037",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "089049 18316",
-   "rating": 4.4,
-   "reviews": 207,
-   "website": "http://www.tighttiger.in/",
-   "domain": "tighttiger.in",
-   "gps_coordinates": {
-    "latitude": 12.9571272,
-    "longitude": 77.70200419999999
-   },
-   "type": "Pub",
-   "types": [
-    "Pub"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 1 am",
-   "open_hours": {
-    "sunday": "11 am–1 am",
-    "monday": "11 am–1 am",
-    "tuesday": "11 am–1 am",
-    "wednesday": "11 am–1 am",
-    "thursday": "11 am–1 am",
-    "friday": "11 am–1 am",
-    "saturday": "11 am–1 am"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/tight-tiger-resto-pub-marathahalli-marathahalli-koramangala-bangalore-1264884/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmqy60hVryuj1H27fUJCSo47mjhB1NtT858yxfeLN_9VoJLMRj5Wb-cn4I3CopMHiBA3RnmGgZAhx5S6Ut0xPImG8bYZon_4Mtn5-v6Z19UztJ5BQ42ILcQ0npRD2aHrmQpv3Qd=w203-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdO0TBQW27_kUdW0SG4GFGc8mwateKcVQJ2ne7V1MliKkgiwovZ_OVhmfFQp-eCe_3bSy2NKg0t1mqcvmoCIyP_n54YKmtFLUs2OCBoYLRpbpchCzRY62j3m33SI47jWEsiExtK-w=w122-h92-k-no"
   },
   {
    "position": 4,
-   "place_id": "ChIJ6yzvVU0TrjsRJb07-9t8bXE",
-   "data_id": "0x3bae134d55ef2ceb:0x716d7cdbfb3bbd25",
-   "title": "Cheers Bar & Canteen",
-   "address": "90/2,soulspace, next to iron hill, Marathahalli Village, Marathahalli, Bengaluru, Karnataka 560037",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "072593 87444",
-   "rating": 4.5,
-   "reviews": 526,
-   "gps_coordinates": {
-    "latitude": 12.9513654,
-    "longitude": 77.69828369999999
-   },
-   "type": "Bar & grill",
-   "types": [
-    "Bar & grill"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 12:30 am",
-   "open_hours": {
-    "sunday": "12:30 pm–12:30 am",
-    "monday": "12:30 pm–12:30 am",
-    "tuesday": "12:30 pm–12:30 am",
-    "wednesday": "12:30 pm–12:30 am",
-    "thursday": "12:30 pm–12:30 am",
-    "friday": "12:30 pm–12:30 am",
-    "saturday": "12:30 pm–12:30 am"
-   },
-   "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/cheers-bar-canteen-marathahalli-east-bengaluru-711930",
-    "source": "eazydiner.com"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl6ICQ9u-5tEtS4ZfpegssVMFpze4klHcuBGfIwF2I7NJH4AkclIyMlhdRoUpiL96bikFrm7_5mmOFS9JbeNfggXyHbXyRUZTQ6zC3U7CbBR5rjFBgMXgzGSsHCYE1upl1AvfXVTjR2Igv8=w122-h92-k-no"
-  },
-  {
-   "position": 5,
    "place_id": "ChIJt62F1qwTrjsRzahuMZAxxYM",
    "data_id": "0x3bae13acd685adb7:0x83c53190316ea8cd",
    "title": "Ironhill Bengaluru",
-   "address": "Sy no 90, 7 & 90/8, Outer Ring Rd, beside Radisson Blu 8, Marathahalli Village, Marathahalli, Bengaluru, Karnataka 560037",
+   "address": "Sy no 90, 7 & 90/8, Outer Ring Rd, beside Radisson Blu, Marathahalli Village, Marathahalli, Bengaluru, Karnataka 560037",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "phone": "080 6929 9999",
    "rating": 4.7,
-   "reviews": 44304,
+   "reviews": 45218,
    "website": "https://ironhillindia.com/bengaluru/",
    "domain": "ironhillindia.com",
    "gps_coordinates": {
-    "latitude": 12.950891,
-    "longitude": 77.6987317
+    "latitude": 12.9507525,
+    "longitude": 77.69939959999999
    },
    "type": "Brewery",
    "types": [
@@ -234,19 +232,27 @@
     "Brewpub"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 12:45 am",
+   "hours": "Open · Closes 12:45 AM",
    "open_hours": {
-    "sunday": "12 pm–12:45 am",
-    "monday": "12 pm–12:45 am",
-    "tuesday": "12 pm–12:45 am",
-    "wednesday": "12 pm–12:45 am",
-    "thursday": "12 pm–12:45 am",
-    "friday": "12 pm–12:45 am",
-    "saturday": "12 pm–12:45 am"
+    "sunday": "12 PM–12:45 AM",
+    "monday": "12 PM–12:45 AM",
+    "tuesday": "12 PM–12:45 AM",
+    "wednesday": "12 PM–12:45 AM",
+    "thursday": "12 PM–12:45 AM",
+    "friday": "12 PM–12:45 AM",
+    "saturday": "12 PM–12:45 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12:45 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/ironhill-marathahalli-east-bengaluru-673244",
-    "source": "eazydiner.com"
+    "link": "https://www.district.in/dining/bangalore/ironhill-bengaluru-marathahalli-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYaudLN36-3kJvV_KR3zMl8g3NKed7wlPich_i6TInFMprDQlcLTXTP5ZB4n4oThr59DTjBbG0lNft3YTOR6zfZCeRc_OBt5FAKaOJHbpN4WG2Yvs-4%3D",
+    "source": "district.in"
    },
    "extensions": [
     {
@@ -267,63 +273,56 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnp6vIWb5R35tlvpf99z1jAYTKT7vexU8V8u6TyKQnRe0w0bQzTzcRhoQeU79KCblJICVyXMsEwTAtgagfSgOmh9ktxgYWSBIiVYVpV9mxjR7JXF8nbRoqnbiCmrMKn1tJclpkq1g=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcJSbRp5Beh558NnpvGPUBK6oYCRWL8dnSdzd-rnFzUkMVL-8h_yJjoc_-fxIIs0O9NliU9cJJdKHB6g9WhfF3GoMIVlGePx0M_ild3SX59rQ696JLTvrqhegPNYgEBuGWty80R1g=w122-h92-k-no"
   },
   {
-   "position": 6,
-   "place_id": "ChIJ52ZEEPATrjsRQfUkS8Is89U",
-   "data_id": "0x3bae13f0104466e7:0xd5f32cc24b24f541",
-   "title": "The Big Baadshaah",
-   "address": "2nd Floor, 88, Outer Ring Rd, near More Supermarket, Marathahalli Village, Marathahalli, Bengaluru, Karnataka 560037",
+   "position": 5,
+   "place_id": "ChIJMaqAe7ETrjsRNIPc6ouBw4Y",
+   "data_id": "0x3bae13b17b80aa31:0x86c3818beadc8334",
+   "title": "TBC Sky Lounge - Kadubisanahalli- Marathahalli Outer Ring Road | Fabulous Terrace Lounge- Rooftop Restaurant & Bar",
+   "address": "5th Floor, Berry's Hotel, 36/1, Marathahalli - Sarjapur Outer Ring Rd, opposite JP Morgan, Kadubeesanahalli, Bengaluru, Karnataka 560103",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "096061 15362",
+   "phone": "076249 59444",
    "rating": 4.3,
-   "reviews": 4422,
-   "website": "https://www.thebigbaadshaah.com/",
-   "domain": "thebigbaadshaah.com",
+   "reviews": 9563,
    "gps_coordinates": {
-    "latitude": 12.9484311,
-    "longitude": 77.6987728
+    "latitude": 12.9418102,
+    "longitude": 77.6971022
    },
-   "type": "Pub",
+   "type": "Lounge bar",
    "types": [
-    "Pub",
-    "Bar & grill",
-    "DJ service",
-    "Pan-Asian restaurant"
+    "Lounge bar",
+    "Restaurant"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 1 am",
+   "hours": "Open · Closes 12 AM",
    "open_hours": {
-    "sunday": "11:30 am–1 am",
-    "monday": "11:30 am–1 am",
-    "tuesday": "11:30 am–1 am",
-    "wednesday": "11:30 am–1 am",
-    "thursday": "11:30 am–1 am",
-    "friday": "11:30 am–1 am",
-    "saturday": "11:30 am–1 am"
+    "sunday": "12 PM–12 AM",
+    "monday": "12 PM–12 AM",
+    "tuesday": "12 PM–12 AM",
+    "wednesday": "12 PM–12 AM",
+    "thursday": "12 PM–12 AM",
+    "friday": "12 PM–12 AM",
+    "saturday": "12 PM–12 AM"
    },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/the-big-baadshaah-marathahalli-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_g8b15scWX9p91tAdIdlk3-K26ZEcsVy_w_ejozx0457sBSwBa6S4eSaA1_sRHM4BK7fNBYMXVGxEbZKvTw_dzRuAMtfKAdlnpwRygzPURu0E4otM0%3D",
-    "source": "district.in"
-   },
-   "extensions": [
+   "holiday_hours": [
     {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12 AM"
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm8FHB6EX9KWo7TigV0kShA12xsI4IuO_-UeFeM0SDyDXz1HRWplMnevj23sUvpjqrtCKUiuzgMaU4x5I3IVScRS9ImVe-_1VL_FqPZr6wqCkBJRW7CHOmZlggAxF5q1cpr-Q9fJBGV2QgO=w163-h92-k-no"
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/tbc-sky-lounge-kadubeesanahalli-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeCIz9KKcK2dU3gm5sqJVr8nid5R_KbHR6emPJ7phuI49SyJGm3uF475HSq_HJ09ZLCbyCokDFMn84eoKwYOnbM2LQ1Nl88mhgfaZDcGM8jTgLWePl9i0X5XpgSzG1nrOpWmwqDYmsoygQE=w204-h92-k-no"
   },
   {
-   "position": 7,
+   "position": 6,
    "place_id": "ChIJ_RTLqL4TrjsR8l6SHZ7q1Ok",
    "data_id": "0x3bae13bea8cb14fd:0xe9d4ea9e1d925ef2",
    "title": "Beige Bangalore",
@@ -332,8 +331,8 @@
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "phone": "091870 57003",
-   "rating": 4.6,
-   "reviews": 5246,
+   "rating": 4.7,
+   "reviews": 6809,
    "gps_coordinates": {
     "latitude": 12.9527603,
     "longitude": 77.6996865
@@ -346,19 +345,27 @@
     "Restaurant"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 12:30 am",
+   "hours": "Open · Closes 12:30 AM",
    "open_hours": {
-    "sunday": "12 pm–12:30 am",
-    "monday": "12 pm–12:30 am",
-    "tuesday": "12 pm–12:30 am",
-    "wednesday": "12 pm–12:30 am",
-    "thursday": "12 pm–12:30 am",
-    "friday": "12 pm–12:30 am",
-    "saturday": "12 pm–12:30 am"
+    "sunday": "12 PM–12:30 AM",
+    "monday": "12 PM–12:30 AM",
+    "tuesday": "12 PM–12:30 AM",
+    "wednesday": "12 PM–12:30 AM",
+    "thursday": "12 PM–12:30 AM",
+    "friday": "12 PM–12:30 AM",
+    "saturday": "12 PM–12:30 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12:30 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/beige-marathahalli-koramangala-bangalore-1321868/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.zomato.com/bangalore/beige-2-marathahalli-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -387,10 +394,171 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmz8UifBvfHgiH1MO8QD1c-jrTZFunaL0mFiF7NVbjEpzc4jMB156kaPtel99Y5Cuag50FRA-VJtP8zDCFCksQAHWUzNtONt1YEmH_ao3BroUh2H2OxWTGgFKBUU6tZmrAoSVIgNIFk1eoK=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfzEzUulYB42K9_xaKFH0kY7UVtWvr5-1qks7lFCLxQtFLbBqKIN16PITxumi2BzG-gxbsCAid7UZwWHec_1CeswLTjnJ19QNfP_z5oF9hHkRpiM8vt6K3II8962I4Ys_EhS9NvvAJUL9Yv=w122-h92-k-no"
+  },
+  {
+   "position": 7,
+   "place_id": "ChIJqwEtA1ETrjsRsgt6bQ-rEaM",
+   "data_id": "0x3bae1351032d01ab:0xa311ab0f6d7a0bb2",
+   "title": "Long Boat Brewing Co.",
+   "address": "1st Main, MSR Layout, Chandra Layout, Marathahalli, Bengaluru, Karnataka 560037",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "080 4736 0054",
+   "rating": 4.5,
+   "reviews": 16264,
+   "website": "http://www.longboatbrewing.com/",
+   "domain": "longboatbrewing.com",
+   "gps_coordinates": {
+    "latitude": 12.9518038,
+    "longitude": 77.70065439999999
+   },
+   "type": "Brewery",
+   "types": [
+    "Brewery",
+    "Beer hall",
+    "Brewpub",
+    "Cocktail bar",
+    "Diner",
+    "Lunch restaurant",
+    "Restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 12:30 AM",
+   "open_hours": {
+    "sunday": "12 PM–12:30 AM",
+    "monday": "12 PM–12:30 AM",
+    "tuesday": "12 PM–12:30 AM",
+    "wednesday": "12 PM–12:30 AM",
+    "thursday": "12 PM–12:30 AM",
+    "friday": "12 PM–12:30 AM",
+    "saturday": "12 PM–12:30 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12:30 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/long-boat-brewing-co-marathahalli-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYb75uo3ElZLNho7F-hc9Q5_lG-mel7W0P0Xy9wughAbLRqK3FGlnHJkIiPu4omenfNTG8NcxJnIlWuDFxgpfLHm9pvbnyhd8Dm0L3LsfF0SrRfMUAU%3D",
+    "source": "district.in"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc9iJzCHVudq4JjvrJrRixc6BMd8IEW8cwNECzq133bVsW5iHh8x8bIyeNu_H4H5Z_eeiJBEiP7iD4mLOefzbPOSkEbUbJxNsUasRKMICy_i6f3u7ksvCNCOuL1QvWQCqew-MZI=w144-h92-k-no"
   },
   {
    "position": 8,
+   "place_id": "ChIJISjqf-gTrjsRX8zXxHlAKkg",
+   "data_id": "0x3bae13e87fea2821:0x482a4079c4d7cc5f",
+   "title": "Helen’s Place",
+   "address": "No 90 Above Titan World, Marathahalli , Service Road, Marathahalli - Sarjapur Outer Ring Rd, Chandra Layout, Bengaluru, Karnataka 560037",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "080 4736 1112",
+   "rating": 4.4,
+   "reviews": 6241,
+   "website": "https://widget.reservego.co/reserveOutlets/67851ddc986ea4e2a295c235?source=4",
+   "domain": "widget.reservego.co",
+   "gps_coordinates": {
+    "latitude": 12.9508558,
+    "longitude": 77.6998881
+   },
+   "type": "Bar",
+   "types": [
+    "Bar",
+    "Asian restaurant",
+    "Beer garden",
+    "Cocktail bar",
+    "Diner",
+    "European restaurant",
+    "Lunch restaurant",
+    "Pizza restaurant",
+    "Portuguese restaurant",
+    "Restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
+   "open_hours": {
+    "sunday": "12 PM–1 AM",
+    "monday": "12 PM–1 AM",
+    "tuesday": "12 PM–1 AM",
+    "wednesday": "12 PM–1 AM",
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/helens-place-1-marathahalli-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Assistive hearing loop",
+       "value": "Does not have assistive hearing loop"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "No wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsKWKmHfM2aWmFvnyh_erAVL3ZojkWdIUeIcLeQolKK7V4uFDXanp1b_3N7GazHSV7IBcN0qUo-dIkR4V6GU4g6HGh-aTmYUV7E4oFzqMrLDO1avV3X3MakgQ4_rUsTLP8hN10F9nRhQPc=w199-h92-k-no"
+  },
+  {
+   "position": 9,
    "place_id": "ChIJt5MZS9cTrjsRGBeysPVuJdM",
    "data_id": "0x3bae13d74b1993b7:0xd3256ef5b0b21718",
    "title": "Zodiac Bar & Kitchen",
@@ -400,7 +568,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "096866 43061",
    "rating": 4.2,
-   "reviews": 4270,
+   "reviews": 4289,
    "is_unclaimed_listing": true,
    "website": "http://www.gillysblr.com/",
    "domain": "gillysblr.com",
@@ -424,16 +592,24 @@
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 12:30 am",
+   "hours": "Open · Closes 12:30 AM",
    "open_hours": {
-    "sunday": "12 pm–12:30 am",
-    "monday": "12 pm–12:30 am",
-    "tuesday": "12 pm–12:30 am",
-    "wednesday": "12 pm–12:30 am",
-    "thursday": "12 pm–12 am",
-    "friday": "12 pm–12 am",
-    "saturday": "12 pm–12:30 am"
+    "sunday": "12 PM–12:30 AM",
+    "monday": "12 PM–12:30 AM",
+    "tuesday": "12 PM–12:30 AM",
+    "wednesday": "12 PM–12:30 AM",
+    "thursday": "12 PM–12 AM",
+    "friday": "12 PM–12 AM",
+    "saturday": "12 PM–12:30 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12 AM"
+    }
+   ],
    "reservation": {
     "link": "https://wa.me/918792254674",
     "source": "wa.me"
@@ -465,10 +641,60 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWldr3J4DjaLux1fpP3wl9V2mEhhuj1DbZORqgytxrYeXTUdjnZbSBugdtl5detnS2yykgh-LO9CKHrwPxnjyDytwZ7qoERZwjJ7McaPOmTf09WIGah7grMwElhR9FTbDbXk4rJ0Sg=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdvS8ujbqg7U2roZUCyBnf9YkgDz4HjNhGxL4i25q1unc8VedEXdqzpiLfFEA4vZktw9LQ_5H7anQxNKUfc3kS5ZXbWEe1GU72-4553xn0sJqdGp4G7Sq_tg3rOS2FPFTrZ702BWw=w163-h92-k-no"
   },
   {
-   "position": 9,
+   "position": 10,
+   "place_id": "ChIJFawcQ5MTrjsROOK5c7_rIMQ",
+   "data_id": "0x3bae1393431cac15:0xc420ebbf73b9e238",
+   "title": "Tight Tiger Resto Pub 2.0 Marathahalli",
+   "address": "185, Near, Marathalli Brg, above Bhagini sprits, above Bhagini spirits, Aswath Nagar, Marathahalli, Bengaluru, Karnataka 560037",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "089717 02326",
+   "rating": 4.4,
+   "reviews": 208,
+   "website": "http://www.tighttiger.in/",
+   "domain": "tighttiger.in",
+   "gps_coordinates": {
+    "latitude": 12.9571272,
+    "longitude": 77.70200419999999
+   },
+   "type": "Pub",
+   "types": [
+    "Pub"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
+   "open_hours": {
+    "sunday": "11 AM–1 AM",
+    "monday": "11 AM–1 AM",
+    "tuesday": "11 AM–1 AM",
+    "wednesday": "11 AM–1 AM",
+    "thursday": "11 AM–1 AM",
+    "friday": "11 AM–1 AM",
+    "saturday": "11 AM–1 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–1 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.eazydiner.com/bengaluru/tight-tiger-resto-pub-marathahalli-east-bengaluru-709277",
+    "source": "eazydiner.com"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcAZOi0i71r0p6iQM51hfaxOOhPkZADkv-CuAycUt-3nbXLXjQ8RZkrR1oq5kZOEHdClUiiFDaEfXh0EGKPyBwIfCmoq0-5L5nO-jtNHcGdOfuK0WuRiv9nNYOx6HPhN9HJLTLP=w203-h92-k-no"
+  },
+  {
+   "position": 11,
    "place_id": "ChIJnytVQY0TrjsR_Cs1pYPdg1Y",
    "data_id": "0x3bae138d41552b9f:0x5683dd83a5352bfc",
    "title": "Tropika Brewing Co",
@@ -478,7 +704,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "080 6591 2627",
    "rating": 4.5,
-   "reviews": 5776,
+   "reviews": 6824,
    "website": "https://tropikabrewing.com/",
    "domain": "tropikabrewing.com",
    "gps_coordinates": {
@@ -490,19 +716,27 @@
     "Brewpub"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 1 am",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "12 pm–1 am",
-    "monday": "12 pm–1 am",
-    "tuesday": "12 pm–1 am",
-    "wednesday": "12 pm–1 am",
-    "thursday": "12 pm–1 am",
-    "friday": "12 pm–1 am",
-    "saturday": "12 pm–1 am"
+    "sunday": "12 PM–1 AM",
+    "monday": "12 PM–1 AM",
+    "tuesday": "12 PM–1 AM",
+    "wednesday": "12 PM–1 AM",
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/tropika-brewing-co-marathahalli-koramangala-bangalore-1279345/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.district.in/dining/bangalore/tropika-brewing-co-marathahalli-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYYdVqcg4CPO5j9_QpsBoe4vUaxMAXASH8C2sKdTv7-fNzsFmHJsJ2ZYbk2pFCIJSnUcmkzPD4ihyXxPnsTES7M5YMEl5fxB48Gbg4yrgK3iiRp81lU%3D",
+    "source": "district.in"
    },
    "extensions": [
     {
@@ -515,48 +749,77 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmRDs8ztaskEVDEJiR-OOsibuA3jhMjab01X8YQy1DcVvVYaRdkwprvFAHmvYMgvFfof-Y9jUQWc5o2HiG08yk7ac1ro6ZIprvmbUpCbBqDYDV7l541dSvV3rq3kvobtufeo1V9s3ciGOiL=w80-h106-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfnaLlPIVh9hLfLxHye37hw5qXcsNk28c2Kxj5FZk3qfY4tELoMvc2rW-87vVlozQiRxnSPCtJqwkvraYuaHp2XAZQ3yV6oRt9ME4qongs2kK5JYaA2_hwgpInUG320bK2zS81ottvgnR8=w122-h92-k-no"
   },
   {
-   "position": 10,
-   "place_id": "ChIJMaqAe7ETrjsRNIPc6ouBw4Y",
-   "data_id": "0x3bae13b17b80aa31:0x86c3818beadc8334",
-   "title": "TBC Sky Lounge - Kadubisanahalli- Marathahalli Outer Ring Road | Fabulous Terrace Lounge- Rooftop Restaurant & Bar",
-   "address": "5th Floor, Berry's Hotel, 36/1, Marathahalli - Sarjapur Outer Ring Rd, opposite JP Morgan, Kadubeesanahalli, Bengaluru, Karnataka 560103",
+   "position": 12,
+   "place_id": "ChIJFwrjSLUTrjsR433QlDwUOdo",
+   "data_id": "0x3bae13b548e30a17:0xda39143c94d07de3",
+   "title": "Nakkshatra By Nagarjuna",
+   "description": "Diverse Indian dishes in a stylish space. Varied Indian cuisine in a chic, modern dining room with upholstered chairs, cocktails & mocktails.",
+   "address": "No. 88, 1st Floor, next to More Megastore, Marathahalli Village, Marathahalli, Bengaluru, Karnataka 560037",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "076249 59444",
-   "rating": 4.3,
-   "reviews": 9485,
+   "phone": "080503 66060",
+   "rating": 4.2,
+   "reviews": 4345,
+   "website": "https://www.nagarjunarestaurants.com/",
+   "domain": "nagarjunarestaurants.com",
    "gps_coordinates": {
-    "latitude": 12.9418102,
-    "longitude": 77.6971022
+    "latitude": 12.9483973,
+    "longitude": 77.6988674
    },
-   "type": "Lounge bar",
+   "type": "Bar",
    "types": [
-    "Lounge bar",
-    "Restaurant"
+    "Bar",
+    "Andhra restaurant",
+    "North Indian restaurant",
+    "Bar & grill",
+    "Buffet restaurant"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 12 am",
+   "hours": "Open · Closes 12 AM",
    "open_hours": {
-    "sunday": "12 pm–12 am",
-    "monday": "12 pm–12 am",
-    "tuesday": "12 pm–12 am",
-    "wednesday": "12 pm–12 am",
-    "thursday": "12 pm–12 am",
-    "friday": "12 pm–12 am",
-    "saturday": "12 pm–12 am"
+    "sunday": "12 PM–12 AM",
+    "monday": "12–11 PM",
+    "tuesday": "12–11 PM",
+    "wednesday": "12–11 PM",
+    "thursday": "12–11 PM",
+    "friday": "12 PM–12 AM",
+    "saturday": "12 PM–12 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/tbc-sky-lounge-marathahalli-bangalore-445740/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.zomato.com/bangalore/nakkshatra-by-nagarjuna-marathahalli-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkC3QKcSbRKgNB5OO4EYJclNysXT0ABxOFrRqIBLqm1J-Qloe0VUy3YV5gLVCzlXUWe4VNpCVIQ4VPKyUycgD4Tjczj5NIhUBPgnSTIiTfwH83VOO_kxk3dhS5F7kn97YABhqywJaJaZOUu=w204-h92-k-no"
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_Z9tHNyqKWKnaaX5j8x1j5iz2xQNAE4WGLtDfd9UUBnDycfa2iDNU5cvSU-1xkZc1t-YGAzNDPV2ouAf_YPrFBTivRgDVeNk3eeNlndLf4gj1pGPercM1FLTqEI10X0aEAB0e=w122-h92-k-no"
   },
   {
-   "position": 11,
+   "position": 13,
    "place_id": "ChIJBb6-F4kTrjsRfGmqVu4SomA",
    "data_id": "0x3bae138917bebe05:0x60a212ee56aa697c",
    "title": "Shift Lounge, Marathahalli",
@@ -566,7 +829,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "096638 51125",
    "rating": 3.8,
-   "reviews": 766,
+   "reviews": 780,
    "website": "https://www.instagram.com/theshiftlounge",
    "domain": "instagram.com",
    "gps_coordinates": {
@@ -578,19 +841,27 @@
     "Pub"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 12:30 am",
+   "hours": "Open · Closes 12:30 AM",
    "open_hours": {
-    "sunday": "11 am–12:30 am",
-    "monday": "11 am–12:30 am",
-    "tuesday": "11 am–12:30 am",
-    "wednesday": "11 am–12:30 am",
-    "thursday": "11 am–12:30 am",
-    "friday": "11 am–1 am",
-    "saturday": "11 am–1 am"
+    "sunday": "11 AM–12:30 AM",
+    "monday": "11 AM–12:30 AM",
+    "tuesday": "11 AM–12:30 AM",
+    "wednesday": "11 AM–12:30 AM",
+    "thursday": "11 AM–12:30 AM",
+    "friday": "11 AM–1 AM",
+    "saturday": "11 AM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/shift-marathahalli-east-bengaluru-694136",
-    "source": "eazydiner.com"
+    "link": "https://www.zomato.com/bangalore/shift-lounge-bar-kadubeesanahalli-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -603,10 +874,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlq2YzaQy8pT7k5k87WIDeA6KTc21MInuMZ07fVs77nCT-DwftIISlgEM1z2Aeiw-j9oy8-1OsJqoIfZrTNdJvxeboKWmJexLlGs3-DOLxq4hV_VJ4HGm3GjgjVk60n0joySZ3dV6QDsUM=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcFxc6jAlnWEYckaMMelL-iEtnSo5Po-wJ-Qf87VNP2h0Z68bAO25soQRBGE0xCasOllQVYm38-XHLnK8BYRcyjwtDtupfZpS9PMooMobtfKFBrQwi6nQ_aqO1pvx9h1OUGzgcAqoaJn6sP=w122-h92-k-no"
   },
   {
-   "position": 12,
+   "position": 14,
    "place_id": "ChIJeVioHNMTrjsR_rhtOfEKirY",
    "data_id": "0x3bae13d31ca85879:0xb68a0af1396db8fe",
    "title": "Frenzy -Pub ( Craft Beer & Kitchen ) Bangalore",
@@ -639,114 +910,55 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnXo1I5RyBblepmGzN6jZPa3UiKLFisaNfgN3l36PMSQPI_trU-PJebr7L34rlhbjFk_Tzx_vwCci8zsSJL8XrVhizVM6-Q5owhRLI1DmUlrB9LAnbyk1D1TiRcOLz9ROLVkpzptVeGZ3JY=w122-h92-k-no"
-  },
-  {
-   "position": 13,
-   "place_id": "ChIJqwEtA1ETrjsRsgt6bQ-rEaM",
-   "data_id": "0x3bae1351032d01ab:0xa311ab0f6d7a0bb2",
-   "title": "Long Boat Brewing Co.",
-   "address": "1st Main, MSR Layout, Chandra Layout, Marathahalli, Bengaluru, Karnataka 560037",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080 4736 0054",
-   "rating": 4.5,
-   "reviews": 15824,
-   "website": "http://www.longboatbrewing.com/",
-   "domain": "longboatbrewing.com",
-   "gps_coordinates": {
-    "latitude": 12.9518038,
-    "longitude": 77.70065439999999
-   },
-   "type": "Brewery",
-   "types": [
-    "Brewery",
-    "Beer hall",
-    "Brewpub",
-    "Cocktail bar",
-    "Diner",
-    "Lunch restaurant",
-    "Restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 12:30 am",
-   "open_hours": {
-    "sunday": "12 pm–12:30 am",
-    "monday": "12 pm–12:30 am",
-    "tuesday": "12 pm–12:30 am",
-    "wednesday": "12 pm–12:30 am",
-    "thursday": "12 pm–12:30 am",
-    "friday": "12 pm–12:30 am",
-    "saturday": "12 pm–12:30 am"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/long-boat-brewing-co-marathahalli-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_idIo8h9XbPSj6TjVXAoCmv09i5pr2GReW-J5WugmqhKUQLIUsRzTHMOz89YglNG3udkZ1043U2YRFkVlZ7t5fAKTLZQBZPBk-PNoyA8sNhB4KX1r4%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmAxCT9hkzhaOavdP4j-alYKFrjrBzuOWk6aPoBr6wOAm5JtYRwSWVSO_7X8WmbbDDEnGys08byU9HEqnZcH-0iSb2dLOEOHj5lST_RFvFUz6eWaOh0Iuh-625iJiXfHMfi_cuGBQ=w163-h92-k-no"
-  },
-  {
-   "position": 14,
-   "place_id": "ChIJ20p7ZQATrjsROgGt9avgpzA",
-   "data_id": "0x3bae1300657b4adb:0x30a7e0abf5ad013a",
-   "title": "Panacea lounge and cocktail restobar",
-   "address": "2ND FLOOR, 35, Marathahalli - Sarjapur Outer Ring Rd, opposite to Oracle and Jp Morgan, Kadubeesanahalli, Bengaluru, Karnataka 560103",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "086068 70555",
-   "rating": 4.7,
-   "reviews": 114,
-   "gps_coordinates": {
-    "latitude": 12.9414019,
-    "longitude": 77.69670459999999
-   },
-   "type": "Lounge bar",
-   "types": [
-    "Lounge bar"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 1 am",
-   "open_hours": {
-    "sunday": "11:30 am–1 am",
-    "monday": "11:30 am–1 am",
-    "tuesday": "11:30 am–1 am",
-    "wednesday": "11:30 am–1 am",
-    "thursday": "11:30 am–1 am",
-    "friday": "11:30 am–1 am",
-    "saturday": "11:30 am–1 am"
-   },
-   "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/panacea-blr-kadubeesanahalli-bengaluru-711810",
-    "source": "eazydiner.com"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlLuvJ7Z_EEe5NFpGMEnX9gp4kjbHjaUNzQT-3jc12Go1W94dLuoVkoMICEy8HK8XgFL85hQZBcwa_xUrB0QUJia9-wrhTglCSbG330lyb2h3w8CZFZTlvqAzpvxa_zjfd9rFN478ZAh710=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdcNpda4-KlUI5X_Wv_CL55IyD_q-S2c6RXPxcQXjblLgLCrXbNPlZcd8oQuuPT5I1Kp2sQ1GNn_HAjDGkA4MRuUFi5YU-0Tu4_7uKOmnw5j6gRiy3BXYFUC2AaMLJkgNqrpHGruZuguXje=w122-h92-k-no"
   },
   {
    "position": 15,
+   "place_id": "ChIJ6yzvVU0TrjsRJb07-9t8bXE",
+   "data_id": "0x3bae134d55ef2ceb:0x716d7cdbfb3bbd25",
+   "title": "Cheers Bar & Canteen",
+   "address": "90/2,soulspace, next to iron hill, Marathahalli Village, Marathahalli, Bengaluru, Karnataka 560037",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "072593 87444",
+   "rating": 4.5,
+   "reviews": 561,
+   "gps_coordinates": {
+    "latitude": 12.9513654,
+    "longitude": 77.69828369999999
+   },
+   "type": "Bar & grill",
+   "types": [
+    "Bar & grill"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 12:30 AM",
+   "open_hours": {
+    "sunday": "12:30 PM–12:30 AM",
+    "monday": "12:30 PM–12:30 AM",
+    "tuesday": "12:30 PM–12:30 AM",
+    "wednesday": "12:30 PM–12:30 AM",
+    "thursday": "12:30 PM–12:30 AM",
+    "friday": "12:30 PM–12:30 AM",
+    "saturday": "12:30 PM–12:30 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12:30 PM–12:30 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/cheers-bar-canteen-marathahalli-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeWyTuWqE7W8y046hdlMdUT8f2WTZFW-wHyOEYTcdYMua03T87yMYW5MCaBfUyKo-J_EBsQU9znu84CQVRkyAgiPGC3_S0wk8OFKO-5ZVi5rdZli4vv9pttCUJkyFC-uAW6KG5YICtER-91=w122-h92-k-no"
+  },
+  {
+   "position": 16,
    "place_id": "ChIJ_cIDwu8RrjsRtY7PoH3_5IE",
    "data_id": "0x3bae11efc203c2fd:0x81e4ff7da0cf8eb5",
    "title": "SkyLine Rooftop Bar & Kitchen 2.0",
@@ -756,7 +968,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "085508 88988",
    "rating": 4.5,
-   "reviews": 1766,
+   "reviews": 1776,
    "website": "https://instagram.com/skyline.blr/",
    "domain": "instagram.com",
    "gps_coordinates": {
@@ -772,19 +984,27 @@
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 12:30 am",
+   "hours": "Open · Closes 12:30 AM",
    "open_hours": {
-    "sunday": "12 pm–12:30 am",
-    "monday": "12 pm–12:30 am",
-    "tuesday": "12 pm–12:30 am",
-    "wednesday": "12 pm–12:30 am",
-    "thursday": "12 pm–12:30 am",
-    "friday": "12 pm–12:30 am",
-    "saturday": "12 pm–12:30 am"
+    "sunday": "12 PM–12:30 AM",
+    "monday": "12 PM–12:30 AM",
+    "tuesday": "12 PM–12:30 AM",
+    "wednesday": "12 PM–12:30 AM",
+    "thursday": "12 PM–12:30 AM",
+    "friday": "12 PM–12:30 AM",
+    "saturday": "12 PM–12:30 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12:30 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/skyline-rooftop-bar-kitchen-marathahalli-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jsQVpvP2aX63gA7OvSJwRUGUmza4ezRW6RZTTzfioW4-75soM3tD3UQSs9c5wJ5EMcw01PbOjV0PBEq3G-5dNYRpQgkyV2dmUsXLo58ICAeFVh5NI%3D",
-    "source": "district.in"
+    "link": "https://www.zomato.com/bangalore/skyline-rooftop-bar-kitchen-marathahalli-bangalore?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -805,51 +1025,7 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmxAsFlcoDktRA76nOK2TpU4IGMHjfFiIZZUSowGB2Wi84uZx8Zdm8mqEbbxqlXp8YmDKaFFeIPO7_hJWspODsPF6oqCsvEnWlAZozWuIbnmVRsrnrplACR32VGKgoIpGFEzWNQcIERhI_V=w163-h92-k-no"
-  },
-  {
-   "position": 16,
-   "place_id": "ChIJ3U0Ip68TrjsR59_R3F_f2lY",
-   "data_id": "0x3bae13afa7084ddd:0x56dadf5fdcd1dfe7",
-   "title": "HyBrew street",
-   "address": "XM2X+8P3, Marathahalli Village, Marathahalli, Bengaluru, Karnataka 560037",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "rating": 4.4,
-   "reviews": 28,
-   "is_unclaimed_listing": true,
-   "gps_coordinates": {
-    "latitude": 12.9507544,
-    "longitude": 77.6992959
-   },
-   "type": "Brewpub",
-   "types": [
-    "Brewpub"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 12 am",
-   "open_hours": {
-    "sunday": "12 pm–12 am",
-    "monday": "12 pm–12 am",
-    "tuesday": "12 pm–12 am",
-    "wednesday": "12 pm–12 am",
-    "thursday": "12 pm–12 am",
-    "friday": "12 pm–12 am",
-    "saturday": "12 pm–12 am"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmHqH98dHYDDp21bLz8pdQjYHYh_7Fqu6q5dkeZlwS3Y95c6nYdsbPtUmcat1g_pWcE58ETOr9Aaz3brPmzjB9vEjFCHoGumlq_tl-N927ZyMvTglR8iYeuM56VQYZVSHCdw73qUw=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcEnRiZXIZlzxfcPeWs5FZS4Ly5DcKjMlD_3DXGGCuGJk2JhwkIOIhhad-o8MyIfO_3nR8qeNrLJ6v7eHLWaK_Msxg-3uZjo5_AT-qzdz6NjpSmggjdX2q2csudIS2KIVeEoAVb_A=w163-h92-k-no"
   },
   {
    "position": 17,
@@ -900,81 +1076,121 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm1G9qEzTcqrWzQ3ZtEKpWJSmnKafD2agZjzsQy0BYTaqibqj9sZLBl_AMSdBu3ntfBgKxmM8dJQ64qevtR3nl7bvcZU7t3qxYgoaLKzfMaph2-EzmWk-6sOh7ASfPOz-ZDuEscO16QfBo=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcuXpnRDRZTuaAEZW7M2t-VRLiVndRSvpUgDIzJ2kY2DnU1VZhiabXWrpffKx2Fn49pPzfFul1GprRqse77nRAYPaSDvpmQOzRj8YL9ojq2BWBEn3sNfUKdoAgpFPFX2dlsrcmW4hQC8ZM=w122-h92-k-no"
   },
   {
    "position": 18,
-   "place_id": "ChIJuw9O4dYRrjsRqkuBvDQWbxg",
-   "data_id": "0x3bae11d6e14e0fbb:0x186f1634bc814baa",
-   "title": "Sorso Taproom & Kitchen",
-   "address": "No 5 & 6, 5th Floor Alpine Eco Rd, next to Apollo pharmacy Ferns City, Chinnappanahalli, Doddanekkundi, Bengaluru, Karnataka 560037",
+   "place_id": "ChIJbya803ATrjsRQkjmM4ENTPM",
+   "data_id": "0x3bae1370d3bc266f:0xf34c0d8133e64842",
+   "title": "Proxy - Terrace Bar & Kitchen",
+   "address": "96/2, 3rd Floor, Outer Ring Road Munnekollalu, Extn, Marathahalli, Bengaluru, Karnataka 560037",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "rating": 4.7,
-   "reviews": 200,
+   "phone": "095133 96114",
+   "rating": 4.9,
+   "reviews": 79,
+   "website": "https://www.proxyblr.com/",
+   "domain": "proxyblr.com",
    "gps_coordinates": {
-    "latitude": 12.9730126,
-    "longitude": 77.6993105
+    "latitude": 12.9520661,
+    "longitude": 77.7001825
    },
    "type": "Pub",
    "types": [
     "Pub"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 1 am",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "12 pm–1 am",
-    "monday": "12 pm–1 am",
-    "tuesday": "12 pm–1 am",
-    "wednesday": "12 pm–1 am",
-    "thursday": "12 pm–1 am",
-    "friday": "Closed",
-    "saturday": "12 pm–1 am"
+    "sunday": "12 PM–1 AM",
+    "monday": "12 PM–1 AM",
+    "tuesday": "12 PM–1 AM",
+    "wednesday": "12 PM–1 AM",
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/sorso-taproom-kitchen-doddanekkundi-bengaluru-712839",
-    "source": "eazydiner.com"
+    "link": "https://www.district.in/dining/bangalore/proxy-terrace-bar-kitchen-marathahalli-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYZ3IONptyMntgh6P4UEE9eNJ9XOnbMAsg2vxZd2OcF8hoVi8qGdtMdhx_R_shPxuq1pNxAP0hB77_9F7ycBK3BesCljyc-KY3duVb7LieP1NpokwGw%3D",
+    "source": "district.in"
    },
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm5q7BAyLcJAmU68R7XtV0FSSP1yDmSGX-ck3AGKJ2RQfno3si_aVdm3hyVdpKoL3DbFHTqYWdOmb03giyLgIWk5qEwoqst7DUkT0fCAlQ8K9EerWy8RDXAzH2LJGKueMGnd1ZaWWYvBfL8=w138-h92-k-no"
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdS0WSDkm-VM10tIqkHN7aQH53A25Xh-qM8Je8eMaOAoI3B9Cw9aZHMVBBhdsA0vzSjlXLUXCVE2r5bQHnKpSdLUME1f1bvuV-4-Pzcp8tBWglOFe_FwpWT1i5DHFkggRAtViMRO3tp-OA=w138-h92-k-no"
   },
   {
    "position": 19,
-   "place_id": "ChIJs1icEm0TrjsR0LNaPn_YLAY",
-   "data_id": "0x3bae136d129c58b3:0x62cd87f3e5ab3d0",
-   "title": "Marquis by Radisson Blu Bengaluru Outer Ring Road",
-   "description": "Sharp nightclub for global fare & drinks. Striking disco with themed nights, a terrace, DJs & an open kitchen serving global fare & cocktails.",
-   "address": "Radisson Blu, 90-4, Marathahalli Outer Ring Rd, Marathahalli Village, Marathahalli, Bengaluru, Karnataka 560037",
+   "place_id": "ChIJo9ipvsoTrjsRdh0F5E1w2ho",
+   "data_id": "0x3bae13cabea9d8a3:0x1ada704de4051d76",
+   "title": "Melange - Radisson Blu Bengaluru",
+   "description": "Premium all-day eatery for global fare. Chic, 24/7 venue in the Radisson Blu Bengaluru hotel offering global cuisine & alfresco dining.",
+   "address": "90/4, Outer Ring Rd, Marathahalli Village, Marathahalli, Bengaluru, Karnataka 560037",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "077606 72709",
-   "rating": 4.4,
-   "reviews": 400,
-   "website": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-bengaluru-outer-ring-road/restaurant-bar",
-   "domain": "radissonhotels.com",
+   "phone": "1800 108 0333",
+   "rating": 4.3,
+   "reviews": 3845,
+   "website": "https://www.radissonblu.com/en/hotel-bengaluru-india/restaurants",
+   "domain": "radissonblu.com",
    "gps_coordinates": {
-    "latitude": 12.9501118,
-    "longitude": 77.69892899999999
+    "latitude": 12.9503051,
+    "longitude": 77.6989044
    },
    "type": "Bar",
    "types": [
     "Bar",
-    "Disco club",
-    "Lounge bar",
-    "Night club",
-    "Pub"
+    "North Indian restaurant",
+    "Breakfast restaurant",
+    "Brunch restaurant",
+    "Buffet restaurant",
+    "Cafe",
+    "Lunch restaurant"
    ],
    "open_state": "Open",
-   "hours": "Open 24 hours",
+   "hours": "Open · Closes 10:30 PM",
    "open_hours": {
-    "sunday": "Open 24 hours",
-    "monday": "Open 24 hours",
-    "tuesday": "Open 24 hours",
-    "wednesday": "Open 24 hours",
-    "thursday": "Open 24 hours",
-    "friday": "Open 24 hours",
-    "saturday": "Open 24 hours"
+    "sunday": "7 AM–10:30 PM",
+    "monday": "7 AM–10:30 PM",
+    "tuesday": "7 AM–10:30 PM",
+    "wednesday": "7 AM–10:30 PM",
+    "thursday": "7 AM–10:30 PM",
+    "friday": "7 AM–10:30 PM",
+    "saturday": "7 AM–10:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "7 AM–10:30 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/melange-marathahalli-bangalore-286259/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
    },
    "extensions": [
     {
@@ -989,52 +1205,92 @@
        "value": "Has wheelchair-accessible entrance"
       },
       {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
        "title": "Wheelchair-accessible toilet",
        "value": "Has wheelchair-accessible toilet"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmVvCfbptAjrapf0IWTubsyTOZ-Eymt7R4-zzyReQXmJAn8CHQNtvtamYpmrdnA1I_KdCIZ-yEIj4vG_z4hI-fPl4Pq2HLKRVnnbUQPK-TlvjaqDlFC-FywZXNrE9NUGxkc--c=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfAgyc12n4Qwnhqm_Y_yoZuKEjVXutj4dtJNYM8n3pbBq5IMQ7cFjpPJBPQiuE58uGqv_M7vG1jzipPpanCtj7uSgCYORE9Z4kZ5fuv9lwQJHFZKhBdQDHILmMjOR1Vl42Z6r_eYA=w122-h92-k-no"
   },
   {
    "position": 20,
-   "place_id": "ChIJS5ZMLqcTrjsRvUX3NZz-ImA",
-   "data_id": "0x3bae13a72e4c964b:0x6022fe9c35f745bd",
-   "title": "HIDDEN BUNKER PUB",
-   "address": "36/1, Outer Ring Rd, Kadubeesanahalli, Bengaluru, Karnataka 560103",
+   "place_id": "ChIJ22dlU9QTrjsRrHwhJ4UeyXc",
+   "data_id": "0x3bae13d4536567db:0x77c91e8527217cac",
+   "title": "Runway 27 Taproom and Kitchen",
+   "address": "Yemalur Main Rd, Marathahalli Village, Marathahalli, Bengaluru, Karnataka 560037",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "096862 42233",
-   "rating": 4.1,
-   "reviews": 186,
-   "website": "http://www.hiddenbunker.in/",
-   "domain": "hiddenbunker.in",
+   "phone": "074835 02727",
+   "rating": 4.2,
+   "reviews": 995,
+   "website": "http://www.runway27.in/",
+   "domain": "runway27.in",
    "gps_coordinates": {
-    "latitude": 12.941771,
-    "longitude": 77.697046
+    "latitude": 12.9501139,
+    "longitude": 77.6896658
    },
-   "type": "Pub",
+   "type": "Restaurant",
    "types": [
-    "Pub"
+    "Restaurant",
+    "Cocktail bar",
+    "Fine dining restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 1 am",
+   "hours": "Open · Closes 12:30 AM",
    "open_hours": {
-    "sunday": "12 pm–1 am",
-    "monday": "12 pm–1 am",
-    "tuesday": "12 pm–1 am",
-    "wednesday": "12 pm–1 am",
-    "thursday": "12 pm–1 am",
-    "friday": "12 pm–1 am",
-    "saturday": "12 pm–1 am"
+    "sunday": "12 PM–12:30 AM",
+    "monday": "12 PM–12:30 AM",
+    "tuesday": "12 PM–12:30 AM",
+    "wednesday": "12 PM–12:30 AM",
+    "thursday": "12 PM–12:30 AM",
+    "friday": "12 PM–12:30 AM",
+    "saturday": "12 PM–12:30 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12:30 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/hidden-bunker-marathahalli-bangalore-1309098/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.zomato.com/bangalore/runway-27-kadubeesanahalli-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmK_4449UlkD6cv07KHuWVjufxApEDids_pN67YhSPdVH235nkoZlI2oRPqrJYzNR-AakZYHQw2TkEWtufg9FggKfFey3Y_kM6oHceMwk2iErjIQ5rJufE-jpWmLqDeesyVq1gqnqcHaSZn=w122-h92-k-no"
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfO1GzrRhxSF3j3WGYCM5ZM-hmOKzgIFMaEAMi3Zed0ckdYBaTYm_KSFByVePf3RdtCw-mhLrCbgIaCwtfq_KqoRPeuwgnxzg7Ek6V5Su7UeWjBYm-6Dy2QM2zwW883sK4UcZirCQ=w122-h92-k-no"
   }
  ]
 }

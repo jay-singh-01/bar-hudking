@@ -2,21 +2,21 @@
  "q": "best north indian restaurants in Bangalore",
  "ll": "@12.9716,77.5946,12z",
  "engine": "google_maps",
- "fetchedAt": "2026-10-04T18:33:03.640Z",
+ "fetchedAt": "2026-11-22T08:37:12.152Z",
  "results": [
   {
    "position": 1,
    "place_id": "ChIJb4MvTvQXrjsRlU0eYKREs6U",
    "data_id": "0x3bae17f44e2f836f:0xa5b344a4601e4d95",
-   "title": "Chulha Chauki Da Dhaba - Indiranagar",
+   "title": "Chulha Chauki Da Dhaba | Indiranagar",
    "address": "2nd Floor, 608, 12th Main Rd, 7th Cross, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560008",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "phone": "073497 38053",
    "rating": 4.5,
-   "reviews": 6200,
-   "website": "https://www.chulhachaukidadhaba.com/",
+   "reviews": 6443,
+   "website": "https://www.chulhachaukidadhaba.com/our-branches/indiranagar/",
    "domain": "chulhachaukidadhaba.com",
    "gps_coordinates": {
     "latitude": 12.9704595,
@@ -31,17 +31,25 @@
     "Punjabi restaurant",
     "Vegetarian restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "open_state": "Open",
+   "hours": "Open · Closes 3:30 PM · Reopens 6:45 PM",
    "open_hours": {
-    "monday": "12–3:30 pm, 6:45–10:30 pm",
-    "tuesday": "12–3:30 pm, 6:45–10:30 pm",
-    "wednesday": "12–3:30 pm, 6:45–10:30 pm",
-    "thursday": "12–3:30 pm, 6:45–10:30 pm",
-    "friday": "12–3:30 pm, 6:45–10:30 pm",
-    "saturday": "12–3:30 pm, 6:45–10:30 pm",
-    "sunday": "12–3:30 pm, 6:45–10:30 pm"
+    "sunday": "12–3:30 PM, 6:45–10:30 PM",
+    "monday": "12–3:30 PM, 6:45–10:30 PM",
+    "tuesday": "12–3:30 PM, 6:45–10:30 PM",
+    "wednesday": "12–3:30 PM, 6:45–10:30 PM",
+    "thursday": "12–3:30 PM, 6:45–10:30 PM",
+    "friday": "12–3:30 PM, 6:45–10:30 PM",
+    "saturday": "12–3:30 PM, 6:45–10:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3:30 PM, 6:45–10:30 PM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -57,327 +65,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMCjdPCZWnmunblPgEWPWLuwl4sIqpr9ZFQ7Ot0SPOvRtqyO2i0ExdMT8tJXZ8aU78bTklGOZvJey_AfQ-A54LHi6SHFZiYHgTLIKU3vvCwsYvN_sf3cYlLtfhw82GhnZMlIHpnpw=w137-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfLsduS7oIwpGCIWWoGfVzlNylDm87hgFz7p44TguqvmdJsvvzM7bATxKSX77NM-Zsj3v4g_fXq3KzKpp_dk5RzAAJm6jgbQv7mLE7t3A0asea2-1h2Kk6K8mAKKe9WxZ1zq9xVYQ=w137-h92-k-no"
   },
   {
    "position": 2,
-   "place_id": "ChIJA6rgDb0XrjsRglwwvBNzvPk",
-   "data_id": "0x3bae17bd0de0aa03:0xf9bc7313bc305c82",
-   "title": "Kohinoor Rooftop Indian Restaurant",
-   "address": "4/1, St Mark's Rd, above St Mark's Hotel, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "088615 52564",
-   "rating": 4.8,
-   "reviews": 682,
-   "gps_coordinates": {
-    "latitude": 12.969146,
-    "longitude": 77.600127
-   },
-   "type": "North Indian restaurant",
-   "types": [
-    "North Indian restaurant",
-    "Asian restaurant",
-    "Cafe",
-    "Family restaurant",
-    "Indian restaurant",
-    "Non Vegetarian Restaurant",
-    "Vegetarian restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly",
-    "Identifies as women-owned"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 6 pm",
-   "open_hours": {
-    "monday": "6 pm–12:30 am",
-    "tuesday": "6 pm–12 am",
-    "wednesday": "6 pm–12 am",
-    "thursday": "6 pm–12 am",
-    "friday": "6 pm–12 am",
-    "saturday": "6 pm–12 am",
-    "sunday": "6 pm–12 am"
-   },
-   "reservation": {
-    "link": "https://www.zomato.com/bangalore/kohinoor-st-marks-hotel-residency-road-bangalore/book?utm_source=rwg&dineIn-st={availability_slot_start_seconds}&ctx_covers={resources_party_size}",
-    "source": "zomato.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNVynHNNZcT6N2pbkPBfNSY6P5fTsa0dRg0g_VN1DT-q4JG2_tFrnf1Xp80j4qIcsN-0jVgmToWgWFU_k59lNb_kUCeV0HsGPkkE8eCS2nIJ3IZfNuZ_VS6xYSD5sZhhUGutbZZbIi1HO8h=w122-h92-k-no"
-  },
-  {
-   "position": 3,
-   "place_id": "ChIJD14-qzM9rjsR7996OC9QvcY",
-   "data_id": "0x3bae3d33ab3e5e0f:0xc6bd502f387adfef",
-   "title": "Chulha Chauki da Dhaba | Rajajinagar",
-   "address": "1st Floor, Industrial Sub Urb, No.3, Joddh Tower, Dr Rajkumar Rd, Rajajinagar, Bengaluru, Karnataka 560010",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "073497 38051",
-   "rating": 4.7,
-   "reviews": 7306,
-   "website": "https://www.chulhachaukidadhaba.com/",
-   "domain": "chulhachaukidadhaba.com",
-   "gps_coordinates": {
-    "latitude": 13.0121899,
-    "longitude": 77.5541915
-   },
-   "type": "North Indian restaurant",
-   "types": [
-    "North Indian restaurant",
-    "Dhaba",
-    "Indian restaurant",
-    "Non Vegetarian Restaurant",
-    "Punjabi restaurant",
-    "Vegetarian restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
-   "open_hours": {
-    "monday": "12–3:30 pm, 7–10:30 pm",
-    "tuesday": "12–3:30 pm, 7–10:30 pm",
-    "wednesday": "12–3:30 pm, 7–10:30 pm",
-    "thursday": "12–3:30 pm, 7–10:30 pm",
-    "friday": "12–3:30 pm, 7–10:30 pm",
-    "saturday": "12–3:30 pm, 7–10:30 pm",
-    "sunday": "12–3:30 pm, 7–10:30 pm"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNtEtibwEzIliXOqOJJegxppiHU5nCkFptV4LvA3a3CuAa11rGicXxrkdw0XVIPkTgpqixaB9pPa9iXSXW4YTMcBxIucVJU-EsxQ26AWAWWUjZnOH63Z1K-ClmvbuYfxhNpEFFJiczu6Bg=w122-h92-k-no"
-  },
-  {
-   "position": 4,
-   "place_id": "ChIJQRN0iCQSrjsRa5pvX-5_e0s",
-   "data_id": "0x3bae122488741341:0x4b7b7fee5f6f9a6b",
-   "title": "Chulha Chauki Da Dhaba | AECS Layout",
-   "description": "Traditional dhaba & north Indian dishes. Rustic style local dhaba restaurant founded to serve traditional north Indian cuisine.",
-   "address": "Krishvi Prospero 601, AECS Layout Main Rd, AECS Layout - C Block, AECS Layout, Brookefield, Bengaluru, Karnataka 560037",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "073497 38047",
-   "rating": 4.3,
-   "reviews": 22367,
-   "website": "http://www.chulhachaukidadhaba.com/",
-   "domain": "chulhachaukidadhaba.com",
-   "gps_coordinates": {
-    "latitude": 12.9644745,
-    "longitude": 77.7158465
-   },
-   "type": "North Indian restaurant",
-   "types": [
-    "North Indian restaurant",
-    "Dhaba",
-    "Family restaurant",
-    "Punjabi restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
-   "open_hours": {
-    "monday": "12–3:30 pm, 6:45–10:30 pm",
-    "tuesday": "12–3:30 pm, 6:45–10:30 pm",
-    "wednesday": "12–3:30 pm, 7–10:30 pm",
-    "thursday": "12–3:30 pm, 6:45–10:30 pm",
-    "friday": "12–3:30 pm, 6:45–10:30 pm",
-    "saturday": "12–3:30 pm, 6:45–10:30 pm",
-    "sunday": "12–3:30 pm, 6:45–10:30 pm"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmM1f2ZjHDswXp-aq7isVnQf0YqDDNXg_m1DCuMPARZabtdLrrw5-hwbdSllcO0EsxNwe-xR0CL41BbeDj1FukjCwQyLPwz3Uvxiri7U4SSK64b10AM22Ak4sw2avuPsJav7u1Ntaz6SX7w=w163-h92-k-no"
-  },
-  {
-   "position": 5,
-   "place_id": "ChIJgxVxQ5IVrjsRJCAs2BV0RZc",
-   "data_id": "0x3bae159243711583:0x97457415d82c2024",
-   "title": "Chulha Chauki da Dhaba | Jayanagar",
-   "address": "5th Floor, Jodh Tower. 40, 27th Cross, 5th Main Rd, 4th Block, Jayanagar, Bengaluru, Karnataka 560011",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "090081 62086",
-   "rating": 4.3,
-   "reviews": 20467,
-   "website": "http://www.chulhachaukidadhaba.com/",
-   "domain": "chulhachaukidadhaba.com",
-   "gps_coordinates": {
-    "latitude": 12.9307296,
-    "longitude": 77.58080269999999
-   },
-   "type": "North Indian restaurant",
-   "types": [
-    "North Indian restaurant",
-    "Dhaba",
-    "Family restaurant",
-    "Punjabi restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
-   "open_hours": {
-    "monday": "12–3:30 pm, 6:30–10:30 pm",
-    "tuesday": "12–3:30 pm, 6:30–10:30 pm",
-    "wednesday": "12–3:30 pm, 7–10:30 pm",
-    "thursday": "12–3:30 pm, 6:30–10:30 pm",
-    "friday": "12–3:30 pm, 6:30–10:30 pm",
-    "saturday": "12–3:30 pm, 6:30–10:30 pm",
-    "sunday": "12–3:30 pm, 6:30–10:30 pm"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "No wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmPrYSDsenQT4dLkvgtLqFpbEIA59lqPrfum2-eaZi_KZCzFzz88bv0wajv-fSBp8a1GaWLHo8jm6OVWXIn2M5V_aFeSMHb6-reTE74mnwzn1uLnSxgPtJanktM91-0dl3E74V91jK1O1rgb=w199-h92-k-no"
-  },
-  {
-   "position": 6,
-   "place_id": "ChIJczm7iJERrjsRogUVBD_QNg0",
-   "data_id": "0x3bae119188bb3973:0xd36d03f041505a2",
-   "title": "Chulha Chauki Da Dhaba - Mahadevapura",
-   "address": "62/2, Chinnappa Reddy Rd, Hobli, Doddanekundi, Krishnarajapuram, Bengaluru, Karnataka 560037",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "073497 38050",
-   "rating": 4.4,
-   "reviews": 18406,
-   "website": "https://www.chulhachaukidadhaba.com/",
-   "domain": "chulhachaukidadhaba.com",
-   "gps_coordinates": {
-    "latitude": 12.9819737,
-    "longitude": 77.6926101
-   },
-   "type": "North Indian restaurant",
-   "types": [
-    "North Indian restaurant",
-    "Biryani restaurant",
-    "Dhaba",
-    "Family restaurant",
-    "Non Vegetarian Restaurant",
-    "Punjabi restaurant",
-    "Vegetarian restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
-   "open_hours": {
-    "monday": "12–3:30 pm, 7–10:30 pm",
-    "tuesday": "12–3:30 pm, 7–10:30 pm",
-    "wednesday": "12–3:30 pm, 7–10:30 pm",
-    "thursday": "12–3:30 pm, 7–10:30 pm",
-    "friday": "12–3:30 pm, 7–10:30 pm",
-    "saturday": "12–3:30 pm, 7–10:30 pm",
-    "sunday": "12–3:30 pm, 7–10:30 pm"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Assistive hearing loop",
-       "value": "Does not have assistive hearing loop"
-      },
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "No wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMaVHVUoRCLsAILzlEhSInQsftrQXct2wVEQZ8Vx9LCNnZgiSLAP4KfFJc7nGTLwg-yQHZlCbDSKISFlmrNQjUnzCwc5jB4EPQvC4xd31YrIAD0_x9rbehnl3qiiBoB5ydodWaUzw=w122-h92-k-no"
-  },
-  {
-   "position": 7,
    "place_id": "ChIJk881HPUXrjsR6nmB9d4ucgQ",
    "data_id": "0x3bae17f51c35cf93:0x4722edef58179ea",
    "title": "SALT - Indian Restaurant Bar & Grill",
@@ -387,7 +78,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "099027 52362",
    "rating": 4.5,
-   "reviews": 1194,
+   "reviews": 1225,
    "website": "https://saltrestaurants.in/",
    "domain": "saltrestaurants.in",
    "gps_coordinates": {
@@ -401,19 +92,27 @@
    "highlights": [
     "LGBTQ+ friendly"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "monday": "11 am–11 pm",
-    "tuesday": "11 am–11 pm",
-    "wednesday": "11 am–11 pm",
-    "thursday": "11 am–11 pm",
-    "friday": "11 am–11 pm",
-    "saturday": "11 am–11 pm",
-    "sunday": "11 am–11 pm"
+    "sunday": "11 AM–11 PM",
+    "monday": "11 AM–11 PM",
+    "tuesday": "11 AM–11 PM",
+    "wednesday": "11 AM–11 PM",
+    "thursday": "11 AM–11 PM",
+    "friday": "11 AM–11 PM",
+    "saturday": "11 AM–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–11 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/salt-indian-restaurant-lavelle-road-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jRHpb5OIt8aAahKD2pSP05e51nlQ3ezRY3ArV6KaPVx0gknNIJ2oewNZR5CzF5QSCNgL6z7TVOdMeP0xd8Aki3hmLWN1AlZLpP_ZzM9tg-ECWYHA8%3D",
+    "link": "https://www.district.in/dining/bangalore/salt-indian-restaurant-lavelle-road-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYayutmhokmn-V9-ZQWC3U1fPLawjpyfG_-kAr0GV18riGWWBtbH2RDTIktf7GF9BSZL8b29B4ZMP12ItzQvmi7GQkV02ybUNaVyYyP_rkavILmSgbU%3D",
     "source": "district.in"
    },
    "extensions": [
@@ -439,279 +138,60 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3-WB_CiGY1MF0EDs99rDvg51y60zbETQ-w-MpzmV1UXNrFjbqgvcPJbC8v1lY8ofkW2y9WHC2dZOMVeXXoS0IoAtHRkDulVxI_NmFNR9O6z8qjim1sCHUgIjtCq4ViVwPuSBItPGgl2VsbHVutGi7zA3xS-sdB-1RBGAPl0LWxY-ZINWgcsEts=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0Rtbi3Bv_ngmiylHZkcXPzVbDHeEePFPsg2nCDKqmvzrRjt9a2kQGppRzi7D5kL1vxyApLn8tIc3jYOnQfDCH80BBgaI9J1nt_fVa63nWm1o--QMptnKbWGG4dtfyoRGgKr1eu1-LoFirPCnxqhx6XP6Oamy6FhUWEvAxPCA0u86jSwya8WXQj=w138-h92-k-no"
   },
   {
-   "position": 8,
-   "place_id": "ChIJxyVVlx4UrjsRESGOX7DbuGs",
-   "data_id": "0x3bae141e975525c7:0x6bb8dbb05f8e2111",
-   "title": "Tandoori Taal - Indiranagar",
-   "address": "1st Floor, 12th Main Rd, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560008",
+   "position": 3,
+   "place_id": "ChIJA6rgDb0XrjsRglwwvBNzvPk",
+   "data_id": "0x3bae17bd0de0aa03:0xf9bc7313bc305c82",
+   "title": "Kohinoor Rooftop Indian Restaurant",
+   "address": "4/1, St Mark's Rd, above St Mark's Hotel, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "099020 25777",
-   "rating": 4.3,
-   "reviews": 9071,
-   "gps_coordinates": {
-    "latitude": 12.9699094,
-    "longitude": 77.6379839
-   },
-   "type": "North Indian restaurant",
-   "types": [
-    "North Indian restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
-   "open_hours": {
-    "monday": "12–4:30 pm, 7–11:30 pm",
-    "tuesday": "12–4:30 pm, 7–11:30 pm",
-    "wednesday": "12–4:30 pm, 7–11:30 pm",
-    "thursday": "12–4:30 pm, 7–11:30 pm",
-    "friday": "12–4:30 pm, 7–11:30 pm",
-    "saturday": "12–4:30 pm, 7–11:30 pm",
-    "sunday": "12–4:30 pm, 7–11:30 pm"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      },
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcGMe4IsgxOYS0g7hXx6MX8uKNrmp86RdMsVQxGPTa1zPatpiD2x7BN-GfWNM3umTgeA7Yg7rQZ14CVXmQ5DZmIaLkwEBogwndSf4EkHWcrlVVEjLiK2TSADVs4zseOhalFL2A=w122-h92-k-no"
-  },
-  {
-   "position": 9,
-   "place_id": "ChIJnbLRZUgVrjsR7r-O5Datg-g",
-   "data_id": "0x3bae154865d1b29d:0xe883ad36e48ebfee",
-   "title": "Amritsari- Truly North Indian Restaurant",
-   "address": "House Number 129, 17th Main Rd, opposite California Burrito, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "088617 53774",
-   "rating": 4.4,
-   "reviews": 1138,
-   "gps_coordinates": {
-    "latitude": 12.9344913,
-    "longitude": 77.6168739
-   },
-   "type": "Indian restaurant",
-   "types": [
-    "Indian restaurant",
-    "North Indian restaurant",
-    "Punjabi restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12:30 pm",
-   "open_hours": {
-    "monday": "12:30 pm–12 am",
-    "tuesday": "9 am–12 am",
-    "wednesday": "9 am–12 am",
-    "thursday": "9 am–12 am",
-    "friday": "9 am–12 am",
-    "saturday": "9 am–12 am",
-    "sunday": "9 am–12 am"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Assistive hearing loop",
-       "value": "Does not have assistive hearing loop"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdTjVTNICS1X2sG4A5EnYc0Oww6z4oZI_MY4lxKxwGeXkncKk3ixQDSyszcKTcwoDm-6BwLa57XrThpvvno3QxMWuTm4c7MZIANx0dk4L7Hhnt-dMeljchFTSMgSaHjcEGmtYgaxIoGyyqc=w163-h92-k-no"
-  },
-  {
-   "position": 10,
-   "place_id": "ChIJL4qiXR8TrjsR3YJjvamlfDg",
-   "data_id": "0x3bae131f5da28a2f:0x387ca5a9bd6382dd",
-   "title": "Sanskriti Dhaba-Authentic Bihari Cuisine - Home Made Food",
-   "address": "17 Khaneshumari, Kumarapalli, Thubarahalli, Whitefield, Bengaluru, Karnataka 560066",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "093539 32781",
+   "phone": "088615 52564",
    "rating": 4.8,
-   "reviews": 1185,
-   "website": "http://sanskritidhaba.co.in/",
-   "domain": "sanskritidhaba.co.in",
+   "reviews": 686,
    "gps_coordinates": {
-    "latitude": 12.9544855,
-    "longitude": 77.7209603
+    "latitude": 12.969146,
+    "longitude": 77.600127
    },
    "type": "North Indian restaurant",
    "types": [
     "North Indian restaurant",
-    "Dhaba",
-    "Fine dining restaurant",
+    "Asian restaurant",
+    "Cafe",
+    "Family restaurant",
+    "Indian restaurant",
     "Non Vegetarian Restaurant",
-    "Restaurant",
     "Vegetarian restaurant"
    ],
    "highlights": [
     "LGBTQ+ friendly",
     "Identifies as women-owned"
    ],
-   "open_state": "Open",
-   "hours": "Open · Closes 2 am · Reopens 11 am",
+   "open_state": "Closed",
+   "hours": "Closed · Opens 6 PM",
    "open_hours": {
-    "sunday": "11 am–4 pm, 7 pm–2 am",
-    "monday": "11 am–4 pm, 7 pm–2 am",
-    "tuesday": "11 am–4 pm, 7 pm–2 am",
-    "wednesday": "11 am–4 pm, 7 pm–2 am",
-    "thursday": "11 am–4 pm, 7 pm–2 am",
-    "friday": "11 am–4 pm, 7 pm–2 am",
-    "saturday": "11 am–4 pm, 7 pm–2 am"
+    "sunday": "6 PM–12 AM",
+    "monday": "6 PM–12:30 AM",
+    "tuesday": "6 PM–12 AM",
+    "wednesday": "6 PM–12 AM",
+    "thursday": "6 PM–12 AM",
+    "friday": "6 PM–12 AM",
+    "saturday": "6 PM–12 AM"
    },
-   "extensions": [
+   "holiday_hours": [
     {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      }
-     ]
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "6 PM–12 AM"
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNnl_7l-dKLji3JzY-R5FCPTzPTCGm9sGIaSyOyJchpfBtoUsnaNH1EmFOlYQlBlDieCOBeXTiG2xl_glAgJWleY7OXc12NpzhsrEGEmXYzf2K_9b3-SZymt7j6JSlxwnEdrkZZwQ=w80-h106-k-no"
-  },
-  {
-   "position": 11,
-   "place_id": "ChIJaTv6sCIXrjsRKOrhaJKo_e0",
-   "data_id": "0x3bae1722b0fa3b69:0xedfda89268e1ea28",
-   "title": "Chulha Chauki da Dhaba | Kalyan Nagar",
-   "address": "Masand Esquire, Bus Depot, 1M, near Hennur Main Road, HRBR Layout 3rd Block, HRBR Layout, Kalyan Nagar, Bengaluru, Karnataka 560043",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "073497 38041",
-   "rating": 4.4,
-   "reviews": 14031,
-   "website": "http://www.chulhachaukidadhaba.com/",
-   "domain": "chulhachaukidadhaba.com",
-   "gps_coordinates": {
-    "latitude": 13.0249367,
-    "longitude": 77.6315279
-   },
-   "type": "North Indian restaurant",
-   "types": [
-    "North Indian restaurant",
-    "Biryani restaurant",
-    "Family restaurant",
-    "Punjabi restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
-   "open_hours": {
-    "monday": "12–3:30 pm, 7–10:30 pm",
-    "tuesday": "12–3:30 pm, 7–10:30 pm",
-    "wednesday": "12–3:30 pm, 7–10:30 pm",
-    "thursday": "12–3:30 pm, 7–10:30 pm",
-    "friday": "12–3:30 pm, 7–10:30 pm",
-    "saturday": "12–3:30 pm, 7–10:30 pm",
-    "sunday": "12–3:30 pm, 7–10:30 pm"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Assistive hearing loop",
-       "value": "Does not have assistive hearing loop"
-      },
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmP7gpkZ3l_GOJfgYLObUEEapshDd2hLm7d7gPH0vHey9eavTFRWEHOyCEFoH067353awlmF9kgQ4-EZ-zbmp105zKlOM3UhaNbC6wsxmwdTGeTuhCj5bzBurUHUMg-3XQupT-4=w92-h92-k-no"
-  },
-  {
-   "position": 12,
-   "place_id": "ChIJc_4WSHcWrjsR7wdB6_Dms58",
-   "data_id": "0x3bae16774816fe73:0x9fb3e6f0eb4107ef",
-   "title": "Spice Terrace",
-   "description": "Posh hotel's poolside Indian restaurant. Stylish hotel eatery with poolside tables & a menu of classic Indian dishes to pair with craft beer.",
-   "address": "24, JW Marriott Bengaluru, 1, Vittal Mallya Rd, Ashok Nagar, Bengaluru, Karnataka 560001",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "088846 75454",
-   "rating": 4.3,
-   "reviews": 2169,
-   "website": "https://www.marriott.com/en-us/hotels/blrjw-jw-marriott-hotel-bengaluru/dining/?scid=feed67b0-9a2f-4de1-8df6-114544116108",
-   "domain": "marriott.com",
-   "gps_coordinates": {
-    "latitude": 12.9721442,
-    "longitude": 77.594923
-   },
-   "type": "North Indian restaurant",
-   "types": [
-    "North Indian restaurant",
-    "Indian restaurant",
-    "Lounge bar"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 7 pm",
-   "open_hours": {
-    "monday": "7–11:45 pm",
-    "tuesday": "7–11:45 pm",
-    "wednesday": "7–11:45 pm",
-    "thursday": "7–11:45 pm",
-    "friday": "7–11:45 pm",
-    "saturday": "7–11:45 pm",
-    "sunday": "7–11:45 pm"
-   },
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/spice-terrace-jw-marriott-hotel-vittal-mallya-road-indiranagar-bangalore-604091/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.zomato.com/bangalore/kohinoor-st-marks-hotel-residency-road-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -736,7 +216,582 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmM-r1DnSVB0ntxvypgVw8UPSM2AS6mpd0zjGRMpOL9sC0YwYVwNpJpe3d9Z5yB8zjH3DKY5HL-9CQLTIPiscnHYIJgMi5VGe6c2cG2MDz4RXbkmliLZuHSo6ZH0Ok63rIv6VXpZ=w135-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe4q1EO_Sf09HaxYsVplkezv-PBQnirK-H7Uif5P2Mgp3_L79BiJbH4w-KBSfjo6PUzxdx_EYDqJOy0k3UD_R-iFSxTeDg9mfbNemmQTMDbiX6Fce4XpVxdlsd-xovc0hum8KUjeJm_Ahc9=w122-h92-k-no"
+  },
+  {
+   "position": 4,
+   "place_id": "ChIJnbLRZUgVrjsR7r-O5Datg-g",
+   "data_id": "0x3bae154865d1b29d:0xe883ad36e48ebfee",
+   "title": "Amritsari- Truly North Indian Restaurant",
+   "address": "House Number 129, 17th Main Rd, opposite California Burrito, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "088617 53774",
+   "rating": 4.4,
+   "reviews": 1216,
+   "gps_coordinates": {
+    "latitude": 12.9344913,
+    "longitude": 77.6168739
+   },
+   "type": "Indian restaurant",
+   "types": [
+    "Indian restaurant",
+    "North Indian restaurant",
+    "Punjabi restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
+   "open_hours": {
+    "sunday": "9 AM–12 AM",
+    "monday": "12:30 PM–12 AM",
+    "tuesday": "9 AM–12 AM",
+    "wednesday": "9 AM–12 AM",
+    "thursday": "9 AM–12 AM",
+    "friday": "9 AM–12 AM",
+    "saturday": "9 AM–12 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–12 AM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Assistive hearing loop",
+       "value": "Does not have assistive hearing loop"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfUCnz8DXBiVbkqhU_oJHlBoyZnVMdlddA5mGK_q3fUw8X-T9OYeuhgw334w7ZQmxY8PVINhAqAukRV_p3IgGFySGBwgSyJjmq3tyC5efJrqyDrSX1MTPz6tbm2OKpOHQlPyp8Vyg4gBmzv=w122-h92-k-no"
+  },
+  {
+   "position": 5,
+   "place_id": "ChIJxyVVlx4UrjsRESGOX7DbuGs",
+   "data_id": "0x3bae141e975525c7:0x6bb8dbb05f8e2111",
+   "title": "Tandoori Taal - Indiranagar",
+   "address": "1st Floor, 12th Main Rd, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560008",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "099020 25777",
+   "rating": 4.3,
+   "reviews": 9087,
+   "gps_coordinates": {
+    "latitude": 12.969873,
+    "longitude": 77.6381694
+   },
+   "type": "North Indian restaurant",
+   "types": [
+    "North Indian restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 4:30 PM · Reopens 7 PM",
+   "open_hours": {
+    "sunday": "12–4:30 PM, 7–11:30 PM",
+    "monday": "12–4:30 PM, 7–11:30 PM",
+    "tuesday": "12–4:30 PM, 7–11:30 PM",
+    "wednesday": "12–4:30 PM, 7–11:30 PM",
+    "thursday": "12–4:30 PM, 7–11:30 PM",
+    "friday": "12–4:30 PM, 7–11:30 PM",
+    "saturday": "12–4:30 PM, 7–11:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–4:30 PM, 7–11:30 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfuqQ5sSJ08fwtSsH9r6DolqRBLnDUT30a7zECHZvJcolIJ4BBc-uJdEc8hBvKk-qNIAEv6WO1oM81O3FgXsRJypOU1U3EIW9ai5Srn63O7O1Wq_MkXcg_VKwW1qdnr7JYucrslrg=w122-h92-k-no"
+  },
+  {
+   "position": 6,
+   "place_id": "ChIJQRN0iCQSrjsRa5pvX-5_e0s",
+   "data_id": "0x3bae122488741341:0x4b7b7fee5f6f9a6b",
+   "title": "Chulha Chauki Da Dhaba | AECS Layout",
+   "description": "Traditional dhaba & north Indian dishes. Rustic style local dhaba restaurant founded to serve traditional north Indian cuisine.",
+   "address": "Krishvi Prospero 601, AECS Layout Main Rd, AECS Layout - C Block, AECS Layout, Brookefield, Bengaluru, Karnataka 560037",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "073497 38047",
+   "rating": 4.3,
+   "reviews": 22581,
+   "website": "https://www.chulhachaukidadhaba.com/our-branches/brookefields/",
+   "domain": "chulhachaukidadhaba.com",
+   "gps_coordinates": {
+    "latitude": 12.9644745,
+    "longitude": 77.7158465
+   },
+   "type": "North Indian restaurant",
+   "types": [
+    "North Indian restaurant",
+    "Dhaba",
+    "Family restaurant",
+    "Punjabi restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 3:30 PM · Reopens 6:45 PM",
+   "open_hours": {
+    "sunday": "12–3:30 PM, 6:45–10:30 PM",
+    "monday": "12–3:30 PM, 6:45–10:30 PM",
+    "tuesday": "12–3:30 PM, 6:45–10:30 PM",
+    "wednesday": "12–3:30 PM, 7–10:30 PM",
+    "thursday": "12–3:30 PM, 6:45–10:30 PM",
+    "friday": "12–3:30 PM, 6:45–10:30 PM",
+    "saturday": "12–3:30 PM, 6:45–10:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3:30 PM, 6:45–10:30 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLffGAAHx2FPfzQFuqjBOFUJoe-tOWujFrEBQVs1Qu5d3womDgnJazGiKDfnnwsafPhwsn86fRnj2AncNKiWyR08JWPpVGJ6bkftqAtA2H14ny4hF3TjtBkxQHEgRUQeXRYlTZHEIw=w122-h92-k-no"
+  },
+  {
+   "position": 7,
+   "place_id": "ChIJD14-qzM9rjsR7996OC9QvcY",
+   "data_id": "0x3bae3d33ab3e5e0f:0xc6bd502f387adfef",
+   "title": "Chulha Chauki da Dhaba | Rajajinagar",
+   "address": "1st Floor, Industrial Sub Urb, No.3, Joddh Tower, Dr Rajkumar Rd, Rajajinagar, Bengaluru, Karnataka 560010",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "073497 38051",
+   "rating": 4.7,
+   "reviews": 7426,
+   "website": "https://www.chulhachaukidadhaba.com/our-branches/rajajinagar/",
+   "domain": "chulhachaukidadhaba.com",
+   "gps_coordinates": {
+    "latitude": 13.0121899,
+    "longitude": 77.5541915
+   },
+   "type": "North Indian restaurant",
+   "types": [
+    "North Indian restaurant",
+    "Dhaba",
+    "Indian restaurant",
+    "Non Vegetarian Restaurant",
+    "Punjabi restaurant",
+    "Vegetarian restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 3:30 PM · Reopens 7 PM",
+   "open_hours": {
+    "sunday": "12–3:30 PM, 7–10:30 PM",
+    "monday": "12–3:30 PM, 7–10:30 PM",
+    "tuesday": "12–3:30 PM, 7–10:30 PM",
+    "wednesday": "12–3:30 PM, 7–10:30 PM",
+    "thursday": "12–3:30 PM, 7–10:30 PM",
+    "friday": "12–3:30 PM, 7–10:30 PM",
+    "saturday": "12–3:30 PM, 7–10:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3:30 PM, 7–10:30 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLczR6vyX00hDfAo44YX2ofgvcRgh9ufnCEYiAerqQgGIkAp2neskAZUeqAvuX6HmHmauFbCNdoKewQUFi29WHVJ5IbjJSwDRAYV58OzmuLSpN3cS3xBThpRjL8KPNaxtQ5nRyy8oydI2l8=w122-h92-k-no"
+  },
+  {
+   "position": 8,
+   "place_id": "ChIJczm7iJERrjsRogUVBD_QNg0",
+   "data_id": "0x3bae119188bb3973:0xd36d03f041505a2",
+   "title": "Chulha Chauki Da Dhaba - Mahadevapura",
+   "address": "62/2, Chinnappa Reddy Rd, Hobli, Doddanekundi, Krishnarajapuram, Bengaluru, Karnataka 560037",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "073497 38050",
+   "rating": 4.4,
+   "reviews": 18445,
+   "website": "https://www.chulhachaukidadhaba.com/",
+   "domain": "chulhachaukidadhaba.com",
+   "gps_coordinates": {
+    "latitude": 12.9819737,
+    "longitude": 77.6926101
+   },
+   "type": "North Indian restaurant",
+   "types": [
+    "North Indian restaurant",
+    "Biryani restaurant",
+    "Dhaba",
+    "Family restaurant",
+    "Non Vegetarian Restaurant",
+    "Punjabi restaurant",
+    "Vegetarian restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 3:30 PM · Reopens 7 PM",
+   "open_hours": {
+    "sunday": "12–3:30 PM, 7–10:30 PM",
+    "monday": "12–3:30 PM, 7–10:30 PM",
+    "tuesday": "12–3:30 PM, 7–10:30 PM",
+    "wednesday": "12–3:30 PM, 7–10:30 PM",
+    "thursday": "12–3:30 PM, 7–10:30 PM",
+    "friday": "12–3:30 PM, 7–10:30 PM",
+    "saturday": "12–3:30 PM, 7–10:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3:30 PM, 7–10:30 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Assistive hearing loop",
+       "value": "Does not have assistive hearing loop"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "No wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcCGaQbln_kLIyJhmSR9tjqYNG-w3KIOrlD6AOvq4O8gpy0Pnqqfzgw65ucVGB8x7SJa257q9o5wvyqqqhvxTLZB_DWcE_AoB7O-ZE5nl5wZV8mkFMMxBCRL4FqFmJcNbknmz0N=w92-h92-k-no"
+  },
+  {
+   "position": 9,
+   "place_id": "ChIJaTv6sCIXrjsRKOrhaJKo_e0",
+   "data_id": "0x3bae1722b0fa3b69:0xedfda89268e1ea28",
+   "title": "Chulha Chauki da Dhaba | Kalyan Nagar",
+   "address": "Masand Esquire, Bus Depot, 1M, near Hennur Main Road, HRBR Layout 3rd Block, HRBR Layout, Kalyan Nagar, Bengaluru, Karnataka 560043",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "073497 38041",
+   "rating": 4.4,
+   "reviews": 14376,
+   "website": "https://www.chulhachaukidadhaba.com/our-branches/kalyan-nagar/",
+   "domain": "chulhachaukidadhaba.com",
+   "gps_coordinates": {
+    "latitude": 13.0249367,
+    "longitude": 77.6315279
+   },
+   "type": "North Indian restaurant",
+   "types": [
+    "North Indian restaurant",
+    "Biryani restaurant",
+    "Family restaurant",
+    "Punjabi restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 3:30 PM · Reopens 7 PM",
+   "open_hours": {
+    "sunday": "12–3:30 PM, 7–10:30 PM",
+    "monday": "12–3:30 PM, 7–10:30 PM",
+    "tuesday": "12–3:30 PM, 7–10:30 PM",
+    "wednesday": "12–3:30 PM, 7–10:30 PM",
+    "thursday": "12–3:30 PM, 7–10:30 PM",
+    "friday": "12–3:30 PM, 7–10:30 PM",
+    "saturday": "12–3:30 PM, 7–10:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3:30 PM, 7–10:30 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Assistive hearing loop",
+       "value": "Does not have assistive hearing loop"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdW-VsofgT23kw9qUH2ipcXbmgdjXKBeV3gctcsEClJcut_Wdy8J9kPYNPmd_DCoohTNQQfMJ5v1i5VgHHrOby6TU1TXnz84uCP26Kx1VVVAMcac-3nMdSdEnrX1WP0Vo3nKyE=w92-h92-k-no"
+  },
+  {
+   "position": 10,
+   "place_id": "ChIJL4qiXR8TrjsR3YJjvamlfDg",
+   "data_id": "0x3bae131f5da28a2f:0x387ca5a9bd6382dd",
+   "title": "Sanskriti Dhaba-Authentic Bihari Cuisine",
+   "address": "17 Khaneshumari, Kumarapalli, Thubarahalli, Whitefield, Bengaluru, Karnataka 560066",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "093539 32781",
+   "rating": 4.8,
+   "reviews": 1201,
+   "website": "http://sanskritidhaba.co.in/",
+   "domain": "sanskritidhaba.co.in",
+   "gps_coordinates": {
+    "latitude": 12.9544855,
+    "longitude": 77.7209603
+   },
+   "type": "North Indian restaurant",
+   "types": [
+    "North Indian restaurant",
+    "Dhaba",
+    "Fine dining restaurant",
+    "Non Vegetarian Restaurant",
+    "Restaurant",
+    "Vegetarian restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly",
+    "Identifies as women-owned"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 4 PM · Reopens 7 PM",
+   "open_hours": {
+    "sunday": "11 AM–4 PM, 7 PM–2 AM",
+    "monday": "11:30 AM–4 PM, 7 PM–2 AM",
+    "tuesday": "11:30 AM–4 PM, 7 PM–2 AM",
+    "wednesday": "11:30 AM–4 PM, 7 PM–2 AM",
+    "thursday": "11:30 AM–4 PM, 7 PM–2 AM",
+    "friday": "11:30 AM–4 PM, 7 PM–2 AM",
+    "saturday": "11 AM–4 PM, 7 PM–2 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:30 AM–4 PM, 7 PM–2 AM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdSg6FXyMAnEhydyaMTrzpFlVlrdXBOiU54I-njAG1i5iYi7SDG7NVxNYWvvivdWK0SUZNr3KfiRFuTl8m4TvkLX_PvB8SLfiFtRb5iR2yF776ZvQgxYg6b3J_AAyvnpLCvmFcrrG7aZ8k=w122-h92-k-no"
+  },
+  {
+   "position": 11,
+   "place_id": "ChIJGaumDa0XrjsRvuVpiOQ3bV4",
+   "data_id": "0x3bae17ad0da6ab19:0x5e6d37e48869e5be",
+   "title": "Oorjaa - North Indian Cuisine",
+   "address": "IV, 45, high point, 4105/6, Palace Rd, High Grounds, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "094836 05588",
+   "rating": 4.9,
+   "reviews": 118,
+   "gps_coordinates": {
+    "latitude": 12.9849998,
+    "longitude": 77.58804649999999
+   },
+   "type": "North Indian restaurant",
+   "types": [
+    "North Indian restaurant",
+    "Modern Indian restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 3:30 PM · Reopens 7 PM",
+   "open_hours": {
+    "sunday": "12–3:30 PM, 7–11 PM",
+    "monday": "12–3:30 PM, 7–11 PM",
+    "tuesday": "12–3:30 PM, 7–11 PM",
+    "wednesday": "12–3:30 PM, 7–11 PM",
+    "thursday": "12–3:30 PM, 7–11 PM",
+    "friday": "12–3:30 PM, 7–11 PM",
+    "saturday": "12–3:30 PM, 7–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3:30 PM, 7–11 PM"
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfOqJ2mNn4m8uTlSGuz69JP6H4RQ3x26y4S_eJVECvhBXyVfhRXfraC4eNL_8-ci-JEwPpxJAcC_FiQGr5ttoNlCivBwD6gO99_9pEILvFJBV6V5HKcfr5swdPqOjgCb_p3vkc4c9Q3U5iM=w122-h92-k-no"
+  },
+  {
+   "position": 12,
+   "place_id": "ChIJRb__mfgZrjsR1sRSI_9fj_4",
+   "data_id": "0x3bae19f899ffbf45:0xfe8f5fff2352c4d6",
+   "title": "Dilli Se Restaurant (North Indian & Mughlai )",
+   "address": "No. 13, MCN Square, near Bata Showroom, Park View Layout, Byatarayanapura, Bengaluru, Karnataka 560092",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "rating": 4.4,
+   "reviews": 1995,
+   "website": "http://www.dillise.in/",
+   "domain": "dillise.in",
+   "gps_coordinates": {
+    "latitude": 13.0628219,
+    "longitude": 77.5929728
+   },
+   "type": "North Indian restaurant",
+   "types": [
+    "North Indian restaurant",
+    "Mughlai restaurant",
+    "Non Vegetarian Restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
+   "open_hours": {
+    "sunday": "12 PM–12 AM",
+    "monday": "12 PM–12 AM",
+    "tuesday": "12 PM–12 AM",
+    "wednesday": "12 PM–12 AM",
+    "thursday": "12 PM–12 AM",
+    "friday": "12 PM–12 AM",
+    "saturday": "12 PM–12 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/dilli-se-sahakara-nagar-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYY1DoQoskNep4AO4SbEhwZ_ccZxmiREJ09Z-BCfdvy_7ZOtfwxlywDGh-z2InmyVBd8BCqrXBWT9ginls4P7WIY0SNbnBqTh30kjzrxFI_Oaqai5mo%3D",
+    "source": "district.in"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfot7RmD1eKubs5MP9lkUxIF1yjVgc852NplBEfYF3lZHKr5RFm5H219ghoESKs9ePIEYSEukLEAo9ruJbkflvHL_4dFPxC4f7uJLgKXt8LwyBMd4Qxd8UgsbMMjg8gzskfh6TEJQ=w137-h92-k-no"
   },
   {
    "position": 13,
@@ -749,7 +804,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "097173 57978",
    "rating": 4.6,
-   "reviews": 1028,
+   "reviews": 1048,
    "website": "https://champakfood.com/",
    "domain": "champakfood.com",
    "gps_coordinates": {
@@ -766,20 +821,28 @@
    "highlights": [
     "LGBTQ+ friendly"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11:30 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 4 PM · Reopens 6:30 PM",
    "open_hours": {
-    "monday": "11:30 am–4 pm, 6:30–11:30 pm",
-    "tuesday": "11:30 am–4 pm, 6:30–11 pm",
-    "wednesday": "11:30 am–4 pm, 6:30–11 pm",
-    "thursday": "11:30 am–4 pm, 6:30–11 pm",
-    "friday": "11:30 am–4 pm, 6:30–11 pm",
-    "saturday": "11:30 am–4 pm, 6:30–11 pm",
-    "sunday": "11:30 am–4 pm, 6:30–11 pm"
+    "sunday": "11:30 AM–4 PM, 6:30–11 PM",
+    "monday": "11:30 AM–4 PM, 6:30–11:30 PM",
+    "tuesday": "11:30 AM–4 PM, 6:30–11 PM",
+    "wednesday": "11:30 AM–4 PM, 6:30–11 PM",
+    "thursday": "11:30 AM–4 PM, 6:30–11 PM",
+    "friday": "11:30 AM–4 PM, 6:30–11 PM",
+    "saturday": "11:30 AM–4 PM, 6:30–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:30 AM–4 PM, 6:30–11 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/champak-koramangala-bangalore-1038251/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.district.in/dining/bangalore/champak-1-koramangala-6th-block-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYZtqiv19pQP9V_4xiVDsdlrlVOvEu_max81_p1Yu0lv4J6N2Y-nqe6VgdKu4untYKHyJgQ8YoxiWrELz0G82EGY0atZ3KVwie8n_NxOQTFKtpeyIbg%3D",
+    "source": "district.in"
    },
    "extensions": [
     {
@@ -808,96 +871,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmO9_QZZ3J8ybdDXJhS8_3O6yAaa_hkyy4r5Zg7iWpVQpRMceWB4FIhPKYgtvKJPsvuGRrWhgn_B7mnZwgJ31to8bp904rC7XCfuvWv3Mxed1WapZ3MRyWMxNlRaBYmvIZ-DFXeQRVNYgHw=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcTJjYH_i_4taRJ2oJhDF41Yrv0FInuH-h3Xq2I9GNUvB88E2ch8wOyOUCcYMy2o5ltnEdKE-as5MBsoj-YaX8UDaoCRtf9DBGtrS3kr0eKJ8WgSTY8bx5Oqru1_fYGfcU7rG2ixL1xm1g=w163-h92-k-no"
   },
   {
    "position": 14,
-   "place_id": "ChIJGaumDa0XrjsRvuVpiOQ3bV4",
-   "data_id": "0x3bae17ad0da6ab19:0x5e6d37e48869e5be",
-   "title": "Oorjaa - North Indian Cuisine",
-   "address": "IV, 45, high point, 4105/6, Palace Rd, High Grounds, Bengaluru, Karnataka 560001",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "094836 05588",
-   "rating": 4.9,
-   "reviews": 97,
-   "gps_coordinates": {
-    "latitude": 12.9849998,
-    "longitude": 77.58804649999999
-   },
-   "type": "North Indian restaurant",
-   "types": [
-    "North Indian restaurant",
-    "Modern Indian restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
-   "open_hours": {
-    "monday": "12–3:30 pm, 7–11 pm",
-    "tuesday": "12–3:30 pm, 7–11 pm",
-    "wednesday": "12–3:30 pm, 7–11 pm",
-    "thursday": "12–3:30 pm, 7–11 pm",
-    "friday": "12–3:30 pm, 7–11 pm",
-    "saturday": "12–3:30 pm, 7–11 pm",
-    "sunday": "12–3:30 pm, 7–11 pm"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNvH79UJQFcvs9gaWww3Awvhvs7IGDjx3n1FMSfyMlvuGUOaqJ9JbYM1juhvy9rbzc7F4WBvuYokBEih9Lm2MlAUgtZkEvMsIUdHF7EDYYYu3asL6UPT2UtnCe_hk6yMv8ooARSYjDbSrE=w137-h92-k-no"
-  },
-  {
-   "position": 15,
-   "place_id": "ChIJ7yPwnqcVrjsRFYv-ktWD1qk",
-   "data_id": "0x3bae15a79ef023ef:0xa9d683d592fe8b15",
-   "title": "U.P Style North Indian Food",
-   "address": "No-1/74,below brown tree,26th main, 36th Cross Rd, 4th T Block East, Jayanagara 9th Block, Jayanagar, Bengaluru, Karnataka 560041",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "096862 12479",
-   "rating": 4.5,
-   "reviews": 541,
-   "is_unclaimed_listing": true,
-   "gps_coordinates": {
-    "latitude": 12.9230829,
-    "longitude": 77.59364599999999
-   },
-   "type": "North Indian restaurant",
-   "types": [
-    "North Indian restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 9:30 am",
-   "open_hours": {
-    "monday": "9:30 am–10 pm",
-    "tuesday": "9:30 am–10 pm",
-    "wednesday": "9:30 am–10 pm",
-    "thursday": "9:30 am–10 pm",
-    "friday": "9:30 am–10 pm",
-    "saturday": "9:30 am–10 pm",
-    "sunday": "Closed"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfd7NhOie0WjCQZy3bnnSNfdwRcwcTfofN-IC-eafDbXQ3TIw9ajIzDrHb73FbLyvSdnOSp53LtYYd-C1fgUaQhXk7yu0z6vN_yA86oQhETMJWx7tJ7bvd7c4lZoFCCnVn9Eec=w122-h92-k-no"
-  },
-  {
-   "position": 16,
    "place_id": "ChIJw33g21EUrjsR6OlF39lULgU",
    "data_id": "0x3bae1451dbe07dc3:0x52e54d9df45e9e8",
    "title": "Bathinda Junction",
@@ -907,7 +884,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "098861 01619",
    "rating": 4,
-   "reviews": 4282,
+   "reviews": 4280,
    "gps_coordinates": {
     "latitude": 12.9347245,
     "longitude": 77.61624599999999
@@ -920,17 +897,25 @@
    "highlights": [
     "LGBTQ+ friendly"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11:30 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 11:45 PM",
    "open_hours": {
-    "monday": "11:30 am–11:45 pm",
-    "tuesday": "11:30 am–11:45 pm",
-    "wednesday": "11:30 am–11:45 pm",
-    "thursday": "11:30 am–11:45 pm",
-    "friday": "11:30 am–11:45 pm",
-    "saturday": "11:30 am–11:45 pm",
-    "sunday": "11:30 am–11:45 pm"
+    "sunday": "11:30 AM–11:45 PM",
+    "monday": "11:30 AM–11:45 PM",
+    "tuesday": "11:30 AM–11:45 PM",
+    "wednesday": "11:30 AM–11:45 PM",
+    "thursday": "11:30 AM–11:45 PM",
+    "friday": "11:30 AM–11:45 PM",
+    "saturday": "11:30 AM–11:45 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:30 AM–11:45 PM"
+    }
+   ],
    "reservation": {
     "link": "https://www.swiggy.com/restaurants/bathinda-junction-koramangala-bangalore-2611/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
     "source": "swiggy.com"
@@ -954,10 +939,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNuK5WwvQoLdeun5bPsBDw54UQ4s4q58dS0wUh0TJR3ADZyJlNp38J0847O2pv7yyPgQ1QHGqSpD-_PNFnKxxHTN5IqH3o_qx1QO7khlqPyfHxiZ-3gdb_ats-ANGoNd0OAeU1w=w184-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdEhahuiMeJQ45X9U6akAmQ8FChmM_ecjaL6A-vLz_YMLXU74JHDS6XCDa_ViWFy3GYjmsn6_ItykBcEuylxwUS0x76ImBYY5E2sOXGcoEOaxQdgj2_OClRZQcacoM5GdnHizM=w130-h92-k-no"
   },
   {
-   "position": 17,
+   "position": 15,
    "place_id": "ChIJK_yk-IQXrjsR4JCQdRhZHYI",
    "data_id": "0x3bae1784f8a4fc2b:0x821d5918759090e0",
    "title": "Indian Durbar",
@@ -968,7 +953,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "096115 28693",
    "rating": 4.6,
-   "reviews": 1119,
+   "reviews": 1123,
    "website": "https://www.hilton.com/en/hotels/blrkrci-conrad-bengaluru/dining/indian-durbar/",
    "domain": "hilton.com",
    "gps_coordinates": {
@@ -983,19 +968,27 @@
    "highlights": [
     "LGBTQ+ friendly"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "open_state": "Open",
+   "hours": "Open · Closes 3:30 PM · Reopens 7 PM",
    "open_hours": {
-    "monday": "12–3:30 pm, 7–11:30 pm",
-    "tuesday": "12–3:30 pm, 7–11:30 pm",
-    "wednesday": "12–3:30 pm, 7–11:30 pm",
-    "thursday": "12–3:30 pm, 7–11:30 pm",
-    "friday": "12–3:30 pm, 7–11:30 pm",
-    "saturday": "12–3:30 pm, 7–11:30 pm",
-    "sunday": "12–3:30 pm, 7–11:30 pm"
+    "sunday": "12–3:30 PM, 7–11:30 PM",
+    "monday": "12–3:30 PM, 7–11:30 PM",
+    "tuesday": "12–3:30 PM, 7–11:30 PM",
+    "wednesday": "12–3:30 PM, 7–11:30 PM",
+    "thursday": "12–3:30 PM, 7–11:30 PM",
+    "friday": "12–3:30 PM, 7–11:30 PM",
+    "saturday": "12–3:30 PM, 7–11:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3:30 PM, 7–11:30 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.tablecheck.com/conrad-bengaluru-indian-durbar/reserve?utm_source=google&rwg_token=AE37R_j9PuAppN1z3iB51xXJa5oAagXae2ZY2I9nB7agaX-Hs_-JDM9aCNN0s_fXCndNyJW9iAKs6_NPOKEpUYSaNBOhhmP8arY4fzek4EY-5bVzo0pQMMU%3D",
+    "link": "https://www.tablecheck.com/conrad-bengaluru-indian-durbar/reserve?utm_source=google&rwg_token=ALcMQYbQb0N8jWle24J2OmntGsVA2wZkSkPjlFgFhcgadjzSjysp3RfKhsEfKkwXL22z9Dy2FxVz-vsi4asaNSrZmcaYW6JGMlylIYO-T40vWLExPSep6S4%3D",
     "source": "tablecheck.com"
    },
    "extensions": [
@@ -1025,10 +1018,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOwHLrkRdNAdmUeEpByV8k3JsB35qhaySXn5uTENgBXCqUR-zoSC57ZOq9F_hz1D0vkQAiND18sRlxugqtZ-y2zY21Nc7lX0DOl-Z9CPU07XIdshNLYPbSCUgkQ7wVTXrY-kslw4_cJD7U=w80-h100-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcWhjBWgfAlBBTzaowXcDrliGnqUCg2b5GEQCnPUdfuo4vvD4LbtgDuQnN06vUM1ZttiblpXr7XYBDtE5QT6Z9HgM0_CPN6MI_xENMUhkpbvx3KXBkJMzCxU8InuVWkvFbVVSBaU-PoJws=w80-h100-k-no"
   },
   {
-   "position": 18,
+   "position": 16,
    "place_id": "ChIJ2zz1UBAXrjsRxv3zC4Vrcpc",
    "data_id": "0x3bae171050f53cdb:0x97726b850bf3fdc6",
    "title": "Amma's Legacy",
@@ -1038,7 +1031,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "080504 73645",
    "rating": 4.4,
-   "reviews": 1037,
+   "reviews": 1046,
    "gps_coordinates": {
     "latitude": 12.9738923,
     "longitude": 77.62332599999999
@@ -1048,21 +1041,98 @@
     "North Indian restaurant",
     "Family restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 9:30 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 10:30 PM",
    "open_hours": {
-    "monday": "9:30 am–10:30 pm",
-    "tuesday": "9:30 am–10:30 pm",
-    "wednesday": "9:30 am–10:30 pm",
-    "thursday": "9:30 am–10:30 pm",
-    "friday": "9:30 am–10:30 pm",
-    "saturday": "9:30 am–10:30 pm",
-    "sunday": "9:30 am–10:30 pm"
+    "sunday": "9:30 AM–10:30 PM",
+    "monday": "9:30 AM–10:30 PM",
+    "tuesday": "9:30 AM–10:30 PM",
+    "wednesday": "9:30 AM–10:30 PM",
+    "thursday": "9:30 AM–10:30 PM",
+    "friday": "9:30 AM–10:30 PM",
+    "saturday": "9:30 AM–10:30 PM"
    },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmPVOTRz5_agvsNPH415Mw57IsLD6JUWo1ap_QfmpWDVetpE8hy94DEyoQ3oXYCRfKK6xHmwJe51XRMSJuXSuKdicI4mQocjcTmYqfxypJAlF8Bl6wIpqZ4PRWgB70grW8gU3oYCyg=w163-h92-k-no"
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9:30 AM–10:30 PM"
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcRXxtWXk3Usc2P4G5N2daZNOejv4i-XITQbuDX0R_ABDaFBU2zIXXBOM6Yiy7a2vlfEOOI_daD4EB7dnjhPiD5NqSD3DejOUMB5AyJTjijfmR-45tzf9gLLEPKCnSemNHcLBRE0g=w163-h92-k-no"
   },
   {
-   "position": 19,
+   "position": 17,
+   "place_id": "ChIJeeAdOKUWrjsRl3knx1r--4E",
+   "data_id": "0x3bae16a5381de079:0x81fbfe5ac7277997",
+   "title": "Kund Indian Barbeque",
+   "description": "Casual venue for Punabi-style meat fare. No-nonsense dining room with a North Indian menu highlighting meat entrees & sides like biryani.",
+   "address": "303, Ashoka Terrace, 5th Main Rd, Indira Nagar 1st Stage, Bengaluru, Karnataka 560038",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "099386 00434",
+   "rating": 4,
+   "reviews": 1263,
+   "website": "https://kundbarbeque.com/",
+   "domain": "kundbarbeque.com",
+   "gps_coordinates": {
+    "latitude": 12.9800418,
+    "longitude": 77.6405091
+   },
+   "type": "North Indian restaurant",
+   "types": [
+    "North Indian restaurant",
+    "Indian restaurant",
+    "Non Vegetarian Restaurant",
+    "Punjabi restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 5:30 PM · Reopens 7 PM",
+   "open_hours": {
+    "sunday": "12–5:30 PM, 7–11 PM",
+    "monday": "12–4 PM, 7–11 PM",
+    "tuesday": "12–4 PM, 7–11 PM",
+    "wednesday": "12–4 PM, 7–11 PM",
+    "thursday": "12–4 PM, 7–11 PM",
+    "friday": "12–4 PM, 7–11 PM",
+    "saturday": "12–5:30 PM, 7–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–4 PM, 7–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/kund-indian-barbeque-indiranagar/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYa0kZjFdQa8PgZiXiXAC1p8i9iGASrttCBaOt6gjFO1xgsCtElzBkGA6woUizCjiLzoAOvXhrsDYknew0kAuSq8Ef6_IQ%3D%3D",
+    "source": "district.in"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfGX9xmmAfMVlF5Ja5gVQ7yjsxCHNKYNO_Bg7d0It6RyIDLvYPpj-ioNQ3nComVGRm5JQ7Je5IniYVmNf7OG56RI5ks4kKM2QFXSYgGNpUEC8cRtWCnTtFnJHFMBH8O6CLu-FALnFx7Rzgb=w137-h92-k-no"
+  },
+  {
+   "position": 18,
    "place_id": "ChIJb8fPELsWrjsRIOHjigbcudo",
    "data_id": "0x3bae16bb10cfc76f:0xdab9dc068ae3e120",
    "title": "The Punjabi Rasoi",
@@ -1073,7 +1143,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "080 4128 5353",
    "rating": 4.1,
-   "reviews": 7206,
+   "reviews": 7223,
    "gps_coordinates": {
     "latitude": 12.9812398,
     "longitude": 77.6404689
@@ -1084,16 +1154,28 @@
     "North Indian restaurant",
     "Restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "open_state": "Open",
+   "hours": "Open · Closes 4 PM · Reopens 7 PM",
    "open_hours": {
-    "monday": "12–3:30 pm, 7–11 pm",
-    "tuesday": "12–3:30 pm, 7–11 pm",
-    "wednesday": "12–3:30 pm, 7–11 pm",
-    "thursday": "12–3:30 pm, 7–11 pm",
-    "friday": "12–3:30 pm, 7–11 pm",
-    "saturday": "12–3:30 pm, 7–11 pm",
-    "sunday": "12–3:30 pm, 7–11 pm"
+    "sunday": "12–4 PM, 7–11 PM",
+    "monday": "12–4 PM, 7–11 PM",
+    "tuesday": "12–4 PM, 7–11 PM",
+    "wednesday": "12–4 PM, 7–11 PM",
+    "thursday": "12–4 PM, 7–11 PM",
+    "friday": "12–4 PM, 7–11 PM",
+    "saturday": "12–4 PM, 7–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–4 PM, 7–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/the-punjabi-rasoi-indiranagar/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYaSXnfzLsw8eIYLicWD0qqlupMXD7AAe5qgqrOdwSqDOowlgYgkMWGkyH2mwHIxfEjTTIpg5FczgOpqq2KkgiDZV-gilw%3D%3D",
+    "source": "district.in"
    },
    "extensions": [
     {
@@ -1114,48 +1196,55 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNXJFa4TxHNDIjjubXr6rnBrW72DgLx9wpHaCjq4tFnSv6nRGx10DWuOGUmX-j4duS9M2XtUbjZ2sQe9B1axuBY_WqNtwfB16MS1RV7KV8wv_7fEseSt4Q-lafVmRBZ7jVCiAVGEA=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdO7pSHq5axDm9mof6imkRBTbO6ShAh3myEtNyVxcMOyKV1kBsrLGpmmTGB3VVtnDGonYoCODZIWCs1xkYqwHHLFrh7sYY1wK8AjZS2wIL3eVFv9gWBjLcF1iXhevQlIjbVzDOOMw=w138-h92-k-no"
   },
   {
-   "position": 20,
-   "place_id": "ChIJeeAdOKUWrjsRl3knx1r--4E",
-   "data_id": "0x3bae16a5381de079:0x81fbfe5ac7277997",
-   "title": "Kund Indian Barbeque",
-   "description": "Casual venue for Punabi-style meat fare. No-nonsense dining room with a North Indian menu highlighting meat entrees & sides like biryani.",
-   "address": "303, Ashoka Terrace, 5th Main Rd, Indira Nagar 1st Stage, Bengaluru, Karnataka 560038",
+   "position": 19,
+   "place_id": "ChIJc_4WSHcWrjsR7wdB6_Dms58",
+   "data_id": "0x3bae16774816fe73:0x9fb3e6f0eb4107ef",
+   "title": "Spice Terrace",
+   "description": "Posh hotel's poolside Indian restaurant. Stylish hotel eatery with poolside tables & a menu of classic Indian dishes to pair with craft beer.",
+   "address": "24, JW Marriott Bengaluru, 1, Vittal Mallya Rd, Ashok Nagar, Bengaluru, Karnataka 560001",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "099386 00434",
-   "rating": 4,
-   "reviews": 1230,
-   "website": "https://kundbarbeque.com/",
-   "domain": "kundbarbeque.com",
+   "phone": "088846 75454",
+   "rating": 4.3,
+   "reviews": 2178,
+   "website": "https://www.marriott.com/en-us/hotels/blrjw-jw-marriott-hotel-bengaluru/dining/?scid=feed67b0-9a2f-4de1-8df6-114544116108",
+   "domain": "marriott.com",
    "gps_coordinates": {
-    "latitude": 12.9800418,
-    "longitude": 77.6405091
+    "latitude": 12.9721442,
+    "longitude": 77.594923
    },
    "type": "North Indian restaurant",
    "types": [
     "North Indian restaurant",
-    "Dhaba",
     "Indian restaurant",
-    "Punjabi restaurant"
+    "Lounge bar"
    ],
    "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "hours": "Closed · Opens 7 PM",
    "open_hours": {
-    "monday": "12–3:30 pm, 7–11 pm",
-    "tuesday": "12–3:30 pm, 7–11 pm",
-    "wednesday": "12–3:30 pm, 7–11 pm",
-    "thursday": "12–3:30 pm, 7–11 pm",
-    "friday": "12–11 pm",
-    "saturday": "12–11 pm",
-    "sunday": "12–11 pm"
+    "sunday": "7–11:45 PM",
+    "monday": "7–11:45 PM",
+    "tuesday": "7–11:45 PM",
+    "wednesday": "7–11:45 PM",
+    "thursday": "7–11:45 PM",
+    "friday": "7–11:45 PM",
+    "saturday": "7–11:45 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "7–11:45 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/kund-indian-barbeque-indiranagar-bangalore-3063/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.eazydiner.com/bengaluru/spice-terrace-jw-marriott-bengaluru-lavelle-road-330105",
+    "source": "eazydiner.com"
    },
    "extensions": [
     {
@@ -1163,8 +1252,68 @@
      "items": [
       {
        "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
+       "value": "Has wheelchair-accessible car park"
       },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfjiq7vU1sx03c4m8LRb4DUSCIP0xAR2fCkg6GnBQXiAl0z47N0MmRncBPXSM5Gp2AJhPgRQDMqkvNvjPN1yM6odfR07BEj0EShGfTvA8bn5XmNEs-7oKH-M7IwxOH3-x48ASSE=w135-h92-k-no"
+  },
+  {
+   "position": 20,
+   "place_id": "ChIJN74BCoARrjsREuUv-KCn-kM",
+   "data_id": "0x3bae11800a01be37:0x43faa7a0f82fe512",
+   "title": "Lucknow ka Zayka",
+   "address": "Besides, Sanskar Pre Nursary School, Shop No.7, K K Cottage, 29th Cross, Kaggadasapura Main Rd, Balaji Layout, C V Raman Nagar, Bengaluru, Karnataka 560093",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "088401 99946",
+   "rating": 4.7,
+   "reviews": 483,
+   "gps_coordinates": {
+    "latitude": 12.9803218,
+    "longitude": 77.6788917
+   },
+   "type": "North Indian restaurant",
+   "types": [
+    "North Indian restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10 PM",
+   "open_hours": {
+    "sunday": "9 AM–10 PM",
+    "monday": "9 AM–10 PM",
+    "tuesday": "9 AM–10 PM",
+    "wednesday": "9 AM–10 PM",
+    "thursday": "9 AM–10 PM",
+    "friday": "9 AM–10 PM",
+    "saturday": "9 AM–10 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–10 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
       {
        "title": "Wheelchair-accessible seating",
        "value": "No wheelchair-accessible seating"
@@ -1172,7 +1321,7 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMB85mFa-hsYkmZBN3f1eTgc3w1-xC7GVypr5ef-8Xl1ZLhs_WAZ0qflNngem5qtFY9xw1msgvjdDD4719UH50kpQpv8XvFpmcdSQk-Olg-r4Zqn3yCV2HG7HMfGKv06wER_DXIiyU_E-Ii=w157-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2ZKH-tW5eWNJnkb4IdcZI_lCnHJGazBNTQlKCJ16f_nh1c_BCChL0zkSzQRbydHjhyRxWfts-dRkrCUEJ4qlUUPI-wq-1I-Bd2jVbJMuHKQoWHHlDDK8bweNN7OURPvGhMES2Kl6Ygrmq9IycIQPXTgApY11iZ27b4q8JRVjfN11R0RQYmO_pW0A=w102-h92-k-no"
   }
  ]
 }

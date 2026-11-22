@@ -21,3 +21,6 @@ dev-dist
 
 # Data pipeline: OSM raw dump is free to re-fetch, so not committed
 data/raw/osm.json
+
+# End-to-end test screenshots
+e2e-out

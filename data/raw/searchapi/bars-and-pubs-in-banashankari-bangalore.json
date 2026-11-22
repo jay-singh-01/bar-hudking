@@ -2,7 +2,7 @@
  "q": "bars and pubs in Banashankari Bangalore",
  "ll": "@12.925,77.5567,14z",
  "engine": "google_maps",
- "fetchedAt": "2026-10-04T18:32:16.761Z",
+ "fetchedAt": "2026-11-22T08:36:37.175Z",
  "results": [
   {
    "position": 1,
@@ -15,7 +15,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "098459 67899",
    "rating": 4.4,
-   "reviews": 3575,
+   "reviews": 3603,
    "website": "https://gulpbarpubrestaurant.localo.site/",
    "domain": "localo.site",
    "gps_coordinates": {
@@ -34,18 +34,26 @@
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 1 am · Reopens 12 pm",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "12 pm–1 am",
-    "monday": "12–11:30 pm",
-    "tuesday": "12–11:30 pm",
-    "wednesday": "12–11:30 pm",
-    "thursday": "12–11:30 pm",
-    "friday": "12 pm–1 am",
-    "saturday": "12 pm–1 am"
+    "sunday": "12 PM–1 AM",
+    "monday": "12–11:30 PM",
+    "tuesday": "12–11:30 PM",
+    "wednesday": "12–11:30 PM",
+    "thursday": "12–11:30 PM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.zomato.com/bangalore/gulp-cocktails-and-kitchen-banashankari-bangalore/book?utm_source=rwg&dineIn-st={availability_slot_start_seconds}&ctx_covers={resources_party_size}",
+    "link": "https://www.zomato.com/bangalore/gulp-cocktails-and-kitchen-banashankari-bangalore/book?utm_source=rwg",
     "source": "zomato.com"
    },
    "extensions": [
@@ -71,10 +79,69 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf79B9HQPwuvgdJFH4CtC9N4M-4M_USvfSg0p6Fy5XopPTKK0S60--FwPuOqcodbhH9fn60lgMPQGi5WzJ9OHR1-b6_lhXt7C83nigHxA00iWmpLZJLFG4EApWBChKQiqKU3H0M6-1iBNyr=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLegRWvEFLtUlWF2451U3ZObP_CVhCSWtR6S61ifc5fVVQ9fyTPVdl8SiCgfprbCZYKwoopbl3CAUxNNfss0_4RAkVnKU49pSvVwe6TusF8_1GYHwHI5SJ0w062VWAyleN5QHPEep0EXN61M=w138-h92-k-no"
   },
   {
    "position": 2,
+   "place_id": "ChIJwaAaxBcVrjsRa3TH8m9izBg",
+   "data_id": "0x3bae1517c41aa0c1:0x18cc626ff2c7746b",
+   "title": "HighDrate Restopub Banashankari",
+   "address": "631, Master Hirannaiah Rd, Siddanna Layout, Banashankari 2nd Stage, Banashankari, Bengaluru, Karnataka 560070",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "rating": 4.2,
+   "reviews": 565,
+   "website": "https://www.instagram.com/highdrate_blr/",
+   "domain": "instagram.com",
+   "gps_coordinates": {
+    "latitude": 12.9244989,
+    "longitude": 77.5655251
+   },
+   "type": "Pub",
+   "types": [
+    "Pub",
+    "Bar",
+    "Restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
+   "open_hours": {
+    "sunday": "11 AM–12 AM",
+    "monday": "11 AM–12 AM",
+    "tuesday": "11 AM–12 AM",
+    "wednesday": "11 AM–12 AM",
+    "thursday": "11 AM–12 AM",
+    "friday": "11 AM–12 AM",
+    "saturday": "11 AM–12 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–12 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/highdrate-restopub-banashankari-indiranagar-bangalore-662159/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLea348M2W-Qc6QXqm-uPoSChBVWPC94pZayOcH9VTWnMZhAJ70XuDypNpvuyfH8TXiq-YEO6Yu-eXktYHq-XHV5xrYWaWmS9J2mUdPjwxqu8-aTI4acWBdfg6kEu63KdgNUNeY=w137-h92-k-no"
+  },
+  {
+   "position": 3,
    "place_id": "ChIJH2fVqqwVrjsRXUjDeHNGC2o",
    "data_id": "0x3bae15acaad5671f:0x6a0b467378c3485d",
    "title": "K27 THE PUB",
@@ -94,21 +161,86 @@
    "types": [
     "Pub"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 11:30 PM",
    "open_hours": {
-    "monday": "11 am–11:30 pm",
-    "tuesday": "11 am–11:30 pm",
-    "wednesday": "11 am–11:30 pm",
-    "thursday": "11 am–11:30 pm",
-    "friday": "11 am–11:30 pm",
-    "saturday": "11 am–11:30 pm",
-    "sunday": "11 am–11:30 pm"
+    "sunday": "11 AM–11:30 PM",
+    "monday": "11 AM–11:30 PM",
+    "tuesday": "11 AM–11:30 PM",
+    "wednesday": "11 AM–11:30 PM",
+    "thursday": "11 AM–11:30 PM",
+    "friday": "11 AM–11:30 PM",
+    "saturday": "11 AM–11:30 PM"
    },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeXOSL1PuL6kZ9Tx6KaPdrS_BNN120rfLH-KYf7go15kqiSMRBgMtUprFDf4CsJ4HM2HYOCTDoDi4Vbuqjp4B_zeHOqlzDPzlj09CRr01TcbqARSqWhwjwd3D7xvoKB53f1oOJvAA=w122-h92-k-no"
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–11:30 PM"
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdghp-Aw-R6fGvbYe9y_SD_NDr0BMIzAPZot_HrT_o8BAcI_UdEbOeFMY9-dHupHoxFe-4wQzNKptVmIGZyNaAgEzTphHiFd98Vt_ROiYC-KQGoxLY7CIO8XWOsGWwDYndsacEdeQ=w122-h92-k-no"
   },
   {
-   "position": 3,
+   "position": 4,
+   "place_id": "ChIJaRB6fr8_rjsR2SgqLEEcNhE",
+   "data_id": "0x3bae3fbf7e7a1069:0x11361c412c2a28d9",
+   "title": "Secret Sip | Best Restobar in Banashankari",
+   "address": "7th Block, 309, 4th Floor, 100 Feet Road, BSK 3rd Stage, 4th Phase, Gururaja Layout, Bengaluru, Karnataka 560085",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "096069 80045",
+   "rating": 4.6,
+   "reviews": 289,
+   "gps_coordinates": {
+    "latitude": 12.9221179,
+    "longitude": 77.5582992
+   },
+   "type": "Bar",
+   "types": [
+    "Bar",
+    "Bar & grill"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "12–11 PM",
+    "monday": "12–11 PM",
+    "tuesday": "12–11 PM",
+    "wednesday": "12–11 PM",
+    "thursday": "12–11 PM",
+    "friday": "12–11 PM",
+    "saturday": "12–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/secret-sip-resto-bar-banashankari-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYZY6wIaIqGy6ZXiAZ2a9WpLQCS6hXrudrKpphehdT2u_LfXw9Id4ijewz8QmhBDozU7eajMCy12aIoSdEy0aTPsx5VwhXYR6lsEfdahXiFXxrh0jjY%3D",
+    "source": "district.in"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcmWyDCMFFKJ9Uyjwu0dweGNK-J1d38j5EamnPbliwgAB0GvvZqSMtD9voLHulsijEJPAFFmGsZ-40af5fRUKoC16-zo4AdUjRgYLlF9lXhg6u-QqfIz4UmBHFbTlt37lKndFNAw7hBdwUE=w138-h92-k-no"
+  },
+  {
+   "position": 5,
    "place_id": "ChIJIfEOzoAVrjsR_yApnlDLpwg",
    "data_id": "0x3bae1580ce0ef121:0x8a7cb509e2920ff",
    "title": "Jcubez",
@@ -118,7 +250,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "087460 06497",
    "rating": 4,
-   "reviews": 5162,
+   "reviews": 5157,
    "gps_coordinates": {
     "latitude": 12.9257295,
     "longitude": 77.5640742
@@ -129,17 +261,25 @@
     "Pub",
     "Restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 11:15 PM",
    "open_hours": {
-    "monday": "11 am–11 pm",
-    "tuesday": "11 am–11 pm",
-    "wednesday": "11 am–11 pm",
-    "thursday": "11 am–11 pm",
-    "friday": "11 am–1 am",
-    "saturday": "11 am–1 am",
-    "sunday": "11 am–11:15 pm"
+    "sunday": "11 AM–11:15 PM",
+    "monday": "11 AM–11 PM",
+    "tuesday": "11 AM–11 PM",
+    "wednesday": "11 AM–11 PM",
+    "thursday": "11 AM–11 PM",
+    "friday": "11 AM–1 AM",
+    "saturday": "11 AM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–1 AM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -155,155 +295,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdpy3tSLRZ9OMw_YrcrYmSbWN05kowuL7ngLxsNdm9PFCFJThFhtislJ3D_F15XbtWRQTLm_sk1bosEdi1z0YPrAevO4fjB6_Ew9zzCnKEpooeyhMOL7g6UwX-Knr0pn5MEIdjd=w122-h92-k-no"
-  },
-  {
-   "position": 4,
-   "place_id": "ChIJwaAaxBcVrjsRa3TH8m9izBg",
-   "data_id": "0x3bae1517c41aa0c1:0x18cc626ff2c7746b",
-   "title": "HighDrate Restopub Banashankari",
-   "address": "631, Master Hirannaiah Rd, Siddanna Layout, Banashankari 2nd Stage, Banashankari, Bengaluru, Karnataka 560070",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "rating": 4.2,
-   "reviews": 558,
-   "website": "https://www.instagram.com/highdrate_blr/",
-   "domain": "instagram.com",
-   "gps_coordinates": {
-    "latitude": 12.9244989,
-    "longitude": 77.5655251
-   },
-   "type": "Pub",
-   "types": [
-    "Pub",
-    "Bar",
-    "Restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am",
-   "open_hours": {
-    "monday": "11 am–12 am",
-    "tuesday": "11 am–12 am",
-    "wednesday": "11 am–12 am",
-    "thursday": "11 am–12 am",
-    "friday": "11 am–12 am",
-    "saturday": "11 am–12 am",
-    "sunday": "11 am–12 am"
-   },
-   "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/highdrate-resto-pub-banashankari-south-bengaluru-686118",
-    "source": "eazydiner.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdallIe4rDbrB8kZwu35YpwD3ZXJ6lOf2fp16n9RSwiyCY4pCE1l_7xx1rymVCD6GVR_zJAzFYp71JN8r5MVfT_T-FJkl6SKNFAwSH-fHrhUm-QYkIoi-6wLFxrf2ZTFCT2pfs=w137-h92-k-no"
-  },
-  {
-   "position": 5,
-   "place_id": "ChIJaRB6fr8_rjsR2SgqLEEcNhE",
-   "data_id": "0x3bae3fbf7e7a1069:0x11361c412c2a28d9",
-   "title": "Secret Sip | Best Restobar in Banashankari",
-   "address": "7th Block, 309, 4th Floor, 100 Feet Road, BSK 3rd Stage, 4th Phase, Gururaja Layout, Bengaluru, Karnataka 560085",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "096069 80045",
-   "rating": 4.6,
-   "reviews": 268,
-   "gps_coordinates": {
-    "latitude": 12.9221179,
-    "longitude": 77.5582992
-   },
-   "type": "Bar",
-   "types": [
-    "Bar",
-    "Bar & grill"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
-   "open_hours": {
-    "monday": "12–11 pm",
-    "tuesday": "12–11 pm",
-    "wednesday": "12–11 pm",
-    "thursday": "12–11 pm",
-    "friday": "12–11 pm",
-    "saturday": "12–11 pm",
-    "sunday": "12–11 pm"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/secret-sip-resto-bar-banashankari-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_gwyMFTMvAEommrS4RXem2mQKcwwCM-q1DC4T1b4jS9hs3c4HszDoKJIkY3PP0rpsKJlldeYB1lFAAqw5kLLz3mhivKBReeGA2Ywvk1-Xnd-UhcgdE%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdBcv8_KoSmT6kUkaZtEzo3B9VWDwB_KMc-OCxoA-LGtyN2F5tHRUyfuF3rznUzspDHcMQaH9juimkleFeg5gEeqLdtA9mOmoNrfPYCqidgROqsSg-rMhNN8kRWwH9xDbmSBcjYULz0QT35=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfHqvP2ldH6YdyrONRZYg7XEYw3GJbHHqJJ_dc-hqt02n-boTTkhbhNrizyr1clTp14UP_lu3kO2D9Xlzqyat3YLkwVR8cRY_Fhnu7RKU0oFY1svrmglsUsegI7O-kYfrmc-Rgu=w122-h92-k-no"
   },
   {
    "position": 6,
-   "place_id": "ChIJc1Bp6z0_rjsRjDJksR5qiq0",
-   "data_id": "0x3bae3f3deb695073:0xad8a6a1eb164328c",
-   "title": "Topic Craft Bar & Kitchen",
-   "address": "No. 901, Martyrs Street, NICE Road Junction, near Clover Leaf Toll, Banashankari Stage 6, Sompura, Bengaluru, Karnataka 560060",
-   "city": "Sompura, Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "098441 66866",
-   "rating": 4.7,
-   "reviews": 2778,
-   "website": "http://www.topicblr.com/",
-   "domain": "topicblr.com",
-   "gps_coordinates": {
-    "latitude": 12.884697,
-    "longitude": 77.5006851
-   },
-   "type": "Pub",
-   "types": [
-    "Pub",
-    "Bar & grill",
-    "Hotel",
-    "Restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/topic-craft-bar-kitchen-2-kanakapura-road-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_gt4n3o1wck9JX17XelLtTKeTCays9lz-ukWM-DClswzNgyz2p4vulcv6P2xPxgslyvOOwc_qE5QabngMHts_PcKb2awGExOmocGX-5h-xXHFHrByo%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeSAXmltuz11PnDUQHVs45qU5avFKVns98MoALhqMafH_CUwD1AAL0YI_OkRsPJtsdzTO_2Ji4XpzydE57xV7BJTFMuw8xN_axfTBysbdrki2zT_HJGwV0bgugSrjzTlViKjrel=w122-h92-k-no"
-  },
-  {
-   "position": 7,
    "place_id": "ChIJw38xmIIVrjsRQbCatGpSNpM",
    "data_id": "0x3bae158298317fc3:0x9336526ab49ab041",
    "title": "Kadamba Restaurant And Bar",
@@ -313,7 +308,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "099800 97472",
    "rating": 3.9,
-   "reviews": 1063,
+   "reviews": 1066,
    "gps_coordinates": {
     "latitude": 12.921628,
     "longitude": 77.570138
@@ -323,17 +318,25 @@
     "Bar & grill",
     "Indian restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
    "open_hours": {
-    "monday": "11 am–12 am",
-    "tuesday": "11 am–12 am",
-    "wednesday": "11 am–12 am",
-    "thursday": "11 am–12 am",
-    "friday": "11 am–12 am",
-    "saturday": "11 am–12 am",
-    "sunday": "11 am–12 am"
+    "sunday": "11 AM–12 AM",
+    "monday": "11 AM–12 AM",
+    "tuesday": "11 AM–12 AM",
+    "wednesday": "11 AM–12 AM",
+    "thursday": "11 AM–12 AM",
+    "friday": "11 AM–12 AM",
+    "saturday": "11 AM–12 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–12 AM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -349,42 +352,97 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLew6rsGO_Pc6hWtY29-Lv284T_zVXE7szs-9_JqdB05x5vIdXEBAF3EJWRWUihteO3DFSvLN4Fg1SaUXR2yU42HciK_yQB_w3r1OIn6QcaqS02L8WlASSerI1GeRzSx2ym9OSMA=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLckSKOs2LwX7oZc6oyC4To9FY4RvW4UHXRg5gv7TY62jdIGSa00qxhuT2mg1l44UZA4tJmTDN7RZQ18If_8a7G7RnUJTng48N7NaZteNMWTzjm8fFE4tbSD2sGN4rTcxY1MzOhS=w163-h92-k-no"
+  },
+  {
+   "position": 7,
+   "place_id": "ChIJc1Bp6z0_rjsRjDJksR5qiq0",
+   "data_id": "0x3bae3f3deb695073:0xad8a6a1eb164328c",
+   "title": "Topic Craft Bar & Kitchen",
+   "address": "No. 901, Martyrs Street, NICE Road Junction, near Clover Leaf Toll, Banashankari Stage 6, Sompura, Bengaluru, Karnataka 560060",
+   "city": "Sompura, Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "098441 66866",
+   "rating": 4.7,
+   "reviews": 2826,
+   "gps_coordinates": {
+    "latitude": 12.884697,
+    "longitude": 77.5006851
+   },
+   "type": "Pub",
+   "types": [
+    "Pub",
+    "Bar & grill",
+    "Hotel",
+    "Restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/topic-craft-bar-kitchen-2-kanakapura-road-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf0VUSnOkCzqytGa-X-ZrYkNSli8lei1-KhLIFYZj7jwsS2CTeXWR9peWpIK-SQQrG8fOT62XFlRVd-yOw-eXMBMLfm4VeYkBj_IhUXdi3sW8g5X43rMqSM_-FryUy605KB8dK8=w122-h92-k-no"
   },
   {
    "position": 8,
-   "place_id": "ChIJD8hby90VrjsR4-f0ATF6S6g",
-   "data_id": "0x3bae15ddcb5bc80f:0xa84b7a3101f4e7e3",
-   "title": "DILUTE Barmen Kitchen",
-   "address": "632, 19th Main Rd, Siddanna Layout, Banashankari 2nd Stage, Banashankari, Bengaluru, Karnataka 560070",
+   "place_id": "ChIJyR9CGYEVrjsR5S8pJ66axpQ",
+   "data_id": "0x3bae158119421fc9:0x94c69aae27292fe5",
+   "title": "Dar-Bar",
+   "address": "Shop No. 01, 24th Main Rd, Siddanna Layout, Banashankari 2nd Stage, Banashankari, Bengaluru, Karnataka 560070",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "080959 74747",
-   "rating": 4.1,
-   "reviews": 527,
+   "phone": "096113 23434",
+   "rating": 3.9,
+   "reviews": 1334,
+   "is_unclaimed_listing": true,
+   "website": "https://www.google.com/search?q=kebab+xpress&oq=&gs_lcrp=EgZjaHJvbWUqCQgBECMYJxjqAjIJCAAQIxgnGOoCMgkIARAjGCcY6gIyCQgCECMYJxjqAjIJCAMQIxgnGOoCMgkIBBAjGCcY6gIyCQgFECMYJxjqAjIJCAYQIxgnGOoCMgkIBxAjGCcY6gLSAQo4NDcxNzdqMGo3qAIIsAIB8QXBL5Zast1E0g&sourceid=chrome&source=chrome.ob&ie=UTF-8",
+   "domain": "google.com",
    "gps_coordinates": {
-    "latitude": 12.9244957,
-    "longitude": 77.5653504
+    "latitude": 12.9245345,
+    "longitude": 77.5652605
    },
    "type": "Bar",
    "types": [
-    "Bar"
+    "Bar",
+    "Restaurant"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 12:30 am · Reopens 11 am",
+   "hours": "Open · Closes 12 AM",
    "open_hours": {
-    "sunday": "11 am–12:30 am",
-    "monday": "11 am–12:30 am",
-    "tuesday": "11 am–12:30 am",
-    "wednesday": "11 am–12:30 am",
-    "thursday": "11 am–12:30 am",
-    "friday": "11 am–12:30 am",
-    "saturday": "11 am–12:30 am"
+    "sunday": "11 AM–12 AM",
+    "monday": "11 AM–12 AM",
+    "tuesday": "11 AM–12 AM",
+    "wednesday": "11 AM–12 AM",
+    "thursday": "11 AM–12 AM",
+    "friday": "11 AM–12 AM",
+    "saturday": "11 AM–12 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–12 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/dilute-barmen-kitchen-banashankari-jayanagar-bangalore-607357/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.district.in/dining/bangalore/dar-bar-1-banashankari-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYbNJQ0xvtFxzrGjKS94_bQyDvvIWT-5N-0FsnASlquG1hbZvs3FCfg1RxSbNXBlUGBDrAQGH8Ddm7G5kAGFtO3Eiz3s9A%3D%3D",
+    "source": "district.in"
    },
    "extensions": [
     {
@@ -401,7 +459,7 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdrSz78VSGQUBl8PNhcZE7spGEIyYIln2j4Rg3zVjzd1k7myjx_jti4SFpebV4sFAWuJoj36cK32WiLHzpzILY6Zp9IiXu0bbSBJu76bVWIzCk68Vhye4o13aWIPhhNQJCRlqHYEQ=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf4ZHUXh2yz60ffQHJxSKFF8BFzjZHq6HLnYwzYnH2yglTklo93PhMwI1l0c4yb59uIvIvEuem0nuGsoa-i_y9W2WbU4Eh-n5WuXlUjCzEre_TldO1xiiYgzFEXUWf6n0KObOnS=w122-h92-k-no"
   },
   {
    "position": 9,
@@ -414,7 +472,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "080 4976 8963",
    "rating": 3.8,
-   "reviews": 1457,
+   "reviews": 1461,
    "gps_coordinates": {
     "latitude": 12.9418126,
     "longitude": 77.56172
@@ -424,17 +482,25 @@
     "Bar",
     "Restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 10:30 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "monday": "10:30 am–11 pm",
-    "tuesday": "10:30 am–11 pm",
-    "wednesday": "10:30 am–11 pm",
-    "thursday": "10:30 am–11 pm",
-    "friday": "10:30 am–11 pm",
-    "saturday": "10:30 am–11 pm",
-    "sunday": "10:30 am–11 pm"
+    "sunday": "10:30 AM–11 PM",
+    "monday": "10:30 AM–11 PM",
+    "tuesday": "10:30 AM–11 PM",
+    "wednesday": "10:30 AM–11 PM",
+    "thursday": "10:30 AM–11 PM",
+    "friday": "10:30 AM–11 PM",
+    "saturday": "10:30 AM–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10:30 AM–11 PM"
+    }
+   ],
    "reservation": {
     "link": "https://www.swiggy.com/restaurants/blue-wings-bar-and-restaurant-banashankari-indiranagar-bangalore-840790/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
     "source": "swiggy.com"
@@ -454,114 +520,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLchhfIZOGW9CxuxW49Jyo-VUSHPiSsQEWWg0gDdk8iALpAVYJ84ECcc6eXaCTw9HYMTUfnmnyh2z_c_OahZx1rOCZv1cQ-U1trKq9dVG2Ot3Kb8s8zBejx8k9xZPT29xT2nh5jC=w174-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfulcADnEQAFhsM2hQDgyaJsQ79cYyr07W3xp6QkWT8bQyYhJ-J2GP6JFZInsVQnoQjxuY9z5CWxMnlZfr5pr22ZXDUjla2p-TAz7Xhvrx3t4FFnHilGOliD53JouiDPSKs2AC8=w174-h92-k-no"
   },
   {
    "position": 10,
-   "place_id": "ChIJyR9CGYEVrjsR5S8pJ66axpQ",
-   "data_id": "0x3bae158119421fc9:0x94c69aae27292fe5",
-   "title": "Dar-Bar",
-   "address": "Shop No. 01, 24th Main Rd, Siddanna Layout, Banashankari 2nd Stage, Banashankari, Bengaluru, Karnataka 560070",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "096113 23434",
-   "rating": 3.9,
-   "reviews": 1329,
-   "is_unclaimed_listing": true,
-   "gps_coordinates": {
-    "latitude": 12.9245345,
-    "longitude": 77.5652605
-   },
-   "type": "Bar",
-   "types": [
-    "Bar",
-    "Restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am",
-   "open_hours": {
-    "monday": "11 am–12 am",
-    "tuesday": "11 am–12 am",
-    "wednesday": "11 am–12 am",
-    "thursday": "11 am–12 am",
-    "friday": "11 am–12 am",
-    "saturday": "11 am–12 am",
-    "sunday": "11 am–12 am"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/darbar-restaurant-banashankari-bangalore-151399/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfI_vROOaacITJTADqNEMVS8EEnY3g8S0KSD__rh9wIQDlpYfXwUMUWz4ORm0DUFn2SFU4oibEWfhN0w2z9KzpCknLNkbf0N6PDoM4wD2DP2Jczn8DojL-XreYyb6ZnWlJHZqru=w122-h92-k-no"
-  },
-  {
-   "position": 11,
-   "place_id": "ChIJuxV4dy8-rjsR0RSurt_3w3Q",
-   "data_id": "0x3bae3e2f777815bb:0x74c3f7dfaeae14d1",
-   "title": "M. M. Bar & Restaurant",
-   "address": "WHJ3+6CC, Kathriguppe Main Rd, Banashankari 3rd Stage, Banashankari, Bengaluru, Karnataka 560085",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "087926 35518",
-   "rating": 3.8,
-   "reviews": 895,
-   "is_unclaimed_listing": true,
-   "gps_coordinates": {
-    "latitude": 12.9305743,
-    "longitude": 77.5535282
-   },
-   "type": "Bar",
-   "types": [
-    "Bar",
-    "Restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 1 am · Reopens 10 am",
-   "open_hours": {
-    "sunday": "10 am–1 am",
-    "monday": "10 am–1 am",
-    "tuesday": "10 am–1 am",
-    "wednesday": "10 am–1 am",
-    "thursday": "10 am–1 am",
-    "friday": "10 am–1 am",
-    "saturday": "10 am–1 am"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdRYJEyMl1NlIbJKOYDjVv1Mr-KRMJVNCrDVct7pQifh3cEuf4igPn39sa7il4f8zAY9fkkm069RPlNgejXh7sjixhlBk5dVPpMBKDpUASU0ZPlMN_5HgNLeCftUmV6r4lChdhP=w122-h92-k-no"
-  },
-  {
-   "position": 12,
    "place_id": "ChIJtQgfDjA_rjsRCr8yfUF_vbw",
    "data_id": "0x3bae3f300e1f08b5:0xbcbd7f417d32bf0a",
    "title": "Lakshmi Resto Bar",
@@ -570,7 +532,7 @@
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "rating": 3.9,
-   "reviews": 213,
+   "reviews": 211,
    "is_unclaimed_listing": true,
    "gps_coordinates": {
     "latitude": 12.9354243,
@@ -581,17 +543,25 @@
     "Bar",
     "Restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 8 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "monday": "8 am–11 pm",
-    "tuesday": "8 am–11 pm",
-    "wednesday": "8 am–11 pm",
-    "thursday": "8 am–11 pm",
-    "friday": "8 am–11 pm",
-    "saturday": "8 am–11 pm",
-    "sunday": "8 am–11 pm"
+    "sunday": "8 AM–11 PM",
+    "monday": "8 AM–11 PM",
+    "tuesday": "8 AM–11 PM",
+    "wednesday": "8 AM–11 PM",
+    "thursday": "8 AM–11 PM",
+    "friday": "8 AM–11 PM",
+    "saturday": "8 AM–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–11 PM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -607,10 +577,55 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfaeahhKBRFC25C_P4DB6MOFUJPxXPH9AnYJcFZgUhdGi0KxZzq017lPjO9NZKovjTK0ZzDJkJ1m661BIjE9v_TuBYnhjYU-FmtoUSzdqd38FTI_M_3JOjwZ8aV6juARdgFMnfj=w80-h177-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeZefkUezT2om2PTIrCevUO5eueTlbGz-anGuR540t-Tvv4YPaSIzVTtfIFR4UAYfzB1P0-g_Zo8ISQvTLbu4jZ2W9hbsNcakaYw7ID43BLllmQNiX2FHQTMnPO84ZkhltMzZe8=w80-h177-k-no"
   },
   {
-   "position": 13,
+   "position": 11,
+   "place_id": "ChIJ42xoZBM_rjsRUkV0jGHjgKQ",
+   "data_id": "0x3bae3f1364686ce3:0xa480e3618c744552",
+   "title": "Boston Pub",
+   "address": "80 Feet Rd, Kempegowda, Rajarajeshwari Nagar, Bengaluru, Karnataka 560098",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "099029 20666",
+   "rating": 4.7,
+   "reviews": 383,
+   "gps_coordinates": {
+    "latitude": 12.9146979,
+    "longitude": 77.5201652
+   },
+   "type": "Pub",
+   "types": [
+    "Pub"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
+   "open_hours": {
+    "sunday": "12 PM–1 AM",
+    "monday": "12 PM–1 AM",
+    "tuesday": "12 PM–1 AM",
+    "wednesday": "12 PM–1 AM",
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/boston-pub-rajarajeshwari-nagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdkykimXSvotsL_PM9cN2QZcoTi9VCkK3128KvrMW9uN4DCOE7Fgz3PTJ-62MZoHJEjTD3jS54DWPZ4zpP0Ay3sx5-iN1SMNhlVXXAJ9RzMYLFCvHEgY6v1mKCr4KpRhf_Joon_RZwYFWc=w80-h142-k-no"
+  },
+  {
+   "position": 12,
    "place_id": "ChIJMRyUCBQ-rjsRV_1w6WCoJaY",
    "data_id": "0x3bae3e1408941c31:0xa625a860e970fd57",
    "title": "Galaxy Bar",
@@ -628,17 +643,25 @@
    "types": [
     "Bar"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 10:30 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 11:30 PM",
    "open_hours": {
-    "monday": "10:30 am–11:30 pm",
-    "tuesday": "10:30 am–11:30 pm",
-    "wednesday": "10:30 am–11:30 pm",
-    "thursday": "10:30 am–11:30 pm",
-    "friday": "10:30 am–11:30 pm",
-    "saturday": "10:30 am–11:30 pm",
-    "sunday": "10:30 am–11:30 pm"
+    "sunday": "10:30 AM–11:30 PM",
+    "monday": "10:30 AM–11:30 PM",
+    "tuesday": "10:30 AM–11:30 PM",
+    "wednesday": "10:30 AM–11:30 PM",
+    "thursday": "10:30 AM–11:30 PM",
+    "friday": "10:30 AM–11:30 PM",
+    "saturday": "10:30 AM–11:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10:30 AM–11:30 PM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -654,60 +677,52 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfxP3F7MVCKZ3igqcafAz9-ufYMLa5nDSkXvM2ZSZZvdl0ZeSX7oHltPHiaYQVBiipu1-WLXmWI4vXeSwIOXsDpWkgFCRKFnirqxE0YlI9bqjxOAHDEt-t-KoT8RownDCs8jwJH=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdWF_yQO9EmDX3Go_COIFCGC28IevVpXWo8jJx0YHqjW2xoA4EFxpur7ixRDsFmhDJEKK8Y4lc8u1p7bQM82GVGYVPR5Qra6sIjuJFL4fN9jJ-CuUpDubK0pEc93va3D_OlhoMb=w122-h92-k-no"
   },
   {
-   "position": 14,
-   "place_id": "ChIJHQg_VwAVrjsR4JIxLeaankk",
-   "data_id": "0x3bae1500573f081d:0x499e9ae62d3192e0",
-   "title": "RK bar and Restaurant",
-   "address": "63/14, Teacher's Colony, 4th Cross Rd, Eshwara Nagar, Banashankari 2nd Stage, Banashankari, Bengaluru, Karnataka 560070",
+   "position": 13,
+   "place_id": "ChIJD8hby90VrjsR4-f0ATF6S6g",
+   "data_id": "0x3bae15ddcb5bc80f:0xa84b7a3101f4e7e3",
+   "title": "DILUTE Barmen Kitchen",
+   "address": "632, 19th Main Rd, Siddanna Layout, Banashankari 2nd Stage, Banashankari, Bengaluru, Karnataka 560070",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "rating": 4.8,
-   "reviews": 4,
-   "is_unclaimed_listing": true,
+   "phone": "080959 74747",
+   "rating": 4.1,
+   "reviews": 530,
+   "website": "https://dinein.petpooja.com/orders/category/69ehb5wq/207",
+   "domain": "dinein.petpooja.com",
    "gps_coordinates": {
-    "latitude": 12.9139144,
-    "longitude": 77.5674463
-   },
-   "type": "Bar",
-   "types": [
-    "Bar"
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdKJ28vpCYbiQWXeU6ja9BqeZyazZIEtcyGBFzAmfmY2BTUkAOv34w1GT-QJjZKrHJExhxh6x7bSHv1_OFNcoz7W4I-ycZU50N2PiFI0XziBqhN-aiEpg3jLIQ_xGX-EY6KR-xLA1UzNQHY=w122-h92-k-no"
-  },
-  {
-   "position": 15,
-   "place_id": "ChIJK6jqTkU_rjsRpPMtsgfDyxk",
-   "data_id": "0x3bae3f454eeaa82b:0x19cbc307b22df3a4",
-   "title": "Blue Moon Bar and Restaurant",
-   "address": "1, 1st Cross, Subramanyapura Rd, Padmanabhanagar, Bengaluru, Karnataka 560061",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "072591 28852",
-   "rating": 3.8,
-   "reviews": 193,
-   "gps_coordinates": {
-    "latitude": 12.9134978,
-    "longitude": 77.5587659
+    "latitude": 12.9244957,
+    "longitude": 77.5653504
    },
    "type": "Bar",
    "types": [
     "Bar"
    ],
    "open_state": "Open",
-   "hours": "Open 24 hours",
+   "hours": "Open · Closes 12:30 AM",
    "open_hours": {
-    "monday": "Open 24 hours",
-    "tuesday": "Open 24 hours",
-    "wednesday": "Open 24 hours",
-    "thursday": "Open 24 hours",
-    "friday": "Open 24 hours",
-    "saturday": "Open 24 hours",
-    "sunday": "Open 24 hours"
+    "sunday": "11 AM–12:30 AM",
+    "monday": "11 AM–12:30 AM",
+    "tuesday": "11 AM–12:30 AM",
+    "wednesday": "11 AM–12:30 AM",
+    "thursday": "11 AM–12:30 AM",
+    "friday": "11 AM–12:30 AM",
+    "saturday": "11 AM–12:30 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–12:30 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/dilute-barmen-kitchen-banashankari-jayanagar-bangalore-607357/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
    },
    "extensions": [
     {
@@ -724,10 +739,68 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc4XgULv7bxU2hyUGSJL5V0W_NgdFwH3j_u6LExOtlibtMDBUKsvlAVC0w0_KoEzLVnzyulkoX1BprR1M2jPYWH0SbjMAmpKkGRNYaYSzmYdUDcrZOs5_K1Bbq-gCg8Q5vw5QKt=w80-h106-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdWMZ7tHRn1I1KyEObn1NdqX_bXan5Lji1T3hhmIgsfdEchyVNV_9FhCQ5PCgK4LHKgTOe8eodYF-TBx5zp5qBI3GFdK76oknPYf_sLzyPnh0vwrYn0aIb1bcRBAUUWFqQbuvn5KA=w163-h92-k-no"
   },
   {
-   "position": 16,
+   "position": 14,
+   "place_id": "ChIJOWUqmmc_rjsRv55KK3f_770",
+   "data_id": "0x3bae3f679a2a6539:0xbdefff772b4a9ebf",
+   "title": "Sixth Stage Pub",
+   "address": "2130, Technology Rd, BDA 3rd Block, Banashankari Stage 6, Kariyana Palya, Bengaluru, Karnataka 560109",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "070222 84072",
+   "rating": 4.4,
+   "reviews": 510,
+   "gps_coordinates": {
+    "latitude": 12.8868679,
+    "longitude": 77.5160803
+   },
+   "type": "Brewpub",
+   "types": [
+    "Brewpub",
+    "Pub",
+    "Restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
+   "open_hours": {
+    "sunday": "12 PM–1 AM",
+    "monday": "12 PM–1 AM",
+    "tuesday": "12 PM–1 AM",
+    "wednesday": "12 PM–1 AM",
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/sixth-stage-jp-nagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeNDsqHGiKEBjqPD1KOgrG2cABstD50l2IqV7p1H8EkVxABCYe9PmC0GjT3quOCa4VwRpqg16qWmr_PcXoSwC-mxnNyZ4-oZXgvGy7EqObsypJRRGN3BZvH1-0dbOd3hJAWfKV4AGrM29s=w137-h92-k-no"
+  },
+  {
+   "position": 15,
    "place_id": "ChIJEasZOa0VrjsRQxIeG1AbPpA",
    "data_id": "0x3bae15ad3919ab11:0x903e1b501b1e1243",
    "title": "1522 The Pub JP Nagar",
@@ -738,7 +811,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "063640 01522",
    "rating": 4.2,
-   "reviews": 7024,
+   "reviews": 7047,
    "website": "http://1522thepub.com/",
    "domain": "1522thepub.com",
    "gps_coordinates": {
@@ -753,19 +826,27 @@
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 1 am · Reopens 11 am",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "11 am–1 am",
-    "monday": "11 am–1 am",
-    "tuesday": "11 am–1 am",
-    "wednesday": "11 am–1 am",
-    "thursday": "11 am–1 am",
-    "friday": "11 am–1 am",
-    "saturday": "11 am–1 am"
+    "sunday": "11 AM–1 AM",
+    "monday": "11 AM–1 AM",
+    "tuesday": "11 AM–1 AM",
+    "wednesday": "11 AM–1 AM",
+    "thursday": "11 AM–1 AM",
+    "friday": "11 AM–1 AM",
+    "saturday": "11 AM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/1522-the-pub-jp-nagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_itrGddNm1MzCGrBfSEmpDHDZg_TKhKnj57oaYSIpFhmARjaghD6XJ7JAKz4_XBCI4r179-9U-p-uUc_xrE1Kax1uF2tBa1TffQpUXhHe71t1s-ACc%3D",
-    "source": "district.in"
+    "link": "https://www.zomato.com/bangalore/1522-the-pub-jp-nagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -778,60 +859,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeZDBFatuWm4EME1r7Ev7SBitAcv4IbWvku6zwF6hDzg-IKXOX9nN-5sD7R_Rqf1ILApZFyFLy-DD1rL2sNodYKDHdulbUJ-iIwPnNzQ0nE9bmCSyej-wq2n5dfjOcovcf9ku6b=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdnbbAqoEcUwwYBkcuTyPNKj7NYr1K8_NsrBRBR6enCpNoobjxTrv6ICOE4qiCa3QhhXqER9bkol8sF-2PHcIXqb4mBa1LcjsU2l0ItjYwOyALv5oPQK1IGAk197RlX2mO4UBRQ=w138-h92-k-no"
   },
   {
-   "position": 17,
-   "place_id": "ChIJOWUqmmc_rjsRv55KK3f_770",
-   "data_id": "0x3bae3f679a2a6539:0xbdefff772b4a9ebf",
-   "title": "Sixth Stage Pub",
-   "address": "2130, Technology Rd, BDA 3rd Block, Banashankari Stage 6, Kariyana Palya, Bengaluru, Karnataka 560109",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "070222 84072",
-   "rating": 4.3,
-   "reviews": 463,
-   "gps_coordinates": {
-    "latitude": 12.8868679,
-    "longitude": 77.5160803
-   },
-   "type": "Brewpub",
-   "types": [
-    "Brewpub",
-    "Pub",
-    "Restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 1 am · Reopens 12 pm",
-   "open_hours": {
-    "sunday": "12 pm–1 am",
-    "monday": "12 pm–1 am",
-    "tuesday": "12 pm–1 am",
-    "wednesday": "12 pm–1 am",
-    "thursday": "12 pm–1 am",
-    "friday": "12 pm–1 am",
-    "saturday": "12 pm–1 am"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/sixth-stage-jp-nagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_j4hgL9dFpIl-G8CMbcKwd2W9-dFJqxNgJ6qwUY0qUhq_ZEZpMQLs8aktL8gJUAXM5qq2DzYd8Sn7rBNT2pWewyZ6oNFaKwrB28QUzjsCEcWLCOXA8%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdZiKIQJCt_3wJViYam7ClfoXrYVcz6TRL3lbpK8gOYQVVdVBz1RVReb6ZV3z-CXiWYR1Cre1P4aF5FcScgBXH44p3PE8QgSoPs5lywvmwBSaMhyewRynuDi6y6fM2QRJRsaOqCiV8jjjM=w122-h92-k-no"
-  },
-  {
-   "position": 18,
+   "position": 16,
    "place_id": "ChIJwwDXnSo-rjsRztuVxgLShFw",
    "data_id": "0x3bae3e2a9dd700c3:0x5c84d202c695dbce",
    "title": "Vi Ra's Bar and Restaurant",
@@ -841,7 +872,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "098450 63930",
    "rating": 3.8,
-   "reviews": 697,
+   "reviews": 693,
    "is_unclaimed_listing": true,
    "gps_coordinates": {
     "latitude": 12.922198,
@@ -852,17 +883,25 @@
     "Bar",
     "Restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 11:30 PM",
    "open_hours": {
-    "monday": "11 am–11:30 pm",
-    "tuesday": "11 am–11:30 pm",
-    "wednesday": "11 am–11:30 pm",
-    "thursday": "11 am–11:30 pm",
-    "friday": "11 am–11:30 pm",
-    "saturday": "11 am–11:30 pm",
-    "sunday": "11 am–11:30 pm"
+    "sunday": "11 AM–11:30 PM",
+    "monday": "11 AM–11:30 PM",
+    "tuesday": "11 AM–11:30 PM",
+    "wednesday": "11 AM–11:30 PM",
+    "thursday": "11 AM–11:30 PM",
+    "friday": "11 AM–11:30 PM",
+    "saturday": "11 AM–11:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–11:30 PM"
+    }
+   ],
    "reservation": {
     "link": "https://www.swiggy.com/restaurants/viras-bar-and-restaurant-banashankari-indiranagar-bangalore-840685/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
     "source": "swiggy.com"
@@ -882,10 +921,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLemsIIAaIob5Hlu1N-9ZYYCQpC66pUdhGq9xpoHRHUcg5wR8HA3yZWTFVBcLnCji3GZ16orDmQxrakJV2-_cwtxJm5TZmPM9tV1SGus5gMA2F1ssuA16Ahpn88jfWT6GCepf5minA=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcRucIHtaaXGAogfOO-EC0oRj2yjmQY_EbkpQ5vVAnP815fQ06UgEAPb_uF1f_KWcbZfcr7xcM9gUOu8Ks1ssOumNLeTCCbe1ZTbGU9pQ4gSuuh9DEM7VR4QXpoLsUqK9Dazy5Yjg=w122-h92-k-no"
   },
   {
-   "position": 19,
+   "position": 17,
    "place_id": "ChIJZSN7HzE-rjsRtgetewBc5Ro",
    "data_id": "0x3bae3e311f7b2365:0x1ae55c007bad07b6",
    "title": "Mandara bar",
@@ -895,7 +934,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "093421 36085",
    "rating": 3.5,
-   "reviews": 515,
+   "reviews": 517,
    "gps_coordinates": {
     "latitude": 12.9278886,
     "longitude": 77.54619249999999
@@ -904,17 +943,25 @@
    "types": [
     "Bar"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 10 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 11:30 PM",
    "open_hours": {
-    "monday": "10 am–11:30 pm",
-    "tuesday": "10 am–11:30 pm",
-    "wednesday": "10 am–11:30 pm",
-    "thursday": "10 am–11:30 pm",
-    "friday": "10 am–11:30 pm",
-    "saturday": "10 am–11:30 pm",
-    "sunday": "10 am–11:30 pm"
+    "sunday": "10 AM–11:30 PM",
+    "monday": "10 AM–11:30 PM",
+    "tuesday": "10 AM–11:30 PM",
+    "wednesday": "10 AM–11:30 PM",
+    "thursday": "10 AM–11:30 PM",
+    "friday": "10 AM–11:30 PM",
+    "saturday": "10 AM–11:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10 AM–11:30 PM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -930,10 +977,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLctXgRPuJLpNYObejXr7rwCQKvHgKgS7nVxc7K6eBHhO8KdC0rT04zk4gfVbw9QfEVjAqfNjLi-kff55pSTKP8mIQMZoPw7q4dJgKK0fc5x5NEIIL80MXyLyJD6ACC4Aj0B0cVH=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdjPlNX-0ZLGOPHmlJjTeOg4dDsPh4IW5M6nfPLVT2jBm4iwi2C_r8zIyLC7c8dta307xr9kARY0CGHRWxDFBs5IpCWFxzbWeAphwsFK58GMJ0NJgmUHS-xTgyqKQId0NrtXsxL=w122-h92-k-no"
   },
   {
-   "position": 20,
+   "position": 18,
    "place_id": "ChIJ-9dL48E_rjsRv2a177QJ0GQ",
    "data_id": "0x3bae3fc1e34bd7fb:0x64d009b4efb566bf",
    "title": "Pavan Bar and Restaurant (Restaurant & kitchen managed by Kitchen Masters)",
@@ -942,7 +989,7 @@
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "rating": 3.7,
-   "reviews": 457,
+   "reviews": 453,
    "is_unclaimed_listing": true,
    "gps_coordinates": {
     "latitude": 12.9319018,
@@ -952,17 +999,25 @@
    "types": [
     "Gastropub"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11:30 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "monday": "11:30 am–11 pm",
-    "tuesday": "11:30 am–11 pm",
-    "wednesday": "11:30 am–11 pm",
-    "thursday": "11:30 am–11 pm",
-    "friday": "11:30 am–11 pm",
-    "saturday": "11:30 am–11 pm",
-    "sunday": "11:30 am–11 pm"
+    "sunday": "11:30 AM–11 PM",
+    "monday": "11:30 AM–11 PM",
+    "tuesday": "11:30 AM–11 PM",
+    "wednesday": "11:30 AM–11 PM",
+    "thursday": "11:30 AM–11 PM",
+    "friday": "11:30 AM–11 PM",
+    "saturday": "11:30 AM–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:30 AM–11 PM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -982,7 +1037,121 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeNNPDeaoE5kCN1H7HdhPwNhgmwmS4bv1gOe7qt4DWZNdMK0NRZAJyjBUK_0xGFvwky8CjeeqM9BXTxr4wrKd9R1oiMv__aVkOq1DPJAVN99VzPGJGkZUSQaAWDT658brKRbRiy=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeaKX2oZ_qrUZ55Mei16nbDovbOpSnp3ghHElSMQO5VMgn42yOM7GRVNE1ryOslGWGQH3491g33NoGzBps-J7fmrk6km2NPyWWpRORnjGBrOCslwKrb-6RVqcnAL1qUEiwXDWLD=w163-h92-k-no"
+  },
+  {
+   "position": 19,
+   "place_id": "ChIJtYbVoxY-rjsRCXoaT_EyzxM",
+   "data_id": "0x3bae3e16a3d586b5:0x13cf32f14f1a7a09",
+   "title": "Thunga Bar",
+   "address": "Vishnu Nilayam, Byatarayanapura New Extn, Banashankari 1st Stage, Banashankari, Bengaluru, Karnataka 560026",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "rating": 3.8,
+   "reviews": 222,
+   "is_unclaimed_listing": true,
+   "gps_coordinates": {
+    "latitude": 12.9466364,
+    "longitude": 77.54510479999999
+   },
+   "type": "Bar",
+   "types": [
+    "Bar"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "10 AM–11 PM",
+    "monday": "10 AM–11 PM",
+    "tuesday": "10 AM–11 PM",
+    "wednesday": "10 AM–11 PM",
+    "thursday": "10 AM–11 PM",
+    "friday": "10 AM–11 PM",
+    "saturday": "10 AM–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10 AM–11 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfP-mME9qFe_RsTnf8Wa_2zjTZFknS0pt2GCC2BeX2ouINKojvAjlKwsigJkKqfrzIFQLTn9pPMI1NNUvXCsBfrCXKOWeUaoJ0tXIG69r0VgZsFcEuQPamUi04IbH0Cm8pUbTXw=w163-h92-k-no"
+  },
+  {
+   "position": 20,
+   "place_id": "ChIJuxV4dy8-rjsR0RSurt_3w3Q",
+   "data_id": "0x3bae3e2f777815bb:0x74c3f7dfaeae14d1",
+   "title": "M. M. Bar & Restaurant",
+   "address": "WHJ3+6CC, Kathriguppe Main Rd, Banashankari 3rd Stage, Banashankari, Bengaluru, Karnataka 560085",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "087926 35518",
+   "rating": 3.8,
+   "reviews": 897,
+   "is_unclaimed_listing": true,
+   "gps_coordinates": {
+    "latitude": 12.9305743,
+    "longitude": 77.5535282
+   },
+   "type": "Bar",
+   "types": [
+    "Bar",
+    "Restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
+   "open_hours": {
+    "sunday": "10 AM–1 AM",
+    "monday": "10 AM–1 AM",
+    "tuesday": "10 AM–1 AM",
+    "wednesday": "10 AM–1 AM",
+    "thursday": "10 AM–1 AM",
+    "friday": "10 AM–1 AM",
+    "saturday": "10 AM–1 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10 AM–1 AM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcYD2CdvX2bRV6RJ9VQQp42bGr0ipLOMZRZCRULXmMq06-MyiSq_mqUbTdz_2DlJBQJNtvmLxFI2W0KoQb4DgiyHpw5flk85a0JF2oYNendtfteOgj0xLtgiLYgK2ZkjYuu4_fN=w122-h92-k-no"
   }
  ]
 }

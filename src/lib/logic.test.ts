@@ -3,7 +3,10 @@ import { emptyUserData, mergeUserData, coerceUserData } from "./store";
 import { minutesUntilClose, openStatus, parseGoogleDay, parseOsmHours } from "./hours";
 import {
   EMPTY_FILTERS,
+  diversify,
   editDistance,
+  isGreatValue,
+  momentBoost,
   matchesFilters,
   openForAtLeast,
   priceBand,
@@ -15,6 +18,7 @@ import { buildTaste, suggestForYou } from "./taste";
 import { parseSharedList, parseVoteLink } from "./share";
 import { priceForTwoFromRange, priceForTwoFromText, priceLevelFromSymbols } from "../../scripts/lib/price";
 import { nameSimilarity } from "../../scripts/lib/normalize";
+import { refineType, tidyName } from "../../scripts/lib/clean";
 import type { Place, TimeRange } from "./types";
 
 const place = (over: Partial<Place>): Place => ({
@@ -166,5 +170,40 @@ describe("data matching", () => {
   it("matches venue names across sources", () => {
     expect(nameSimilarity("Toit", "Toit Brewpub")).toBeGreaterThanOrEqual(0.67);
     expect(nameSimilarity("Toit", "Truffles")).toBeLessThan(0.5);
+  });
+});
+
+describe("recommendations", () => {
+  it("fits the moment: cafés in the morning, bars at night", () => {
+    const cafe = place({ id: "c", type: "cafe", cuisine: ["Breakfast"] });
+    const bar = place({ id: "b", type: "bar" });
+    const morning = new Date(2026, 9, 3, 8, 30);
+    const night = new Date(2026, 9, 3, 21, 0);
+    expect(momentBoost(cafe, morning)).toBeGreaterThan(momentBoost(bar, morning));
+    expect(momentBoost(bar, night)).toBeGreaterThan(momentBoost(cafe, night));
+  });
+
+  it("varies the top of the list instead of repeating one chain", () => {
+    const chain = Array.from({ length: 5 }, (_, i) => place({ id: `s${i}`, name: `Social ${i}`, type: "bar", area: "A" }));
+    const other = place({ id: "o", name: "Toit", type: "brewery", area: "B" });
+    const score = (p: Place) => (p.id === "o" ? 4.3 : 4.5);
+    const out = diversify([...chain, other], score, 6);
+    expect(out.slice(0, 3).map((p) => p.id)).toContain("o");
+  });
+
+  it("spots great value", () => {
+    expect(isGreatValue(place({ rating: 4.5, ratingCount: 900, priceForTwo: [600, 1000] }))).toBe(true);
+    expect(isGreatValue(place({ rating: 4.5, ratingCount: 900, priceForTwo: [2000, 3000] }))).toBe(false);
+  });
+});
+
+describe("data clean-up", () => {
+  it("fixes shouting names and mis-typed venues", () => {
+    expect(tidyName("LEMAIRE PATISSERIE & COFFEE BREW")).toBe("Lemaire Patisserie & Coffee Brew");
+    expect(tidyName("Toit")).toBe("Toit");
+    expect(refineType(place({ type: "restaurant", name: "The Beer Pub" }))).toBe("pub");
+    expect(refineType(place({ type: "restaurant", name: "Republic of Noodles" }))).toBe("restaurant");
+    expect(refineType(place({ type: "restaurant", name: "Barbeque Nation" }))).toBe("restaurant");
+    expect(refineType(place({ type: "restaurant", name: "Skyline Bar & Kitchen" }))).toBe("bar");
   });
 });

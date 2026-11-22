@@ -3,98 +3,61 @@
  "ll": "@12.9752,77.6065,14z",
  "page": 3,
  "engine": "google_maps",
- "fetchedAt": "2026-10-04T18:40:26.884Z",
+ "fetchedAt": "2026-11-22T08:40:30.417Z",
  "results": [
   {
    "position": 1,
-   "place_id": "ChIJiUfMjSAXrjsRGvFZeLpuGiQ",
-   "data_id": "0x3bae17208dcc4789:0x241a6eba7859f11a",
-   "title": "We:Neighborhood",
-   "address": "No. 67/1, Brigade Solitare, Residency Rd, Ashok Nagar, Bengaluru, Karnataka 560025",
+   "place_id": "ChIJbVUziYgXrjsRL7_G3APYR6U",
+   "data_id": "0x3bae17888933556d:0xa547d803dcc6bf2f",
+   "title": "The Bengaluru Brasserie",
+   "description": "Modern spot for international fare. Contemporary eatery serving global cuisine & cocktails in a rustic, industrial-style setting.",
+   "address": "1/1, Hyatt Centric MG Road Bangalore, Swami Vivekananda Rd, Halasuru, Bengaluru, Karnataka 560008",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "095136 49708",
-   "rating": 4.3,
-   "reviews": 1969,
-   "website": "https://weneighborhood.in/",
-   "domain": "weneighborhood.in",
+   "phone": "095915 10193",
+   "rating": 4.2,
+   "reviews": 716,
+   "website": "https://www.hyattrestaurants.com/en/dining/india/bangalore/multi-cuisine-restaurant-in-mg-road-the-bengaluru-brasserie?utm_source=gmblisting_blrhy&utm_medium=TheBengaluruBrasserie&utm_campaign=GMB",
+   "domain": "hyattrestaurants.com",
    "gps_coordinates": {
-    "latitude": 12.9724248,
-    "longitude": 77.6082541
+    "latitude": 12.9733722,
+    "longitude": 77.62177369999999
    },
-   "type": "Brewpub",
+   "type": "Coffee shop",
    "types": [
-    "Brewpub"
+    "Coffee shop",
+    "Cocktail bar",
+    "Eclectic restaurant",
+    "Fine dining restaurant",
+    "Health food restaurant",
+    "Outdoor swimming pool"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 1 am · Reopens 11:30 am",
+   "hours": "Open 24 hours",
    "open_hours": {
-    "sunday": "11:30 am–1 am",
-    "monday": "11:30 am–1 am",
-    "tuesday": "11:30 am–1 am",
-    "wednesday": "11:30 am–1 am",
-    "thursday": "11:30 am–1 am",
-    "friday": "11:30 am–1 am",
-    "saturday": "11:30 am–1 am"
+    "sunday": "Open 24 hours",
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours"
    },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/we-neighborhood-brigade-road-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jz1wbaN4BbqqUf4jaEPEao5zOfMC8uSAGQdNE50Qc4U-HpF_UGiXYfETrM7I-HByg_NmFZSwKKwvErDgmXjgRQ421RKSw72FElCEPAV0lqRK8EmG0%3D",
-    "source": "district.in"
-   },
-   "extensions": [
+   "holiday_hours": [
     {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "Open 24 hours"
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q6EsvILEHrNNIfM0GipINwNTLaIZ1AB9kp_1jgvyJYX3m7r6PHR9XpfquUnNZNx__HEtAKyX1EW0vn5Ws8Ta8BvHsby-hfGzAB6bbZVYR6WUeFUVLz_vvcfSLmhS5j4I6-fvA=w121-h92-k-no"
-  },
-  {
-   "position": 2,
-   "place_id": "ChIJe142h3sWrjsRszhIFzW20mU",
-   "data_id": "0x3bae167b87365e7b:0x65d2b635174838b3",
-   "title": "Mainland China",
-   "address": "Mainland China Church Street Bangalore Church Street 1st Floor,14, Church Street, Mahatma Gandhi Rd, Bengaluru, Karnataka 560001",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "093435 29202",
-   "rating": 4.1,
-   "reviews": 2975,
-   "website": "https://speciality.co.in/",
-   "domain": "speciality.co.in",
-   "gps_coordinates": {
-    "latitude": 12.9752345,
-    "longitude": 77.6034565
-   },
-   "type": "Pan-Asian restaurant",
-   "types": [
-    "Pan-Asian restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 1 pm",
-   "open_hours": {
-    "monday": "1–3:30 pm, 7–11 pm",
-    "tuesday": "1–3:30 pm, 7–11 pm",
-    "wednesday": "1–3:30 pm, 7–11 pm",
-    "thursday": "1–3:30 pm, 7–11 pm",
-    "friday": "1–3:30 pm, 7–11 pm",
-    "saturday": "12:30–3:30 pm, 7–11 pm",
-    "sunday": "12:30–3:30 pm, 7–11 pm"
-   },
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/mainland-china-state-pollution-board-central-bangalore-bangalore-5573/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.hyattrestaurants.com/en/dining/india/bangalore/multi-cuisine-restaurant-in-mg-road-the-bengaluru-brasserie?utm_source=gmblisting_blrhy&utm_medium=TheBengaluruBrasserie_reservations&utm_campaign=GMB",
+    "source": "hyattrestaurants.com"
    },
    "extensions": [
     {
@@ -105,62 +68,222 @@
        "value": "Has wheelchair-accessible car park"
       },
       {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
        "title": "Wheelchair-accessible toilet",
        "value": "Has wheelchair-accessible toilet"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TdIl9BkhOt8Lr5Puqd4qFEUDNdx_jnTig0di0c88ojJog8SPTtbKwv9D5u7JW7zzD0ZiVp4242_q9ZkHFWsAtlZ1FCIW8TrC3n8ZtYmRYz04DFtneJxfKD6Tc84egTMjB_TTe_bw=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdA_Rv11no8LULPuBXMUHwy7XyPLnvrgf_9bSGxuEKCw6-qTm1HHrPgaoyQFFnuvdDQA90_H-YA-53aTJ7S2RQmrdNDuJhAwHlZJBdId-sVGFB7DZtCCjBC_zirDgbQXJSSEH4=w122-h92-k-no"
   },
   {
-   "position": 3,
-   "place_id": "ChIJEbYIi30WrjsRg7xITH7vZRo",
-   "data_id": "0x3bae167d8b08b611:0x1a65ef7e4c48bc83",
-   "title": "SkyDeck by Sherlock's",
-   "description": "Lively rooftop pub with a dance floor. Busy, open-air venue offering cocktails, pub grub & a dance area in a casual atmosphere with a view.",
-   "address": "52, Mahatma Gandhi Rd, Haridevpur, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
+   "position": 2,
+   "place_id": "ChIJifjDfooXrjsRDOT2aCsp79A",
+   "data_id": "0x3bae178a7ec3f889:0xd0ef292b68f6e40c",
+   "title": "Alchemy",
+   "address": "The Chancery Pavilion, Residency Rd, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560025",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "090191 10142",
-   "rating": 4.1,
-   "reviews": 10760,
-   "website": "http://www.skydeckbysherlocks.in/",
-   "domain": "skydeckbysherlocks.in",
+   "rating": 4.3,
+   "reviews": 1965,
+   "website": "http://www.chanceryhotels.com/",
+   "domain": "chanceryhotels.com",
    "gps_coordinates": {
-    "latitude": 12.9750383,
-    "longitude": 77.6076491
+    "latitude": 12.9658667,
+    "longitude": 77.5987463
    },
    "type": "Restaurant",
    "types": [
     "Restaurant",
     "Bar",
-    "Brunch restaurant",
-    "Dance club",
-    "Disco club",
+    "Brewpub"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 12:30 AM",
+   "open_hours": {
+    "sunday": "11:30 AM–12:30 AM",
+    "monday": "11:30 AM–12:30 AM",
+    "tuesday": "11:30 AM–12:30 AM",
+    "wednesday": "11:30 AM–12:30 AM",
+    "thursday": "11:30 AM–12:30 AM",
+    "friday": "11:30 AM–12:30 AM",
+    "saturday": "11:30 AM–12:30 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:30 AM–12:30 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/alchemy-the-chancery-pavilion-hotel-the-chancery-pavilion-hotel-central-bangalore-bangalore-675060/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLefeWnEOaE5rpQZJmB1B8ZZsV_3qhkVc1RtapzJlluSZANbXsW9m2LYAi45eMA4MPlyVK3ajdlz69GoABwCw5qsFAHK2I_gWkz58Zf7Kt273sJ5aRrodWwGCfqAjSp_PqoHZrPGLA=w122-h92-k-no"
+  },
+  {
+   "position": 3,
+   "place_id": "ChIJvdV3VZsWrjsRoBhOwME6ruc",
+   "data_id": "0x3bae169b5577d5bd:0xe7ae3ac1c04e18a0",
+   "title": "MONSOON - All Day Buffet",
+   "description": "Indian & international hotel restaurant. Warmly decorated 24-hour restaurant in a luxury hotel plating international and Indian dishes.",
+   "address": "The Park Hotel, 14 7, Mahatma Gandhi Rd, Yellappa Garden, Yellappa Chetty Layout, Sivanchetti Gardens, Bengaluru, Karnataka 560008",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "080 2559 4666",
+   "rating": 4.4,
+   "reviews": 642,
+   "website": "https://www.theparkhotels.com/bangalore/dining/monsoon.html",
+   "domain": "theparkhotels.com",
+   "gps_coordinates": {
+    "latitude": 12.9740082,
+    "longitude": 77.6195335
+   },
+   "type": "Buffet restaurant",
+   "types": [
+    "Buffet restaurant",
+    "Restaurant"
+   ],
+   "highlights": [
+    "Identifies as women-owned"
+   ],
+   "open_state": "Open",
+   "hours": "Open 24 hours",
+   "open_hours": {
+    "sunday": "Open 24 hours",
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "Open 24 hours"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/monsoon-the-park-hotel-the-park-hotel-indiranagar-bangalore-31974/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf5oquvlHWs9O4flnsrmmIf_OzzbaDvpDTkmTJ_nx5g7ndcJtZs_8G5yVYA9vIlpkh_u0LxHJaFYGnXBuRno_bPUNfhoOC6a0NPJBjG1u7yWMUrtDgsHHXHLcIpnDH-EB7xvGsr9Q=w122-h92-k-no"
+  },
+  {
+   "position": 4,
+   "place_id": "ChIJf9kRnwwXrjsRwGRAaDj0CT8",
+   "data_id": "0x3bae170c9f11d97f:0x3f09f438684064c0",
+   "title": "Paakashala @ MG Road | Veg Restaurant in MG Road",
+   "address": "Shop No. 104, Dhavanam Emporium, 46, Mahatma Gandhi Rd, next to Cauvery Handicrafts Emporium, Shanthala Nagar, Shivaji Nagar, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "093809 09958",
+   "rating": 4.3,
+   "reviews": 4517,
+   "website": "https://paakashala.com/paakashala-mg-road-multi-cuisine-restaurant/",
+   "domain": "paakashala.com",
+   "gps_coordinates": {
+    "latitude": 12.9748402,
+    "longitude": 77.6083384
+   },
+   "type": "Vegetarian restaurant",
+   "types": [
+    "Vegetarian restaurant",
+    "Breakfast restaurant",
+    "Chinese restaurant",
+    "Family restaurant",
     "Fine dining restaurant",
-    "Live music bar",
-    "Night club",
-    "Pub",
-    "Sports bar"
+    "Indian restaurant",
+    "North Indian restaurant",
+    "Restaurant",
+    "South Indian restaurant"
    ],
    "highlights": [
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 1 am · Reopens 11:30 am",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "sunday": "11:30 am–1 am",
-    "monday": "11:30 am–1 am",
-    "tuesday": "11:30 am–1 am",
-    "wednesday": "11:30 am–1 am",
-    "thursday": "11:30 am–1 am",
-    "friday": "11:30 am–1 am",
-    "saturday": "11:30 am–1 am"
+    "sunday": "6 AM–11 PM",
+    "monday": "6 AM–11 PM",
+    "tuesday": "6 AM–11 PM",
+    "wednesday": "6 AM–11 PM",
+    "thursday": "6 AM–11 PM",
+    "friday": "6 AM–11 PM",
+    "saturday": "6 AM–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "6 AM–11 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/skydeck-by-sherlocks-mg-road-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_iIFlHk_R2EXf3xzdqc21oxCj5EUjJgN1lpwCRHjktjZWiRBclj5oq4A8Ea4GyTUWC8MWeuMn5seHq4jCVUzSl8bugmWVQAcdXe-PltpFrsAhDqOEk%3D",
+    "link": "https://www.district.in/dining/bangalore/paakashala-mg-road-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYahxn1t97a4-9kJhA8xUeY3c2MKRUgwRNNQP40W8yXvUj1TRSvZNVJ__MUDbf3qeyJvu4F2gDwSYY3jlpmGEv4pxFQtnC_nuLz-t-fzAkgJj4DveIk%3D",
     "source": "district.in"
    },
    "extensions": [
@@ -168,342 +291,91 @@
      "title": "Accessibility",
      "items": [
       {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
        "title": "Wheelchair-accessible seating",
        "value": "Has wheelchair-accessible seating"
       },
       {
-       "title": "Assistive hearing loop",
-       "value": "Does not have assistive hearing loop"
-      },
-      {
        "title": "Wheelchair-accessible toilet",
-       "value": "No wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TuWcFWO4KyS25uuItwUPR0BPsW3Z0IQ9Ym0dGRbB78PsdSf0fMXewprggZW2VCqPXM59L_FLrirkLYTAjxD27F0yvE5zZsrSKu8hPyptlv7jciUCotLv5N1wKmq5KKyZk1E8SO=w138-h92-k-no"
-  },
-  {
-   "position": 4,
-   "place_id": "ChIJ8TRXM2YXrjsR_6oIRqfZguA",
-   "data_id": "0x3bae1766335734f1:0xe082d9a74608aaff",
-   "title": "2Moons (1 MG Mall)",
-   "address": "1MG Mall, Trinity Circle, 5th floor, 1 MG Mall, Mahatma Gandhi Rd, Someshwarpura, Halasuru, Bengaluru, Karnataka 560008",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "090199 29015",
-   "rating": 4.4,
-   "reviews": 396,
-   "gps_coordinates": {
-    "latitude": 12.9734662,
-    "longitude": 77.6204084
-   },
-   "type": "Restaurant",
-   "types": [
-    "Restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 1 am · Reopens 12 pm",
-   "open_hours": {
-    "sunday": "12 pm–1 am",
-    "monday": "12 pm–1 am",
-    "tuesday": "12 pm–1 am",
-    "wednesday": "12 pm–1 am",
-    "thursday": "12 pm–1 am",
-    "friday": "12 pm–1 am",
-    "saturday": "12 pm–1 am"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/2-moons-mg-road-indiranagar-bangalore-767515/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
+       "value": "Has wheelchair-accessible toilet"
       },
       {
        "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
+       "value": "No wheelchair-accessible entrance"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SWFkXHy9NZOcARZUaVDc3CNmsoWFD_VdFwj-NffeBQbOiGKxHoGhRXNbEVf5d7smHcrcujbI3U3nYS0OgN0QNlzm2kXIZIpn0HH73KGw8y1k9BwG1giNl0gt78PexEGHXTHT36=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf3uBY6UvhXZIpLTSTEE9Xs5X7NF4JaWdYdrjIePcq_87rOF9-TjHj7UZc5RiVxNdQWc62FbtSCufC5O0hfMdLRYpUjgHL8YH78_HMVu2Pd3foFmI6JNGGZL5sFGO9nxv7jfrAg=w194-h92-k-no"
   },
   {
    "position": 5,
-   "place_id": "ChIJLU6lP4cWrjsRYAJI7poLDIw",
-   "data_id": "0x3bae16873fa54e2d:0x8c0c0b9aee480260",
-   "title": "Memories of China",
-   "description": "Hotel's contemporary Chinese restaurant. Sleek, modern Chinese restaurant in a hotel featuring a grand chandelier, bar & an open kitchen.",
-   "address": "No. 41/3, Taj MG Road, 41/3, Mahatma Gandhi Rd, near Memories of China, Yellappa Garden, Yellappa Chetty Layout, Sivanchetti Gardens, Bengaluru, Karnataka 560001",
+   "place_id": "ChIJc8Zlt4AWrjsRrRLGcTlDaCQ",
+   "data_id": "0x3bae1680b765c673:0x2468433971c612ad",
+   "title": "Meghana Foods Residency Road",
+   "description": "Stylish dining room with Andhra menus. Spicy southern Indian dishes served in an upscale room decorated with gold and booth seats.",
+   "address": "57/1, 1st, Jayalakshmi Chambers, Residency Rd, next to Old Galaxy Theatre, Ashok Nagar, Bengaluru, Karnataka 560025",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "080666 04277",
-   "rating": 4.4,
-   "reviews": 529,
-   "website": "https://www.tajhotels.com/en-in/hotels/taj-mg-road-bangalore/restaurants/memories-of-china",
-   "domain": "tajhotels.com",
+   "phone": "080 4130 8080",
+   "rating": 4.3,
+   "reviews": 22684,
    "gps_coordinates": {
-    "latitude": 12.9732604,
-    "longitude": 77.6198154
+    "latitude": 12.9728906,
+    "longitude": 77.60923199999999
    },
-   "type": "Chinese restaurant",
+   "type": "Andhra restaurant",
    "types": [
-    "Chinese restaurant",
-    "Bar"
+    "Andhra restaurant",
+    "Non Vegetarian Restaurant",
+    "Vegetarian restaurant"
    ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12:30 pm",
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "monday": "12:30–3:30 pm, 7:30–10:30 pm",
-    "tuesday": "12:30–3:30 pm, 7:30–10:30 pm",
-    "wednesday": "12:30–3:30 pm, 7:30–10:30 pm",
-    "thursday": "12:30–3:30 pm, 7:30–10:30 pm",
-    "friday": "12:30–3:30 pm, 7:30–10:30 pm",
-    "saturday": "12:30–3:30 pm, 7:30–10:30 pm",
-    "sunday": "12:30–3:30 pm, 7:30–10:30 pm"
+    "sunday": "11:30 AM–1 AM",
+    "monday": "11:30 AM–1 AM",
+    "tuesday": "11:30 AM–1 AM",
+    "wednesday": "11:30 AM–1 AM",
+    "thursday": "11:30 AM–1 AM",
+    "friday": "11:30 AM–1 AM",
+    "saturday": "11:30 AM–1 AM"
    },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/memories-of-china-taj-mg-road-bengaluru-mg-road-indiranagar-bangalore-840703/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:30 AM–1 AM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
       {
        "title": "Wheelchair-accessible toilet",
        "value": "Has wheelchair-accessible toilet"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RjGy8z6bY3RohS348ve_JzgJ508u2mY6hFTOv91qFw5A8IZFdU7-VinehKaZPgsY75pBZnSizUlfphc28DYt8v6Si8DVJDBjn233asFlnq0T6l2uNBk592eXi65pMqvl9YHD1xVA=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeg6Y9ZYafYeglvpBJkl2J8gcEz9M4Y9taGOmoFmU9LkUVV8T0FCoX5xekUksJSBFgUV-UbqS4qWtQM_rTfWrO1UxHd12g1eCM-zsd8ooXZBActi6V_ssOI56BhLBsK4QK5faE=w122-h92-k-no"
   },
   {
    "position": 6,
-   "place_id": "ChIJJeF3Fv4XrjsRJUpT3cQz1ww",
-   "data_id": "0x3bae17fe1677e125:0xcd733c4dd534a25",
-   "title": "THAI HUB",
-   "address": "Ground floor, 5th Avenue mall, Brigade Rd, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "096067 80891",
-   "rating": 4.2,
-   "reviews": 267,
-   "gps_coordinates": {
-    "latitude": 12.9731935,
-    "longitude": 77.607012
-   },
-   "type": "Thai restaurant",
-   "types": [
-    "Thai restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am",
-   "open_hours": {
-    "monday": "11 am–10:30 pm",
-    "tuesday": "11 am–10:30 pm",
-    "wednesday": "11 am–10:30 pm",
-    "thursday": "11 am–10:30 pm",
-    "friday": "11 am–10:30 pm",
-    "saturday": "11 am–10:30 pm",
-    "sunday": "11 am–10:30 pm"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TvsxbOZi-c7Hfeut7W8nv3EJFLXAWMYY9Ji11iyFf95EuWGTf2h1te8a5I-l4DtrBsRXFTtlNoUNwVbb93Ms0e7_BbgDlcv-VruZ09ky5XJIrj_e5NRPWgZqyvpBg8pawgXPQ=w80-h106-k-no"
-  },
-  {
-   "position": 7,
-   "place_id": "ChIJNWtwSWMXrjsRy7VZ78aIu84",
-   "data_id": "0x3bae176349706b35:0xcebb88c6ef59b5cb",
-   "title": "The Bread Theory",
-   "address": "Shop no 4 & 5, 32, Cross, Mahatma Gandhi Rd, Bengaluru, Karnataka 560001",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080504 54411",
-   "rating": 4.8,
-   "reviews": 232,
-   "website": "http://www.breadtheory.com/",
-   "domain": "breadtheory.com",
-   "gps_coordinates": {
-    "latitude": 12.9736182,
-    "longitude": 77.60789799999999
-   },
-   "type": "Restaurant",
-   "types": [
-    "Restaurant",
-    "Sandwich shop",
-    "Soft drinks shop",
-    "Toast restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 9:30 am",
-   "open_hours": {
-    "monday": "9:30 am–10:30 pm",
-    "tuesday": "9:30 am–10:30 pm",
-    "wednesday": "9:30 am–10:30 pm",
-    "thursday": "9:30 am–10:30 pm",
-    "friday": "9:30 am–10:30 pm",
-    "saturday": "9:30 am–10:30 pm",
-    "sunday": "9:30 am–10:30 pm"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TsNJSbP-Ejf9n_EXSaQkmYB6xM-ooUsV4swULEQucwqSmxYsDDMdBYVZieejlWY9xNbtvVl-H-lCkF4eDLzVHZtd6Myv8RefjegySJFMRVnheZBU0eSzPogdzYPTexodVsPF7Hf5gu6k8=w122-h92-k-no"
-  },
-  {
-   "position": 8,
-   "place_id": "ChIJr48Mtn0WrjsRYtvLjk2jvsw",
-   "data_id": "0x3bae167db60c8faf:0xccbea34d8ecbdb62",
-   "title": "Brik Oven - Woodfired Pizzas (Church Street)",
-   "address": "18, Church St, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "091481 00119",
-   "rating": 4.4,
-   "reviews": 7937,
-   "website": "https://www.brikoven.com/",
-   "domain": "brikoven.com",
-   "gps_coordinates": {
-    "latitude": 12.974691,
-    "longitude": 77.6054207
-   },
-   "type": "Pizza restaurant",
-   "types": [
-    "Pizza restaurant",
-    "Breakfast restaurant",
-    "Brunch restaurant",
-    "Coffee shop",
-    "Dessert restaurant",
-    "Restaurant",
-    "Sandwich shop"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am",
-   "open_hours": {
-    "monday": "11 am–11 pm",
-    "tuesday": "11 am–11 pm",
-    "wednesday": "11 am–11 pm",
-    "thursday": "11 am–11 pm",
-    "friday": "11 am–11 pm",
-    "saturday": "11 am–11 pm",
-    "sunday": "11 am–11 pm"
-   },
-   "reservation": {
-    "link": "https://www.zomato.com/bangalore/brik-oven-woodfired-pizzas-church-street-bangalore/book?utm_source=rwg&dineIn-st={availability_slot_start_seconds}&ctx_covers={resources_party_size}",
-    "source": "zomato.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "No wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Se0AHCPM8RaSzYJMuNzKUrSrEezmmZZwGUCRu7PMyHXbPiKOltBj75q2HL1lZUOI4Bb7jp6XCzg14s3Ukm-DLJjiiq-J9kU7fJLTDou4LgL6NgyjyHJKjQ9ntd4VT4Ult35LYQaw=w137-h92-k-no"
-  },
-  {
-   "position": 9,
-   "place_id": "ChIJ3Vwzy38WrjsRCtsHLAzYD0s",
-   "data_id": "0x3bae167fcb335cdd:0x4b0fd80c2c07db0a",
-   "title": "Little White Kitchen",
-   "address": "First floor, St. Patrick's Complex, 4-9, Brigade Rd, B Block, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560025",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "098454 85184",
-   "rating": 4.4,
-   "reviews": 207,
-   "gps_coordinates": {
-    "latitude": 12.9705519,
-    "longitude": 77.6065977
-   },
-   "type": "Fast food restaurant",
-   "types": [
-    "Fast food restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 9 am",
-   "open_hours": {
-    "monday": "9 am–8:30 pm",
-    "tuesday": "9 am–8:30 pm",
-    "wednesday": "9 am–8:30 pm",
-    "thursday": "9 am–8:30 pm",
-    "friday": "9 am–8:30 pm",
-    "saturday": "9 am–8:30 pm",
-    "sunday": "Closed"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SEDR2ZAVw6Hlc7MJIIUJz8iF33O4NDuBLitCF3Rbm7BLFX6AnA3C8ipuC46ulzetGBf3m-5O1wgkn1jtMBaXQgxYOdfOD30Jr-diX4TVEfYKKihaWrS-RwN0wj6_leUXDFzaI=w137-h92-k-no"
-  },
-  {
-   "position": 10,
    "place_id": "ChIJWXKnRHkWrjsRh3kh6fY55pg",
    "data_id": "0x3bae167944a77259:0x98e639f6e9217987",
    "title": "Truffles St. Marks",
@@ -514,7 +386,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "080 4112 1160",
    "rating": 4.5,
-   "reviews": 21154,
+   "reviews": 21257,
    "website": "http://truffles.co.in/",
    "domain": "truffles.co.in",
    "gps_coordinates": {
@@ -526,17 +398,25 @@
     "Fast food restaurant",
     "Cafe"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "open_state": "Open",
+   "hours": "Open · Closes 12:15 AM",
    "open_hours": {
-    "monday": "12–11 pm",
-    "tuesday": "11 am–11 pm",
-    "wednesday": "11 am–11 pm",
-    "thursday": "11 am–11 pm",
-    "friday": "11 am–11 pm",
-    "saturday": "11 am–11 pm",
-    "sunday": "11 am–11 pm"
+    "sunday": "11 AM–12:15 AM",
+    "monday": "11 AM–12:15 AM",
+    "tuesday": "11 AM–12:15 AM",
+    "wednesday": "11 AM–12:15 AM",
+    "thursday": "11 AM–12:15 AM",
+    "friday": "11 AM–12:15 AM",
+    "saturday": "11 AM–12:15 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–12:15 AM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -556,136 +436,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QFK1yC122IZxbwz8tDzVMbr89RnX2l6reZQeoKa7QFaML7REvFX_dwwa1MWSAxA3Y3QzSLkUWrbAKr8FpUE3NiiidYRKTxzremsFdcoTcZka2i_j5qxaJsKGg9bJymSVQEr-Xp=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLey9KMTfxDTmc_jxKx46z8HbNvJospB7wetLKwWU4g7hrRdA1hJs1ISVcPjYxJkHZfJmNx-xT-rxCn1HwkuXol9uh83AC-5nWk25rNw6Tl8bu4ZpZS5rLNCs1p1MRL7Mr8m8okB=w122-h92-k-no"
   },
   {
-   "position": 11,
-   "place_id": "ChIJlc4a42AXrjsRmxOvhd194fA",
-   "data_id": "0x3bae1760e31ace95:0xf0e17ddd85af139b",
-   "title": "Kuuraku",
-   "address": "1st Floor, Forum Rex Walk, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "095997 80020",
-   "rating": 4.5,
-   "reviews": 2271,
-   "gps_coordinates": {
-    "latitude": 12.9726735,
-    "longitude": 77.60688209999999
-   },
-   "type": "Japanese restaurant",
-   "types": [
-    "Japanese restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
-   "open_hours": {
-    "monday": "12–3:30 pm, 6–10:30 pm",
-    "tuesday": "12–3:30 pm, 6–10:30 pm",
-    "wednesday": "12–3:30 pm, 6–10:30 pm",
-    "thursday": "12–3:30 pm, 6–10:30 pm",
-    "friday": "12–3:30 pm, 6–10:30 pm",
-    "saturday": "12–10:30 pm",
-    "sunday": "12–10:30 pm"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/kuuraku-brigade-road-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jaPPyPMEh41qDGiA5zY33r9XcmASbOHskXaYmE6rPrim2RF02Rd0BascOsxorCcinDGa5t2ZLfDzFcehT3M-Ur76vNVu-SkLlnOGAdneW1Val0MgA%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RSdkR_ZywblyxFUZQNuds21m4pb_KgFeY9yE_8eFY39Sxd2rH5Pc1bdTuexCKnfOdD1VMq3bgaTJ2fjonIA1ym4DZ6_CFwJDp08EcptOjU5gPtOYGG5A6x1g6sDkM5aE1GNJ9bnQ=w80-h106-k-no"
-  },
-  {
-   "position": 12,
-   "place_id": "ChIJyUumo5wWrjsRHLBqk6Vi9XI",
-   "data_id": "0x3bae169ca3a64bc9:0x72f562a5936ab01c",
-   "title": "Yauatcha Bengaluru",
-   "description": "Elegant dining option for Asian fare. Luxury Asian restaurant in a mall, serving classic Cantonese & other pan-Asian menu items.",
-   "address": "Level 5, Lido Mall, 1 Mg, Mahatma Gandhi Rd, Halasuru, Someshwarpura, Halasuru, Bengaluru, Karnataka 560008",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "092222 22800",
-   "rating": 4.4,
-   "reviews": 2998,
-   "website": "https://stores.abnah.in/yauatcha/best-chinese-restaurant-in-mg-road-bengaluru",
-   "domain": "stores.abnah.in",
-   "gps_coordinates": {
-    "latitude": 12.9732218,
-    "longitude": 77.620367
-   },
-   "type": "Cantonese restaurant",
-   "types": [
-    "Cantonese restaurant",
-    "Asian restaurant",
-    "Chinese restaurant",
-    "Chinese tea house",
-    "Cocktail bar",
-    "Dim sum restaurant",
-    "Fine dining restaurant",
-    "Patisserie",
-    "Restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
-   "open_hours": {
-    "monday": "12–10:30 pm",
-    "tuesday": "12–10:30 pm",
-    "wednesday": "12–10:30 pm",
-    "thursday": "12–10:30 pm",
-    "friday": "12–10:30 pm",
-    "saturday": "12–10:30 pm",
-    "sunday": "12–10:30 pm"
-   },
-   "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/yauatcha-1-mg-road-mall-mg-road-330178",
-    "source": "eazydiner.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RipAWFGwA5ROQ6WEGNyBuW6-Zil2aaAziPfj-8iWQML2FwNWIE1FzCS77Ir2x4lIYNeGP9k8r-cfnfkRPq4eHQPvuInHFuKLsYQyaCmNZu_bxuQnzy6B8XP7csjD-NnfAm5KJF=w119-h92-k-no"
-  },
-  {
-   "position": 13,
+   "position": 7,
    "place_id": "ChIJ5Vq59FwXrjsRrloyQHiKDsM",
    "data_id": "0x3bae175cf4b95ae5:0xc30e8a7840325aae",
    "title": "Anupam’s Coast To Coast",
@@ -696,7 +450,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "090190 79479",
    "rating": 4.3,
-   "reviews": 2425,
+   "reviews": 2438,
    "website": "https://www.anupamscoasttocoast.in/church-street",
    "domain": "anupamscoasttocoast.in",
    "gps_coordinates": {
@@ -713,20 +467,109 @@
     "Karnataka restaurant",
     "South Indian restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11:30 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 11:30 PM",
    "open_hours": {
-    "monday": "11:30 am–3:30 pm, 6:30–11:30 pm",
-    "tuesday": "11:30 am–3:30 pm, 6:30–11:30 pm",
-    "wednesday": "11:30 am–3:30 pm, 6:30–11:30 pm",
-    "thursday": "11:30 am–3:30 pm, 6:30–11:30 pm",
-    "friday": "Closed",
-    "saturday": "11:30 am–11:30 pm",
-    "sunday": "11:30 am–11:30 pm"
+    "sunday": "11:30 AM–11:30 PM",
+    "monday": "11:30 AM–3:30 PM, 6:30–11:30 PM",
+    "tuesday": "11:30 AM–3:30 PM, 6:30–11:30 PM",
+    "wednesday": "11:30 AM–3:30 PM, 6:30–11:30 PM",
+    "thursday": "11:30 AM–3:30 PM, 6:30–11:30 PM",
+    "friday": "11:30 AM–3:30 PM, 6:30–11:30 PM",
+    "saturday": "11:30 AM–11:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:30 AM–3:30 PM, 6:30–11:30 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/anupams-coast-ii-coast-church-street-central-bengaluru-703169",
-    "source": "eazydiner.com"
+    "link": "https://www.zomato.com/bangalore/anupams-coast-ii-coast-church-street-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Assistive hearing loop",
+       "value": "Does not have assistive hearing loop"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLetoKmI3q6XKVacmZklZZwf2LGeIrBD01mTyO9tv0iPFcsagUwv68POA-jGAdteFuZI_5EzLxtj4KFKjZ3dFS_0T85xvJWOLZoGY7pz3NMhIZ8QPTB_pucm56KjKi5nn0sfDLQ=w122-h92-k-no"
+  },
+  {
+   "position": 8,
+   "place_id": "ChIJU8jftUkXrjsR7iMxgLW5Wuc",
+   "data_id": "0x3bae1749b5dfc853:0xe75ab9b5803123ee",
+   "title": "EBISU Fine Japanese Cuisine",
+   "address": "171-172, Forum Rex Walk, EBISU, No Unit No. 203, Second Floor, Brigade Rd, Shanthala Nagar, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "095607 71300",
+   "rating": 4.7,
+   "reviews": 467,
+   "website": "https://www.ebisurestaurant.in/reservations",
+   "domain": "ebisurestaurant.in",
+   "gps_coordinates": {
+    "latitude": 12.9726978,
+    "longitude": 77.6067369
+   },
+   "type": "Japanese restaurant",
+   "types": [
+    "Japanese restaurant",
+    "Authentic Japanese restaurant",
+    "Japanese curry restaurant",
+    "Japanese delicatessen",
+    "Japanese regional restaurant",
+    "Kyoto style Japanese restaurant",
+    "Ramen restaurant",
+    "Sushi restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly",
+    "Identifies as women-owned"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "12–11 PM",
+    "monday": "12–3 PM, 6–11 PM",
+    "tuesday": "12–3 PM, 6–11 PM",
+    "wednesday": "12–3 PM, 6–11 PM",
+    "thursday": "12–3 PM, 6–11 PM",
+    "friday": "12–3 PM, 6–11 PM",
+    "saturday": "12–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3 PM, 6–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/ebisu-fine-japanese-cuisine-brigade-road-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -755,92 +598,161 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R0DBi5Jfzn8-k1BWpfyVZhjIuG5R_GwYo7LWjqd6aYOuqN02WXvGfeMgJ0cRG-VTHXOcChgC1i50oC15pYAWyQqrEfSq4HCZkKHeWmftVlxnDHIJ_wna1HrzoZot1b6okQEXo=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfty0EW8-M_v7w1OWTqsTDA-RsflgZ_Kj10LXJ_tSFHN1r7pjP_hsz3uuK1ayCEgHF0c2XiUR0SfmlYjt_stQ1p-pxexhyLOsoSjUZgeB2OOpGLm3eXgH7OabXhVAwOMRGa7cj08V7Sik1_=w138-h92-k-no"
   },
   {
-   "position": 14,
-   "place_id": "ChIJfS3PEQAXrjsRp7uDkPHPh8M",
-   "data_id": "0x3bae170011cf2d7d:0xc387cff19083bba7",
-   "title": "Parkview Restaurant MG Road",
-   "address": "21/24, Mahatma Gandhi Rd, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
+   "position": 9,
+   "place_id": "ChIJlc4a42AXrjsRmxOvhd194fA",
+   "data_id": "0x3bae1760e31ace95:0xf0e17ddd85af139b",
+   "title": "Kuuraku",
+   "address": "1st Floor, Forum Rex Walk, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "070192 01310",
-   "rating": 4.1,
-   "reviews": 236,
-   "website": "http://www.parkviewrestaurant.in/",
-   "domain": "parkviewrestaurant.in",
+   "phone": "095997 80020",
+   "rating": 4.5,
+   "reviews": 2301,
    "gps_coordinates": {
-    "latitude": 12.9728174,
-    "longitude": 77.6168485
+    "latitude": 12.9726735,
+    "longitude": 77.60688209999999
    },
-   "type": "Indian restaurant",
+   "type": "Japanese restaurant",
    "types": [
-    "Indian restaurant"
+    "Japanese restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 6:30 am",
-   "open_hours": {
-    "monday": "6:30 am–10:30 pm",
-    "tuesday": "6:30 am–10:30 pm",
-    "wednesday": "6:30 am–10:30 pm",
-    "thursday": "6:30 am–10:30 pm",
-    "friday": "6:30 am–10:30 pm",
-    "saturday": "6:30 am–10:30 pm",
-    "sunday": "6:30 am–10:30 pm"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SWenySVY4glqywRlmdmvHpjP0Cm-vcDv_KJlrklMo5hl_pXSUOu-X5uhcXZHUvEC3SuXKRhPQo9ZakidJVJIO4m2PzfIW-nYdgE8wfjW_dkeSvzTttF50FXyEiuoEk-0WuuL8=w122-h92-k-no"
-  },
-  {
-   "position": 15,
-   "place_id": "ChIJVbe_KylprjsREFDPNebaZOQ",
-   "data_id": "0x3bae69292bbfb755:0xe464dae635cf5010",
-   "title": "Salvadores Fine Dining",
-   "description": "Posh eatery for Mediterranean cuisine. Upscale restaurant & wine bar with a terrace serving Mediterranean-inspired dishes & global meals.",
-   "address": "5th Floor, Bangalore Central Mall, Residency Rd, Ashok Nagar, Bengaluru, Karnataka 560025",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "091088 03907",
-   "rating": 4.3,
-   "reviews": 1302,
-   "gps_coordinates": {
-    "latitude": 12.9733777,
-    "longitude": 77.6112218
-   },
-   "type": "Fine dining restaurant",
-   "types": [
-    "Fine dining restaurant",
-    "French restaurant",
-    "Italian restaurant",
-    "Mediterranean restaurant",
-    "Restaurant",
-    "Wine bar"
+   "highlights": [
+    "LGBTQ+ friendly"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11:30 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 10:30 PM",
    "open_hours": {
-    "monday": "11:30 am–11 pm",
-    "tuesday": "11:30 am–11 pm",
-    "wednesday": "11:30 am–11 pm",
-    "thursday": "11:30 am–11 pm",
-    "friday": "11:30 am–11 pm",
-    "saturday": "11:30 am–11 pm",
-    "sunday": "11:30 am–11 pm"
+    "sunday": "12–10:30 PM",
+    "monday": "12–3:30 PM, 6–10:30 PM",
+    "tuesday": "12–3:30 PM, 6–10:30 PM",
+    "wednesday": "12–3:30 PM, 6–10:30 PM",
+    "thursday": "12–3:30 PM, 6–10:30 PM",
+    "friday": "12–3:30 PM, 6–10:30 PM",
+    "saturday": "12–10:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3:30 PM, 6–10:30 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/salvadores-mg-road-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jh0ZhxYKC2o9XGubFu58wdt0nHqX_5CBWnapFh1-pHENsctFFnp4I3iUniV2z5BvgOpLo2eLxHe7xYovW2-sPBNoFsPKKQ9u61EC4NhIhOupLPJ0k%3D",
-    "source": "district.in"
+    "link": "https://www.zomato.com/bangalore/kuuraku-brigade-road-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
       {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
       },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeemRo59wIS_yel7uVLGgsf3q49UsQRvBSRtbwypvvm2vimo2cr5qBdJKEXmy4dGusS2zCQ351t48dcWJGUQ5mv4BqrXxwx6y8H3k86gb48p64RyIjj8kV9-JxhWmqQDLlutE4Kjg=w80-h106-k-no"
+  },
+  {
+   "position": 10,
+   "place_id": "ChIJw5aprPAXrjsRgrIMGSfwxFQ",
+   "data_id": "0x3bae17f0aca996c3:0x54c4f027190cb282",
+   "title": "Kenzai - Asian Kitchen & Lounge",
+   "address": "5th floor, Garuda Mall, 22, Markham Rd, Ashok Nagar, Bengaluru, Karnataka 560025",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "063669 23926",
+   "rating": 4.2,
+   "reviews": 287,
+   "is_unclaimed_listing": true,
+   "gps_coordinates": {
+    "latitude": 12.9702105,
+    "longitude": 77.609516
+   },
+   "type": "Asian restaurant",
+   "types": [
+    "Asian restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "10:30 AM–11 PM",
+    "monday": "10:30 AM–11 PM",
+    "tuesday": "10:30 AM–11 PM",
+    "wednesday": "10:30 AM–11 PM",
+    "thursday": "10:30 AM–11 PM",
+    "friday": "10:30 AM–11 PM",
+    "saturday": "10:30 AM–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10:30 AM–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/kenzai-brigade-road-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfVNgYqDIZ2fxAQwOt-y_ELHKAaW9oyGuxD4yyksdUE0EoXOM2IMr9DXmlnNEMZl5nGKW1zNv1VZyLBLGOkFE2Cbl4Ph0fkZQEsOIVAdmgCyNMjdAzHrY6KCMr5Tvlik95djvOq=w122-h92-k-no"
+  },
+  {
+   "position": 11,
+   "place_id": "ChIJd1HW9X0WrjsRlH0QQRJMAwk",
+   "data_id": "0x3bae167df5d65177:0x9034c1241107d94",
+   "title": "Matteo Coffea",
+   "address": "2, Church Street, Brigade Rd, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "080 4091 1633",
+   "rating": 4.3,
+   "reviews": 7209,
+   "gps_coordinates": {
+    "latitude": 12.9742758,
+    "longitude": 77.60702409999999
+   },
+   "type": "Cafe",
+   "types": [
+    "Cafe",
+    "Coffee shop"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
+   "open_hours": {
+    "sunday": "9 AM–12 AM",
+    "monday": "9 AM–11 PM",
+    "tuesday": "9 AM–11 PM",
+    "wednesday": "9 AM–11 PM",
+    "thursday": "9 AM–11 PM",
+    "friday": "9 AM–11 PM",
+    "saturday": "9 AM–12 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–11 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
       {
        "title": "Wheelchair-accessible entrance",
        "value": "Has wheelchair-accessible entrance"
@@ -850,61 +762,100 @@
        "value": "Has wheelchair-accessible seating"
       },
       {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q-t7rlYhAiCdOmQI41AziWQg4gVCsHxmjRO-5e6okO8Isa9CGSx1LRgVZ5m9XQ7GvDV_WJ0-MlpEa_5j8tXRD8de0PiryRJpta2WgJFEC_9x8o17d7EN3oYwbu1tdycmmxkibp7g=w145-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc7Ep1fZ-nc_VTMaD1GRLygC0BZDltdcbzzG5X6bwEmiBlzLGO-cq4aKCTm-9ousHPRpu2J0pzDEUjyM73mzrHrO5V1nuHUm2HcWcbZ5227ZdzjUtnUEMNUzFAZWxAvaK7o6v4-1Q=w122-h92-k-no"
   },
   {
-   "position": 16,
-   "place_id": "ChIJwfCbgXsWrjsReNaPJ-moZEg",
-   "data_id": "0x3bae167b819bf0c1:0x4864a8e9278fd678",
-   "title": "The Konkan (Est. 2017)",
-   "description": "Casual spot for Mangalorean cuisine. Mangalorean-style seafood & curries served in a light-filled space with white walls & city views.",
-   "address": "No. 48, 1st Floor Saint Marks Road, Church St, above KC Das, Area, Bengaluru, Karnataka 560001",
+   "position": 12,
+   "place_id": "ChIJJeF3Fv4XrjsRJUpT3cQz1ww",
+   "data_id": "0x3bae17fe1677e125:0xcd733c4dd534a25",
+   "title": "THAI HUB",
+   "address": "Ground floor, 5th Avenue mall, Brigade Rd, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "099725 47475",
-   "rating": 4.4,
-   "reviews": 1412,
+   "phone": "096067 80891",
+   "rating": 4.3,
+   "reviews": 268,
    "gps_coordinates": {
-    "latitude": 12.9758557,
-    "longitude": 77.60181589999999
+    "latitude": 12.9731935,
+    "longitude": 77.607012
    },
-   "type": "Seafood restaurant",
+   "type": "Thai restaurant",
    "types": [
-    "Seafood restaurant",
-    "Catering food and drink supplier",
-    "Caterer",
-    "Health food restaurant",
-    "Indian restaurant",
-    "Konkani restaurant",
-    "Lunch restaurant",
-    "Restaurant",
-    "Valet parking service",
-    "Wine bar"
+    "Thai restaurant"
    ],
-   "highlights": [
-    "LGBTQ+ friendly",
-    "Identifies as women-owned"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm Tue",
+   "open_state": "Open",
+   "hours": "Open · Closes 10:30 PM",
    "open_hours": {
-    "monday": "Closed",
-    "tuesday": "12–3 pm, 7–10 pm",
-    "wednesday": "12–3 pm, 7–10 pm",
-    "thursday": "12–3 pm, 7–10 pm",
-    "friday": "12–3:30 pm, 7–10 pm",
-    "saturday": "12–3:30 pm, 7–10 pm",
-    "sunday": "12–3:30 pm, 7–10 pm"
+    "sunday": "11 AM–10:30 PM",
+    "monday": "11 AM–10:30 PM",
+    "tuesday": "11 AM–10:30 PM",
+    "wednesday": "11 AM–10:30 PM",
+    "thursday": "11 AM–10:30 PM",
+    "friday": "11 AM–10:30 PM",
+    "saturday": "11 AM–10:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–10:30 PM"
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfsJzJ4XyZt54cKHgboFgfQ1YRibw0pyHHiI7Kw1A23of_l35D61Ndhk6Ry2_s4ycNwtSgb_yxRZs1_yc2ZuCmyEhUtR8PAwH7zv75ld2lQRxwnZO2mB-IkLAasL5L3j1rA4NU=w80-h106-k-no"
+  },
+  {
+   "position": 13,
+   "place_id": "ChIJf9j-qyoUrjsRDfrYFyNGTmk",
+   "data_id": "0x3bae142aabfed87f:0x694e462317d8fa0d",
+   "title": "PlanB",
+   "description": "Relaxed eatery for American grill fare. Chill, brick-walled outpost offering American eats like burgers & wings, plus unique beer cocktails.",
+   "address": "St Thomas Building, No 148 & 149, Brigade Rd, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560025",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "096200 08374",
+   "rating": 4.1,
+   "reviews": 5091,
+   "gps_coordinates": {
+    "latitude": 12.9694476,
+    "longitude": 77.6062175
+   },
+   "type": "Chicken wings restaurant",
+   "types": [
+    "Chicken wings restaurant",
+    "Bar",
+    "Pub",
+    "Restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "12–11 PM",
+    "monday": "12–11 PM",
+    "tuesday": "12–11 PM",
+    "wednesday": "12–11 PM",
+    "thursday": "12–11 PM",
+    "friday": "12–11 PM",
+    "saturday": "12–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–11 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.zomato.com/bangalore/the-konkan-seafood-restaurant-st-marks-road/book?ref=google_book_action",
+    "link": "https://www.zomato.com/bangalore/plan-b-brigade-road/book?utm_source=rwg",
     "source": "zomato.com"
    },
    "extensions": [
@@ -926,111 +877,58 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T8QAvlU64ZxZrEl2pMm4h7K8xPHNLCKRxX9AJuyqJYkYelqypT61hmHluJ7aITEKNlL-5Ji8-MKUI2QoW3b3-RTmL4PqCvqjIxv_VZwx_wW1jKzno2IOOXx0-6Sf__GuFjGlNWIQ=w137-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcEzrZzKPGZkYhg8DPXPpG9VrMuGPAFxFygNoPJlYsMvXkP4tScQQMfTF7vGCp3XicRKUJnwpn1i8l40Y5aV8Bef55-2UsQmBleABFUHqPWUmXi0g3FBqvzuUO1dxmllUq-bpry=w122-h92-k-no"
   },
   {
-   "position": 17,
-   "place_id": "ChIJNaJ9lMEXrjsRyCtDbWg8HY8",
-   "data_id": "0x3bae17c1947da235:0x8f1d3c686d432bc8",
-   "title": "Wabi Sabi",
-   "description": "Swanky venue for Chinese & Japanese fare. Polished restaurant in the Oberoi Hotel spotlighting elevated Chinese & Japanese provisions.",
-   "address": "The Oberoi Bengaluru, 37-39, Mahatma Gandhi Rd, Sampangi Rama Nagar, Yellappa Garden, Yellappa Chetty Layout, Sivanchetti Gardens, Bengaluru, Karnataka 560001",
+   "position": 14,
+   "place_id": "ChIJmXnJZdYXrjsRocsapvZXZjo",
+   "data_id": "0x3bae17d665c97999:0x3a6657f6a61acba1",
+   "title": "IDC Kitchen",
+   "description": "Simple eatery serving dosa & rice plates. Straightforward restaurant offering dosa pancakes & familiar rice dishes, plus dessert.",
+   "address": "17, Residency Rd, Srinivas Nagar, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560025",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "080 2558 5858",
-   "rating": 4.5,
-   "reviews": 244,
-   "website": "https://www.oberoihotels.com/hotels-in-bengaluru/dining/wabi-sabi/?utm_source=GMBlisting&utm_medium=organic",
-   "domain": "oberoihotels.com",
+   "rating": 4.3,
+   "reviews": 3274,
+   "is_unclaimed_listing": true,
+   "website": "https://idckitchen.com/",
+   "domain": "idckitchen.com",
    "gps_coordinates": {
-    "latitude": 12.973455,
-    "longitude": 77.618703
+    "latitude": 12.968685,
+    "longitude": 77.60126989999999
    },
-   "type": "Fine dining restaurant",
+   "type": "South Indian restaurant",
    "types": [
-    "Fine dining restaurant",
-    "Chinese restaurant",
-    "Japanese restaurant"
+    "South Indian restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12:30 pm",
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "monday": "12:30–3 pm, 7–11:30 pm",
-    "tuesday": "12:30–3 pm, 7–11:30 pm",
-    "wednesday": "12:30–3 pm, 7–11:30 pm",
-    "thursday": "12:30–3 pm, 7–11:30 pm",
-    "friday": "12:30–3 pm, 7–11:30 pm",
-    "saturday": "12:30–3 pm, 7–11:30 pm",
-    "sunday": "12:30–3 pm, 7–11:30 pm"
+    "sunday": "7 AM–1 AM",
+    "monday": "7 AM–1 AM",
+    "tuesday": "7 AM–1 AM",
+    "wednesday": "7 AM–1 AM",
+    "thursday": "7 AM–1 AM",
+    "friday": "7 AM–1 AM",
+    "saturday": "7 AM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "7 AM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/wabi-sabi-the-oberoi-mg-road-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jIeH8zRXlxJyyguJ96YhTnALXpTtAlXKNRx1Zwyn0whdQDJ-EkIG793TjMsdbnDoOlF6Ms7pbghFbwyc6WlRi_P0CjxP8XZiKvreGpTRakkCkQEXY%3D",
+    "link": "https://www.district.in/dining/bangalore/idc-kitchen-1-residency-road-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYaHOoOOy4P6ezjev8WgSbxaCdILpo6HqJjET2kV316fOz5iUJ6CW9wr6_Ywh1bLGBH798RqMaXMs0-Lm4x0zZeZZi8UQWxI46DX9ZJt4pwq9LU0Tng%3D",
     "source": "district.in"
    },
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RSy7Knkczzx_uAdzR28gb3mFoV63CjPefybJ0e-S23FBrxwJ5_d73l6vbuhMvammYbYp07GrLJfTgtLi9iv_79A8_VkmckuPTt5OyscOFC61Pz0qknipokNCd-1P0V9hZv5Nxh=w137-h92-k-no"
-  },
-  {
-   "position": 18,
-   "place_id": "ChIJf9j-qyoUrjsR-z3DNR-xhqs",
-   "data_id": "0x3bae142aabfed87f:0xab86b11f35c33dfb",
-   "title": "Hae Kum Gang Korean Restaurant",
-   "address": "No. 20, 2nd Floor, Paul Castle, Castle St, near Brigade Tower, Ashok Nagar, Bengaluru, Karnataka 560025",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "098802 16262",
-   "rating": 4.2,
-   "reviews": 2641,
-   "gps_coordinates": {
-    "latitude": 12.9679142,
-    "longitude": 77.60735869999999
-   },
-   "type": "Korean restaurant",
-   "types": [
-    "Korean restaurant"
-   ],
-   "highlights": [
-    "Identifies as women-owned"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11:30 am",
-   "open_hours": {
-    "monday": "11:30 am–10:30 pm",
-    "tuesday": "11:30 am–10:30 pm",
-    "wednesday": "11:30 am–10:30 pm",
-    "thursday": "11:30 am–10:30 pm",
-    "friday": "11:30 am–10:30 pm",
-    "saturday": "11:30 am–10:30 pm",
-    "sunday": "11:30 am–10:30 pm"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/hae-kum-gang-brigade-road-indiranagar-bangalore-823264/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      },
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
       {
        "title": "Wheelchair-accessible entrance",
        "value": "No wheelchair-accessible entrance"
@@ -1042,46 +940,166 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9THXSDloZ8ayq3VAxexn7cW2Pv1xcC3ER5ftQV6N0C4BetoWf7S-Hh3IoiFMcZ0aL160LNXfJtFUcmdh8tFFpF4oT-J-cmalFbnTntY9kWaKKE4ZQnSn_Y80phCro63qpklDRgf=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLePLhi1Q5EQNMKRMmCne_EPx5D7Wv7Il5hvWmtPT-VVIblcVpvTYwwYuU2tRhsEYXblC58o1cFkrVpOwALb1lcorIBJ78kvETQNCaESe_7XH9K1Gm_fOgnLzd9ca6CG4ieiyhuhmQ=w122-h92-k-no"
   },
   {
-   "position": 19,
-   "place_id": "ChIJlVo5T3wWrjsRUyNXkqtWdUc",
-   "data_id": "0x3bae167c4f395a95:0x477556ab92572353",
-   "title": "Bheema's Restaurant",
-   "address": "31, Asha Building, Ground Floor, Church Street, Bengaluru, Karnataka 560001",
+   "position": 15,
+   "place_id": "ChIJNWtwSWMXrjsRy7VZ78aIu84",
+   "data_id": "0x3bae176349706b35:0xcebb88c6ef59b5cb",
+   "title": "The Bread Theory",
+   "address": "Shop no 4 & 5, 32, Cross, Mahatma Gandhi Rd, Bengaluru, Karnataka 560001",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "080 4112 2535",
-   "rating": 4,
-   "reviews": 7088,
+   "phone": "080504 54411",
+   "rating": 4.8,
+   "reviews": 234,
+   "website": "http://www.breadtheory.com/",
+   "domain": "breadtheory.com",
    "gps_coordinates": {
-    "latitude": 12.9751838,
-    "longitude": 77.60359969999999
+    "latitude": 12.9736182,
+    "longitude": 77.60789799999999
    },
-   "type": "Andhra restaurant",
+   "type": "Restaurant",
    "types": [
-    "Andhra restaurant",
-    "Fine dining restaurant"
+    "Restaurant",
+    "Sandwich shop",
+    "Soft drinks shop",
+    "Toast restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10:30 PM",
+   "open_hours": {
+    "sunday": "9:30 AM–10:30 PM",
+    "monday": "9:30 AM–10:30 PM",
+    "tuesday": "9:30 AM–10:30 PM",
+    "wednesday": "9:30 AM–10:30 PM",
+    "thursday": "9:30 AM–10:30 PM",
+    "friday": "9:30 AM–10:30 PM",
+    "saturday": "9:30 AM–10:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9:30 AM–10:30 PM"
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLebS7JJWC8jBPHURcUygpHWEJdSILbhw5wmC7QweAHlv-IUBO-6nu7O6JWoM5MsXTS5Sna0rX1PLwVfmPRQO3XIttqo44Smwd7cXhirNtHIzgO2tXhq94HMKHTfuYcldJMfZo2qbylNKOs=w122-h92-k-no"
+  },
+  {
+   "position": 16,
+   "place_id": "ChIJ46QPhOgXrjsRijWekUc2b8w",
+   "data_id": "0x3bae17e8840fa4e3:0xcc6f3647919e358a",
+   "title": "Salkara Restaurant",
+   "address": "GROUND FLOOR, No. 70, IRIS THE BUSINESS HOTEL, Brigade Rd, Ashok Nagar, Bengaluru, Karnataka 560025",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "079962 52533",
+   "rating": 4.9,
+   "reviews": 160,
+   "website": "https://www.salkara.com/",
+   "domain": "salkara.com",
+   "gps_coordinates": {
+    "latitude": 12.9707284,
+    "longitude": 77.60710069999999
+   },
+   "type": "Restaurant",
+   "types": [
+    "Restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "10 AM–11 PM",
+    "monday": "10 AM–11 PM",
+    "tuesday": "10 AM–11 PM",
+    "wednesday": "10 AM–11 PM",
+    "thursday": "10 AM–11 PM",
+    "friday": "10 AM–11 PM",
+    "saturday": "10 AM–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10 AM–11 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdaPiW08jPk42e46D5jPniZrcbS_Y1nLaEL0TYBUniGmMwqzSeLNmoQamEsArsOyNtqrxCkt8vqbEYD19W7vPfJPMLH1HPqUhRti7d38KiFZS5NhmRV9ZnOfc0CyJ4powR6y30iP2EMmwH0=w122-h92-k-no"
+  },
+  {
+   "position": 17,
+   "place_id": "ChIJ3f5vgnsWrjsRhDkIjzW274o",
+   "data_id": "0x3bae167b826ffedd:0x8aefb6358f083984",
+   "title": "Hard Rock Cafe Bengaluru",
+   "description": "Music-themed chain with an American menu. Rock ’n’ roll-themed chain with a high-energy vibe serving burgers & American classics.",
+   "address": "40, St Mark's Rd, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "080 4124 2222",
+   "rating": 4.4,
+   "reviews": 17171,
+   "website": "https://cafe.hardrock.com/bengaluru/",
+   "domain": "cafe.hardrock.com",
+   "gps_coordinates": {
+    "latitude": 12.9761788,
+    "longitude": 77.6015427
+   },
+   "type": "American restaurant",
+   "types": [
+    "American restaurant",
+    "Bar",
+    "Cafe",
+    "Event venue",
+    "Night club",
+    "Pub",
+    "Restaurant"
    ],
    "highlights": [
     "LGBTQ+ friendly"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11:30 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "monday": "11:30 am–3:30 pm, 7–10:30 pm",
-    "tuesday": "11:30 am–3:30 pm, 7–10:30 pm",
-    "wednesday": "11:30 am–3:30 pm, 7–10:30 pm",
-    "thursday": "11:30 am–3:30 pm, 7–10:30 pm",
-    "friday": "11:30 am–3:30 pm, 7–10:30 pm",
-    "saturday": "11:30 am–3:30 pm, 7–10:30 pm",
-    "sunday": "11:30 am–3:30 pm, 7–10:30 pm"
+    "sunday": "12 PM–1 AM",
+    "monday": "12 PM–1 AM",
+    "tuesday": "12 PM–1 AM",
+    "wednesday": "12 PM–1 AM",
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/bheemas-church-street-central-bangalore-bangalore-2914/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.zomato.com/bangalore/hard-rock-cafe-st-marks-road/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -1096,62 +1114,103 @@
        "value": "Has wheelchair-accessible entrance"
       },
       {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TMpTGjbs2jO_pjsa3dwpj4iv5kU2hDzWcSC6r98pFBUsPeYua6BGA4PI8PkoQkHN1jm1wPfx4j8c6RnpRd4bQfWKwiawIDKEf-a1NLdFWnRQzPhh41qLAQyOEI83uApkz5-b21=w80-h106-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdJCesySYG9z7nQlWLpmYL8IZgpCEp6lPVFxL9ziTVxSvUZUD7g1kGZGpTblwTSZoO_VaDII0SBPo1FBVp2OqjuejR1IN-kGCt7NoUyG4mnpeDceWD_3QaN0cX2vOs0VA0vT3c=w209-h92-k-no"
   },
   {
-   "position": 20,
-   "place_id": "ChIJH45RNkAXrjsRvz_ohzxV-nM",
-   "data_id": "0x3bae174036518e1f:0x73fa553c87e83fbf",
-   "title": "Paris Panini - Gourmet Sandwiches and Wraps, Church Street",
-   "address": "20, Church St, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
+   "position": 18,
+   "place_id": "ChIJwQm9enwWrjsR9RHPsY1L59o",
+   "data_id": "0x3bae167c7abd09c1:0xdae74b8db1cf11f5",
+   "title": "Hotel Empire International Lodge - Church Street",
+   "description": "Urban hotel with dining & free parking. Unfussy rooms in a city-centre hotel offering a popular restaurant & free parking & breakfast.",
+   "features": [
+    "Set in the city centre, this straightforward urban hotel lies a 9-minute walk from Mahatma Gandhi Road metro, 1 km from Brigade Road, a popular shopping street, and 3.9 km from Bengaluru Palace.",
+    "The simply decorated rooms include TVs, free Wi-Fi and safe-deposit lockers. Upgraded rooms add sitting areas.",
+    "Amenities include free breakfast and parking, and there's also a vibrant restaurant."
+   ],
+   "address": "36, Church St, off Mahatma Gandhi Road, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "080 4736 1213",
-   "rating": 4.5,
-   "reviews": 2306,
-   "website": "http://www.parispanini.com/",
-   "domain": "parispanini.com",
+   "phone": "080 4041 4041",
+   "price": "₹2,637",
+   "hotel_stars": "3 stars",
+   "rating": 4.2,
+   "reviews": 31743,
+   "website": "http://www.hotelempire.in/",
+   "domain": "hotelempire.in",
    "gps_coordinates": {
-    "latitude": 12.9749218,
-    "longitude": 77.6051279
+    "latitude": 12.9753981,
+    "longitude": 77.6029021
    },
-   "type": "French restaurant",
+   "type": "Hotel",
    "types": [
-    "French restaurant"
+    "Hotel",
+    "Lodge"
+   ],
+   "amenities": [
+    "Free breakfast",
+    "Air-conditioned",
+    "Breakfast",
+    "Wi-Fi"
    ],
    "highlights": [
-    "LGBTQ+ friendly"
+    "Check-in time: 12:00 PM"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11:30 am",
-   "open_hours": {
-    "monday": "11:30 am–11 pm",
-    "tuesday": "11:30 am–11 pm",
-    "wednesday": "11:30 am–11 pm",
-    "thursday": "11:30 am–11 pm",
-    "friday": "11:30 am–11:30 pm",
-    "saturday": "11:30 am–11:30 pm",
-    "sunday": "11:30 am–11:30 pm"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcCL20ftOQiAlq-KDnMEpdEizc0I2Pkxp3S04BpumH355cGDA7FNhYdENc6d0VU8bFtyS-NyX6bbAo-PnzMz9Ufr207yB4nX0R7CtqP5VGT9aKbBTDXiYXbHtejUPGNsQcG5nv0=w122-h92-k-no"
+  },
+  {
+   "position": 19,
+   "place_id": "ChIJ42t8CDEXrjsRQWN7wYeim1Y",
+   "data_id": "0x3bae1731087c6be3:0x569ba287c17b6341",
+   "title": "Tottos Pizza - Brigade road",
+   "address": "5th Avenue mall, Brigade Rd, next to Big boba, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "070197 01405",
+   "rating": 4.7,
+   "reviews": 1792,
+   "gps_coordinates": {
+    "latitude": 12.9731935,
+    "longitude": 77.607012
    },
+   "type": "Pizza restaurant",
+   "types": [
+    "Pizza restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10:20 PM",
+   "open_hours": {
+    "sunday": "11:30 AM–10:20 PM",
+    "monday": "11:30 AM–10:20 PM",
+    "tuesday": "11:30 AM–10:20 PM",
+    "wednesday": "11:30 AM–10:20 PM",
+    "thursday": "11:30 AM–10:20 PM",
+    "friday": "11:30 AM–10:20 PM",
+    "saturday": "11:30 AM–10:20 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:30 AM–10:20 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/paris-panini-gourmet-sandwiches-wraps-church-street-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_hKIX0thr9D4g1mcizSXF4Y1nfvQKHVBQoGsfN8bu0xfqWrBLOGFM7P4Ge2ETIiH_g5b_Ti7UjLTmIdYhS3uw5H6P77I7hkWB1sw0uuMZeF1KnEgY0%3D",
+    "link": "https://www.district.in/dining/bangalore/tottos-pizza-1-brigade-road-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYa5MNDsQMZcdYHosJasoriSxl7wWcuUE7FzNGOF9s49jSqDi73xEiHffR9V5QF2ds-NDzcFSza1BIYNU5yNqr8FZT2NmYAoCk8XPv4adAOTf8Cozi8%3D",
     "source": "district.in"
    },
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
-      {
-       "title": "Assistive hearing loop",
-       "value": "Does not have assistive hearing loop"
-      },
       {
        "title": "Wheelchair-accessible car park",
        "value": "No wheelchair-accessible car park"
@@ -1163,15 +1222,76 @@
       {
        "title": "Wheelchair-accessible seating",
        "value": "No wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "No wheelchair-accessible toilet"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RYF4S7rgz2bytfDUQLKnndHOcfTO-8i86oeNhYLxZ4b3iVyCz8VfgjRYasaO-2Pi8lc3woEguGj_HTUl2Sn9XUmWQelcazk1o_MQ_S2ORTkWUdrzun4ax4JTeV9IVPVQ7wNOE8=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfJh0TQzMdMJChqK9u-6g7HplV1o9kvwRnIpPdyvImxFD03yw89Qk2vCaj63w5a-S-uAr9YKHxT57dAm-ombyVEL3TmmzguW9WdBLMN12j54_zGnzgK8EPtPc8z24kd7tcNACWxh7gGvlKg=w80-h106-k-no"
+  },
+  {
+   "position": 20,
+   "place_id": "ChIJQyR2mXgWrjsR4iWNXMEmrU0",
+   "data_id": "0x3bae167899762443:0x4dad26c15c8d25e2",
+   "title": "Green Onion",
+   "description": "Modern chain for Chinese cuisine. A range of familiar Chinese dishes is prepared to eat in or for delivery at this modern chain venue.",
+   "address": "Chandraprabha Complex, 43/44, Residency Rd 1st Cross, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560025",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "080 6571 2222",
+   "rating": 4.3,
+   "reviews": 4509,
+   "website": "http://greenonion.in/",
+   "domain": "greenonion.in",
+   "gps_coordinates": {
+    "latitude": 12.9733569,
+    "longitude": 77.60941009999999
+   },
+   "type": "Chinese restaurant",
+   "types": [
+    "Chinese restaurant",
+    "Fast food restaurant",
+    "Noodle shop"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10:45 PM",
+   "open_hours": {
+    "sunday": "12–10:45 PM",
+    "monday": "12–10:45 PM",
+    "tuesday": "12–10:45 PM",
+    "wednesday": "12–10:45 PM",
+    "thursday": "12–10:45 PM",
+    "friday": "12–10:45 PM",
+    "saturday": "12–10:45 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–10:45 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc9x5ZK1h0dnKaXgUDO-FrudrXBUGb_1xqEYPJqXXzblbLETq-xQenA1KW45FqyYRPEPHmyQU9PZGKv90QY1uKYSKCuABh9Dzo25up-3l2MOrUwU9eqiSt8aRBGm7UMzNMrKXGU=w80-h106-k-no"
   }
  ]
 }

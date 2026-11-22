@@ -2,20 +2,20 @@
  "q": "best sushi and japanese restaurants in Bangalore",
  "ll": "@12.9716,77.5946,12z",
  "engine": "google_maps",
- "fetchedAt": "2026-10-04T18:39:11.060Z",
+ "fetchedAt": "2026-11-22T08:39:49.003Z",
  "results": [
   {
    "position": 1,
    "place_id": "ChIJU8jftUkXrjsR7iMxgLW5Wuc",
    "data_id": "0x3bae1749b5dfc853:0xe75ab9b5803123ee",
    "title": "EBISU Fine Japanese Cuisine",
-   "address": "EBISU, No. 171-172, Unit No. 203, Second Floor, FORUM REX WALK, Brigade Road, Shanthalanagar, Bengaluru - 560001, Shanthinagara, B.B, M.P East, Bengaluru, Karnataka 560001",
+   "address": "171-172, Forum Rex Walk, EBISU, No Unit No. 203, Second Floor, Brigade Rd, Shanthala Nagar, Bengaluru, Karnataka 560001",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "phone": "095607 71300",
    "rating": 4.7,
-   "reviews": 424,
+   "reviews": 467,
    "website": "https://www.ebisurestaurant.in/reservations",
    "domain": "ebisurestaurant.in",
    "gps_coordinates": {
@@ -37,20 +37,28 @@
     "LGBTQ+ friendly",
     "Identifies as women-owned"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "monday": "12–3:30 pm, 6–11 pm",
-    "tuesday": "12–3:30 pm, 6–11 pm",
-    "wednesday": "12–3:30 pm, 6–11 pm",
-    "thursday": "12–3:30 pm, 6–11 pm",
-    "friday": "12–3:30 pm, 6–11 pm",
-    "saturday": "12–11 pm",
-    "sunday": "12–11 pm"
+    "sunday": "12–11 PM",
+    "monday": "12–3 PM, 6–11 PM",
+    "tuesday": "12–3 PM, 6–11 PM",
+    "wednesday": "12–3 PM, 6–11 PM",
+    "thursday": "12–3 PM, 6–11 PM",
+    "friday": "12–3 PM, 6–11 PM",
+    "saturday": "12–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3 PM, 6–11 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/ebisu-forum-rex-walk-brigade-road-712455",
-    "source": "eazydiner.com"
+    "link": "https://www.zomato.com/bangalore/ebisu-fine-japanese-cuisine-brigade-road-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -79,7 +87,7 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc9bAG-1HRVWOvDOm8s2Qa_i1ydbwNSLOCMKMv5--oi_GwlgWPZBOW2P_BwBuXBpx22kHZURaA0466Cy-P1W68qg_BbaXMW2JsBokGTBy_h0iBMRnmklipYK4UFCf_NYBp3lzlTmaw1oQbn=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdtZX0KE-YzycVVoeSYaxuo62dHQiaOu1aKLo2Hst-8dj2FtLPzL-_TbnzZMIcO5NTBglkkPQWG4eTOLurneE7vY0lozm0yk7q04XBsG1PysMJNU9bA0ZeFaf1coAbQ9t_gZ1OoUZgW6lZl=w122-h92-k-no"
   },
   {
    "position": 2,
@@ -93,7 +101,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "080 4173 8861",
    "rating": 4.5,
-   "reviews": 6785,
+   "reviews": 6977,
    "website": "https://www.instagram.com/experienceshiro/",
    "domain": "instagram.com",
    "gps_coordinates": {
@@ -110,19 +118,27 @@
     "Thai restaurant"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 1 am · Reopens 12 pm",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "12 pm–1 am",
-    "monday": "12 pm–1 am",
-    "tuesday": "12 pm–1 am",
-    "wednesday": "12 pm–1 am",
-    "thursday": "12 pm–1 am",
-    "friday": "12 pm–1 am",
-    "saturday": "12 pm–1 am"
+    "sunday": "12 PM–1 AM",
+    "monday": "12 PM–1 AM",
+    "tuesday": "12 PM–1 AM",
+    "wednesday": "12 PM–1 AM",
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/shiro-lavelle-road-central-bangalore-bangalore-7341/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.zomato.com/bangalore/shiro-lavelle-road/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -147,49 +163,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2C5CdVfNSDV6PhyOt0M1oI1aFHvsj82h-jbGAaQSAKIRabp6pHXLbw3ALik7h28MKmkO8NkC3jZqzTenmAcuiSqgARAqey58Py2KSL5FBGpz2bWkwsFhGCf_sBW3dT2u7baMi6dcx7dkn3G2h-azTtpMAgVco-tSdB_w-NjqIlcGM8Do5ILfhjnw=w92-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfmpDoQ1IQ-BY5ye_SFI9BEqw9rYLwfavo6GRSf00Jfyfk6R2VaCD7vXddbDcIo5f7KKsYyxgfHgKVGU9t3wq-JV1ZEIzJw5dTK4BUjM-FcicjaG-sp2zd0rYNYubAGW1cmGvy7Kw=w122-h92-k-no"
   },
   {
    "position": 3,
-   "place_id": "ChIJ92Zt5i8XrjsRc5p59i3o5oE",
-   "data_id": "0x3bae172fe66d66f7:0x81e6e82df6799a73",
-   "title": "Edo - Japanese Restaurant and Bar, ITC Gardenia",
-   "address": "1, Residency Rd, Ashok Nagar, Bengaluru, Karnataka 560025",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080 2211 9898",
-   "rating": 4.6,
-   "reviews": 236,
-   "website": "https://www.itchotels.com/in/en/itcgardenia-bengaluru",
-   "domain": "itchotels.com",
-   "gps_coordinates": {
-    "latitude": 12.967128,
-    "longitude": 77.5956714
-   },
-   "type": "Authentic Japanese restaurant",
-   "types": [
-    "Authentic Japanese restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12:30 pm",
-   "open_hours": {
-    "monday": "12:30–2:30 pm, 6:30–11:30 pm",
-    "tuesday": "12:30–2:30 pm, 6:30–11:30 pm",
-    "wednesday": "12:30–2:30 pm, 6:30–11:30 pm",
-    "thursday": "12:30–2:30 pm, 6:30–11:30 pm",
-    "friday": "12:30–2:30 pm, 6:30–11:30 pm",
-    "saturday": "12:30–2:30 pm, 6:30–11:30 pm",
-    "sunday": "12:30–2:30 pm, 6:30–11:30 pm"
-   },
-   "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/edo-japanese-restaurant-and-bar-itc-gardenia-itc-gardenia-bengaluru-330042",
-    "source": "eazydiner.com"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcoW-esfDoUGaBfUB9qKKDGapLJTDlgYh5k9KWYF_OCBaQLvbf8Ys9lw7ZNGxNnT2n2Y-etHp_QsuwoglSsOHnRgf3ydNis-D_14ibNFtZW5boCp9InySFzZHd6NIMRn6paDzflf7kNtXGy=w122-h92-k-no"
-  },
-  {
-   "position": 4,
    "place_id": "ChIJFwEGnXgWrjsRLXLUNIizrOU",
    "data_id": "0x3bae16789d060117:0xe5acb38834d4722d",
    "title": "Harima Japanese Restaurant",
@@ -200,7 +177,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "080 4132 5757",
    "rating": 4.3,
-   "reviews": 2335,
+   "reviews": 2357,
    "website": "http://harima.in/",
    "domain": "harima.in",
    "gps_coordinates": {
@@ -214,17 +191,25 @@
    "highlights": [
     "LGBTQ+ friendly"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "monday": "12–11 pm",
-    "tuesday": "12–11 pm",
-    "wednesday": "12–11 pm",
-    "thursday": "12–11 pm",
-    "friday": "12–11 pm",
-    "saturday": "12–11 pm",
-    "sunday": "12–11 pm"
+    "sunday": "12–11 PM",
+    "monday": "12–11 PM",
+    "tuesday": "12–11 PM",
+    "wednesday": "12–11 PM",
+    "thursday": "12–11 PM",
+    "friday": "12–11 PM",
+    "saturday": "12–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–11 PM"
+    }
+   ],
    "reservation": {
     "link": "http://www.harima.in/contact-us/",
     "source": "harima.in"
@@ -240,7 +225,54 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcll8Jh_PCdYdty1wrneBt2ODze5g60Gw13XTDUzE0U-viXDf2zWcQXrU_Zeq6P3b8qWQ7s0IRXEvjmaienZd5O6sMOrM9J1v8G2tRLgL4I-NHc05pqUytBpCxBRfiS66hW0oGTWQ=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfyDtm4ULChive8bDL3Rko8ZyPclBW-aOGtbXQbn-FH75k_YxArIIzz6Dwn2NMEcAkFuLeFrRlcp8Jvsg5xZgtjCLG3Q02IOl6KuSGOzoP757FurgI3ptYPIbzoVn6GvUF9hjMJJw=w122-h92-k-no"
+  },
+  {
+   "position": 4,
+   "place_id": "ChIJ92Zt5i8XrjsRc5p59i3o5oE",
+   "data_id": "0x3bae172fe66d66f7:0x81e6e82df6799a73",
+   "title": "Edo - Japanese Restaurant and Bar, ITC Gardenia",
+   "address": "1, Residency Rd, Ashok Nagar, Bengaluru, Karnataka 560025",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "080 2211 9898",
+   "rating": 4.6,
+   "reviews": 243,
+   "website": "https://www.itchotels.com/in/en/itcgardenia-bengaluru",
+   "domain": "itchotels.com",
+   "gps_coordinates": {
+    "latitude": 12.967128,
+    "longitude": 77.5956714
+   },
+   "type": "Authentic Japanese restaurant",
+   "types": [
+    "Authentic Japanese restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Closes soon · 2:30 PM · Reopens 6:30 PM",
+   "open_hours": {
+    "sunday": "12:30–2:30 PM, 6:30–11:30 PM",
+    "monday": "12:30–2:30 PM, 6:30–11:30 PM",
+    "tuesday": "12:30–2:30 PM, 6:30–11:30 PM",
+    "wednesday": "12:30–2:30 PM, 6:30–11:30 PM",
+    "thursday": "12:30–2:30 PM, 6:30–11:30 PM",
+    "friday": "12:30–2:30 PM, 6:30–11:30 PM",
+    "saturday": "12:30–2:30 PM, 6:30–11:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12:30–2:30 PM, 6:30–11:30 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/edo-restaurant-bar-itc-gardenia-residency-road-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdpAtSf8m8N6t_BptcEMKtyb6Ej9Xw9NEN9_P1z0ynYyfe59OQqJAXic98eq6YXr32zR4GLi32xqw7pK0nxS94oaw7iVcmDBbDzzbpJzzNvfpHxSWDej8t5HreZ9EauUvJZPh3iBmeHtnbk=w122-h92-k-no"
   },
   {
    "position": 5,
@@ -253,7 +285,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "070190 13088",
    "rating": 4.6,
-   "reviews": 7149,
+   "reviews": 7650,
    "website": "https://shokudo.in/",
    "domain": "shokudo.in",
    "gps_coordinates": {
@@ -271,20 +303,28 @@
     "LGBTQ+ friendly",
     "Identifies as women-owned"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "open_state": "Open",
+   "hours": "Open · Closes 11:30 PM",
    "open_hours": {
-    "monday": "12–11 pm",
-    "tuesday": "12–11 pm",
-    "wednesday": "12–11 pm",
-    "thursday": "12–11 pm",
-    "friday": "12–11 pm",
-    "saturday": "12–11:30 pm",
-    "sunday": "12–11:30 pm"
+    "sunday": "12–11:30 PM",
+    "monday": "12–11 PM",
+    "tuesday": "12–11 PM",
+    "wednesday": "12–11 PM",
+    "thursday": "12–11 PM",
+    "friday": "12–11 PM",
+    "saturday": "12–11:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–11 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.zomato.com/bangalore/shokudo-jayanagar-bangalore/book?utm_source=rwg&dineIn-st={availability_slot_start_seconds}&ctx_covers={resources_party_size}",
-    "source": "zomato.com"
+    "link": "https://www.eazydiner.com/bengaluru/shokudo-japanese-and-pan-asian-restaurant-jayanagar-south-bengaluru-691371",
+    "source": "eazydiner.com"
    },
    "extensions": [
     {
@@ -309,10 +349,76 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdryGzivITkcO90joeU0AHGKLkOBoyqveNIjXq0IZbarBH5hFt9kPgQiFuEXo94KzQd2GRWbXMtEE2pWnOwesFCrxtfnBomsDv6AimkwxYlQ92xcj4cxWAeJz0Nxns1KwTS5pHLOsNhwRwn=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd3otlf5S0Al5_1TEiPGkuKXosUrCw_Ho6fHCEfN5jzuMXpB8j1yrkbAlYyvLNOL9xh88MQ8CdLiLizM4H9L4vKbSno9kgALY4PdGGvx3UszZPkf7JHzXxJAlqj-78Qtm7d9jGV-uNVCCAX=w138-h92-k-no"
   },
   {
    "position": 6,
+   "place_id": "ChIJX6FWx1MXrjsR7ScRok75IiA",
+   "data_id": "0x3bae1753c756a15f:0x2022f94ea21127ed",
+   "title": "Daily Sushi - Indiranagar",
+   "address": "1st Floor, No, 1084, 12th Main Rd, Doopanahalli, Indiranagar, Bengaluru, Karnataka 560008",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "077957 98741",
+   "rating": 4.6,
+   "reviews": 1113,
+   "website": "https://dailysushi.in/",
+   "domain": "dailysushi.in",
+   "gps_coordinates": {
+    "latitude": 12.9699318,
+    "longitude": 77.638526
+   },
+   "type": "Japanese restaurant",
+   "types": [
+    "Japanese restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
+   "open_hours": {
+    "sunday": "12 PM–12 AM",
+    "monday": "12 PM–12 AM",
+    "tuesday": "12 PM–12 AM",
+    "wednesday": "12 PM–12 AM",
+    "thursday": "12 PM–12 AM",
+    "friday": "12 PM–12 AM",
+    "saturday": "12 PM–12 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/daily-sushi-1-indiranagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcmKmJbOQm2PkoHS_e13tBoWU3F9eEUDTlu2a7TcmmfQyozEajjUbwlqWbiEcEzYS0DMyITaVqtD9oySaFpEFj3Ite4Z9WlGSui9K58snX7cr5GFRqVa_ZM1jFbiZUhXu6qXLzR=w122-h92-k-no"
+  },
+  {
+   "position": 7,
    "place_id": "ChIJqVaXkOgXrjsRToOxTFZrYeA",
    "data_id": "0x3bae17e8909756a9:0xe0616b564cb1834e",
    "title": "Izanagi Japanese Restaurant",
@@ -322,7 +428,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "096112 03431",
    "rating": 4.5,
-   "reviews": 624,
+   "reviews": 633,
    "website": "https://izanagi.net.in/",
    "domain": "izanagi.net.in",
    "gps_coordinates": {
@@ -337,19 +443,27 @@
     "Ramen restaurant",
     "Sushi restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "open_state": "Open",
+   "hours": "Open · Closes 10:30 PM",
    "open_hours": {
-    "monday": "12–10:30 pm",
-    "tuesday": "12–10:30 pm",
-    "wednesday": "12–10:30 pm",
-    "thursday": "12–10:30 pm",
-    "friday": "12–10:30 pm",
-    "saturday": "12–10:30 pm",
-    "sunday": "12–10:30 pm"
+    "sunday": "12–10:30 PM",
+    "monday": "12–10:30 PM",
+    "tuesday": "12–10:30 PM",
+    "wednesday": "12–10:30 PM",
+    "thursday": "12–10:30 PM",
+    "friday": "12–10:30 PM",
+    "saturday": "12–10:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–10:30 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.zomato.com/bangalore/izanagi-japanese-restaurant-indiranagar-bangalore/book?utm_source=rwg&dineIn-st={availability_slot_start_seconds}&ctx_covers={resources_party_size}",
+    "link": "https://www.zomato.com/bangalore/izanagi-japanese-restaurant-indiranagar-bangalore/book?utm_source=rwg",
     "source": "zomato.com"
    },
    "extensions": [
@@ -367,10 +481,124 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcaWd9dgKdpJ0_DQjoIDuZeV6-LxFAftEYpbPHVozKXGWe3CCJFZwsOgzneln-ONH44t62vyaZqWywl2_IIuCgaJZph7MDwVk8N-Z_se6eEF_i_9r4Ua0TrVFrxFeuxYoGMcEparRCQUH0=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3qwsLCCIe12npFamVdl_Le9mUU-fJ-xeM56dEOUgF-OoSlrHHUcUmU35nNYk0H0UWGtbNGS14iGYc2mD_t7dy1_xdYhuJQ2M8VXC7aixk9xJ-BMbXwuVJq8cEsvC-zf1VHYpwlUaQr8IR_3mqpNpIBcjEFMB4Mqzg0eKxykVSiL73w2yt_mKJb=w131-h92-k-no"
   },
   {
-   "position": 7,
+   "position": 8,
+   "place_id": "ChIJM4VRovARrjsRSQkjk6ZLmbs",
+   "data_id": "0x3bae11f0a2518533:0xbb994ba693230949",
+   "title": "Shokudo - Whitefield",
+   "address": "Shokudo, 120 B, 3rd Floor, opposite Sathya Sai Metro, above Udupi, Industrial Area, EPIP Zone, Whitefield, Bengaluru, Karnataka 560066",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "091874 82283",
+   "rating": 4.7,
+   "reviews": 1118,
+   "website": "https://shokudo.in/",
+   "domain": "shokudo.in",
+   "gps_coordinates": {
+    "latitude": 12.9798531,
+    "longitude": 77.7270731
+   },
+   "type": "Japanese restaurant",
+   "types": [
+    "Japanese restaurant",
+    "Asian restaurant",
+    "Pan-Asian restaurant",
+    "Korean restaurant",
+    "Thai restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "12–11 PM",
+    "monday": "12–11 PM",
+    "tuesday": "12–11 PM",
+    "wednesday": "12–11 PM",
+    "thursday": "12–11 PM",
+    "friday": "12–11 PM",
+    "saturday": "12–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/shokudo-whitefield-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf6KcGmP8OqC-kMH8y8Fpur35DycRQW4xpNtreGNQe-BT8cW6DklS0hsikCnK1H5Pp3cpBuMtRCs4ZJPaIo1UNHV0MWcpnH24dR7etknVJzi20Bmv_ZLvgG_asFWwkW5eD71Yy-STUOaeGZ=w122-h92-k-no"
+  },
+  {
+   "position": 9,
+   "place_id": "ChIJlc4a42AXrjsRmxOvhd194fA",
+   "data_id": "0x3bae1760e31ace95:0xf0e17ddd85af139b",
+   "title": "Kuuraku",
+   "address": "1st Floor, Forum Rex Walk, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "095997 80020",
+   "rating": 4.5,
+   "reviews": 2301,
+   "gps_coordinates": {
+    "latitude": 12.9726735,
+    "longitude": 77.60688209999999
+   },
+   "type": "Japanese restaurant",
+   "types": [
+    "Japanese restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10:30 PM",
+   "open_hours": {
+    "sunday": "12–10:30 PM",
+    "monday": "12–3:30 PM, 6–10:30 PM",
+    "tuesday": "12–3:30 PM, 6–10:30 PM",
+    "wednesday": "12–3:30 PM, 6–10:30 PM",
+    "thursday": "12–3:30 PM, 6–10:30 PM",
+    "friday": "12–3:30 PM, 6–10:30 PM",
+    "saturday": "12–10:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3:30 PM, 6–10:30 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/kuuraku-brigade-road-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeqD_yBG3cS53FbS-XfRrBOLZee5GeTy2HiJtWs3YV7mF8VO4Bp-dOLRcSgcXSHw30oyQyDGjiGwzBeBaVUjP51XaRR8QdFtzzFcELHdzptzhzaEBFNfWGrhKkMJgHKEnRb0JwxnrPs-KSR=w92-h92-k-no"
+  },
+  {
+   "position": 10,
    "place_id": "ChIJ4QY9Z4AWrjsRf6mf78tXvfM",
    "data_id": "0x3bae1680673d06e1:0xf3bd57cbef9fa97f",
    "title": "Azuki Japan Travel Bistro and Sake",
@@ -381,7 +609,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "080 4121 4342",
    "rating": 4.5,
-   "reviews": 1959,
+   "reviews": 1974,
    "gps_coordinates": {
     "latitude": 12.9612912,
     "longitude": 77.6047712
@@ -391,17 +619,25 @@
     "Authentic Japanese restaurant",
     "Sweet shop"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "open_state": "Open",
+   "hours": "Closes soon · 3 PM · Reopens 6 PM",
    "open_hours": {
-    "monday": "12–3 pm, 6–10:30 pm",
-    "tuesday": "12–3 pm, 6–10:30 pm",
-    "wednesday": "12–3 pm, 6–10:30 pm",
-    "thursday": "12–3 pm, 6–10:30 pm",
-    "friday": "12–3 pm, 6–10:30 pm",
-    "saturday": "12–3 pm, 6–10:30 pm",
-    "sunday": "12–3 pm, 6–10:30 pm"
+    "sunday": "12–3 PM, 6–10:30 PM",
+    "monday": "12–3 PM, 6–10:30 PM",
+    "tuesday": "12–3 PM, 6–10:30 PM",
+    "wednesday": "12–3 PM, 6–10:30 PM",
+    "thursday": "12–3 PM, 6–10:30 PM",
+    "friday": "12–3 PM, 6–10:30 PM",
+    "saturday": "12–3 PM, 6–10:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3 PM, 6–10:30 PM"
+    }
+   ],
    "reservation": {
     "link": "https://www.eazydiner.com/bengaluru/azukii-bistro-richmond-town-central-bengaluru-709626",
     "source": "eazydiner.com"
@@ -429,169 +665,7 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcDXM7R5mmocUAW0PMnim4N0xo57qdLrR_AgWPBJm1BSxY9PURhveYgec2a08NZfeuJaOq1ygKK8X35LqahSfcWO5hnrnn6zGItvwpYQwXOktwRhavrRPWg62lxfSZhgOC4uaTAHQ=w137-h92-k-no"
-  },
-  {
-   "position": 8,
-   "place_id": "ChIJX6FWx1MXrjsR7ScRok75IiA",
-   "data_id": "0x3bae1753c756a15f:0x2022f94ea21127ed",
-   "title": "Daily Sushi - Indiranagar",
-   "address": "1st Floor, No, 1084, 12th Main Rd, Doopanahalli, Indiranagar, Bengaluru, Karnataka 560008",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "077957 98741",
-   "rating": 4.6,
-   "reviews": 1108,
-   "website": "https://dailysushi.in/",
-   "domain": "dailysushi.in",
-   "gps_coordinates": {
-    "latitude": 12.9699318,
-    "longitude": 77.638526
-   },
-   "type": "Japanese restaurant",
-   "types": [
-    "Japanese restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
-   "open_hours": {
-    "monday": "12 pm–12 am",
-    "tuesday": "12 pm–12 am",
-    "wednesday": "12 pm–12 am",
-    "thursday": "12 pm–12 am",
-    "friday": "12 pm–12 am",
-    "saturday": "12 pm–12 am",
-    "sunday": "12 pm–12 am"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/daily-sushi-indiranagar-bangalore-998187/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      },
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf3qSCUqDTHOMkdiPYzYhnwt3-tDVxin-ij4pUIPEA2GuVd71Y2ST64Uge7HGa0GKKKs85LBxBdZCmxivoq5VQmZLwnC7uaJZqv8tT4Bs7pBiqmgm77R1o3QwtnlLFgLCuVf3LU=w80-h106-k-no"
-  },
-  {
-   "position": 9,
-   "place_id": "ChIJlc4a42AXrjsRmxOvhd194fA",
-   "data_id": "0x3bae1760e31ace95:0xf0e17ddd85af139b",
-   "title": "Kuuraku",
-   "address": "1st Floor, Forum Rex Walk, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "095997 80020",
-   "rating": 4.5,
-   "reviews": 2271,
-   "gps_coordinates": {
-    "latitude": 12.9726735,
-    "longitude": 77.60688209999999
-   },
-   "type": "Japanese restaurant",
-   "types": [
-    "Japanese restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
-   "open_hours": {
-    "monday": "12–3:30 pm, 6–10:30 pm",
-    "tuesday": "12–3:30 pm, 6–10:30 pm",
-    "wednesday": "12–3:30 pm, 6–10:30 pm",
-    "thursday": "12–3:30 pm, 6–10:30 pm",
-    "friday": "12–3:30 pm, 6–10:30 pm",
-    "saturday": "12–10:30 pm",
-    "sunday": "12–10:30 pm"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/kuuraku-brigade-road-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_ixhorqOEkz-UBJWrtAhIKZBGtrhXPgJyUA0KxdJ62ziTw7EFnRbIHu55lySeneaCSE2Ky6HXRDY6f0tuVU2HDcVzHJV0q143J0GBq84gQQZ9ZdeVk%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdL9srGU7H4x92QW-ndDX13UsfxaBsBW4bS3lYnEWpW_LBsUIto3PGa9zSfRnE8si40YrNuZ-YCMQ1pQNyEpWPKkuh_drw1A0XeOvWCPKNmnwLOx7rH-4WIgL0feP0dIimv62mdUw=w122-h92-k-no"
-  },
-  {
-   "position": 10,
-   "place_id": "ChIJ79yaU6oXrjsRnDDgiTzqwE8",
-   "data_id": "0x3bae17aa539adcef:0x4fc0ea3c89e0309c",
-   "title": "Hokkaido Japanese & korean Restaurants",
-   "address": "NO.10/1-1,Ist Floor, 7th Main, 1st Cross Rd, Appareddipalya, Indiranagar, Bengaluru, Karnataka 560008",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "073056 51666",
-   "rating": 4.5,
-   "reviews": 1479,
-   "gps_coordinates": {
-    "latitude": 12.9724588,
-    "longitude": 77.6370491
-   },
-   "type": "Authentic Japanese restaurant",
-   "types": [
-    "Authentic Japanese restaurant",
-    "Korean restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11:30 am",
-   "open_hours": {
-    "monday": "11:30 am–10:30 pm",
-    "tuesday": "11:30 am–10:30 pm",
-    "wednesday": "11:30 am–10:30 pm",
-    "thursday": "11:30 am–10:30 pm",
-    "friday": "11:30 am–10:30 pm",
-    "saturday": "11:30 am–10:30 pm",
-    "sunday": "11:30 am–10:30 pm"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/hokkaido-japanese-and-korean-indiranagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_hJNMI2OUXYVKDUDZXBOdjQLfa4VudfR6hYndNcxJcXuUTTWm27uLkQXmUsCIrLUzSvaPWE7_bJFjBdFkTjH_Th3E-hTZBiYYnOS76of207Mbuq21E%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdaWX8YftvrOrXWG5eSkeRqtA8VxlBCK8SXKGskZUN3zT7Q5bGYSWhvrJ0eNcTnAUWu1bzckXTArgz5b70Xigp485ew3ZxOqXkRCkCcX1OVmJeNdvjGSe2s_ICBQ1dabc_B_BfP=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0WVDmnohYAIawdSWNq8gA2ITvMaI3cO3hUJXJq53n0rZEpbnOMmwG1CqH8SgcvdoI4-zr7tTLctA_6j8OQmZG5KveDopn4S9JU-W_S2ZS4xywTBUX2X2VWvSlrtnG3_Ufm8cAuK3Od88-vvhbYFFGA18ThEt_hOH4U_VbuZk-Vq5Y0yzXPXC76=w80-h110-k-no"
   },
   {
    "position": 11,
@@ -605,7 +679,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "082960 31044",
    "rating": 4.4,
-   "reviews": 4122,
+   "reviews": 4193,
    "website": "https://luckychan.dotpe.in/",
    "domain": "luckychan.dotpe.in",
    "gps_coordinates": {
@@ -623,20 +697,28 @@
    "highlights": [
     "LGBTQ+ friendly"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
    "open_hours": {
-    "monday": "12–11 pm",
-    "tuesday": "12–11 pm",
-    "wednesday": "12–11 pm",
-    "thursday": "12–11 pm",
-    "friday": "12 pm–12 am",
-    "saturday": "12 pm–12 am",
-    "sunday": "12 pm–12 am"
+    "sunday": "12 PM–12 AM",
+    "monday": "12–11 PM",
+    "tuesday": "12–11 PM",
+    "wednesday": "12–11 PM",
+    "thursday": "12–11 PM",
+    "friday": "12 PM–12 AM",
+    "saturday": "12 PM–12 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/lucky-chan-indiranagar-east-bengaluru-689041",
-    "source": "eazydiner.com"
+    "link": "https://www.zomato.com/bangalore/lucky-chan-dimsum-sushi-parlour-indiranagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -657,113 +739,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc2tyVR1AvgOnw60KBDRcO6CmAfyo9ldRxePS_B0AMUhNoFY1tN-JsyhnwDKmzjWLDYzzU-1vOCsr2XJD7StRSSNQVRdWlKNt7xWYdbgb7_h4Fl1TkbuaCOZXqJbX8F5vlmtHE=w92-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcS99abVkLP32YjTkH76HklSI2o6oL-idMzLTkeLr2bmlBHq5ec3zWvC4Uqx83VRZ_huTdstXyO_UdkhQjyzWXL5ydChvF6kXD9qP2pwlL6SG7Rrzl3Q0QQeZq0gP6dYPDuYqA=w92-h92-k-no"
   },
   {
    "position": 12,
-   "place_id": "ChIJo3WXuZMXrjsRMjNOBmfbXq8",
-   "data_id": "0x3bae1793b99775a3:0xaf5edb67064e3332",
-   "title": "Matsuri",
-   "address": "10-6, Lavelle Road, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080 4118 8888",
-   "rating": 4.5,
-   "reviews": 445,
-   "website": "https://www.zomato.com/bangalore/matsuri-the-chancery-hotel-lavelle-road",
-   "domain": "zomato.com",
-   "gps_coordinates": {
-    "latitude": 12.975672,
-    "longitude": 77.599217
-   },
-   "type": "Japanese restaurant",
-   "types": [
-    "Japanese restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
-   "open_hours": {
-    "monday": "12–2:30 pm, 6–10:30 pm",
-    "tuesday": "12–2:30 pm, 6–10:30 pm",
-    "wednesday": "12–2:30 pm, 6–10:30 pm",
-    "thursday": "12–2:30 pm, 6–10:30 pm",
-    "friday": "12–2:30 pm, 6–10:30 pm",
-    "saturday": "12–2:30 pm, 6–10:30 pm",
-    "sunday": "12–2:30 pm, 6–10:30 pm"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/matsuri-the-chancery-hotel-the-chancery-pavilion-hotel-indiranagar-bangalore-675054/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcT2dz9yscyb9M-5yoT667k15yG1W4X2Ao-kWQFYlUpitYYjpqdpZrHEVMfSMD4YQFioybOZqcAczdJmRvSv2AMbLxaNo8lrbNfRLmUZja87cwbcTwKyTP9o4zODi5FUqlZkLV2=w199-h92-k-no"
-  },
-  {
-   "position": 13,
-   "place_id": "ChIJ116PQYIVrjsRf3FiXYSq07w",
-   "data_id": "0x3bae1582418f5ed7:0xbcd3aa845d62717f",
-   "title": "KOKO",
-   "address": "Prestige Icon, 4121/S HAL, 2nd Stage Kodihalli, Jeevan Bima Nagar, Bengaluru, Karnataka 560008",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "098443 04747",
-   "rating": 4.4,
-   "reviews": 963,
-   "website": "https://www.turiya.co/360/KOKO/Bengaluru/",
-   "domain": "turiya.co",
-   "gps_coordinates": {
-    "latitude": 12.9602704,
-    "longitude": 77.6479489
-   },
-   "type": "Japanese restaurant",
-   "types": [
-    "Japanese restaurant",
-    "Chinese restaurant",
-    "Asian restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 1 am · Reopens 12 pm",
-   "open_hours": {
-    "sunday": "12–4 pm, 7 pm–1 am",
-    "monday": "12–4 pm, 7 pm–1 am",
-    "tuesday": "12–4 pm, 7 pm–1 am",
-    "wednesday": "12–4 pm, 7 pm–1 am",
-    "thursday": "12–4 pm, 7 pm–1 am",
-    "friday": "12–4 pm, 7 pm–1 am",
-    "saturday": "12–4 pm, 7 pm–1 am"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/koko-airport-road-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_j30c0xvfSgR3Dumynknz-bOxK1LnyMZGO1K2FH9IxjXqErEWn4rahuGfqIZCQFrffVCF2Zg0kNMPH-b8rzJVDHBUi28xoKkr2K2j8dqPfmg7KNkhs%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcMCFhheWfHZnPSkN8_IA6p9AwyfYx3TVSMlnmqkJjXCVVJxBLMHgymT2zMnCaQ_0OBr3CVIw5wx1VZLjGO6SsHcfxOeE3kamCgeh9UnQoc6ugEg6KJsUtpGS4SN8qGyGqmR5CTda9gfbMM=w122-h92-k-no"
-  },
-  {
-   "position": 14,
    "place_id": "ChIJsU72LjgRrjsRqCHkWC-_KiI",
    "data_id": "0x3bae11382ef64eb1:0x222abf2f58e421a8",
    "title": "KUURAKU Nexus Shantiniketan",
@@ -773,7 +752,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "093117 34476",
    "rating": 4.7,
-   "reviews": 600,
+   "reviews": 778,
    "website": "https://www.tablecheck.com/en/kuuraku-nexus-bangalore/reserve",
    "domain": "tablecheck.com",
    "gps_coordinates": {
@@ -785,19 +764,27 @@
     "Authentic Japanese restaurant",
     "Japanese restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "monday": "12–3 pm, 6–11 pm",
-    "tuesday": "12–3 pm, 6–11 pm",
-    "wednesday": "12–3 pm, 6–11 pm",
-    "thursday": "12–3 pm, 6–11 pm",
-    "friday": "12–3 pm, 6–11 pm",
-    "saturday": "12–11 pm",
-    "sunday": "12–11 pm"
+    "sunday": "12–11 PM",
+    "monday": "12–3 PM, 6–11 PM",
+    "tuesday": "12–3 PM, 6–11 PM",
+    "wednesday": "12–3 PM, 6–11 PM",
+    "thursday": "12–3 PM, 6–11 PM",
+    "friday": "12–3 PM, 6–11 PM",
+    "saturday": "12–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3 PM, 6–11 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.tablecheck.com/kuuraku-nexus-bangalore/reserve?utm_source=google&rwg_token=AE37R_jcMuGc9w-lwbXzLhuB1yXfJ_gNsLW__FV4QH-yY-QFvMhyEF6eSXpD4mZXGlYicmwa-0KGtnzs3CROg91oStiyMt49UMM6pZsqE_2sWxiEq6JXiwg%3D",
+    "link": "https://www.tablecheck.com/kuuraku-nexus-bangalore/reserve?utm_source=google&rwg_token=ALcMQYYyuETGhQFaIyAlqkrh-Ob5w15pkBX7xxKBGEHkK_Nk8Ban27NMJY-p1hf8kFOHZJjtuD1XbBj1kDrSwgr4AW5JSOSZZh3G7fZSIu9ECzZlMYBptjI%3D",
     "source": "tablecheck.com"
    },
    "extensions": [
@@ -827,7 +814,129 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW2XG67yFmg1MsPqWXRNx7NlajrChDHrmwO7Qng22d0PbOJYwexgTHnh39-4d-LhBn-1nrQFLWgZty4XKCysfdKuGC6l2yICX47kn82GfHMlIv9sbVJDiUM_dwf1F25ojE-YRk1R1OXzx8iyC2Qqc2bAq3ZRrM0_AS7ijPRx9Fs5Fq2ARyjzmiX2xg=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeS3sNm3LObOlNO7IJ6Bq-cyh5LKWGaDIcNqeAVe0t9PBDkp0KZRpGLxwuQF5gn_XuVmUFdHDN6OBJThghvCtsuj_h9SfRtWMDl0O9k9baNneZ3BaDfv9OOiyoluX5WrbHekngCYhjYvwyL=w122-h92-k-no"
+  },
+  {
+   "position": 13,
+   "place_id": "ChIJ79yaU6oXrjsRnDDgiTzqwE8",
+   "data_id": "0x3bae17aa539adcef:0x4fc0ea3c89e0309c",
+   "title": "Hokkaido Japanese & korean Restaurants",
+   "address": "NO.10/1-1,Ist Floor, 7th Main, 1st Cross Rd, Appareddipalya, Indiranagar, Bengaluru, Karnataka 560008",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "073056 51666",
+   "rating": 4.5,
+   "reviews": 1523,
+   "gps_coordinates": {
+    "latitude": 12.9724588,
+    "longitude": 77.6370491
+   },
+   "type": "Authentic Japanese restaurant",
+   "types": [
+    "Authentic Japanese restaurant",
+    "Korean restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10:30 PM",
+   "open_hours": {
+    "sunday": "11:30 AM–10:30 PM",
+    "monday": "11:30 AM–10:30 PM",
+    "tuesday": "11:30 AM–10:30 PM",
+    "wednesday": "11:30 AM–10:30 PM",
+    "thursday": "11:30 AM–10:30 PM",
+    "friday": "11:30 AM–10:30 PM",
+    "saturday": "11:30 AM–10:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:30 AM–10:30 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/hokkaido-japanese-and-korean-indiranagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLffL4g2i-7LXEAePOHY1RhdrWET5J_1prsh4pKzKSOGWj8f_ChEj1sb0dv0zrjTZcwCa5DqJ2Mb3guJ5tR31xMoMmsMPBRfp9VhlP8AksTjnS2ySlUqTjcAGeRH4uDOYc9n6Zo7=w163-h92-k-no"
+  },
+  {
+   "position": 14,
+   "place_id": "ChIJlYMN_UAWrjsRKvAiQhdapbQ",
+   "data_id": "0x3bae1640fd0d8395:0xb4a55a174222f02a",
+   "title": "Yataii at Artezia Bengaluru",
+   "description": "Elegant Japanese eatery in a hotel. In-house Japanese restaurant of an upscale hotel with sophisticated decor.",
+   "address": "Palace Rd, Abshot Layout, Vasanth Nagar, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "rating": 4.5,
+   "reviews": 364,
+   "gps_coordinates": {
+    "latitude": 12.9918951,
+    "longitude": 77.5880948
+   },
+   "type": "Japanese restaurant",
+   "types": [
+    "Japanese restaurant",
+    "Restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 3:30 PM · Reopens 6:30 PM",
+   "open_hours": {
+    "sunday": "12:30–3:30 PM, 6:30–11:30 PM",
+    "monday": "6:30–11:30 PM",
+    "tuesday": "Closed",
+    "wednesday": "6:30–11:30 PM",
+    "thursday": "6:30–11:30 PM",
+    "friday": "6:30–11:30 PM",
+    "saturday": "6:30–11:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "6:30–11:30 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/yataii-vasanth-nagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeFnO8n-i13h_bKolnPT_Pw1gfdGQTUSrGLJXjWw1F_PwfD0iLbbk8c44YDDVTatl2501U5v8tgEx8IVmxciSRSPjvm5wyzVcm0c0ko5E2jGJy1aFDuL6W9FjZQ0LhrN9vVDCJxJA=w163-h92-k-no"
   },
   {
    "position": 15,
@@ -840,7 +949,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "096064 51393",
    "rating": 4.7,
-   "reviews": 1826,
+   "reviews": 1852,
    "website": "http://www.dailysushi.in/",
    "domain": "dailysushi.in",
    "gps_coordinates": {
@@ -851,20 +960,28 @@
    "types": [
     "Japanese restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
    "open_hours": {
-    "monday": "12 pm–12 am",
-    "tuesday": "12 pm–12 am",
-    "wednesday": "12 pm–12 am",
-    "thursday": "12 pm–12 am",
-    "friday": "12 pm–12 am",
-    "saturday": "12 pm–12 am",
-    "sunday": "12 pm–12 am"
+    "sunday": "12 PM–12 AM",
+    "monday": "12 PM–12 AM",
+    "tuesday": "12 PM–12 AM",
+    "wednesday": "12 PM–12 AM",
+    "thursday": "12 PM–12 AM",
+    "friday": "12 PM–12 AM",
+    "saturday": "12 PM–12 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/daily-sushi-church-street-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jrY7dexjR3Jpc52bCvRq50JmGCL18CW8BORjWxHi3et_R61GdrsoqxGGf0vbOYjVRKtTTBHJEuDtcTsp-hwSSQUSLQXlI8Aj11U2T5pqTryLtI6TI%3D",
-    "source": "district.in"
+    "link": "https://www.zomato.com/bangalore/daily-sushi-church-street-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -885,10 +1002,82 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeIgnp583eWElADLIYaL9wsj_INQK2W0xoj4CZjZiawidRzq78lP3oxiufYPJ7C5tfl8omdO3DmLF_K7qb9rplA7pTh4oT6RW8yX1S14fGGxNLfyJr_EnouLsvpD85zkidqeDzAog=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcDCgYytcFAjM4DeOC4fWIVagH6S5T-PViCRO-f47Vuc32iGvpu1-t1laZ8wDCzqD41ClNztDGnbXGpY4KijwtmVdTyKESYczhXmirMbsIiZgkQGEWhSZLruwZ8fdJvEqmWSWkZTQ=w122-h92-k-no"
   },
   {
    "position": 16,
+   "place_id": "ChIJ116PQYIVrjsRf3FiXYSq07w",
+   "data_id": "0x3bae1582418f5ed7:0xbcd3aa845d62717f",
+   "title": "KOKO",
+   "address": "Prestige Icon, 4121/S HAL, 2nd Stage Kodihalli, Jeevan Bima Nagar, Bengaluru, Karnataka 560008",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "098443 04747",
+   "rating": 4.4,
+   "reviews": 1022,
+   "website": "https://www.turiya.co/360/KOKO/Bengaluru/",
+   "domain": "turiya.co",
+   "gps_coordinates": {
+    "latitude": 12.9602704,
+    "longitude": 77.6479489
+   },
+   "type": "Japanese restaurant",
+   "types": [
+    "Japanese restaurant",
+    "Chinese restaurant",
+    "Asian restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 4 PM · Reopens 7 PM",
+   "open_hours": {
+    "sunday": "12–4 PM, 7 PM–1 AM",
+    "monday": "12–4 PM, 7 PM–1 AM",
+    "tuesday": "12–4 PM, 7 PM–1 AM",
+    "wednesday": "12–4 PM, 7 PM–1 AM",
+    "thursday": "12–4 PM, 7 PM–1 AM",
+    "friday": "12–4 PM, 7 PM–1 AM",
+    "saturday": "12–4 PM, 7 PM–1 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–4 PM, 7 PM–1 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/koko-airport-road-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYZjk3UTcD6jNl9GZG2CEhueIVE8Hz_LcF6P01PCJUS_8GwXpkadamTV-4CzL2PkZoyRNMA194xBXmdy1sazbluHxuvaTJEoiYbyXPGsAlMux3Z_mXw%3D",
+    "source": "district.in"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0uslEe44ew_WL0yPMgJajpOLThSZJKxj-vAaiyciGbrY0LUHAtUYETq2XxcQ5tAHDn64t95YWyTuyCwrrKAYBM8qsEFsoQDSu7-OZVcyOJV-Q0WAD_onpk6JfWfTvJDEhzDYS1bCrysZzT4sQHoizO9Dv8xcmYdAdvvQULzfy2PsDzitbZAFBg2w=w80-h100-k-no"
+  },
+  {
+   "position": 17,
    "place_id": "ChIJIfnjK7EVrjsRTEcJDhFJqGk",
    "data_id": "0x3bae15b12be3f921:0x69a849110e09474c",
    "title": "Shokudo - Bannerghatta Rd",
@@ -898,7 +1087,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "072596 50719",
    "rating": 4.7,
-   "reviews": 788,
+   "reviews": 1055,
    "website": "https://shokudo.in/",
    "domain": "shokudo.in",
    "gps_coordinates": {
@@ -909,105 +1098,33 @@
    "types": [
     "Asian restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "monday": "12–11 pm",
-    "tuesday": "12–11 pm",
-    "wednesday": "12–11 pm",
-    "thursday": "12–11 pm",
-    "friday": "12–11 pm",
-    "saturday": "12–11 pm",
-    "sunday": "12–11 pm"
+    "sunday": "12–11 PM",
+    "monday": "12–11 PM",
+    "tuesday": "12–11 PM",
+    "wednesday": "12–11 PM",
+    "thursday": "12–11 PM",
+    "friday": "12–11 PM",
+    "saturday": "12–11 PM"
    },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/shokudo-panduranga-nagar-koramangala-bangalore-1400298/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3WKLq0_KXTFqRqHKDg6j5oH5tIKCgxGHuuf3l3xuvDoaRejnih450KkjMDi6_5Iuycm5_NEBHF8KTSTtj67io0PSjKYRFmhpTTndrwII1jw4p_9MrhTAN44Ms9JdjsqSPPtv46LjBbesbJXB5CTKp_e9EWyxOD-LubI97ZRat8TZYYPIvOqGSb=w138-h92-k-no"
-  },
-  {
-   "position": 17,
-   "place_id": "ChIJVy1eQj4XrjsRYrgHBN-KrVc",
-   "data_id": "0x3bae173e425e2d57:0x57ad8adf0407b862",
-   "title": "IZU - Japanese and Peruvian Restaurant",
-   "address": "Level 3, 99, Residency Rd, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560025",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "097410 35124",
-   "rating": 4.8,
-   "reviews": 44,
-   "gps_coordinates": {
-    "latitude": 12.9681491,
-    "longitude": 77.60132039999999
-   },
-   "type": "Japanese restaurant",
-   "types": [
-    "Japanese restaurant"
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–11 PM"
+    }
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
-   "open_hours": {
-    "monday": "12–3 pm, 6:30–11 pm",
-    "tuesday": "12–3 pm, 6:30–11 pm",
-    "wednesday": "12–3 pm, 6:30–11 pm",
-    "thursday": "12–3 pm, 6:30–11 pm",
-    "friday": "12–3 pm, 6:30–11 pm",
-    "saturday": "12–3 pm, 6:30–11 pm",
-    "sunday": "12–3 pm, 6:30–11 pm"
-   },
    "reservation": {
-    "link": "https://wa.me/9035416155",
-    "source": "wa.me"
+    "link": "https://www.zomato.com/bangalore/shokudo-bannerghatta-road-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe3xgL-wBe_42cg0Y1DmZoiui397N_lSC1qLDK_h3KdiGt8jFKk84DWlVMlilyY8h7IVJvf1n30xpKfXhUUHB4q_QhhtID6XdNof0dumywa1ECiLHl9V8Llvl9NNhgyPtJN9HWdDeDbUPk=w115-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0yo98-l-AdW_o82a8iEg6PxWbaAhHusJLT72-IscDiJsAPDa4I3O4Ohi8-gCOSOruZEjDkIlhUWMdcbjQrAfU5nD0PiHMMZ05TOwPO2lUz-butZJwcjbkIAx36ZBjndnblyPkUrKyK0bTxC0u82S2gVja5BB-ujSPLAqjvEVmgqhMu8yS3Maw=w137-h92-k-no"
   },
   {
    "position": 18,
-   "place_id": "ChIJM4VRovARrjsRSQkjk6ZLmbs",
-   "data_id": "0x3bae11f0a2518533:0xbb994ba693230949",
-   "title": "Shokudo - Whitefield",
-   "address": "Shokudo, 120 B, 3rd Floor, opposite Sathya Sai Metro, above Udupi, Industrial Area, EPIP Zone, Whitefield, Bengaluru, Karnataka 560066",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "091874 82283",
-   "rating": 4.6,
-   "reviews": 784,
-   "website": "https://shokudo.in/",
-   "domain": "shokudo.in",
-   "gps_coordinates": {
-    "latitude": 12.9798531,
-    "longitude": 77.7270731
-   },
-   "type": "Japanese restaurant",
-   "types": [
-    "Japanese restaurant",
-    "Asian restaurant",
-    "Pan-Asian restaurant",
-    "Korean restaurant",
-    "Thai restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
-   "open_hours": {
-    "monday": "12–11 pm",
-    "tuesday": "12–11 pm",
-    "wednesday": "12–11 pm",
-    "thursday": "12–11 pm",
-    "friday": "12–11 pm",
-    "saturday": "12–11 pm",
-    "sunday": "12–11 pm"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/shokudo-whitefield-whitefield-bangalore-1373405/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcJZT3TjJKKwKb25XGlVJit5Hf5CuTMA5iLgGRC4zRM8WoIQiOYU16qkRae2AgLh2k5diAFhaEwYUDAazUfbOh2wujkBjrUHvnOdJnOS15yU4zd79It5zH1aPWJk5BZifb73swT-FODm7Z0=w137-h92-k-no"
-  },
-  {
-   "position": 19,
    "place_id": "ChIJ-_FswFcVrjsRXts7ANneoIA",
    "data_id": "0x3bae1557c06cf1fb:0x80a0ded9003bdb5e",
    "title": "Yuki - Brewhouse and Kitchen | Koramangala",
@@ -1017,7 +1134,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "089517 65556",
    "rating": 4.5,
-   "reviews": 2443,
+   "reviews": 2632,
    "website": "https://yukipanasian.com/",
    "domain": "yukipanasian.com",
    "gps_coordinates": {
@@ -1032,20 +1149,28 @@
     "LGBTQ+ friendly",
     "Identifies as women-owned"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
    "open_hours": {
-    "monday": "12 pm–12 am",
-    "tuesday": "12 pm–12 am",
-    "wednesday": "12 pm–12 am",
-    "thursday": "12 pm–12 am",
-    "friday": "12 pm–12 am",
-    "saturday": "12 pm–12 am",
-    "sunday": "12 pm–12 am"
+    "sunday": "12 PM–12 AM",
+    "monday": "12 PM–12 AM",
+    "tuesday": "12 PM–12 AM",
+    "wednesday": "12 PM–12 AM",
+    "thursday": "12 PM–12 AM",
+    "friday": "12 PM–12 AM",
+    "saturday": "12 PM–12 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/yuki-koramangala-indiranagar-bangalore-693811/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.zomato.com/bangalore/yuki-koramangala-5th-block-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -1074,54 +1199,124 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd9G6Edvo5pDcrii0GIoeBwhESQpMEG_DAyitpIIodTxLmDer4bK5wBoEuNJG1wtVlqQ6h678boDIPub8XyYvc-2pzHtql9wBKazq2PDEJ0u1F3kxwv_Xgrq-Ax6YSgk5DCAiVSWA=w146-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsb22sNyyqTu2ND1j1W5LApvpSxFOu3LjaxE0LJZmTbXF1IOZ5sU7xK-aI_xPcC8FjU_7XoIC7YCUYdx2v0UAsjxzBXE2nEsvtaH3Kik1DUM720kTXiJJNmDBfLh5AogsIvGBpcg=w146-h92-k-no"
   },
   {
-   "position": 20,
-   "place_id": "ChIJyZfTcd8XrjsRzw0Uk--HeXU",
-   "data_id": "0x3bae17df71d397c9:0x757987ef93140dcf",
-   "title": "Mikusu",
-   "address": "25 3, Kensington Rd, Halasuru, Someshwarpura, Bengaluru, Karnataka 560008",
+   "position": 19,
+   "place_id": "ChIJF6p5B-kVrjsRJ4mSNiEGqaY",
+   "data_id": "0x3bae15e90779aa17:0xa6a9062136928927",
+   "title": "Daily Sushi - Koramangala",
+   "address": "1st floor, 1st A Cross, 17th Main Rd, 5th Block, Koramangala, Bengaluru, Karnataka 560095",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "088844 28234",
-   "rating": 4.5,
-   "reviews": 338,
-   "website": "https://www.hilton.com/en/hotels/blrkrci-conrad-bengaluru/dining/",
-   "domain": "hilton.com",
+   "phone": "096320 54662",
+   "rating": 4.8,
+   "reviews": 2128,
+   "website": "http://www.dailysushi.in/",
+   "domain": "dailysushi.in",
    "gps_coordinates": {
-    "latitude": 12.97548,
-    "longitude": 77.6205425
+    "latitude": 12.9334321,
+    "longitude": 77.6223357
    },
-   "type": "Pan-Asian restaurant",
+   "type": "Japanese restaurant",
    "types": [
-    "Pan-Asian restaurant",
-    "Indian restaurant"
+    "Japanese restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 7 pm Tue",
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
    "open_hours": {
-    "monday": "Closed",
-    "tuesday": "7–11:30 pm",
-    "wednesday": "7–11:30 pm",
-    "thursday": "7–11:30 pm",
-    "friday": "7–11:30 pm",
-    "saturday": "7–11:30 pm",
-    "sunday": "7–11:30 pm"
+    "sunday": "12 PM–12 AM",
+    "monday": "12 PM–12 AM",
+    "tuesday": "12 PM–12 AM",
+    "wednesday": "12 PM–12 AM",
+    "thursday": "12 PM–12 AM",
+    "friday": "12 PM–12 AM",
+    "saturday": "12 PM–12 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.tablecheck.com/conrad-bengaluru-mikusu/reserve?utm_source=google&rwg_token=AE37R_iH1SeWVBB51898wWVdKveHi7bVSCiKJlvsSCSzOCuB6ajWGbjUJlNdi1gOqZePEfCHIG7mHD8YgFBJCvb7FVcMj8gYh4HIhSani_TnNW5I2dwHoxU%3D",
-    "source": "tablecheck.com"
+    "link": "https://www.zomato.com/bangalore/daily-sushi-koramangala-5th-block-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
       {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      },
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3a4HEToTLRQRVaLyek-UNGYuf07UOIuvSaXGD9Meq0qB8CGWlDTH3pp1dEOg-v3aVB2m2DNxxk1nYEsckPpGhZJkTJLo1l-Fjjzr1kZxjXVQ_gSeOMG147YRwr6fG_TLyTjeeTQloAks6J7cgOqpcnctiqZ3VdDPVtTPCT-d7idJoh9Ez36ZPkSw=w122-h92-k-no"
+  },
+  {
+   "position": 20,
+   "place_id": "ChIJcbCn7B8XrjsRUT-RGAHAnRw",
+   "data_id": "0x3bae171feca7b071:0x1c9dc00118913f51",
+   "title": "Kazan Japanese Ramen",
+   "address": "185, Church St, Haridevpur, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "096060 19861",
+   "rating": 4.6,
+   "reviews": 3026,
+   "website": "https://www.kazanjapaneseramen.in/",
+   "domain": "kazanjapaneseramen.in",
+   "gps_coordinates": {
+    "latitude": 12.9758357,
+    "longitude": 77.6020499
+   },
+   "type": "Ramen restaurant",
+   "types": [
+    "Ramen restaurant",
+    "Asian restaurant",
+    "Brunch restaurant",
+    "Dan Dan noodle restaurant",
+    "Izakaya restaurant",
+    "Japanese restaurant",
+    "Noodle shop",
+    "Restaurant",
+    "Sushi restaurant",
+    "Vegetarian restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "12–11 PM",
+    "monday": "12–11 PM",
+    "tuesday": "12–11 PM",
+    "wednesday": "12–11 PM",
+    "thursday": "12–11 PM",
+    "friday": "12–11 PM",
+    "saturday": "12–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/kazan-japanese-ramen-church-street-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
       {
        "title": "Wheelchair-accessible entrance",
        "value": "Has wheelchair-accessible entrance"
@@ -1137,7 +1332,7 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcyJ7aMNNiB7wRZM8AoyNb27-JDwwvh_NUlM2wgl4OtMlDYudi0ev_hubmXQlgO6dnL_0eFrrHBG6ajKoQ8B6mG0vkJuPmhoubL6TqFrU2ry1iGiA-BwCEQF0LWNUHYDEtsc2Cp=w111-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc5j4zJbbtGR3SOChqcd2W3zrbkdV_1IENRzPLA4BCgCabrVRbQO-vcRS-EFnQOSvqkFOHeY3p5fl1GoYCCnxNING4FnOYRLGKlpVhFyTpFDuxRJBu4NtjzEanv_x3EuK9U8Mjz=w163-h92-k-no"
   }
  ]
 }

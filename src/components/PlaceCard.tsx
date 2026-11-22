@@ -1,7 +1,7 @@
 import { memo, useRef, type MouseEvent, type PointerEvent, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import type { Place } from "../lib/types";
-import { formatPriceForTwo, isHiddenGem, TYPE_META } from "../lib/discover";
+import { formatPriceForTwo, isGreatValue, isHiddenGem, TYPE_META } from "../lib/discover";
 import { formatDistance, haversineKm, type Coords } from "../lib/geo";
 import { openStatus } from "../lib/hours";
 import { isFavorite, toggleFavorite, useUserData } from "../lib/store";
@@ -126,6 +126,7 @@ function PlaceCard({ place, coords, action, index = 0 }: PlaceCardProps) {
   const price = formatPriceForTwo(place);
   const distance = coords ? formatDistance(haversineKm(coords, place)) : null;
   const gem = isHiddenGem(place);
+  const tag = gem ? "Hidden gem" : isGreatValue(place) ? "Great value" : null;
 
   return (
     <div className="swipe-track animate-fade-up" style={{ animationDelay: `${Math.min(index, 8) * 22}ms` }}>
@@ -145,7 +146,7 @@ function PlaceCard({ place, coords, action, index = 0 }: PlaceCardProps) {
           <div className="flex min-w-0 flex-1 flex-col justify-center gap-1">
             <div className="flex items-start gap-2">
               <div className="min-w-0 flex-1">
-                {gem && <p className="eyebrow mb-0.5 !text-[10px] !text-brand">Hidden gem</p>}
+                {tag && <p className="eyebrow mb-0.5 !text-[10px] !text-brand">{tag}</p>}
                 <h3 className="line-clamp-2 text-[15px] leading-snug font-semibold">{place.name}</h3>
               </div>
               {action ?? <FavoriteButton placeId={place.id} className="-mt-0.5 -mr-1 h-8 w-8" iconClassName="h-[18px] w-[18px]" />}

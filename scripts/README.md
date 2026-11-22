@@ -69,12 +69,23 @@ Road.
 Check a key's balance for free with `npm run data:credits`. To spend more
 later, add queries (or a new tier) to `plan()` — cached ones never re-run.
 
-### Photos for places only `google_local` found
+### Photos are self-hosted
 
-`google_local` returns no photo URL, only a small inline JPEG (90×90). The
-fetch script saves those to `data/raw/searchapi-local-images/`, and
-`data:build` copies the ones it needs into `public/photos/`, so these
-places still get a real (small) picture. Commit both folders.
+Google's photo links in search results are signed and **expire after a few
+weeks** (they start returning 403). So photos are downloaded once and served
+from the app itself:
+
+```bash
+npm run data:photos                          # free: downloads any still-valid links to public/photos/g/<place_id>.webp
+npm run data:enrich -- --refresh-photos 98   # 98 credits: re-runs the searches covering the most places missing a photo
+npm run data:photos                          # download the fresh links straight away
+npm run data:build
+```
+
+`data:build` uses, in order: the downloaded 560px photo, else the small
+inline thumbnail `google_local` returned (saved in
+`data/raw/searchapi-local-images/`), else no photo. It never writes a Google
+URL into the app. Commit `public/photos/`.
 
 ### How merging works (`data:build`)
 

@@ -2,7 +2,7 @@
  "q": "best restaurants in Rajajinagar Bangalore",
  "ll": "@12.9911,77.5554,14z",
  "engine": "google_maps",
- "fetchedAt": "2026-10-04T16:42:28.299Z",
+ "fetchedAt": "2026-11-22T08:39:44.510Z",
  "results": [
   {
    "position": 1,
@@ -14,8 +14,8 @@
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "phone": "080 4613 1111",
-   "rating": 4,
-   "reviews": 9930,
+   "rating": 4.1,
+   "reviews": 10018,
    "website": "https://www.nandhanarestaurants.com/",
    "domain": "nandhanarestaurants.com",
    "gps_coordinates": {
@@ -29,16 +29,24 @@
     "Non Vegetarian Restaurant"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 12 am",
+   "hours": "Open · Closes 12 AM",
    "open_hours": {
-    "sunday": "11 am–12 am",
-    "monday": "11 am–12 am",
-    "tuesday": "11 am–12 am",
-    "wednesday": "11 am–12 am",
-    "thursday": "11 am–12 am",
-    "friday": "11 am–12 am",
-    "saturday": "11 am–12 am"
+    "sunday": "11 AM–12 AM",
+    "monday": "11 AM–12 AM",
+    "tuesday": "11 AM–12 AM",
+    "wednesday": "11 AM–12 AM",
+    "thursday": "11 AM–12 AM",
+    "friday": "11 AM–12 AM",
+    "saturday": "11 AM–12 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–12 AM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -58,49 +66,52 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMyMKouorUlPJxTV3tOUYF0Plnm-9XPTg4vczJ2tUBPoyiuCiDXQ6A_oi5WfB5fp_M7P7XVtl-Rh2g5YAfMmXpLTkPvcrgLxmR41eE7HZ-xlGoa6Qs5cIHbCdmWP_P16AN8s1uMSA=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf4L8sXrreXX8mMianfa6C6G_ChZDLegqRfzvTWBTVjG6ZQYW4XV9kwZ_U615IGLcngVwZZhV0yhbrcJg7s0IuDW6HFeCHd0NyGlJINH10njkRBhuto5476NmrObdf8-HX38PBtgg=w122-h92-k-no"
   },
   {
    "position": 2,
-   "place_id": "ChIJ5xrlwng9rjsRxHEVifI7ViQ",
-   "data_id": "0x3bae3d78c2e51ae7:0x24563bf2891571c4",
-   "title": "The Persian Terrace",
-   "description": "Rooftop space for Middle Eastern cuisine. Glamorous rooftop restaurant dishing Middle Eastern classics amid chic, Persian-inspired decor.",
-   "address": "4th Floor, 26/1, Dr Rajkumar Rd, Rajajinagar, Bengaluru, Karnataka 560055",
+   "place_id": "ChIJAWdNvCg9rjsRGtTJ-H1zaMg",
+   "data_id": "0x3bae3d28bc4d6701:0xc868737df8c9d41a",
+   "title": "Swagat Restaurant",
+   "description": "Informal choice for local & Chinese fare. Typical local & Chinese eats including noodles, biryani & curries are offered at this relaxed venue.",
+   "address": "#747, 12th Main Road, 42nd Cross Rd, near Terapanth Bhavan, 3rd Block, Rajajinagar, Bengaluru, Karnataka 560010",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "080 4252 1000",
-   "rating": 4.4,
-   "reviews": 1220,
-   "website": "https://www.sevenrooms.com/reservations/thepersianterraceblrgs/marriott-com",
-   "domain": "sevenrooms.com",
+   "phone": "073490 17687",
+   "rating": 4.3,
+   "reviews": 830,
    "gps_coordinates": {
-    "latitude": 13.0124946,
-    "longitude": 77.5552197
+    "latitude": 12.9894094,
+    "longitude": 77.5540537
    },
-   "type": "Persian restaurant",
+   "type": "North Indian restaurant",
    "types": [
-    "Persian restaurant",
-    "Middle Eastern restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
+    "North Indian restaurant",
+    "Family restaurant"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 11:30 pm",
+   "hours": "Open · Closes 10:30 PM",
    "open_hours": {
-    "sunday": "6–11:30 pm",
-    "monday": "6–11:30 pm",
-    "tuesday": "6–11:30 pm",
-    "wednesday": "6–11:30 pm",
-    "thursday": "6–11:30 pm",
-    "friday": "6–11:30 pm",
-    "saturday": "6–11:30 pm"
+    "sunday": "11:30 AM–10:30 PM",
+    "monday": "11:30 AM–10:30 PM",
+    "tuesday": "11:30 AM–10:30 PM",
+    "wednesday": "11:30 AM–10:30 PM",
+    "thursday": "11:30 AM–10:30 PM",
+    "friday": "11:30 AM–10:30 PM",
+    "saturday": "11:30 AM–10:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:30 AM–10:30 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://api.whatsapp.com/message/ETTQRLLB2N4BK1",
-    "source": "whatsapp.com"
+    "link": "https://www.district.in/dining/bangalore/swagat-restaurant-rajajinagar-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYb7w4DG-rGHwQj8hXDYg3HO3W7lUPjHEZ9CjlN5wUehlo-ukbIqr_ETcz75i4jKXjK3HGRc2a_hGnn7vCJUABWKpLgrhVRUTcTkx5OGabYLFbJRwV4%3D",
+    "source": "district.in"
    },
    "extensions": [
     {
@@ -108,24 +119,20 @@
      "items": [
       {
        "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
+       "value": "No wheelchair-accessible car park"
       },
       {
        "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
+       "value": "No wheelchair-accessible entrance"
       },
       {
        "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
+       "value": "No wheelchair-accessible seating"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNsu-wQqorvzq31LFzToqP0WtbIwKAKQbwjdeJcSkuWiOS7chBL7DPsMoqsSegVC15aNO41-vjSQqqqPWjrSaWvEs1beUPWTC3FI12omPhn4A4szYDcAydLRNv9tRnB-rbUXxAU=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeLKjVEI0uaLm27vH2k-FxGTKgGRqTTn7SH78QKsjIY1hT_laTHiQssAdheWmoiNRm3p0vInI7z3IJca3_LWPAKkVcYMbuLR_-7Id7gN2YYpMvdIeZnGNjvaLYebNcFBAc8u3pq=w138-h92-k-no"
   },
   {
    "position": 3,
@@ -138,7 +145,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "085500 21314",
    "rating": 4.5,
-   "reviews": 816,
+   "reviews": 811,
    "gps_coordinates": {
     "latitude": 12.9883254,
     "longitude": 77.54897799999999
@@ -150,19 +157,27 @@
     "Restaurant"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 12:30 am",
+   "hours": "Open · Closes 12:30 AM",
    "open_hours": {
-    "sunday": "11 am–12:30 am",
-    "monday": "11 am–12:30 am",
-    "tuesday": "11 am–12:30 am",
-    "wednesday": "11 am–12:30 am",
-    "thursday": "11 am–12:30 am",
-    "friday": "11 am–12:30 am",
-    "saturday": "11 am–12:30 am"
+    "sunday": "11 AM–12:30 AM",
+    "monday": "11 AM–12:30 AM",
+    "tuesday": "11 AM–12:30 AM",
+    "wednesday": "11 AM–12:30 AM",
+    "thursday": "11 AM–12:30 AM",
+    "friday": "11 AM–12:30 AM",
+    "saturday": "11 AM–12:30 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–12:30 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/5-c-restobar-rajajinagar-bangalore-573627/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.zomato.com/bangalore/5c-resto-bar-rajajinagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -175,68 +190,131 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmP3yLh_t4JWZmRIIzsH4yCL_GjOXzdaYVsiDwtAkwfmYqlQr5vUbGIDWZqaz-2qWvvezqQfdpoMkcPTjHkfWOw1ah4Gmg0NhF0FKtDSLHpkN_DqZ8i-zR7cbIEslS0BKxY-CTAw=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcRguDZfrwFNynVaK_ve1mXkUFHkF7QPgEz3p19DnpFdMhavM_0WcleHw67qcqcjrEyOOQssd5hOxFTPb70dzMssBYGjCws2nsMRxUfWwuzui7j5n6ifAFJlq0URlhz8zqpeX2z=w122-h92-k-no"
   },
   {
    "position": 4,
-   "place_id": "ChIJAWdNvCg9rjsRGtTJ-H1zaMg",
-   "data_id": "0x3bae3d28bc4d6701:0xc868737df8c9d41a",
-   "title": "Swagat Restaurant",
-   "description": "Informal choice for local & Chinese fare. Typical local & Chinese eats including noodles, biryani & curries are offered at this relaxed venue.",
-   "address": "#747, 12th Main Road, 42nd Cross Rd, near Terapanth Bhavan, 3rd Block, Rajajinagar, Bengaluru, Karnataka 560010",
+   "place_id": "ChIJuxfxieE9rjsRdZMmxqUeJG8",
+   "data_id": "0x3bae3de189f117bb:0x6f241ea5c6269375",
+   "title": "Stories Bar & Kitchen - Rajajinagar",
+   "description": "Modern, indoor/outdoor cocktail bar. Trendy bar featuring beer, wine, cocktails, a rooftop terrace & eclectic fusion fare.",
+   "address": "4th Floor, 1st Block, 77, Chord Rd, 1st R Block, Rajajinagar, Yeswanthpur, Bengaluru, Karnataka 560010",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "073490 17687",
-   "rating": 4.3,
-   "reviews": 817,
+   "phone": "080 4680 9322",
+   "rating": 4.1,
+   "reviews": 10272,
    "gps_coordinates": {
-    "latitude": 12.9894094,
-    "longitude": 77.5540537
+    "latitude": 13.0085549,
+    "longitude": 77.5491036
    },
-   "type": "North Indian restaurant",
+   "type": "Restaurant",
    "types": [
-    "North Indian restaurant",
-    "Family restaurant"
+    "Restaurant",
+    "Bar"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 10:30 pm · Opens 11:30 am Mon",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "11:30 am–10:30 pm",
-    "monday": "11:30 am–10:30 pm",
-    "tuesday": "11:30 am–10:30 pm",
-    "wednesday": "11:30 am–10:30 pm",
-    "thursday": "11:30 am–10:30 pm",
-    "friday": "11:30 am–10:30 pm",
-    "saturday": "11:30 am–10:30 pm"
+    "sunday": "12 PM–1 AM",
+    "monday": "12 PM–1 AM",
+    "tuesday": "12 PM–1 AM",
+    "wednesday": "12 PM–1 AM",
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/swagat-restaurant-rajajinagar-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_hXYqllwNuGrx-sfrxF5kl8T3wKL0wvlaFUPjTyFyIujryQqRngNTCWbewqKFfVl-ZwHf-5E223_rdDPPqGUD724AtsP6Z2ob4oM0Uo-ozYPb-Rh0o%3D",
-    "source": "district.in"
+    "link": "https://www.zomato.com/bangalore/stories-bar-kitchen-rajajinagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
       {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNPx-kibbx871WRZyryialN8YfGhSOC_KACGwCWLgfZu5daS04YBy9ZJjjYvIMBIxMfqLCqJZ0bta4GCPKdMOa0Kwl8m_wvZjuXimcne6QwGTjDwAdKzHUqp0KCBYk8lvgIrkw8=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLembkuytCy8zWbuxIXdNYfzBAAR3QxkMP0Pz4W8kGCmN-Coj7m2jso6Sp_BQ50WGrTElc48Hm-dQaPvxBJeLCgNXT6B8UGbxY2UBcUPTSHNzb3AQz1Px4msYIt-ARRbj717bSAN=w122-h92-k-no"
   },
   {
    "position": 5,
+   "place_id": "ChIJCawS47U9rjsRNO_wnS6VCXY",
+   "data_id": "0x3bae3db5e312ac09:0x7609952e9df0ef34",
+   "title": "Kakal Kai Ruchi @ Rajajinagar",
+   "address": "129, 1st Main Road, Dr, Dr Rajkumar Rd, 1st Block, Rajajinagar, Bengaluru, Karnataka 560010",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "094482 81195",
+   "rating": 4.4,
+   "reviews": 4642,
+   "website": "http://kakalkairuchi.com/",
+   "domain": "kakalkairuchi.com",
+   "gps_coordinates": {
+    "latitude": 13.0008722,
+    "longitude": 77.5528211
+   },
+   "type": "South Indian restaurant",
+   "types": [
+    "South Indian restaurant",
+    "North Indian restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "7 AM–11 PM",
+    "monday": "7 AM–11 PM",
+    "tuesday": "7 AM–11 PM",
+    "wednesday": "7 AM–11 PM",
+    "thursday": "7 AM–11 PM",
+    "friday": "7 AM–11 PM",
+    "saturday": "7 AM–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "7 AM–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/kakal-kai-ruchi-rajajinagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeyTkSbdUSky-rtdK2CpoBd_q2ksYiPTRcWgJMkm9diYGr4oFVFIg8zKr1qQPxcCZbgnXbLJ46EaC_e0BYS8hrNiOv9fi46ylSc8Dui3TnX92m76GkaiEUCc8Tt_OtddT_bh-mh=w122-h92-k-no"
+  },
+  {
+   "position": 6,
    "place_id": "ChIJPzvaJTM9rjsROmK-rW3gTTM",
    "data_id": "0x3bae3d3325da3b3f:0x334de06dadbe623a",
    "title": "Narmada Restaurant Rajaji Nagar",
@@ -246,7 +324,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "097430 00329",
    "rating": 4.5,
-   "reviews": 2082,
+   "reviews": 2191,
    "website": "https://cuisine-canvas-8.preview.emergentagent.com/",
    "domain": "cuisine-canvas-8.preview.emergentagent.com",
    "gps_coordinates": {
@@ -258,19 +336,27 @@
     "Andhra restaurant"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 12 am",
+   "hours": "Open · Closes 12 AM",
    "open_hours": {
     "sunday": "Open 24 hours",
-    "monday": "10:30 am–2 am",
-    "tuesday": "10:30 am–2 am",
-    "wednesday": "10:30 am–2 am",
-    "thursday": "10:30 am–2 am",
-    "friday": "10:30 am–2 am",
-    "saturday": "10:30 am–12 am"
+    "monday": "10:30 AM–2 AM",
+    "tuesday": "10:30 AM–2 AM",
+    "wednesday": "10:30 AM–2 AM",
+    "thursday": "10:30 AM–2 AM",
+    "friday": "10:30 AM–2 AM",
+    "saturday": "10:30 AM–12 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10:30 AM–2 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/narmada-rajajinagar-west-bengaluru-698764",
-    "source": "eazydiner.com"
+    "link": "https://www.zomato.com/bangalore/narmada-chain-of-restaurants-rajajinagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -283,185 +369,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOGTR9NQVadW8QuGieMaxBS2sQM2BmRMJkxYTID7aHChorR64VOEdpNOI90kAX0fef4Df9sTHZm5kJe4gZVY4IGN9JigZ0KADiD7VkVENH8NhkgyGKSNNv4uOmqA3c-01IklVhqeg=w163-h92-k-no"
-  },
-  {
-   "position": 6,
-   "place_id": "ChIJZ91TdO09rjsRT_7bJCra_vY",
-   "data_id": "0x3bae3ded7453dd67:0xf6feda2a24dbfe4f",
-   "title": "The Higher Taste Restaurant",
-   "description": "A la carte & buffet yogic Sattvic food. 2-level restaurant in a temple complex serving Sattvic Indian food on banana leaves and buffets.",
-   "address": "Hare Krishna Hill, Chord Rd, inside ISKCON, 1st R Block, Rajajinagar, Bengaluru, Karnataka 560010",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080 2357 5333",
-   "rating": 4.3,
-   "reviews": 2373,
-   "website": "http://iskconhighertaste.com/",
-   "domain": "iskconhighertaste.com",
-   "gps_coordinates": {
-    "latitude": 13.0093447,
-    "longitude": 77.55132449999999
-   },
-   "type": "Vegetarian restaurant",
-   "types": [
-    "Vegetarian restaurant",
-    "Buffet restaurant",
-    "Fine dining restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 10:30 pm · Opens 12 pm Mon",
-   "open_hours": {
-    "sunday": "12–3 pm, 7–10:30 pm",
-    "monday": "12–3 pm, 7–10:30 pm",
-    "tuesday": "12–3 pm, 7–10:30 pm",
-    "wednesday": "12–3 pm, 7–10:30 pm",
-    "thursday": "12–3 pm, 7–10:30 pm",
-    "friday": "12–3 pm, 7–10:30 pm",
-    "saturday": "12–3 pm, 7–10:30 pm"
-   },
-   "reservation": {
-    "link": "https://api.whatsapp.com/send?phone=919738334259",
-    "source": "whatsapp.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "No wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNhkVDrWJqLVX5t_EGVptGM0syVKJ-Tx4bJwPreYCyFa5eHiw0FDpj-2aCHt06hK8M7d-KACNrrFrkFFh7WViVqYDezE6RGPSVgcLMJiFkWNxybNmfguwGfbFqnwQRUAhJfTug2Wg=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd7t8DaDMAdK3XQ069F8MNnEoA0HKMkbOWMmwYBA6kGRPCz_VgMquCXnVqJIpkrulNfiFiPpVnkmQmHv8qa8BCBCDlTwf-zg-CfMuoAYl6DIoxpabQByeuSMTOvgL00iIzbet8KGg=w163-h92-k-no"
   },
   {
    "position": 7,
-   "place_id": "ChIJZzuJfzE9rjsRTD3UiwxOMSI",
-   "data_id": "0x3bae3d317f893b67:0x22314e0c8bd43d4c",
-   "title": "Pari",
-   "address": "75/5, Chord Rd, next to Iskcon Temple, Rajajinagar, Rajajinagar, Bengaluru, Karnataka 560010",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "rating": 4.7,
-   "reviews": 4292,
-   "gps_coordinates": {
-    "latitude": 13.0109551,
-    "longitude": 77.5506056
-   },
-   "type": "Vegetarian restaurant",
-   "types": [
-    "Vegetarian restaurant",
-    "Restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 11 pm · Opens 12 pm Mon",
-   "open_hours": {
-    "sunday": "12–4 pm, 7–11 pm",
-    "monday": "12–4 pm, 7–11 pm",
-    "tuesday": "12–4 pm, 7–11 pm",
-    "wednesday": "12–4 pm, 7–11 pm",
-    "thursday": "12–4 pm, 7–11 pm",
-    "friday": "12–4 pm, 7–11 pm",
-    "saturday": "12–4 pm, 7–11 pm"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/pari-5-rajajinagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_h0r21mUtHb1mEd-L4-bsnE6qC63I0bLUSQc3PPQoJKAIgLZuAEZaw2yKN3BXEAMBEKoz79xWZo7aCNX6BtsMEzD4hP2kK9aYpvQ6xd14PX_dlxLgk%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "No wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNMch6h2mH0GCkiJsYJXq17reKuTM6fmb4dAR0Pk8qWoBQ81Mh9un1U0UYEt1NRWBFMjJsNAc0S73TcPzVQnUFdFnKdQr222ZezeJR4O9LXSwMbBFWE9iyYrCVgwmBxtasTG323BKjipoqv=w122-h92-k-no"
-  },
-  {
-   "position": 8,
-   "place_id": "ChIJuxfxieE9rjsRdZMmxqUeJG8",
-   "data_id": "0x3bae3de189f117bb:0x6f241ea5c6269375",
-   "title": "Stories Bar & Kitchen - Rajajinagar",
-   "description": "Modern, indoor/outdoor cocktail bar. Trendy bar featuring beer, wine, cocktails, a rooftop terrace & eclectic fusion fare.",
-   "address": "4th Floor, 1st Block, 77, Chord Rd, 1st R Block, Rajajinagar, Yeswanthpur, Bengaluru, Karnataka 560086",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080 4680 9322",
-   "rating": 4.1,
-   "reviews": 10255,
-   "gps_coordinates": {
-    "latitude": 13.0085549,
-    "longitude": 77.5491036
-   },
-   "type": "Restaurant",
-   "types": [
-    "Restaurant",
-    "Bar"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 1 am",
-   "open_hours": {
-    "sunday": "12 pm–1 am",
-    "monday": "12 pm–1 am",
-    "tuesday": "12 pm–1 am",
-    "wednesday": "12 pm–1 am",
-    "thursday": "12 pm–1 am",
-    "friday": "Closed",
-    "saturday": "12 pm–1 am"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/stories-bar-kitchen-rajajinagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_ghHGR0MhG7zPw_f3Mukv_JMJF_jkoGwab2q1_GEO6Ppk4UyyWGCRhxGx4eP6qhTIwKRgbX2odxRYU4Z7AzB4X1Tvi81mfjaPVQUC6rPul19hSfMFs%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNa1_F6XvnibD3RJytkfROLAKryPakCHO8N9-NQchVm49yt-IIpITmpH1VcLb3HMZ0B2n23R7NnEoDKbByIB0sbYeufnRZrx2yhn8GVbnPc8i8ENUECvtN_hw2e1Ieq32Toonf3=w122-h92-k-no"
-  },
-  {
-   "position": 9,
    "place_id": "ChIJD14-qzM9rjsR7996OC9QvcY",
    "data_id": "0x3bae3d33ab3e5e0f:0xc6bd502f387adfef",
    "title": "Chulha Chauki da Dhaba | Rajajinagar",
@@ -471,8 +382,8 @@
    "timezone": "Asia/Calcutta",
    "phone": "073497 38051",
    "rating": 4.7,
-   "reviews": 7305,
-   "website": "https://www.chulhachaukidadhaba.com/",
+   "reviews": 7426,
+   "website": "https://www.chulhachaukidadhaba.com/our-branches/rajajinagar/",
    "domain": "chulhachaukidadhaba.com",
    "gps_coordinates": {
     "latitude": 13.0121899,
@@ -491,16 +402,24 @@
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 10:30 pm · Opens 12 pm Mon",
+   "hours": "Open · Closes 3:30 PM · Reopens 7 PM",
    "open_hours": {
-    "sunday": "12–3:30 pm, 7–10:30 pm",
-    "monday": "12–3:30 pm, 7–10:30 pm",
-    "tuesday": "12–3:30 pm, 7–10:30 pm",
-    "wednesday": "12–3:30 pm, 7–10:30 pm",
-    "thursday": "12–3:30 pm, 7–10:30 pm",
-    "friday": "12–3:30 pm, 7–10:30 pm",
-    "saturday": "12–3:30 pm, 7–10:30 pm"
+    "sunday": "12–3:30 PM, 7–10:30 PM",
+    "monday": "12–3:30 PM, 7–10:30 PM",
+    "tuesday": "12–3:30 PM, 7–10:30 PM",
+    "wednesday": "12–3:30 PM, 7–10:30 PM",
+    "thursday": "12–3:30 PM, 7–10:30 PM",
+    "friday": "12–3:30 PM, 7–10:30 PM",
+    "saturday": "12–3:30 PM, 7–10:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3:30 PM, 7–10:30 PM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -512,187 +431,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmN3e-wNOsiKCwcBwXG8FV8BDNmY8au84NDO31ng_Wb-YycknFLbbOa-4o2Hg7yw3qJNMbQCz-Ivp8M9-nAe4316au4B-qk6CW4Czwcw9B2xBZgcPYgcActTqU1xMnZ6JSqge9Y=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLci4-N_XIBT3cNnzxL2g71-XocWDt98QjcjWVB54ni9Vzc5aqEAaBW-WSu7FYMTy2O0wbCdRT2_t-q6GoAWZ3PFtTLaLS4GkDl1s6qKGF0y_JHNtYZp9UsX5hkJp5oFdGTFuyE=w138-h92-k-no"
   },
   {
-   "position": 10,
-   "place_id": "ChIJu3I7G109rjsR-uEJv4W-MAg",
-   "data_id": "0x3bae3d5d1b3b72bb:0x830be85bf09e1fa",
-   "title": "Empire Restaurant Rajajinagar",
-   "address": "702, Modi Hospital Rd, West of Chord Road 2nd Stage, West of Chord Road, Stage 2, Nagapura, Bengaluru, Karnataka 560086",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080 4041 4141",
-   "rating": 4.4,
-   "reviews": 26609,
-   "website": "http://www.hotelempire.in/",
-   "domain": "hotelempire.in",
-   "gps_coordinates": {
-    "latitude": 12.9976134,
-    "longitude": 77.54667479999999
-   },
-   "type": "Non Vegetarian Restaurant",
-   "types": [
-    "Non Vegetarian Restaurant",
-    "Buffet restaurant",
-    "Family restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 2 am",
-   "open_hours": {
-    "sunday": "11 am–2 am",
-    "monday": "11 am–2 am",
-    "tuesday": "11 am–2 am",
-    "wednesday": "11 am–2 am",
-    "thursday": "11 am–2 am",
-    "friday": "11 am–2 am",
-    "saturday": "11 am–2 am"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/easybites-by-empire-rajajinagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_hxaHtnuwLKnLpjwkBEqwkMvUM5J9Jy58FL9kjDjxAYrkN8rGHHmEcOug4b8xzit_00y_VZ0YKwJDBr2NNkeEwaYFZWwFXaeWJNhpj0apQFBPb3h_g%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmPNce1GNt0XIsI3KTEzpoCMs7XG9fKzAs91XfH-O_0QB72jxae74xjZyJ7TfHizAnmO7teZcvBY31bgbebo-pc_eU1TSkId1KwnYRDVFfsQ7e5j29CGa7HLZrRe3i1rPV3OyQ=w163-h92-k-no"
-  },
-  {
-   "position": 11,
-   "place_id": "ChIJO8sFs-Q9rjsRP0IHDscpyi8",
-   "data_id": "0x3bae3de4b305cb3b:0x2fca29c70e07423f",
-   "title": "Jetlag Bar and Grill",
-   "address": "opp. to Sherton Hotel, 6th Block, Rajajinagar, Bengaluru, Karnataka 560010",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080 2337 8007",
-   "rating": 4.1,
-   "reviews": 11299,
-   "gps_coordinates": {
-    "latitude": 13.0122906,
-    "longitude": 77.5540973
-   },
-   "type": "Pub",
-   "types": [
-    "Pub",
-    "Bar & grill"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 1 am",
-   "open_hours": {
-    "sunday": "12 pm–1 am",
-    "monday": "12 pm–1 am",
-    "tuesday": "12 pm–1 am",
-    "wednesday": "12 pm–1 am",
-    "thursday": "12 pm–1 am",
-    "friday": "12 pm–1 am",
-    "saturday": "12 pm–1 am"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/jetlag-rajajinagar-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_gVOfuqaXpazc07As1TeufXSfepRFx76CzNO4P0nALzj8pM7QKEVbiEC1vkVH_AupNJFGCRvoag-F6p-58fpmSFQsw-cFPzvioZXtN5oQ6TV7spSWw%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMBnpEh3fbOKQ1E6eTExH4Uto_hlpYVZCZZhLXF9R-NkTaX7dKCvn64pF8v8NkYcsrFL2k6Ymx7iEHQGotQr6UCa2QsxfbPdcLqIsXlRSfsyrX1tPUq8C1CzuXyn20xTJV8kbYz=w125-h92-k-no"
-  },
-  {
-   "position": 12,
-   "place_id": "ChIJtcHnw3g9rjsROTzAoEmcyQw",
-   "data_id": "0x3bae3d78c3e7c1b5:0xcc99c49a0c03c39",
-   "title": "District 6 - Best German Microbrewery in Bangalore | Pub Rajajinagar",
-   "description": "Rustic-chic German eatery & brewpub. German dishes & beers featured in a European-style microbrewery with woodsy-chic, golden-hued decor.",
-   "address": "G-03, G-04, G-05 26/1, Dr Rajkumar Road, Malleshwaram, Rajajinagar, Bengaluru, Karnataka 560055",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "072599 06666",
-   "rating": 4.4,
-   "reviews": 12619,
-   "website": "https://www.district6.in/",
-   "domain": "district6.in",
-   "gps_coordinates": {
-    "latitude": 13.0124183,
-    "longitude": 77.55475679999999
-   },
-   "type": "Restaurant",
-   "types": [
-    "Restaurant",
-    "Bar",
-    "Beer garden",
-    "Beer hall",
-    "Brewery",
-    "Brewpub",
-    "European restaurant",
-    "German restaurant",
-    "Live music bar",
-    "Pub"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 1 am",
-   "open_hours": {
-    "sunday": "11 am–1 am",
-    "monday": "11 am–1 am",
-    "tuesday": "11 am–1 am",
-    "wednesday": "11 am–1 am",
-    "thursday": "11 am–1 am",
-    "friday": "11 am–1 am",
-    "saturday": "11 am–1 am"
-   },
-   "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/district-6-pub-brewery-and-kitchen-malleshwaram-331921",
-    "source": "eazydiner.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMKXT_LoUCJNaNp_5kiGUjDCVstfzp_LpdPpS07p-7HCniVohBaHcpdw9DGTTagAMZQhvgVT4gx_nDVZ4jeajC1rnQMR3CrCdqU8j5cB8UYiPO8sT8bpauKkRuFi4-rIAjxSqLo=w138-h92-k-no"
-  },
-  {
-   "position": 13,
+   "position": 8,
    "place_id": "ChIJmVIgq2Q9rjsRcX2vudGQ138",
    "data_id": "0x3bae3d64ab205299:0x7fd790d1b9af7d71",
    "title": "Saffron By Sanmanaa - Pure Veg Restaurant",
@@ -702,7 +444,9 @@
    "timezone": "Asia/Calcutta",
    "phone": "079968 50161",
    "rating": 4.5,
-   "reviews": 916,
+   "reviews": 941,
+   "website": "http://saffronbysanmanaa.in/",
+   "domain": "saffronbysanmanaa.in",
    "gps_coordinates": {
     "latitude": 12.9850039,
     "longitude": 77.56001309999999
@@ -714,17 +458,25 @@
    "highlights": [
     "LGBTQ+ friendly"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 8 am Mon",
+   "open_state": "Open",
+   "hours": "Open · Closes 10 PM",
    "open_hours": {
-    "sunday": "8 am–10 pm",
-    "monday": "8 am–10 pm",
-    "tuesday": "8 am–10 pm",
-    "wednesday": "8 am–10 pm",
-    "thursday": "8 am–10 pm",
-    "friday": "8 am–10 pm",
-    "saturday": "8 am–10 pm"
+    "sunday": "8 AM–10 PM",
+    "monday": "8 AM–10 PM",
+    "tuesday": "8 AM–10 PM",
+    "wednesday": "8 AM–10 PM",
+    "thursday": "8 AM–10 PM",
+    "friday": "8 AM–10 PM",
+    "saturday": "8 AM–10 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–10 PM"
+    }
+   ],
    "reservation": {
     "link": "https://www.eazydiner.com/bengaluru/saffron-by-sanmanaa-rajajinagar-west-bengaluru-706374",
     "source": "eazydiner.com"
@@ -756,49 +508,83 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmO6iv8fbj9RWUk2Dce-9VS8z1rmGhDNh57RkI2PfbGq2N9U6N3wOcIBWRSB4pvbYodfl6kqbQXurRFaccrsgpfUhKiAx5nT3PRpaxi5w60u9MSD7FV5tM7nqbksVnPEX4cRMbkaNRPJ-20=w128-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdpsgT3ukfIaB03VVF_P6Tcn-bns5p3tCPzM6VaM-Eq0qLBV0oM_lsCoyaGjnusVvkwYK5DwMNzFpSL95VPLKvmmpxsvPu5vMquE3izfJxsI9QCgLkrGEsPpX3VmyBXe9IE--rQi1I9sx0=w128-h92-k-no"
   },
   {
-   "position": 14,
-   "place_id": "ChIJr6pr9bM9rjsRXRU5AHafQ-4",
-   "data_id": "0x3bae3db3f56baaaf:0xee439f760039155d",
-   "title": "Chowman (Rajajinagar)",
-   "address": "first n block, GROUND FLOOR, SITE N 69, Dr Rajkumar Rd, beside SUBRAMANYA NAGAR, 1st Block, E block, 2nd Stage, Rajajinagar, Bengaluru, Karnataka 560010",
+   "position": 9,
+   "place_id": "ChIJZ91TdO09rjsRT_7bJCra_vY",
+   "data_id": "0x3bae3ded7453dd67:0xf6feda2a24dbfe4f",
+   "title": "The Higher Taste Restaurant",
+   "description": "A la carte & buffet yogic Sattvic food. 2-level restaurant in a temple complex serving Sattvic Indian food on banana leaves and buffets.",
+   "address": "Hare Krishna Hill, Chord Rd, inside ISKCON, 1st R Block, Rajajinagar, Bengaluru, Karnataka 560010",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "092306 19716",
-   "rating": 4.7,
-   "reviews": 624,
-   "website": "https://www.chowman.net/",
-   "domain": "chowman.net",
+   "phone": "080 2357 5333",
+   "rating": 4.3,
+   "reviews": 2383,
+   "website": "http://iskconhighertaste.com/",
+   "domain": "iskconhighertaste.com",
    "gps_coordinates": {
-    "latitude": 13.0030026,
-    "longitude": 77.5533006
+    "latitude": 13.0093447,
+    "longitude": 77.55132449999999
    },
-   "type": "Chinese restaurant",
+   "type": "Vegetarian restaurant",
    "types": [
-    "Chinese restaurant"
+    "Vegetarian restaurant",
+    "Buffet restaurant",
+    "Fine dining restaurant"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 11 pm · Opens 11:45 am Mon",
+   "hours": "Closes soon · 3 PM · Reopens 7 PM",
    "open_hours": {
-    "sunday": "11:45 am–5 pm, 5:45–11 pm",
-    "monday": "11:45 am–5 pm, 5:45–11 pm",
-    "tuesday": "11:45 am–5 pm, 5:45–11 pm",
-    "wednesday": "11:45 am–5 pm, 5:45–11 pm",
-    "thursday": "11:45 am–5 pm, 5:45–11 pm",
-    "friday": "11:45 am–5 pm, 5:45–11 pm",
-    "saturday": "11:45 am–5 pm, 5:45–11 pm"
+    "sunday": "12–3 PM, 7–10:30 PM",
+    "monday": "12–3 PM, 7–10:30 PM",
+    "tuesday": "12–3 PM, 7–10:30 PM",
+    "wednesday": "12–3 PM, 7–10:30 PM",
+    "thursday": "12–3 PM, 7–10:30 PM",
+    "friday": "12–3 PM, 7–10:30 PM",
+    "saturday": "12–3 PM, 7–10:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3 PM, 7–10:30 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/chowman-rajajinagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_j60ILhP2C9BLVctbKFwVGBRqpKWa_GCv-d4RhvhQmOPXMPYy_DF4lEiR2k1RzwX1mpS5CYvBEkFtsCeddJ1JvyetSchD3OsVBEOjVoTWMwxR2zibY%3D",
-    "source": "district.in"
+    "link": "https://bit.ly/447w4r9",
+    "source": "bit.ly"
    },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMYLQJg_2n47k3B86EcYYcg24pmOS0fsFdV7Ch4Oe4tTWhJpyfdhqhKZPEm3_hLHbBxSxtl2xgkKHoLv2YpenyCjCUSfr0Z_k_jyujsFVF6qeGrqRUoO1bbHM0UXvrNC3BUQnn8XAc_2aqu=w122-h92-k-no"
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "No wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdSXvLmshvuCKUyeejo6EpalND5GbAXbdy8ojFXMw0tJky2wQDTpkGIM1hTSnxCR5nk72MlhUOt2t-j6zIVM65qHeJTCVkoUCETUOW3xtIxUSu0-fcTx10sXqdbXi02qgt1zMXvAg=w122-h92-k-no"
   },
   {
-   "position": 15,
+   "position": 10,
    "place_id": "ChIJiaW92co9rjsRd9w1SYpuYYM",
    "data_id": "0x3bae3dcad9bda589:0x83616e8a4935dc77",
    "title": "Sicilia Point (Italian restaurant). Pure Veg",
@@ -808,7 +594,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "091108 74168",
    "rating": 4.5,
-   "reviews": 1097,
+   "reviews": 1114,
    "gps_coordinates": {
     "latitude": 12.985771,
     "longitude": 77.5519485
@@ -818,19 +604,27 @@
     "Italian restaurant"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 11 pm · Opens 11 am Mon",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "sunday": "11 am–11 pm",
-    "monday": "11 am–11 pm",
-    "tuesday": "11 am–11 pm",
-    "wednesday": "11 am–11 pm",
-    "thursday": "11 am–11 pm",
-    "friday": "11 am–11 pm",
-    "saturday": "11 am–11 pm"
+    "sunday": "11 AM–11 PM",
+    "monday": "11 AM–11 PM",
+    "tuesday": "11 AM–11 PM",
+    "wednesday": "11 AM–11 PM",
+    "thursday": "11 AM–11 PM",
+    "friday": "11 AM–11 PM",
+    "saturday": "11 AM–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–11 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/sicilia-point-rajajinagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_gyI1qFiEzDz8ZfVt_f0AkA2vCyFZPIux5RwNf-6q58ND4QwdgC4d7lO-Zdu3k4EqnNiOau-SS6Df9FwUpcjBP54wKMgfNvTB-fufBiLChr5T5pkjk%3D",
-    "source": "district.in"
+    "link": "https://www.zomato.com/bangalore/sicilia-point-rajajinagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -843,44 +637,50 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMbqZvIOzXZ6YmHEoh_c951oLvnINbL7ShQz04WI0fbKjygm22z8it2a8EjAhbdaUkz5dytEZpTbzXeRQNARhPVo6CWtpzmHSBliKgCejVcNAQfYmG9vMuAnMHI9wdvB_D10YBYtdPQbfgs=w80-h106-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLffHTXBJEKkKfUEjL_Xm47XsHhY28Q3C2WCyyHqLm_QB-KKWQzGTFRQekZD0qvY2i3845KhnrPr6WDY5wS2_a6BPaa_yQgG4tAL1yN3PozL0It_eKnMSabg7qoWDHc3Xg4OSUyu=w122-h92-k-no"
   },
   {
-   "position": 16,
-   "place_id": "ChIJCawS47U9rjsRNO_wnS6VCXY",
-   "data_id": "0x3bae3db5e312ac09:0x7609952e9df0ef34",
-   "title": "Kakal Kai Ruchi @ Rajajinagar",
-   "address": "129, 1st Main Road, Dr, Dr Rajkumar Rd, 1st Block, Rajajinagar, Bengaluru, Karnataka 560010",
+   "position": 11,
+   "place_id": "ChIJZzuJfzE9rjsRTD3UiwxOMSI",
+   "data_id": "0x3bae3d317f893b67:0x22314e0c8bd43d4c",
+   "title": "Pari",
+   "address": "75/5, Chord Rd, next to Iskcon Temple, Rajajinagar, Rajajinagar, Bengaluru, Karnataka 560010",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "094482 81195",
-   "rating": 4.4,
-   "reviews": 4597,
-   "website": "http://kakalkairuchi.com/",
-   "domain": "kakalkairuchi.com",
+   "phone": "080061 00656",
+   "rating": 4.7,
+   "reviews": 5173,
    "gps_coordinates": {
-    "latitude": 13.0008722,
-    "longitude": 77.5528211
+    "latitude": 13.0109551,
+    "longitude": 77.5506056
    },
-   "type": "South Indian restaurant",
+   "type": "Vegetarian restaurant",
    "types": [
-    "South Indian restaurant",
-    "North Indian restaurant"
+    "Vegetarian restaurant",
+    "Restaurant"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 11 pm · Opens 7 am Mon",
+   "hours": "Open · Closes 4 PM · Reopens 7 PM",
    "open_hours": {
-    "sunday": "7 am–11 pm",
-    "monday": "7 am–11 pm",
-    "tuesday": "7 am–11 pm",
-    "wednesday": "7 am–11 pm",
-    "thursday": "7 am–11 pm",
-    "friday": "7 am–11 pm",
-    "saturday": "7 am–11 pm"
+    "sunday": "12–4 PM, 7–11 PM",
+    "monday": "12–4 PM, 7–11 PM",
+    "tuesday": "12–4 PM, 7–11 PM",
+    "wednesday": "12–4 PM, 7–11 PM",
+    "thursday": "12–4 PM, 7–11 PM",
+    "friday": "12–4 PM, 7–11 PM",
+    "saturday": "12–4 PM, 7–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–4 PM, 7–11 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.zomato.com/bangalore/kakal-kai-ruchi-rajajinagar-bangalore/book?utm_source=rwg&dineIn-st={availability_slot_start_seconds}&ctx_covers={resources_party_size}",
+    "link": "https://www.zomato.com/bangalore/pari-5-rajajinagar-bangalore/book?utm_source=rwg",
     "source": "zomato.com"
    },
    "extensions": [
@@ -892,16 +692,88 @@
        "value": "Has wheelchair-accessible seating"
       },
       {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
        "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
+       "value": "No wheelchair-accessible toilet"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLey7Ctj6kj0saUY560Kuw85EZdCsfg5tfIDVnadvd7PrVKRzUW93O9CXq0wUZh_f5YJPdcywSKwQXP0qRDq7aDVEeiaiFSlZ7UI09amrlHxtL3Cc1fKOs_NfQcAFlb1OcOoPmuI=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcFaumZh3EkuwxId3ULNm12pmKAS3HKvjLsGzKphFhnF02EMeHNXF3uxTTB9YVxSdqlY02tNqP5YpJQcVimmC6YDZ75xpV9LPkcs89D-Ojc0HuQee-W-nLTdcu1Qhlgnx8FbgLPCPZzdU0l=w163-h92-k-no"
   },
   {
-   "position": 17,
+   "position": 12,
+   "place_id": "ChIJu3I7G109rjsR-uEJv4W-MAg",
+   "data_id": "0x3bae3d5d1b3b72bb:0x830be85bf09e1fa",
+   "title": "Empire Restaurant Rajajinagar",
+   "address": "702, Modi Hospital Rd, West of Chord Road 2nd Stage, West of Chord Road, Stage 2, Nagapura, Bengaluru, Karnataka 560086",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "080 4041 4141",
+   "rating": 4.4,
+   "reviews": 27197,
+   "website": "http://www.hotelempire.in/",
+   "domain": "hotelempire.in",
+   "gps_coordinates": {
+    "latitude": 12.9976134,
+    "longitude": 77.54667479999999
+   },
+   "type": "Non Vegetarian Restaurant",
+   "types": [
+    "Non Vegetarian Restaurant",
+    "Buffet restaurant",
+    "Family restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 2 AM",
+   "open_hours": {
+    "sunday": "11 AM–2 AM",
+    "monday": "11 AM–2 AM",
+    "tuesday": "11 AM–2 AM",
+    "wednesday": "11 AM–2 AM",
+    "thursday": "11 AM–2 AM",
+    "friday": "11 AM–2 AM",
+    "saturday": "11 AM–2 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–2 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/easybites-by-empire-rajajinagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYYX1CI3fwzdotL1eNNkJFpX_SUsCFjaAdr8hjehUkWXkK6d3eUNhnQVWv5l1qDmwjLZ0HXWgyXOiF9FmyHy01T6x8eBHDKIFAbA6UdXy72_zT2lKPs%3D",
+    "source": "district.in"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeh8WdqMb2slFmVMBuL6526pICttxKpKr11HgHwrUpKMOvScibyIbUwwXiYu3R-whsVLbkWKBK0OVy6Q53ykDRn6kJgInVfz4voDFiOSuO4VtSLwitY-2BhVZe0Z3j32oCpzw=w163-h92-k-no"
+  },
+  {
+   "position": 13,
    "place_id": "ChIJYTZqxO09rjsRNghCRQUplz4",
    "data_id": "0x3bae3dedc46a3661:0x3e97290545420836",
    "title": "1947 Restaurant",
@@ -912,7 +784,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "080 4132 1947",
    "rating": 4.1,
-   "reviews": 5738,
+   "reviews": 5748,
    "gps_coordinates": {
     "latitude": 12.9835657,
     "longitude": 77.5487679
@@ -925,19 +797,27 @@
     "Vegetarian restaurant"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 10:30 pm · Opens 12 pm Mon",
+   "hours": "Open · Closes 3:30 PM · Reopens 7 PM",
    "open_hours": {
-    "sunday": "12–3:30 pm, 7–10:30 pm",
-    "monday": "12–3:30 pm, 7–10:30 pm",
-    "tuesday": "12–3:30 pm, 7–10:30 pm",
-    "wednesday": "12–3:30 pm, 7–10:30 pm",
-    "thursday": "12–3:30 pm, 7–10:30 pm",
-    "friday": "12–3:30 pm, 7–10:30 pm",
-    "saturday": "12–3:30 pm, 7–10:30 pm"
+    "sunday": "12–3:30 PM, 7–10:30 PM",
+    "monday": "12–3:30 PM, 7–10:30 PM",
+    "tuesday": "12–3:30 PM, 7–10:30 PM",
+    "wednesday": "12–3:30 PM, 7–10:30 PM",
+    "thursday": "12–3:30 PM, 7–10:30 PM",
+    "friday": "12–3:30 PM, 7–10:30 PM",
+    "saturday": "12–3:30 PM, 7–10:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3:30 PM, 7–10:30 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/1947-rajajinagar-335309",
-    "source": "eazydiner.com"
+    "link": "http://www.1947restaurant.com/contact-us",
+    "source": "1947restaurant.com"
    },
    "extensions": [
     {
@@ -954,7 +834,275 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmPMcFtyM1I10ogaPkD4dqagyVXXZFQ3vXSsbuXW92ymQvUfxy2-AP9Sfhp4SiPOP2hV6HTFo0QQhdbEa7sJrku_6rUGPbHsDdmf3m6HJBcAGGRPBM_mCXaHiOoVwCgRjCZXobX8=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfvUfxg_cVBRQzmllVaEUyc5JYEQb6MbrecSNOeUCe4rS_qyqswhML7cVLAHENeDOGVplkoDgF7CHO8AKMOVAEk5ajn-7-TjDJj5VSj7onNsO4g85y7xNw5DDqUTufArD-hFGGj=w138-h92-k-no"
+  },
+  {
+   "position": 14,
+   "place_id": "ChIJr6pr9bM9rjsRXRU5AHafQ-4",
+   "data_id": "0x3bae3db3f56baaaf:0xee439f760039155d",
+   "title": "Chowman (Rajajinagar)",
+   "address": "first n block, GROUND FLOOR, SITE N 69, Dr Rajkumar Rd, beside SUBRAMANYA NAGAR, 1st Block, E block, 2nd Stage, Rajajinagar, Bengaluru, Karnataka 560010",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "092306 19716",
+   "rating": 4.7,
+   "reviews": 763,
+   "website": "https://www.chowman.net/",
+   "domain": "chowman.net",
+   "gps_coordinates": {
+    "latitude": 13.0030026,
+    "longitude": 77.5533006
+   },
+   "type": "Chinese restaurant",
+   "types": [
+    "Chinese restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 5 PM · Reopens 5:45 PM",
+   "open_hours": {
+    "sunday": "11:45 AM–5 PM, 5:45–11 PM",
+    "monday": "11:45 AM–5 PM, 5:45–11 PM",
+    "tuesday": "11:45 AM–5 PM, 5:45–11 PM",
+    "wednesday": "11:45 AM–5 PM, 5:45–11 PM",
+    "thursday": "11:45 AM–5 PM, 5:45–11 PM",
+    "friday": "11:45 AM–5 PM, 5:45–11 PM",
+    "saturday": "11:45 AM–5 PM, 5:45–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:45 AM–5 PM, 5:45–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/chowman-rajajinagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYaWEbo-yxuGMCd4i2ugUGUFVo3CkliPZjocSTJ-n-vCTwjEib-78M2sOnv_RFGt7qAKp7O315jLxEkUvnx_eFcy1_6xgD3ryuge_1_0vPnooiTdV9s%3D",
+    "source": "district.in"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfly5LxJ0OV4Q6W9Xl3TN0xKe1Of_P04-3EJ5DoJihPHUtInsXlWfqE0CgE_7gBie8KTR9l_UJwNWyQ344IouM2zETbMBsAIlnMrrh97gijLq1kbiCPXrz238MFK2ZdVnRV9FkxOOMRqfIG=w122-h92-k-no"
+  },
+  {
+   "position": 15,
+   "place_id": "ChIJ5xrlwng9rjsRxHEVifI7ViQ",
+   "data_id": "0x3bae3d78c2e51ae7:0x24563bf2891571c4",
+   "title": "The Persian Terrace",
+   "description": "Rooftop space for Middle Eastern cuisine. Glamorous rooftop restaurant dishing Middle Eastern classics amid chic, Persian-inspired decor.",
+   "address": "4th Floor, 26/1, Dr Rajkumar Rd, Rajajinagar, Bengaluru, Karnataka 560055",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "080 4252 1000",
+   "rating": 4.4,
+   "reviews": 1217,
+   "website": "https://www.sevenrooms.com/reservations/thepersianterraceblrgs/marriott-com",
+   "domain": "sevenrooms.com",
+   "gps_coordinates": {
+    "latitude": 13.0124946,
+    "longitude": 77.5552197
+   },
+   "type": "Persian restaurant",
+   "types": [
+    "Persian restaurant",
+    "Middle Eastern restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Closed",
+   "hours": "Closed · Opens 6 PM",
+   "open_hours": {
+    "sunday": "6–11:30 PM",
+    "monday": "6–11:30 PM",
+    "tuesday": "6–11:30 PM",
+    "wednesday": "6–11:30 PM",
+    "thursday": "6–11:30 PM",
+    "friday": "6–11:30 PM",
+    "saturday": "6–11:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "6–11:30 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://api.whatsapp.com/message/ETTQRLLB2N4BK1",
+    "source": "whatsapp.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc-PGms9F1DPcfXum-NK_yiK36NSH826w97g9YO1Z1iQ27LyqOcY2MWdWo233jL1-5E3d-QNNOnHIhIbjJrDpCtPoRn1Udp-TOYgZgeGHlwc8Fpsgbds0NNXMDvEnXKIm2YRV0E=w138-h92-k-no"
+  },
+  {
+   "position": 16,
+   "place_id": "ChIJHSEbZec9rjsRurDKrQvxrqw",
+   "data_id": "0x3bae3de7651b211d:0xacaef10badcab0ba",
+   "title": "Kapoor's Cafe Rajajinagar",
+   "address": "117, 1st Block, 1st Main Road, Dr Rajkumar Rd, Rajajinagar, Bengaluru, Karnataka 560010",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "097398 00012",
+   "rating": 4.1,
+   "reviews": 3709,
+   "website": "https://www.instagram.com/kapoorscafe_rajajinagar/",
+   "domain": "instagram.com",
+   "gps_coordinates": {
+    "latitude": 12.9994625,
+    "longitude": 77.5525342
+   },
+   "type": "Punjabi restaurant",
+   "types": [
+    "Punjabi restaurant",
+    "Restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10:40 PM",
+   "open_hours": {
+    "sunday": "11 AM–10:40 PM",
+    "monday": "11 AM–10:30 PM",
+    "tuesday": "11 AM–10:40 PM",
+    "wednesday": "11 AM–10:40 PM",
+    "thursday": "11 AM–10:40 PM",
+    "friday": "11 AM–10:40 PM",
+    "saturday": "11 AM–10:40 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–10:40 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdSLkOI7l07SpLOX_G6rDi1FSUWGPCwOOpBJK5v8fYIiH6Ubf1pWBnDKWjXClhWD8yVqEzIWHBLlYGzPgQql4QVFEPnkCPYwCfzomZUXuLrx9hyzu1uIOmj15SMqK8Vnr7IKj-y7Q=w122-h92-k-no"
+  },
+  {
+   "position": 17,
+   "place_id": "ChIJtcHnw3g9rjsROTzAoEmcyQw",
+   "data_id": "0x3bae3d78c3e7c1b5:0xcc99c49a0c03c39",
+   "title": "District 6 - Best German Microbrewery in Bangalore | Pub Rajajinagar",
+   "description": "Rustic-chic German eatery & brewpub. German dishes & beers featured in a European-style microbrewery with woodsy-chic, golden-hued decor.",
+   "address": "G-03, G-04, G-05 26/1, Dr Rajkumar Road, Malleshwaram, Rajajinagar, Bengaluru, Karnataka 560055",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "072599 06666",
+   "rating": 4.4,
+   "reviews": 12978,
+   "website": "https://www.district6.in/",
+   "domain": "district6.in",
+   "gps_coordinates": {
+    "latitude": 13.0124183,
+    "longitude": 77.55475679999999
+   },
+   "type": "Restaurant",
+   "types": [
+    "Restaurant",
+    "Bar",
+    "Beer garden",
+    "Beer hall",
+    "Brewery",
+    "Brewpub",
+    "European restaurant",
+    "German restaurant",
+    "Live music bar",
+    "Pub"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
+   "open_hours": {
+    "sunday": "11 AM–1 AM",
+    "monday": "11 AM–1 AM",
+    "tuesday": "11 AM–1 AM",
+    "wednesday": "11 AM–1 AM",
+    "thursday": "11 AM–1 AM",
+    "friday": "11 AM–1 AM",
+    "saturday": "11 AM–1 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–1 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.eazydiner.com/bengaluru/district-6-pub-brewery-and-kitchen-malleshwaram-331921",
+    "source": "eazydiner.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe-rekM52QZrmgX4Q8CjA_gpKNY7RVj4a1i6dvecqYo6yVn_zEOofCC4UYArWxbcSz1ctl4Va-ND4dheqBC_0nPLEm1vBxOF-qII63JeR5jFFRFslGk6D7NBRUss9CvySVGT-JM=w138-h92-k-no"
   },
   {
    "position": 18,
@@ -967,7 +1115,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "096060 16918",
    "rating": 4.2,
-   "reviews": 2695,
+   "reviews": 2714,
    "website": "https://kdhrajajinagar.com/",
    "domain": "kdhrajajinagar.com",
    "gps_coordinates": {
@@ -984,18 +1132,26 @@
     "Identifies as women-owned"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 12 am",
+   "hours": "Open · Closes 12 AM",
    "open_hours": {
-    "sunday": "11 am–12 am",
-    "monday": "11 am–11 pm",
-    "tuesday": "11 am–11 pm",
-    "wednesday": "11 am–11 pm",
-    "thursday": "11 am–11 pm",
-    "friday": "11 am–11 pm",
-    "saturday": "11 am–12 am"
+    "sunday": "11 AM–12 AM",
+    "monday": "11 AM–11 PM",
+    "tuesday": "11 AM–11 PM",
+    "wednesday": "11 AM–11 PM",
+    "thursday": "11 AM–11 PM",
+    "friday": "11 AM–11 PM",
+    "saturday": "11 AM–12 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–11 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/kake-di-hatti-rajajinagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_hHfD33h_T9W7cpfwo3kCyw96s7mOIxJjQYRsuoPAt8WMHDVf9dV_h1445ucGubshq0JMD7T5rwg0EtN55W_7jjrwK3kIHru9cMz3o5gvF6jHzpy-8%3D",
+    "link": "https://www.district.in/dining/bangalore/kake-di-hatti-rajajinagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYb0KroSl7ozIaAcoscghg9-TTSY6QB7K6s7QaWRej08tx3mTXQx1aU84pWszvvLZS56EW8-XRRkh5I2TM1ITts-ICxPYGLAAulzw--OsT9siUVh25o%3D",
     "source": "district.in"
    },
    "extensions": [
@@ -1025,53 +1181,58 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcPNj6uNdFfjYVkJSlDwdZc7Fm9x69K-vgYeF2CGvqHC21lePyNhrBf4Ab4_TYer32PkNc3vG-L7KyHpQ0BTGU4_mKJYkvDXCI7DJ8IcThby2UXMykM5s60mqIYnYE0Mq109XHpjA=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfrtbNdaByx8AJHJCGf-TrQuIkEWdiFeeKDj6GYsPg1AHGSwnnDgwaPYhZxXli6ojA64_s7vu-24drk7MWKBrp-epzZNcRXSkxPfCoNYbdf_ippIIWsxDJVweZhVE_BYLplq7zcZw=w122-h92-k-no"
   },
   {
    "position": 19,
-   "place_id": "ChIJHSEbZec9rjsRurDKrQvxrqw",
-   "data_id": "0x3bae3de7651b211d:0xacaef10badcab0ba",
-   "title": "Kapoor's Cafe Rajajinagar",
-   "address": "117, 1st Block, 1st Main Road, Dr Rajkumar Rd, Rajajinagar, Bengaluru, Karnataka 560010",
+   "place_id": "ChIJf1Vb85A9rjsRDz6J590oIq8",
+   "data_id": "0x3bae3d90f35b557f:0xaf2228dde7893e0f",
+   "title": "Sea Route",
+   "description": "Varied Mangalorean fine dining venue. Restaurant with a range of Mangalorean fish & vegetarian dishes served in a smart space.",
+   "address": "1st Floor, MK Towers, No. 725, Modi Hospital Rd, 1st Stage, Manjunath Nagar, Rajajinagar, Bengaluru, Karnataka 560010",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "097398 00012",
-   "rating": 4.1,
-   "reviews": 3667,
-   "website": "https://www.instagram.com/kapoorscafe_rajajinagar/",
-   "domain": "instagram.com",
+   "phone": "080 4122 2292",
+   "rating": 4.2,
+   "reviews": 3214,
+   "is_unclaimed_listing": true,
    "gps_coordinates": {
-    "latitude": 12.9994625,
-    "longitude": 77.5525342
+    "latitude": 12.9972038,
+    "longitude": 77.5472558
    },
-   "type": "Punjabi restaurant",
+   "type": "Seafood restaurant",
    "types": [
-    "Punjabi restaurant",
-    "Restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
+    "Seafood restaurant",
+    "Bar"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 10:40 pm · Opens 11 am Mon",
+   "hours": "Open · Closes 3:30 PM · Reopens 6:30 PM",
    "open_hours": {
-    "sunday": "11 am–10:40 pm",
-    "monday": "11 am–10:30 pm",
-    "tuesday": "11 am–10:40 pm",
-    "wednesday": "11 am–10:40 pm",
-    "thursday": "11 am–10:40 pm",
-    "friday": "11 am–10:40 pm",
-    "saturday": "11 am–10:40 pm"
+    "sunday": "10:30 AM–3:30 PM, 6:30–11:30 PM",
+    "monday": "10:30 AM–3:30 PM, 6:30–11:30 PM",
+    "tuesday": "10:30 AM–3:30 PM, 6:30–11:30 PM",
+    "wednesday": "10:30 AM–3:30 PM, 6:30–11:30 PM",
+    "thursday": "10:30 AM–3:30 PM, 6:30–11:30 PM",
+    "friday": "10:30 AM–3:30 PM, 6:30–11:30 PM",
+    "saturday": "10:30 AM–3:30 PM, 6:30–11:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10:30 AM–3:30 PM, 6:30–11:30 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/sea-route-rajajinagar/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYbuVGK4EuFRkWSFxy8kEUegA9u10Io_eos5-o3p8pR0N3tLYzZq5dp5HykpowbY7AiWM238zCejXkRopDylRNtMK-0bSw%3D%3D",
+    "source": "district.in"
    },
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
       {
        "title": "Wheelchair-accessible car park",
        "value": "No wheelchair-accessible car park"
@@ -1079,64 +1240,55 @@
       {
        "title": "Wheelchair-accessible entrance",
        "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmPUQeduG3RQIX7VFKDcncF7peufBKmsF573xhCiu_jpLBvvhAP8bDW_xIBGwPHxlgcU0s23lkUL-WOu24QIRMYHBWDVoGjoIknuaxvkC4E6tgbr04GeHdq7n6ynSPbHj5vrtH_KNg=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdu0AcBmd-5z__NegPwE7Zmf7JszdFJw70lnwn5MxIxmCCXfU2ocsK8p4cQRH2AGN7eewlaVehPnAujwjtQd3D30SCL_uGRTTY85rm76iv27mbM2_rNqz6WR5Ar_hQ77JqSMMtL=w122-h92-k-no"
   },
   {
    "position": 20,
-   "place_id": "ChIJuzxdAgA9rjsRSN1yZ0zPlJw",
-   "data_id": "0x3bae3d00025d3cbb:0x9c94cf4c6772dd48",
-   "title": "Bombay Brasserie - Orion Mall - Rajajinagar",
-   "address": "Unit UG-24, Orion Mall, Brigade Gateway, Dr Rajkumar Rd, Rajajinagar, Bengaluru, Karnataka 560055",
+   "place_id": "ChIJQ1YfNUA9rjsR_gDepzxs_o4",
+   "data_id": "0x3bae3d40351f5643:0x8efe6c3ca7de00fe",
+   "title": "Rajajinagar food joint",
+   "address": "59th B Cross Rd, 4N Block, Yashoda Nagar, Rajajinagar, Bengaluru, Karnataka 560023",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "074115 65806",
-   "rating": 4.7,
-   "reviews": 1678,
-   "website": "https://bombaybrasserie.in/",
-   "domain": "bombaybrasserie.in",
+   "rating": 4.8,
+   "reviews": 31,
    "gps_coordinates": {
-    "latitude": 13.0107361,
-    "longitude": 77.55537679999999
+    "latitude": 12.9829035,
+    "longitude": 77.5613651
    },
-   "type": "Modern Indian restaurant",
+   "type": "Non Vegetarian Restaurant",
    "types": [
-    "Modern Indian restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
+    "Non Vegetarian Restaurant"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 10:30 pm · Opens 11:45 am Mon",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "sunday": "11:45 am–10:30 pm",
-    "monday": "11:45 am–10:30 pm",
-    "tuesday": "11:45 am–10:30 pm",
-    "wednesday": "11:45 am–10:30 pm",
-    "thursday": "11:45 am–10:30 pm",
-    "friday": "11:45 am–10:30 pm",
-    "saturday": "11:45 am–10:30 pm"
+    "sunday": "12:30–11 PM",
+    "monday": "12–11 PM",
+    "tuesday": "12:30–11 PM",
+    "wednesday": "12:30–11 PM",
+    "thursday": "12:30–11 PM",
+    "friday": "12:30–11 PM",
+    "saturday": "12:30–11 PM"
    },
-   "reservation": {
-    "link": "https://widget.reservego.co/reserveBrands/64b8d1846fb5aed64bab6d82?source=9&city=Bangalore&cityselector=fixed",
-    "source": "reservego.co"
-   },
-   "extensions": [
+   "holiday_hours": [
     {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12:30–11 PM"
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNDqaDAIlSoGgZjmAQgCWxV_VwNcH80iNCxtwAWfgYh7r4__8E8iVHNZjjqniwT2X5G8p6BT8kiszxsh4Na3mrRag6pnqZ9xwzfsvUejxTMWgWh4vNI4cilXkC90TLpoR19-0RX8A=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd4Hlnbr-ORdUvYt3STthpfi9_9SoCM4M2RjQ4J624_ySIHGKWMpwbadx-YHQ7xTO3DTVQagn4WOiLtTXwPuDRNmZvgFx5IjbjOanAfvQdjV-8iqCIOzf-oVOhoeQDpdut-0RtAhPIEH90Z=w80-h177-k-no"
   }
  ]
 }

@@ -3,42 +3,188 @@
  "ll": "@13.0077,77.5694,14z",
  "page": 2,
  "engine": "google_maps",
- "fetchedAt": "2026-10-04T18:41:57.804Z",
+ "fetchedAt": "2026-11-22T08:38:58.542Z",
  "results": [
   {
    "position": 1,
-   "place_id": "ChIJ-TFJLF4XrjsRCQ8lF_CsW5g",
-   "data_id": "0x3bae175e2c4931f9:0x985bacf017250f09",
-   "title": "Old School Cafe",
-   "address": "16th Cross, 8th Main Rd, Bengaluru, Karnataka 560003",
+   "place_id": "ChIJSxCIZy4WrjsRxd8dFzNSL_M",
+   "data_id": "0x3bae162e6788104b:0xf32f5233171ddfc5",
+   "title": "Café Coffee Day",
+   "address": "Ground Floor, No. 225 & 226, 14th Cross, Sampige Rd, Malleshwaram, Bengaluru, Karnataka 560003",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "rating": 4.5,
-   "reviews": 54,
+   "phone": "1800 102 5093",
+   "rating": 4,
+   "reviews": 926,
+   "website": "https://www.cafecoffeeday.com/",
+   "domain": "cafecoffeeday.com",
    "gps_coordinates": {
-    "latitude": 13.0067509,
-    "longitude": 77.564041
+    "latitude": 13.0045786,
+    "longitude": 77.5711649
    },
    "type": "Cafe",
    "types": [
-    "Cafe"
+    "Cafe",
+    "Coffee shop",
+    "Takeout restaurant",
+    "Pastry shop",
+    "Restaurant",
+    "Sandwich shop"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am",
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11:45 PM",
    "open_hours": {
-    "monday": "11 am–12 am",
-    "tuesday": "11 am–12 am",
-    "wednesday": "11 am–12 am",
-    "thursday": "11 am–12 am",
-    "friday": "11 am–12 am",
-    "saturday": "11 am–12 am",
-    "sunday": "11 am–12 am"
+    "sunday": "7:30 AM–11:45 PM",
+    "monday": "7:30 AM–11:45 PM",
+    "tuesday": "7:30 AM–11:45 PM",
+    "wednesday": "7:30 AM–11:45 PM",
+    "thursday": "7:30 AM–11:45 PM",
+    "friday": "7:30 AM–11:45 PM",
+    "saturday": "7:30 AM–11:45 PM"
    },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdbbQqV7_PMienIo3B_8e-Fkq9So6RoUgFGIPTVqpVkbwL0XcH-aqNrYkk1myEWkQFEuLdtgTzZpVa9Vr0IKdoogZKod4NP8BJkmRNmiO08fPLSoDTvaIf1pHkZj0Ob6qyu02A2FS5F_Z0=w80-h106-k-no"
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "7:30 AM–11:45 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/cafe-coffee-day-malleshwaram-bangalore-7044/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLew34Yem8FdWw0yRP3ysuGLvpk6ECs3d_vGYqaMjIgrS1yhjXY4E6ko0V-djoXdgVSOWIp4VD0ujDWX-KOP4ui1rvAjRAR2f8AEyOGm9g4EGE7ud1VycMrYG1_FJYNg_D8rmv9S=w163-h92-k-no"
   },
   {
    "position": 2,
+   "place_id": "ChIJXQ1YRC4WrjsRE8K4he6GLDw",
+   "data_id": "0x3bae162e44580d5d:0x3c2c86ee85b8c213",
+   "title": "Kalmane Koffees",
+   "address": "1, Sampige Rd, Malleshwaram, Bengaluru, Karnataka 560003",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "096063 12008",
+   "rating": 3.9,
+   "reviews": 616,
+   "website": "https://www.kalmanekoffees.com/",
+   "domain": "kalmanekoffees.com",
+   "gps_coordinates": {
+    "latitude": 12.991663,
+    "longitude": 77.5708191
+   },
+   "type": "Coffee shop",
+   "types": [
+    "Coffee shop",
+    "Coffee roastery"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10 PM",
+   "open_hours": {
+    "sunday": "10 AM–10 PM",
+    "monday": "10 AM–10 PM",
+    "tuesday": "10 AM–10 PM",
+    "wednesday": "10 AM–10 PM",
+    "thursday": "10 AM–10 PM",
+    "friday": "10 AM–10 PM",
+    "saturday": "10 AM–10 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10 AM–10 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/kalmane-koffees-malleshwaram/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYZQ2zoJhjYAvD6qXcuaDNMI8q3HtFP0atc_k2JhQBnZGdjAVWlTZHCkOUy50K1dzkXh3fxq5SRj2VdbvMIjpktAOh7Da9pM_p27xtZCj7WfjGzUJKM%3D",
+    "source": "district.in"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfYlWr9FM-IvgkiQFUQfI_VbkhBq9Szlkt4PjNaDVBXL1Y2Z4gs_wOPUam2NwLtqghWPE3XjZ20g7PQ-QCzGIREh11sHMSSPITxg3iaVzCzT9qul8a13YfXNi2Wz_3HUoqQKpCy=w163-h92-k-no"
+  },
+  {
+   "position": 3,
+   "place_id": "ChIJo9_ZwCAXrjsR1eHmtSpaAnI",
+   "data_id": "0x3bae1720c0d9dfa3:0x72025a2ab5e6e1d5",
+   "title": "Chaayos Cafe | Mantri Square Mall | Malleshwaram",
+   "address": "K/UG/19, Mantri Square, Sampige Rd, Malleshwaram, Bengaluru, Karnataka 560003",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "1800 120 2424",
+   "rating": 4.1,
+   "reviews": 489,
+   "website": "https://www.chaayos.com/",
+   "domain": "chaayos.com",
+   "gps_coordinates": {
+    "latitude": 12.9915341,
+    "longitude": 77.5709332
+   },
+   "type": "Cafe",
+   "types": [
+    "Cafe",
+    "Coffee shop",
+    "Tea store"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10 PM",
+   "open_hours": {
+    "sunday": "10 AM–10 PM",
+    "monday": "10 AM–10 PM",
+    "tuesday": "10 AM–10 PM",
+    "wednesday": "10 AM–10 PM",
+    "thursday": "10 AM–10 PM",
+    "friday": "10 AM–10 PM",
+    "saturday": "10 AM–10 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10 AM–10 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe3vH0mgpHd_oePc0gNYP_-x5zDUft8k838AR07pZDCIQW3YWxxGUOctExqlKQ2dQrEVTO1TXA3g6WLVwsttW7pwrlyoiHvb0st26HNWnWwCAkqf8SCF7xmd4t8EDote12zJ69RTg=w163-h92-k-no"
+  },
+  {
+   "position": 4,
    "place_id": "ChIJda-d9iwWrjsRcR-2weptlu0",
    "data_id": "0x3bae162cf69daf75:0xed966deac1b61f71",
    "title": "Coffee Break",
@@ -61,17 +207,25 @@
     "Indian restaurant",
     "South Indian restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 7 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 9:30 PM",
    "open_hours": {
-    "monday": "7 am–9:30 pm",
-    "tuesday": "7 am–9:30 pm",
-    "wednesday": "7 am–9:30 pm",
-    "thursday": "7 am–9:30 pm",
-    "friday": "7 am–9:30 pm",
-    "saturday": "7 am–9:30 pm",
-    "sunday": "7 am–9:30 pm"
+    "sunday": "7 AM–9:30 PM",
+    "monday": "7 AM–9:30 PM",
+    "tuesday": "7 AM–9:30 PM",
+    "wednesday": "7 AM–9:30 PM",
+    "thursday": "7 AM–9:30 PM",
+    "friday": "7 AM–9:30 PM",
+    "saturday": "7 AM–9:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "7 AM–9:30 PM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -87,43 +241,127 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfkQjlIh7hnjN7U2MYF3L8STcJN7KXWs919p0aublrC1r9nWbkFzkBsEVOLP9QqS72oqaGnFVAHr8gVA1RdqgJUN31uXSCabZTCS4QW5LjoGVpoep-JV6AZdi7Abc7Sgh7-OO7F=w80-h106-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeGGFyKHJ_dEf5Z8EKxnFw8xfk2eD0dpjUGnq4fhaE5D09lEzGQTnVm9KBblQUzo9mgW3lzyyT9yATFYn9zURlCsdoy2y5LZGO1z8ldnElmOSVzQV9IMhRILSwmZA5d-llKSHHU=w80-h106-k-no"
   },
   {
-   "position": 3,
-   "place_id": "ChIJtXA1eAAXrjsR86eTYbmIHp4",
-   "data_id": "0x3bae1700783570b5:0x9e1e88b96193a7f3",
-   "title": "Cafe Nuvi",
-   "address": "2H49+XPF, Margosa Rd, Malleshwaram, Bengaluru, Karnataka 560055",
+   "position": 5,
+   "place_id": "ChIJ8_W18ZEXrjsRaMd9_WLl1jg",
+   "data_id": "0x3bae1791f1b5f5f3:0x38d6e562fd7dc768",
+   "title": "Cafe Sanman",
+   "address": "106/1, Eastpark Road, 8th Cross Rd, Malleshwaram, Bengaluru, Karnataka 560003",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "rating": 5,
-   "reviews": 10,
-   "is_unclaimed_listing": true,
+   "rating": 4.1,
+   "reviews": 434,
    "gps_coordinates": {
-    "latitude": 13.0074426,
-    "longitude": 77.5692909
+    "latitude": 12.9993518,
+    "longitude": 77.5707718
    },
-   "type": "Coffee shop",
+   "type": "Restaurant",
    "types": [
-    "Coffee shop"
+    "Restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 9 PM",
    "open_hours": {
-    "monday": "11 am–8 pm",
-    "tuesday": "11 am–8 pm",
-    "wednesday": "11 am–8 pm",
-    "thursday": "11 am–8 pm",
-    "friday": "11 am–8 pm",
-    "saturday": "11 am–8 pm",
-    "sunday": "11 am–8 pm"
+    "sunday": "7:30 AM–9 PM",
+    "monday": "7:30 AM–9 PM",
+    "tuesday": "7:30 AM–9 PM",
+    "wednesday": "7:30 AM–9 PM",
+    "thursday": "7:30 AM–9 PM",
+    "friday": "7:30 AM–9 PM",
+    "saturday": "7:30 AM–9 PM"
    },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf0dxKIilcBPIAp0839pAUXfejrUGrZZGeW9j2nyMnDHgYDD1PfAPK-LKO1XiOIAOVVkfgLzhshGv9-t91Q0dmmfcbhB9plM--lhfmZS-XVPhV2NAFxKcgRtEksL5uBYmtv-bHkEGgTvTT-=w122-h92-k-no"
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "7:30 AM–9 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcQ_A1PxKQms858BQ0iiUjglcw2YCf5gITv89SmFZYeWVKQ0K7n2KarkQsByjUysAs3E-9G5Q1NOLjA8cJ0hKOUmqvTPXDABfH0_1kCgqOnmprBcrwAEnh-y5apLBat0o239FOYKA=w204-h92-k-no"
   },
   {
-   "position": 4,
+   "position": 6,
+   "place_id": "ChIJ7a1jYp4XrjsRGhQS495FQvQ",
+   "data_id": "0x3bae179e6263aded:0xf44245dee312141a",
+   "title": "Kerbside Bistro",
+   "address": "601, 3rd Main Rd, Sadashiva Nagar, Armane Nagar, Bengaluru, Karnataka 560080",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "095354 04882",
+   "rating": 4.6,
+   "reviews": 425,
+   "website": "https://airmenus.in/kerbsidebistro",
+   "domain": "airmenus.in",
+   "gps_coordinates": {
+    "latitude": 13.0078022,
+    "longitude": 77.5779677
+   },
+   "type": "Cafe",
+   "types": [
+    "Cafe"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 9:30 PM",
+   "open_hours": {
+    "sunday": "9 AM–9:30 PM",
+    "monday": "11 AM–9:30 PM",
+    "tuesday": "9 AM–9:30 PM",
+    "wednesday": "9 AM–9:30 PM",
+    "thursday": "9 AM–9:30 PM",
+    "friday": "9 AM–9:30 PM",
+    "saturday": "9 AM–9:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–9:30 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/kerbside-bistro-sadashiv-nagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYa1ADqrVbaYgi5mNWqTj6HEDn30XVVR4cL3JrDFx3HFfEmc27Xzn-lzKGSif9uKxLFZUWwrdAYQ-6ZJOqZf1OWi3SvhBBR_r4Gj-MU7R9Qja--LHOM%3D",
+    "source": "district.in"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe37NkWlz_BALXnpZH3KQ83P5C5ckX-U7ZTYUmHJKue20EI3n8kQrA5AFdqviCkUBbtUDAR8usntxhe3sOZxTKM9LoqskGLjNa9RZ5VKpJjkghke2SUGf-MFA8y40kzfctE6RI=w80-h106-k-no"
+  },
+  {
+   "position": 7,
    "place_id": "ChIJ42LISjsWrjsR2J_ek53Z28Q",
    "data_id": "0x3bae163b4ac862e3:0xc4dbd99d93de9fd8",
    "title": "New By Two Coffee",
@@ -143,232 +381,44 @@
     "Coffee shop",
     "Tea store"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 5:30 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "monday": "5:30 am–11 pm",
-    "tuesday": "5:30 am–11 pm",
-    "wednesday": "5:30 am–11 pm",
-    "thursday": "5:30 am–11 pm",
-    "friday": "5:30 am–11 pm",
-    "saturday": "5:30 am–11 pm",
-    "sunday": "5:30 am–11 pm"
+    "sunday": "5:30 AM–11 PM",
+    "monday": "5:30 AM–11 PM",
+    "tuesday": "5:30 AM–11 PM",
+    "wednesday": "5:30 AM–11 PM",
+    "thursday": "5:30 AM–11 PM",
+    "friday": "5:30 AM–11 PM",
+    "saturday": "5:30 AM–11 PM"
    },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLezf4Lf_6NudOZtqZtSYSmPlNn80ZL0ZfBfSj5LzUVnOhOniS0-CdCKZHSt8uQoeINuHGV8xEr6SlWFZCkJNVtMeP0jpGeoedTpDHcOLJgdoxaAJ6BLNCJ4sK_SGHe_wQh9mD6X=w122-h92-k-no"
-  },
-  {
-   "position": 5,
-   "place_id": "ChIJ82NqvCUWrjsRC33A4yTYQWk",
-   "data_id": "0x3bae1625bc6a63f3:0x6941d824e3c07d0b",
-   "title": "Central Tiffin Room",
-   "description": "Landmark breakfast place known for dosas. Iconic breakfast spot serving signature benne dosas, bajji & coffee in a buzzy, informal atmosphere.",
-   "address": "7th Cross Rd, Malleshwaram, Bengaluru, Karnataka 560003",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "rating": 4.3,
-   "reviews": 37792,
-   "gps_coordinates": {
-    "latitude": 12.9982327,
-    "longitude": 77.56953949999999
-   },
-   "type": "Vegetarian restaurant",
-   "types": [
-    "Vegetarian restaurant",
-    "Asian restaurant",
-    "Breakfast restaurant",
-    "Tiffin center",
-    "South Indian restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 7 am",
-   "open_hours": {
-    "monday": "7 am–12:30 pm, 4–9:30 pm",
-    "tuesday": "7 am–12:30 pm, 4–9:30 pm",
-    "wednesday": "7 am–12:30 pm, 4–9:30 pm",
-    "thursday": "7 am–12:30 pm, 4–9:30 pm",
-    "friday": "7 am–12:30 pm, 4–9:30 pm",
-    "saturday": "7 am–12:30 pm, 4–9:30 pm",
-    "sunday": "7 am–12:30 pm, 4–9:30 pm"
-   },
-   "extensions": [
+   "holiday_hours": [
     {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "5:30 AM–11 PM"
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfVamArvbipXub-GgPHTUjIVJRc6GhMu6Umd2qXwtnu9WwEOMRayiJPuclg9NuhPp7QVtDpNX3kptYfMa-hVWxAYKmC-ArhelI9j2Fzt7mKnCRQ7uxbAd_rPA5XLMr1o0fET4gJ=w122-h92-k-no"
-  },
-  {
-   "position": 6,
-   "place_id": "ChIJ7a1jYp4XrjsRGhQS495FQvQ",
-   "data_id": "0x3bae179e6263aded:0xf44245dee312141a",
-   "title": "Kerbside Bistro",
-   "address": "601, 3rd Main Rd, Sadashiva Nagar, Armane Nagar, Bengaluru, Karnataka 560080",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "095354 04882",
-   "rating": 4.6,
-   "reviews": 419,
-   "website": "https://airmenus.in/kerbsidebistro",
-   "domain": "airmenus.in",
-   "gps_coordinates": {
-    "latitude": 13.0078022,
-    "longitude": 77.5779677
-   },
-   "type": "Cafe",
-   "types": [
-    "Cafe"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am",
-   "open_hours": {
-    "monday": "11 am–9:30 pm",
-    "tuesday": "9 am–9:30 pm",
-    "wednesday": "9 am–9:30 pm",
-    "thursday": "9 am–9:30 pm",
-    "friday": "9 am–9:30 pm",
-    "saturday": "9 am–9:30 pm",
-    "sunday": "9 am–9:30 pm"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/kerbside-bistro-sadashiv-nagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jg9oh_5lUgs8uOnVwalHnzQKjmeLqbbmmr0ZYSMLdRFwf37_ySVn83VRvwRCpk8dC_0CLwRPrw62d2ylXbQPNg8jifsdu0BLVUeamymPy6RH89l6M%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfZODpIjJ_iftuTJD9TaYkiA8bOPgEhjLfIevXsBVUTHBFjis82b_5OUlz1ugi3o-v7vcPkyeDxtTMsLIwBIk0GyIW9Q9gCNSIZXdL17R6gn9-JY0f1nXUKOwIqbAJorYS1qg0=w80-h106-k-no"
-  },
-  {
-   "position": 7,
-   "place_id": "ChIJddauZYc9rjsRXQoiy0l59-w",
-   "data_id": "0x3bae3d8765aed675:0xecf77949cb220a5d",
-   "title": "SMOOR Cafe - Orion Mall",
-   "address": "NO. UGF Coffee Shop-2 Orion, Dr Rajkumar Rd, Malleshwaram, Bengaluru, Karnataka 560055",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080 2268 2150",
-   "rating": 4.7,
-   "reviews": 837,
-   "website": "https://smoor.in/",
-   "domain": "smoor.in",
-   "gps_coordinates": {
-    "latitude": 13.0110215,
-    "longitude": 77.5549616
-   },
-   "type": "Chocolate cafe",
-   "types": [
-    "Chocolate cafe"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 8 am",
-   "open_hours": {
-    "monday": "8 am–12 am",
-    "tuesday": "8 am–12 am",
-    "wednesday": "8 am–12 am",
-    "thursday": "8 am–12 am",
-    "friday": "8 am–12 am",
-    "saturday": "8 am–12 am",
-    "sunday": "8 am–12 am"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/smoor-malleshwaram-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jptz1mcU8dN-ZQrRW5dmqocSRN-X-q0p-beuwNlXW9nfRvm0RxQ4rK8m9KwThns2grO7Vm0g5DGVx_Bp6fk5zU9ezbzOSpzRfY5P9qu1QW68aBnS0%3D",
-    "source": "district.in"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfQwNBlmhDPBAcLVKgEIGOWl5rg-5EQfDr2sqODiEdbKCqK9yXUDjLVgY1RA-erC3B-vRcPUHElBAiOekJ52LKDNUkgRvLe6-5B3Uyw6OqPJajuf4Bf0KSRybCtUN6JBBH1iDauKg=w98-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdFZyUEyz75w-ZAXKwUgsY8gnrfF2ENnN4z5eYS51xHgoNL5a9FXEfB8M6DLkzPnn4HNZuLtLux_5sho2jQtvILX1t8PK9WgfhjHRSUEhXxHgOlgxc1EHsmBMwrcXMDuaRNeBih=w122-h92-k-no"
   },
   {
    "position": 8,
-   "place_id": "ChIJbT3b7Zw9rjsRuMBLy88Mixc",
-   "data_id": "0x3bae3d9ceddb3d6d:0x178b0ccfcb4bc0b8",
-   "title": "Hot Coffee",
-   "address": "375, Chord Rd, Bovipalya, Nagapura, Bengaluru, Karnataka 560086",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "097318 33600",
-   "rating": 4.3,
-   "reviews": 5183,
-   "gps_coordinates": {
-    "latitude": 13.0064577,
-    "longitude": 77.5484876
-   },
-   "type": "Cafe",
-   "types": [
-    "Cafe",
-    "Breakfast restaurant",
-    "Coffee shop",
-    "Vegetarian restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 6:30 am",
-   "open_hours": {
-    "monday": "6:30 am–1 pm, 3:30–9 pm",
-    "tuesday": "6:30 am–1 pm, 3:30–9 pm",
-    "wednesday": "6:30 am–1 pm, 3:30–9 pm",
-    "thursday": "6:30 am–1 pm, 3:30–9 pm",
-    "friday": "6:30 am–1 pm, 3:30–9 pm",
-    "saturday": "6:30 am–1 pm, 3:30–9 pm",
-    "sunday": "6:30 am–1 pm"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeXp1Rh16JnNh64NB_Auk9pPQEqUI7w5p130PJ0Sw_5m06e-Sy5zIcIaM9gwRAVmKNVUszECkUv8MetBb245-m1PpZqyYFPejOkH3ecKm7ZgGLlhCWn2Mm5X4Wp9CG9GQN7vgEL=w122-h92-k-no"
-  },
-  {
-   "position": 9,
    "place_id": "ChIJpxVZZz0XrjsRrJi4ytC_B_I",
    "data_id": "0x3bae173d675915a7:0xf207bfd0cab898ac",
-   "title": "Third Wave Coffee",
+   "title": "Third Wave Coffee - Sadashiv Nagar",
    "address": "13th Cross Rd, Sadashiva Nagar, Armane Nagar, Bengaluru, Karnataka 560080",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "phone": "073497 11123",
    "rating": 4.5,
-   "reviews": 2372,
+   "reviews": 2381,
    "website": "https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-sadashiva-nagar-bengaluru/",
    "domain": "thirdwavecoffeeroasters.com",
    "gps_coordinates": {
-    "latitude": 13.0082254,
-    "longitude": 77.5798264
+    "latitude": 13.0082265,
+    "longitude": 77.5798298
    },
    "type": "Cafe",
    "types": [
@@ -380,25 +430,37 @@
    "highlights": [
     "LGBTQ+ friendly"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 8 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 11:30 PM",
    "open_hours": {
-    "monday": "8 am–12 am",
-    "tuesday": "8 am–12 am",
-    "wednesday": "8 am–12 am",
-    "thursday": "8 am–12 am",
-    "friday": "8 am–12 am",
-    "saturday": "8 am–12 am",
-    "sunday": "8 am–12 am"
+    "sunday": "7:30 AM–11:30 PM",
+    "monday": "7:30 AM–11:30 PM",
+    "tuesday": "7:30 AM–11:30 PM",
+    "wednesday": "7:30 AM–11:30 PM",
+    "thursday": "7:30 AM–11:30 PM",
+    "friday": "7:30 AM–11:30 PM",
+    "saturday": "7:30 AM–11:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "7:30 AM–11:30 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/third-wave-coffee-sadashiv-nagar-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_g8ZW471xXokA_vHA14q2NuNzmJlkVDcqOEbIuoc_eEqEIdxk0RFPWEt0xpP39Cow2c2vifm5EszLuhwlmZZGHKVluE21h-iAWdWpYOjN3wkX5SmWM%3D",
+    "link": "https://www.district.in/dining/bangalore/third-wave-coffee-sadashiv-nagar-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYZKjZM89P7fGINjZsuLYr3DOZaF9drGfI_6xfz1zCRsqJRSb_1RJ-fv7tRvL8Yo89n1M4-ZACDsoep3BYudGVoB4JWBKADhWWa3osFUz-ANRBWB10A%3D",
     "source": "district.in"
    },
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      },
       {
        "title": "Wheelchair-accessible entrance",
        "value": "No wheelchair-accessible entrance"
@@ -410,10 +472,99 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcT-dfI2oDLC0Yy1at9eR0ZELKm5JzKygZFCb9kssD1jFE0WrE4WpHNWu5UuNIua2jkhLn7DgkjEWS4nIL9Jf0pDKPHOMZ8mhl40L3bwtaX8UOnUWcHfwXrVzQUP1_sLjpttHft=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd0dFLGv66XPuGcedSgwgBYRXU_GJAlpaxouwUPUll0Lc4oEOop7CchU607FVbUIVGQFbz063aap_AD70eYj646FH6ZpAH5T4HKsFGYr80pVYTu0PX0Gsj4vG-b3lKO0qelMCz5=w122-h92-k-no"
+  },
+  {
+   "position": 9,
+   "place_id": "ChIJDRVFBAAXrjsRPMIuLFDlKjQ",
+   "data_id": "0x3bae17000445150d:0x342ae5502c2ec23c",
+   "title": "BeCafe By Bharat Petroleum",
+   "address": "8th Main Rd, Malleshwaram, Bengaluru, Karnataka 560055",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "rating": 4,
+   "reviews": 33,
+   "website": "https://www.bharatpetroleum.in/our-businesses/fuels-and-services/becafe",
+   "domain": "bharatpetroleum.in",
+   "gps_coordinates": {
+    "latitude": 13.0103272,
+    "longitude": 77.5621439
+   },
+   "type": "Coffee shop",
+   "types": [
+    "Coffee shop"
+   ],
+   "open_state": "Open",
+   "hours": "Open 24 hours",
+   "open_hours": {
+    "sunday": "Open 24 hours",
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "Open 24 hours"
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcVapBbLcTSxfkZSIO5kt6JZA4GmYrt7F9Qr1iFb98V8yORkM5cnxEE2pP5PYkMyNe2E6vANiZroqCRam9TRT2VIw-GPxEY6Kv9Xv-WnGIXZBeKPsNAz9DwQrqdPSbyX-eBsMd0xmaf9wFz=w80-h106-k-no"
   },
   {
    "position": 10,
+   "place_id": "ChIJddauZYc9rjsRXQoiy0l59-w",
+   "data_id": "0x3bae3d8765aed675:0xecf77949cb220a5d",
+   "title": "SMOOR Cafe - Orion Mall",
+   "address": "NO. UGF Coffee Shop-2 Orion, Dr Rajkumar Rd, Malleshwaram, Bengaluru, Karnataka 560055",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "080 2268 2150",
+   "rating": 4.7,
+   "reviews": 849,
+   "website": "https://smoor.in/",
+   "domain": "smoor.in",
+   "gps_coordinates": {
+    "latitude": 13.0110215,
+    "longitude": 77.5549616
+   },
+   "type": "Chocolate cafe",
+   "types": [
+    "Chocolate cafe"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
+   "open_hours": {
+    "sunday": "8 AM–12 AM",
+    "monday": "8 AM–12 AM",
+    "tuesday": "8 AM–12 AM",
+    "wednesday": "8 AM–12 AM",
+    "thursday": "8 AM–12 AM",
+    "friday": "8 AM–12 AM",
+    "saturday": "8 AM–12 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–12 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/smoor-malleshwaram-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYaZD3Mk1m15pWlJifCCqeKPYBq8e6WAcUrmV56iv6riCrnkGAfQKGCXGo8EMIqp4ABCfFtLVNMUdXeZ1xe-vk0y3tjALwuAuJLVkpmTFGk1wQv99dI%3D",
+    "source": "district.in"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLey7u10819ucn2-56-1L0AzbNGQ6R7dqBZmjJ7KWgQWH4bWfXFWzRv-j8qsi0gWMTxBUkjx7-AGxDuZrrs8aUeUstLYx2aufqZvt6E4fqRS7oFlSKq9HzF7baUTvpR15Y5pH7NxIw=w98-h92-k-no"
+  },
+  {
+   "position": 11,
    "place_id": "ChIJZ_OfsHg9rjsRs7jOTujsRjs",
    "data_id": "0x3bae3d78b09ff367:0x3b46ece84eceb8b3",
    "title": "Hatti Kaapi - Orion Mall (Lake Side)",
@@ -423,7 +574,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "095919 99434",
    "rating": 4,
-   "reviews": 2403,
+   "reviews": 2410,
    "website": "https://hattikaapi.com/",
    "domain": "hattikaapi.com",
    "gps_coordinates": {
@@ -435,17 +586,25 @@
     "Cafe",
     "Coffee shop"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 9 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 9 PM",
    "open_hours": {
-    "monday": "9 am–9 pm",
-    "tuesday": "9 am–9 pm",
-    "wednesday": "9 am–9 pm",
-    "thursday": "9 am–9 pm",
-    "friday": "9 am–9 pm",
-    "saturday": "9 am–9 pm",
-    "sunday": "9 am–9 pm"
+    "sunday": "9 AM–9 PM",
+    "monday": "9 AM–9 PM",
+    "tuesday": "9 AM–9 PM",
+    "wednesday": "9 AM–9 PM",
+    "thursday": "9 AM–9 PM",
+    "friday": "9 AM–9 PM",
+    "saturday": "9 AM–9 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–9 PM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -461,139 +620,71 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeogH1KIkGBwVUMMBgD-_E2GU_FUU7AK-E7slPnNlhXPstgc8ZCvUQlLPjyFQjctQT040peX1T6DP2ULwehGW9DTazDIslq-F-3v4V8arOwWHtUPB7kMj71_8yTReU77Fx3XXlG=w163-h92-k-no"
-  },
-  {
-   "position": 11,
-   "place_id": "ChIJo9_ZwCAXrjsR1eHmtSpaAnI",
-   "data_id": "0x3bae1720c0d9dfa3:0x72025a2ab5e6e1d5",
-   "title": "Chaayos Cafe at Mantri Mall",
-   "address": "K/UG/19, Mantri Square, Sampige Rd, Malleshwaram, Bengaluru, Karnataka 560003",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "1800 120 2424",
-   "rating": 4.1,
-   "reviews": 455,
-   "website": "https://www.chaayos.com/",
-   "domain": "chaayos.com",
-   "gps_coordinates": {
-    "latitude": 12.9915341,
-    "longitude": 77.5709332
-   },
-   "type": "Cafe",
-   "types": [
-    "Cafe",
-    "Coffee shop",
-    "Tea store"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 10 am",
-   "open_hours": {
-    "monday": "10 am–10 pm",
-    "tuesday": "10 am–10 pm",
-    "wednesday": "10 am–10 pm",
-    "thursday": "10 am–10 pm",
-    "friday": "10 am–10 pm",
-    "saturday": "10 am–10 pm",
-    "sunday": "10 am–10 pm"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdGyfbgOgCrSGUl1zryXjTeskKF123DMT2E97q27EV6tCF_iLpiPZKCUKSYgpgtf5Mzb38PxZwhI80JpTmJF3xoaCWqsqSBLelodtdXXKqfFi4XBylWwHImHKK61QOiVpTl288Zuw=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcYpQv4wvZ9DRz8SiquBX8omL4hCa41g0zq-pzc9Ow8-ctT6y14LzYe3ZzIy1NELOdnGFVhfOme3pO6Uhbv8oIZQv3KMe7vYHqY2nn33QEzL0jjvD1pMdgeljgt6kUxC1g6_7x_=w163-h92-k-no"
   },
   {
    "position": 12,
-   "place_id": "ChIJmYknmC8WrjsRgwhIh_TRV9A",
-   "data_id": "0x3bae162f98278999:0xd057d1f487480883",
-   "title": "Café Coffee Day",
-   "address": "187, Venkata Ranga Iyengar Rd, near Croma - Malleshwaram, Malleshwaram, Bengaluru, Karnataka 560003",
+   "place_id": "ChIJO-HQRbkXrjsR9dghF3pguXo",
+   "data_id": "0x3bae17b945d0e13b:0x7ab9607a1721d8f5",
+   "title": "Bangalore Cafe",
+   "address": "Hare Krishna Rd, Madhava Nagar, Gandhi Nagar, Bengaluru, Karnataka 560001",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "1800 102 5093",
-   "rating": 3.9,
-   "reviews": 50,
-   "website": "https://www.cafecoffeeday.com/",
-   "domain": "cafecoffeeday.com",
+   "rating": 4.1,
+   "reviews": 1178,
    "gps_coordinates": {
-    "latitude": 13.0013443,
-    "longitude": 77.5711218
+    "latitude": 12.9871114,
+    "longitude": 77.578464
    },
    "type": "Cafe",
    "types": [
     "Cafe",
-    "Coffee shop",
-    "Takeout restaurant",
-    "Pastry shop",
-    "Restaurant",
-    "Sandwich shop"
+    "South Indian restaurant",
+    "Indian restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 9 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 10:30 PM",
    "open_hours": {
-    "monday": "9 am–9 pm",
-    "tuesday": "9 am–9 pm",
-    "wednesday": "9 am–9 pm",
-    "thursday": "9 am–9 pm",
-    "friday": "9 am–9 pm",
-    "saturday": "9 am–9 pm",
-    "sunday": "9 am–9 pm"
+    "sunday": "6 AM–10:30 PM",
+    "monday": "6 AM–10:30 PM",
+    "tuesday": "6 AM–10:30 PM",
+    "wednesday": "6 AM–10:30 PM",
+    "thursday": "6 AM–10:30 PM",
+    "friday": "6 AM–10:30 PM",
+    "saturday": "6 AM–10:30 PM"
    },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsP6ouN7KwhgFkbA2UBty6J1-AafYgdRZZQ01WGqqXf_I3EnD2asbuB9ZSnD571LuC9P5tKEe11Bd5JrqrwwjCcw4x_PYqs7cQmjReGhFIIkOYni9dK_w7VgD8KGKciULB8pQGOw=w122-h92-k-no"
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "6 AM–10:30 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdS2CIDSK8gz84zxQscl5a5f_rI6zqlF4g9u0Wje_4goNoafDo3qhr7HSaELEBkjX4poV2Ms6jNZr073zeSbXK4xq_Nad7qckHmooJQ9wq7Yen1_dVImr3ugyqJ2m9cG2lfShW_lQcH0fOr=w122-h92-k-no"
   },
   {
    "position": 13,
-   "place_id": "ChIJY9e2tDIXrjsRw7OTMaYkV8Y",
-   "data_id": "0x3bae1732b4b6d763:0xc65724a63193b3c3",
-   "title": "Smoor Cafe - Sadashivanagar",
-   "address": "13th Cross Rd, Sadashiva Nagar, Armane Nagar, Bengaluru, Karnataka 560080",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "089047 44080",
-   "rating": 4.5,
-   "reviews": 519,
-   "gps_coordinates": {
-    "latitude": 13.007755,
-    "longitude": 77.5798282
-   },
-   "type": "Chocolate cafe",
-   "types": [
-    "Chocolate cafe"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 1 am · Reopens 8 am",
-   "open_hours": {
-    "sunday": "8 am–1 am",
-    "monday": "8 am–1 am",
-    "tuesday": "8 am–1 am",
-    "wednesday": "8 am–1 am",
-    "thursday": "8 am–1 am",
-    "friday": "8 am–1 am",
-    "saturday": "8 am–1 am"
-   },
-   "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/smoor-sadashiv-nagar-north-bengaluru-686594",
-    "source": "eazydiner.com"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcVQFJGnLkgpj1L_EF6Ey8NFZw5BvkCx0qTwTRZ3m-f80mVNAlUYgZO9-0cCOOLSgzgs_d_g_vXzwfrpbVRw4jkNsL3LVBhc3koy-zT9ogHnrhlx1GNo-3fr-kUJGLGSpbh8H_S=w153-h92-k-no"
-  },
-  {
-   "position": 14,
    "place_id": "ChIJqW-e4TMXrjsRl863c2HtFiA",
    "data_id": "0x3bae1733e19e6fa9:0x2016ed6173b7ce97",
    "title": "Crushers",
@@ -611,17 +702,25 @@
    "types": [
     "Cafe"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 10 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 11:30 PM",
    "open_hours": {
-    "monday": "10 am–11:30 pm",
-    "tuesday": "10 am–11:30 pm",
-    "wednesday": "10 am–11:30 pm",
-    "thursday": "10 am–11:30 pm",
-    "friday": "10 am–11:30 pm",
-    "saturday": "10 am–11:30 pm",
-    "sunday": "10 am–11:30 pm"
+    "sunday": "10 AM–11:30 PM",
+    "monday": "10 AM–11:30 PM",
+    "tuesday": "10 AM–11:30 PM",
+    "wednesday": "10 AM–11:30 PM",
+    "thursday": "10 AM–11:30 PM",
+    "friday": "10 AM–11:30 PM",
+    "saturday": "10 AM–11:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10 AM–11:30 PM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -633,60 +732,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdMCdJRt2_I3Mfz_FALvm8GwFbBj7-d2vN-j_SQDiWduVVJaINo4spWxWoZ3df4kqK-_Uo27Fp2Xesx42N4DYf14FLl9d9V9AacKDU40Mp3MewX_7YltSxCtSLanr9cZDQGbPlbjA=w80-h106-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdTQXOk4yOAbiz1LdJN7A7Md2G0y1Zc75z1V2dy_QO2ijBkFkhKa8cLo0i1d1WnEjHXg3Gy3q3liozEwBPdGSxcTAYIo6KW5XtAsfXyniZ9nv2_ohzIzVzXXog5czd8XE1TtbtsdQ=w80-h106-k-no"
   },
   {
-   "position": 15,
-   "place_id": "ChIJS4tnGCQWrjsRxjyX4YmdJyI",
-   "data_id": "0x3bae162418678b4b:0x22279d89e1973cc6",
-   "title": "Hallimane Restaurant",
-   "description": "Breezy bistro for South Indian fare. South Indian dishes whipped up in rustic, airy surrounds with traditional decor accents.",
-   "address": "Sampige Road, 3rd Cross Rd, Malleshwaram, Bengaluru, Karnataka 560003",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "098808 33199",
-   "rating": 4,
-   "reviews": 26080,
-   "website": "http://www.hallimane.com/",
-   "domain": "hallimane.com",
-   "gps_coordinates": {
-    "latitude": 12.995496,
-    "longitude": 77.5717835
-   },
-   "type": "South Indian restaurant",
-   "types": [
-    "South Indian restaurant",
-    "Breakfast restaurant",
-    "Coffee shop",
-    "Vegetarian restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 7 am",
-   "open_hours": {
-    "monday": "7 am–10 pm",
-    "tuesday": "7 am–10 pm",
-    "wednesday": "7 am–10 pm",
-    "thursday": "7 am–10 pm",
-    "friday": "7 am–10 pm",
-    "saturday": "7 am–10 pm",
-    "sunday": "7 am–10 pm"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfmosLORiguMUKkStAQi6-LUkDRS0HjRglrS_7ERPsJj68Q_luDPR2xI1JvnZ2qBYwzaiiuXovOb2CiDP4wLWTgazySYV1cohK4MJdbdam-KrhIdnqmkm0c1y08sg3MVIhDK89JyQ=w122-h92-k-no"
-  },
-  {
-   "position": 16,
+   "position": 14,
    "place_id": "ChIJGffAq8AXrjsRyxb1tosKssE",
    "data_id": "0x3bae17c0abc0f719:0xc1b20a8bb6f516cb",
    "title": "Blue Tokai Coffee Roasters | Sadashiva Nagar",
@@ -696,7 +745,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "070422 13394",
    "rating": 4.5,
-   "reviews": 308,
+   "reviews": 356,
    "website": "https://stores.bluetokaicoffee.com/blue-tokai-coffee-roasters-sadashiva-nagar-cafe-sadashiva-nagar-bengaluru-436783/Home?utm_source=locator&utm_medium=googleplaces",
    "domain": "stores.bluetokaicoffee.com",
    "gps_coordinates": {
@@ -709,19 +758,27 @@
     "Cafe",
     "Coffee roastery"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 7 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "monday": "7 am–11 pm",
-    "tuesday": "7 am–11 pm",
-    "wednesday": "7 am–11 pm",
-    "thursday": "7 am–11 pm",
-    "friday": "7 am–11 pm",
-    "saturday": "7 am–11 pm",
-    "sunday": "7 am–11 pm"
+    "sunday": "7 AM–11 PM",
+    "monday": "7 AM–11 PM",
+    "tuesday": "7 AM–11 PM",
+    "wednesday": "7 AM–11 PM",
+    "thursday": "7 AM–11 PM",
+    "friday": "7 AM–11 PM",
+    "saturday": "7 AM–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "7 AM–11 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/blue-tokai-coffee-roasters-sadashiv-nagar-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_h9DXE-FNvhlH8HlymCTt1Ck49ewW9nzjMAowhrB5os0qWzJXp-uYIomHtMYn22FRWA1ZSEhOg5kr980jFT__SeON62dbqDnNg2gbJNbHNUXPAdNIc%3D",
+    "link": "https://www.district.in/dining/bangalore/blue-tokai-coffee-roasters-sadashiv-nagar-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYa6KrPcZYcTAm2FTTdKEmza14MaTn30XfcgxtgpY4MgajUae-CC_2qYkZaVEaMIfsadug6kDFV-rpFf4vGK3--l_GP1F9BAJkn0zOzbeQygQF5h7_0%3D",
     "source": "district.in"
    },
    "extensions": [
@@ -739,10 +796,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcFQb2HC-I64XHc38p9dmpvvKXfMBBQ3ef35e86LzLTj-FqB-6UltJD6ZjVdV80WXGg1VB291oVSODJiDsXEs7AUfddgLXh_O4tHup4JUnD7YuezvC2vNbtOcBSDQ66u7K7XjcwsQ=w92-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLef44ZGDDy12VqPImNr2LOH-1uM2d7hSowLElCOtpIQM775M3CWBLMJzjWCFBw4JNMv2TP_bcFsDYO8LkPHw2NJWxM5xf3WDXaXXq0JGBe1pYb7YWyQwWz_PiP8ztzIh7C7epWs=w92-h92-k-no"
   },
   {
-   "position": 17,
+   "position": 15,
    "place_id": "ChIJq5nfHMUXrjsR_l6XfL8J4y8",
    "data_id": "0x3bae17c51cdf99ab:0x2fe309bf7c975efe",
    "title": "Enne",
@@ -752,7 +809,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "076191 81855",
    "rating": 4,
-   "reviews": 4058,
+   "reviews": 4139,
    "gps_coordinates": {
     "latitude": 12.994254,
     "longitude": 77.5712118
@@ -762,17 +819,25 @@
     "South Indian restaurant",
     "Cocktail bar"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
    "open_hours": {
-    "monday": "12 pm–12 am",
-    "tuesday": "12 pm–12 am",
-    "wednesday": "12 pm–12 am",
-    "thursday": "12 pm–12 am",
-    "friday": "12 pm–12 am",
-    "saturday": "12 pm–12 am",
-    "sunday": "12 pm–12 am"
+    "sunday": "12 PM–12 AM",
+    "monday": "12 PM–12 AM",
+    "tuesday": "12 PM–12 AM",
+    "wednesday": "12 PM–12 AM",
+    "thursday": "12 PM–12 AM",
+    "friday": "12 PM–12 AM",
+    "saturday": "12 PM–12 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12 AM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -788,173 +853,290 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfn2ZsVXM9QYdfX6ICBSjT6hpseDXi9w_yznTQqZ730t-CGt_pPqQPwpSTPX0Oi064rgNYccATYNR2R5BvcZItWLXF0oc1u8usE-Nq0hGfYna9LCXbhrxdAVmnesik6-MP2vzY=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf9WZEG2PaOslag__N-C7_sBYEWCj3Z3yxu9SUmHRDfWoG7bdWNhqkQ5TbriVV5OPZpLr1325rv8WqmOwg00-KEkJhth734ZerRBxQAEYUOGlmMxmLT3VZgYJTmJWSHO_3BWGc=w138-h92-k-no"
   },
   {
-   "position": 18,
-   "place_id": "ChIJO-HQRbkXrjsR9dghF3pguXo",
-   "data_id": "0x3bae17b945d0e13b:0x7ab9607a1721d8f5",
-   "title": "Bangalore Cafe",
-   "address": "Hare Krishna Rd, Madhava Nagar, Gandhi Nagar, Bengaluru, Karnataka 560001",
+   "position": 16,
+   "place_id": "ChIJ82NqvCUWrjsRC33A4yTYQWk",
+   "data_id": "0x3bae1625bc6a63f3:0x6941d824e3c07d0b",
+   "title": "Central Tiffin Room",
+   "description": "Landmark breakfast place known for dosas. Iconic breakfast spot serving signature benne dosas, bajji & coffee in a buzzy, informal atmosphere.",
+   "address": "7th Cross Rd, Malleshwaram, Bengaluru, Karnataka 560003",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "082961 99994",
-   "rating": 4.1,
-   "reviews": 1170,
+   "phone": "072597 73999",
+   "rating": 4.3,
+   "reviews": 37891,
+   "website": "https://centraltiffinroom.in/",
+   "domain": "centraltiffinroom.in",
    "gps_coordinates": {
-    "latitude": 12.9871114,
-    "longitude": 77.578464
+    "latitude": 12.9982327,
+    "longitude": 77.56953949999999
+   },
+   "type": "Vegetarian restaurant",
+   "types": [
+    "Vegetarian restaurant",
+    "Breakfast restaurant",
+    "Tiffin center",
+    "South Indian restaurant"
+   ],
+   "open_state": "Closed",
+   "hours": "Closed · Opens 4 PM",
+   "open_hours": {
+    "sunday": "7 AM–12:30 PM, 4–9:30 PM",
+    "monday": "7 AM–12:30 PM, 4–9:30 PM",
+    "tuesday": "7 AM–12:30 PM, 4–9:30 PM",
+    "wednesday": "7 AM–12:30 PM, 4–9:30 PM",
+    "thursday": "7 AM–12:30 PM, 4–9:30 PM",
+    "friday": "7 AM–12:30 PM, 4–9:30 PM",
+    "saturday": "7 AM–12:30 PM, 4–9:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "7 AM–12:30 PM, 4–9:30 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfEJI3gxtgKvNp-oXIh65RabnCFdX0XWSTUhWqSnHYZAzRMsb0U8FSuv0GbwU5DHJWvcYhxYEHNlU2Y1xeluQecH7VPPyVTYdKNHzYfDYpUTwYQJRUPjVQ6uBYSPMczusMA8tB-=w122-h92-k-no"
+  },
+  {
+   "position": 17,
+   "place_id": "ChIJ8bw_8TMWrjsRbgNhQcV1UjQ",
+   "data_id": "0x3bae1633f13fbcf1:0x345275c54161036e",
+   "title": "Coffee House",
+   "address": "2H4H+PHW, 3rd Main Rd, Sadashiva Nagar, Armane Nagar, Bengaluru, Karnataka 560080",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "099647 22028",
+   "rating": 4.1,
+   "reviews": 150,
+   "is_unclaimed_listing": true,
+   "gps_coordinates": {
+    "latitude": 13.0068546,
+    "longitude": 77.5789626
+   },
+   "type": "Coffee shop",
+   "types": [
+    "Coffee shop"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 9 PM",
+   "open_hours": {
+    "sunday": "5 AM–9 PM",
+    "monday": "5 AM–9 PM",
+    "tuesday": "5 AM–9 PM",
+    "wednesday": "5 AM–9 PM",
+    "thursday": "5 AM–9 PM",
+    "friday": "5 AM–9 PM",
+    "saturday": "5 AM–9 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "5 AM–9 PM"
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcmrZw_qi8P2-Vix6oWOuhHJUhLm_WEO42FyuncDdiOdiiblw3vzRAovY1a68u1Vvb_7d9PfJLvDjH9rdK8goTvb4JobzA2SHlwaIizomiPxVnoJWq3ZbC4AKd97IPFiajtzitcwg=w80-h106-k-no"
+  },
+  {
+   "position": 18,
+   "place_id": "ChIJY9e2tDIXrjsRw7OTMaYkV8Y",
+   "data_id": "0x3bae1732b4b6d763:0xc65724a63193b3c3",
+   "title": "Smoor Cafe - Sadashivanagar",
+   "address": "13th Cross Rd, Sadashiva Nagar, Armane Nagar, Bengaluru, Karnataka 560080",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "089047 44080",
+   "rating": 4.5,
+   "reviews": 533,
+   "website": "https://stores.smoor.in/smoor-sadashivnagar-bengaluru/Home",
+   "domain": "stores.smoor.in",
+   "gps_coordinates": {
+    "latitude": 13.007755,
+    "longitude": 77.5798282
+   },
+   "type": "Chocolate cafe",
+   "types": [
+    "Chocolate cafe"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
+   "open_hours": {
+    "sunday": "8 AM–1 AM",
+    "monday": "8 AM–1 AM",
+    "tuesday": "8 AM–1 AM",
+    "wednesday": "8 AM–1 AM",
+    "thursday": "8 AM–1 AM",
+    "friday": "8 AM–1 AM",
+    "saturday": "8 AM–1 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–1 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/smoor-sadashiva-nagar-indiranagar-bangalore-687948/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLej_Qd9q3Z3Q9XyvDt14qX3SeNtn1hiB9hSn5QhmBkPLj4tAb1Ual8AV885yh9LepbEZyq22dg_QLkR1CA40nB09zDQFNF2g3l-gBVymGd5FTQ2qnbngeFPbSt3FcRjXU5bOjDL=w153-h92-k-no"
+  },
+  {
+   "position": 19,
+   "place_id": "ChIJS4tnGCQWrjsRxjyX4YmdJyI",
+   "data_id": "0x3bae162418678b4b:0x22279d89e1973cc6",
+   "title": "Hallimane Restaurant",
+   "description": "Breezy bistro for South Indian fare. South Indian dishes whipped up in rustic, airy surrounds with traditional decor accents.",
+   "address": "Sampige Road, 3rd Cross Rd, Malleshwaram, Bengaluru, Karnataka 560003",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "098808 33199",
+   "rating": 3.9,
+   "reviews": 26131,
+   "website": "http://www.hallimane.com/",
+   "domain": "hallimane.com",
+   "gps_coordinates": {
+    "latitude": 12.995496,
+    "longitude": 77.5717835
+   },
+   "type": "South Indian restaurant",
+   "types": [
+    "South Indian restaurant",
+    "Breakfast restaurant",
+    "Coffee shop",
+    "Vegetarian restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10 PM",
+   "open_hours": {
+    "sunday": "7 AM–10 PM",
+    "monday": "7 AM–10 PM",
+    "tuesday": "7 AM–10 PM",
+    "wednesday": "7 AM–10 PM",
+    "thursday": "7 AM–10 PM",
+    "friday": "7 AM–10 PM",
+    "saturday": "7 AM–10 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "7 AM–10 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfN2WPkW8wqJRIYHuxOkP8X701At9ZDQUV_Th7OFkTiiT7-ZTpST7eUS5xigfOyQakIleokWmk3c9RmeIq7tdUUyjl_TofKsLUG6m0t9d8c9xm2ShzhFfcXMUf9NibXPvzpVhUvUg=w122-h92-k-no"
+  },
+  {
+   "position": 20,
+   "place_id": "ChIJj7N1-zMVrjsRmGLuPW5f_2E",
+   "data_id": "0x3bae1533fb75b38f:0x61ff5f6e3dee6298",
+   "title": "The Coffee Cup",
+   "address": "3rd Floor, Global Mall, near Funtura, opposite Sujatha Theatre, Gopalapura, Rajajinagar, Bengaluru, Karnataka 560023",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "080 4560 7766",
+   "rating": 4.6,
+   "reviews": 236,
+   "website": "https://www.bengaluru.lulumall.in/shop/the-coffee-cup/",
+   "domain": "bengaluru.lulumall.in",
+   "gps_coordinates": {
+    "latitude": 12.9807889,
+    "longitude": 77.563262
    },
    "type": "Cafe",
    "types": [
     "Cafe",
-    "South Indian restaurant",
-    "Indian restaurant"
+    "Coffee shop"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 6 am",
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10:30 PM",
    "open_hours": {
-    "monday": "6 am–10:30 pm",
-    "tuesday": "6 am–10:30 pm",
-    "wednesday": "6 am–10:30 pm",
-    "thursday": "6 am–10:30 pm",
-    "friday": "6 am–10:30 pm",
-    "saturday": "6 am–10:30 pm",
-    "sunday": "6 am–10:30 pm"
+    "sunday": "10:30 AM–10:30 PM",
+    "monday": "10:30 AM–10:30 PM",
+    "tuesday": "10:30 AM–10:30 PM",
+    "wednesday": "10:30 AM–10:30 PM",
+    "thursday": "10:30 AM–10:30 PM",
+    "friday": "10:30 AM–10:30 PM",
+    "saturday": "10:30 AM–10:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10:30 AM–10:30 PM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
       {
        "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
+       "value": "Has wheelchair-accessible car park"
       },
       {
        "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
+       "value": "Has wheelchair-accessible entrance"
       },
       {
        "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfeB_31Aal23ob7jVoOJrt8vrEGuUDBeQ95h7rq_JB5u9dg5hE2wMEqeNNiDE0pcFH_DJ26VhnYxFGYKOwa3hEsfmVZ3-5s47hTB-QGeIq8wy2mktub5VmCRCiE3Cu8oYEGJF39Uphg61RI=w122-h92-k-no"
-  },
-  {
-   "position": 19,
-   "place_id": "ChIJZTBYkCE9rjsR4kqI_qwh88M",
-   "data_id": "0x3bae3d2190583065:0xc3f321acfe884ae2",
-   "title": "GOD Celebrations Cafe and Private Theatre - Rajajinagar",
-   "address": "No 12, 60ft, 1st Main Rd, Shivanagar, Rajajinagar, Bengaluru, Karnataka 560010",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080731 29482",
-   "rating": 4.8,
-   "reviews": 7680,
-   "website": "http://www.godcelebrations.com/",
-   "domain": "godcelebrations.com",
-   "gps_coordinates": {
-    "latitude": 12.9891285,
-    "longitude": 77.5466549
-   },
-   "type": "Event venue",
-   "types": [
-    "Event venue",
-    "Party planner"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 9:30 am",
-   "open_hours": {
-    "monday": "9:30 am–10:30 pm",
-    "tuesday": "9:30 am–10:30 pm",
-    "wednesday": "9:30 am–10:30 pm",
-    "thursday": "9:30 am–10:30 pm",
-    "friday": "9:30 am–10:30 pm",
-    "saturday": "9:30 am–10:30 pm",
-    "sunday": "9:30 am–10:30 pm"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd2x02Yge3C7aKuUvsqeERFxTqObj6r9eS8yUJeFOKz9xAycDVwZXnBAT7HBIKEStpGK5RSLqwysXPmK39OroQw_CQ_tq8zWMcJvnAGd_0DhCxbJ3p9ZNHMccFPTL58ABbHF6FS0A=w80-h106-k-no"
-  },
-  {
-   "position": 20,
-   "place_id": "ChIJ80ENaSgWrjsRrODlwYx7P10",
-   "data_id": "0x3bae1628690d41f3:0x5d3f7b8cc1e5e0ac",
-   "title": "Sri Raghavendra Stores",
-   "description": "Humble pitstop for typical Indian eats. Small, rustic roadside joint serving common Indian bites such as idlis & vadas.",
-   "address": "Railway station, 11th Main Rd, next to Malleshwara, Malleshwaram, Bengaluru, Karnataka 560003",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "rating": 4.4,
-   "reviews": 7981,
-   "is_unclaimed_listing": true,
-   "gps_coordinates": {
-    "latitude": 13.0007865,
-    "longitude": 77.5638664
-   },
-   "type": "Breakfast restaurant",
-   "types": [
-    "Breakfast restaurant",
-    "Coffee shop",
-    "Fast food restaurant",
-    "Indian restaurant",
-    "Vegetarian restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 6:30 am",
-   "open_hours": {
-    "monday": "6:30 am–1 pm, 4–9 pm",
-    "tuesday": "Closed",
-    "wednesday": "6:30 am–1 pm, 4–9 pm",
-    "thursday": "6:30 am–1 pm, 4–9 pm",
-    "friday": "6:30 am–1 pm, 4–9 pm",
-    "saturday": "6:30 am–1 pm, 4–9 pm",
-    "sunday": "6:30 am–1 pm, 4–9 pm"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/raghavendra-stores-malleshwaram-bangalore-4152/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLemMnWeCUkkeOB3_gYeECSgfAWuB_Qzk48coiMMJDigx6yWCLUb9msm1zr-AGkyG3e0VFgmwepAK78q5vJ2ryL8IO6Cu-mawvKyayrsPSFrCHeTZJ4nSvJO2r8ikjS1r5pnu85Hfg=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcsbVZjbpboPpmvOgTKu_voZuMh3RNFcIQPOL7OXG4ng-UdnTpNorTdvWue7G8eLncFrjzjPC1JbzEraSZ2o8vvTwdCzu9ia7T5PBtD4oAy_JMyZWS66NvX0uZ2NacCkD6UbHKtkQ=w122-h92-k-no"
   }
  ]
 }

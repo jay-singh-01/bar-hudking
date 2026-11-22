@@ -88,15 +88,90 @@ export function isHiddenGem(p: Place) {
   return p.rating !== undefined && p.rating >= 4.4 && (p.ratingCount ?? 0) >= 40 && (p.ratingCount ?? 0) <= 700;
 }
 
-/** "Recommended" ordering: quality, nudged toward places that are close and open. */
-export function recommendScore(p: Place, coords: Coords | null, now: Date): number {
+const BREAKFASTY = /breakfast|brunch|south indian|udupi|bakery|coffee/i;
+
+function text(p: Place) {
+  return [p.description, ...(p.cuisine ?? []), ...(p.features ?? [])].join(" ");
+}
+
+/**
+ * The right kind of place for the moment: cafés and breakfast in the
+ * morning, restaurants at lunch, bars and breweries in the evening, places
+ * open late after 11, brunch on weekend mornings.
+ */
+export function momentBoost(p: Place, now: Date): number {
+  const h = now.getHours();
+  const weekend = now.getDay() === 0 || now.getDay() === 6;
+  const drinks = p.type === "bar" || p.type === "pub" || p.type === "brewery" || p.type === "nightclub";
+  const t = text(p);
+  if (h >= 6 && h < 11) {
+    let b = p.type === "cafe" ? 0.12 : drinks ? -0.12 : 0;
+    if (BREAKFASTY.test(t)) b += 0.1;
+    if (weekend && /brunch/i.test(t)) b += 0.08;
+    return b;
+  }
+  if (h >= 11 && h < 16) {
+    if (weekend && /brunch/i.test(t)) return 0.1;
+    return p.type === "restaurant" ? 0.06 : p.type === "nightclub" ? -0.1 : 0;
+  }
+  if (h >= 16 && h < 19) return p.type === "cafe" ? 0.04 : drinks ? 0.05 : 0;
+  if (h >= 19 && h < 23) return drinks ? 0.1 : p.type === "cafe" ? -0.08 : 0.02;
+  // Late night: what's still open matters most.
+  return (minutesUntilClose(p.hours, now) ?? 0) >= 60 ? 0.15 : drinks ? 0.03 : -0.05;
+}
+
+/** "Recommended" ordering: quality, nudged toward places that are close, open, right for the moment and to your taste. */
+export function recommendScore(p: Place, coords: Coords | null, now: Date, tasteBoost?: (p: Place) => number): number {
   let s = qualityScore(p);
   if (p.status === "temporarily_closed") s -= 2;
   if (coords) s -= Math.min(haversineKm(coords, p), 25) * 0.025;
   const open = openStatus(p.hours, now);
   if (open?.open) s += 0.05;
+  else if (open && !open.open) s -= 0.04;
   if (p.photo) s += 0.02;
+  s += momentBoost(p, now);
+  if (tasteBoost) s += tasteBoost(p);
   return s;
+}
+
+/** First word of a name, for spotting chains ("Social", "Toit", "Third Wave"). */
+function brand(p: Place) {
+  return p.name.toLowerCase().replace(/^the\s+/, "").split(/[\s-]+/)[0];
+}
+
+/**
+ * Re-rank the top of a list so it isn't five breweries or three outlets of
+ * one chain in a row: each pick is penalised if it repeats the type or area
+ * of the last couple, or a brand seen recently.
+ */
+export function diversify(list: Place[], scoreOf: (p: Place) => number, take = 60): Place[] {
+  const pool = list.slice(0, take * 2).map((p) => ({ p, s: scoreOf(p) }));
+  const out: Place[] = [];
+  while (out.length < take && pool.length) {
+    let bestI = 0;
+    let best = -Infinity;
+    for (let i = 0; i < pool.length; i++) {
+      const { p, s } = pool[i];
+      let pen = 0;
+      const last = out.slice(-2);
+      if (last.length === 2 && last.every((q) => q.type === p.type)) pen += 0.12;
+      if (out.length && out[out.length - 1].area === p.area) pen += 0.05;
+      if (out.slice(-8).some((q) => brand(q) === brand(p))) pen += 0.2;
+      if (s - pen > best) {
+        best = s - pen;
+        bestI = i;
+      }
+    }
+    out.push(pool.splice(bestI, 1)[0].p);
+  }
+  const chosen = new Set(out);
+  return [...out, ...list.filter((p) => !chosen.has(p))];
+}
+
+/** Well rated for what it costs. */
+export function isGreatValue(p: Place): boolean {
+  const typical = typicalPriceForTwo(p);
+  return typical !== null && typical <= 1000 && (p.rating ?? 0) >= 4.3 && (p.ratingCount ?? 0) >= 150;
 }
 
 /** Open now and still open for at least `minutes` more. */
@@ -331,6 +406,8 @@ export interface FilterContext {
   visitedIds: Set<string>;
   hiddenIds: Set<string>;
   now: Date;
+  /** Optional personal-taste nudge for "Recommended" (see taste.ts). */
+  tasteBoost?: (p: Place) => number;
 }
 
 export const TONIGHT_MIN_MINUTES = 120;
@@ -398,14 +475,22 @@ export function sortPlaces(places: Place[], sort: SortKey, ctx: FilterContext, q
         key = 0;
         break;
       default:
-        key = recommendScore(p, ctx.coords, ctx.now);
+        key = recommendScore(p, ctx.coords, ctx.now, ctx.tasteBoost);
     }
     // A strong name match beats sort order when searching.
     if (query && sort === "recommended") key += searchScore(p, query) * 0.3;
     return { p, key };
   });
   if (sort === "name") return withKey.map((x) => x.p).sort((a, b) => a.name.localeCompare(b.name));
-  return withKey.sort((a, b) => b.key - a.key).map((x) => x.p);
+  const sorted = withKey.sort((a, b) => b.key - a.key);
+  if (sort === "recommended" && !query) {
+    const keyOf = new Map(sorted.map((x) => [x.p, x.key]));
+    return diversify(
+      sorted.map((x) => x.p),
+      (p) => keyOf.get(p)!,
+    );
+  }
+  return sorted.map((x) => x.p);
 }
 
 // ---------------------------------------------------------------------------
@@ -444,6 +529,41 @@ const CURATED: Collection[] = [
     blurb: "Fresh craft beer in the microbrewery capital",
     test: (p) => p.type === "brewery" || has(p, "Craft beer"),
     sort: "recommended",
+  },
+  {
+    id: "great-value",
+    title: "Great value",
+    blurb: "Rated 4.3+ and around ₹1,000 or less for two",
+    test: isGreatValue,
+    sort: "rating",
+  },
+  {
+    id: "breakfast",
+    title: "Breakfast & brunch",
+    blurb: "Dosas, eggs, filter coffee and long weekend brunches",
+    test: (p) => (p.cuisine ?? []).some((c) => /breakfast|brunch/i.test(c)) || /breakfast|brunch/i.test(p.description ?? ""),
+    sort: "rating",
+  },
+  {
+    id: "biryani",
+    title: "Biryani & kebabs",
+    blurb: "Dum biryani, Mughlai and the grill",
+    test: (p) => (p.cuisine ?? []).some((c) => /biryani|mughlai|hyderabadi|kebab/i.test(c)) || /biryani|kebab/i.test(`${p.name} ${p.description ?? ""}`),
+    sort: "rating",
+  },
+  {
+    id: "cocktails",
+    title: "Cocktail bars",
+    blurb: "Serious drinks, made well",
+    test: (p) => (p.type === "bar" || p.type === "pub" || p.type === "nightclub") && (has(p, "Cocktails") || /cocktail/i.test(p.name)) && (p.rating ?? 0) >= 4.2,
+    sort: "rating",
+  },
+  {
+    id: "asian",
+    title: "Asian & sushi",
+    blurb: "Sushi, ramen, dim sum and Thai",
+    test: (p) => (p.cuisine ?? []).some((c) => /japanese|sushi|asian|thai|ramen|korean|chinese|vietnamese/i.test(c)) && p.type === "restaurant",
+    sort: "rating",
   },
   {
     id: "rooftops",

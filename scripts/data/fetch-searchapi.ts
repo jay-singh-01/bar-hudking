@@ -19,9 +19,9 @@
  *   npm run data:enrich -- --refresh        # ignore cache (re-spends credits!)
  */
 import "../lib/env";
-import { existsSync, mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { AREAS } from "../../src/lib/areas";
-import { CACHE_DIRS, LOCAL_IMAGES_DIR, type CachedQuery, type Engine } from "../lib/searchapi";
+import { CACHE_DIRS, LOCAL_IMAGES_DIR, PHOTOS_DIR, type CachedQuery, type Engine } from "../lib/searchapi";
 
 interface PlannedCall {
   q: string;
@@ -215,17 +215,55 @@ async function callSearchApi(key: string, { q, ll, engine, page }: PlannedCall) 
   });
 }
 
+/**
+ * Photo refresh: Google photo links expire, so re-run the google_maps
+ * searches that cover the most rated places still missing a self-hosted
+ * photo (greedy set cover), one credit each. Follow with `npm run data:photos`.
+ */
+function photoRefreshPlan(credits: number): PlannedCall[] {
+  const places = JSON.parse(readFileSync("public/data/places.json", "utf8")).places as { googleId?: string; rating?: number }[];
+  const wanted = new Set(
+    places.filter((p) => p.rating !== undefined && p.googleId && !existsSync(`${PHOTOS_DIR}/${p.googleId}.webp`)).map((p) => p.googleId!),
+  );
+  const dir = CACHE_DIRS.google_maps;
+  const caches = readdirSync(dir)
+    .filter((f) => f.endsWith(".json"))
+    .map((f) => JSON.parse(readFileSync(`${dir}/${f}`, "utf8")) as CachedQuery)
+    .map((c) => ({ c, ids: new Set(c.results.map((r) => r.place_id as string)) }));
+  const covered = new Set<string>();
+  const picks: PlannedCall[] = [];
+  while (picks.length < credits) {
+    let best: (typeof caches)[number] | null = null;
+    let gain = 0;
+    for (const x of caches) {
+      let g = 0;
+      for (const id of x.ids) if (wanted.has(id) && !covered.has(id)) g++;
+      if (g > gain) {
+        gain = g;
+        best = x;
+      }
+    }
+    if (!best) break;
+    caches.splice(caches.indexOf(best), 1);
+    for (const id of best.ids) if (wanted.has(id)) covered.add(id);
+    picks.push({ q: best.c.q, ll: best.c.ll ?? CITY_LL, page: best.c.page, tier: "photos", engine: "google_maps" });
+  }
+  console.log(`${wanted.size} rated places need a photo; these ${picks.length} searches cover ${covered.size} of them.`);
+  return picks;
+}
+
 async function main() {
   const dryRun = process.argv.includes("--dry-run");
   const test = process.argv.includes("--test");
   const refresh = process.argv.includes("--refresh");
   const budget = Number(argValue("--budget") ?? 20);
+  const photoCredits = argValue("--refresh-photos");
 
   const all = plan();
   const todo = all.filter((p) => refresh || !existsSync(cachePath(p)));
-  const batch = test ? todo.slice(0, 1) : todo.slice(0, budget);
+  const batch = photoCredits ? photoRefreshPlan(Number(photoCredits)) : test ? todo.slice(0, 1) : todo.slice(0, budget);
 
-  console.log(`${all.length} planned calls, ${all.length - todo.length} already cached.`);
+  if (!photoCredits) console.log(`${all.length} planned calls, ${all.length - todo.length} already cached.`);
   console.log(`This run: ${batch.length} API call(s) = ${batch.length} SearchApi credit(s).\n`);
 
   if (dryRun) {

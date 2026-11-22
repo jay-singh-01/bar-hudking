@@ -2,7 +2,7 @@
  "q": "best restaurants in Domlur/Old Airport Road Bangalore",
  "ll": "@12.9611,77.6387,14z",
  "engine": "google_maps",
- "fetchedAt": "2026-10-04T16:41:37.122Z",
+ "fetchedAt": "2026-11-22T08:39:32.288Z",
  "results": [
   {
    "position": 1,
@@ -15,7 +15,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "080 4167 1777",
    "rating": 4.5,
-   "reviews": 18190,
+   "reviews": 18341,
    "website": "https://thezaitoon.com/",
    "domain": "thezaitoon.com",
    "gps_coordinates": {
@@ -31,16 +31,24 @@
     "Halal restaurant"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 11:30 pm",
+   "hours": "Open · Closes 11:30 PM",
    "open_hours": {
-    "sunday": "11 am–11:30 pm",
-    "monday": "11 am–11:30 pm",
-    "tuesday": "11 am–11:30 pm",
-    "wednesday": "11 am–11:30 pm",
-    "thursday": "11 am–11:30 pm",
-    "friday": "11 am–11:30 pm",
-    "saturday": "11 am–11:30 pm"
+    "sunday": "11 AM–11:30 PM",
+    "monday": "11 AM–11:30 PM",
+    "tuesday": "11 AM–11:30 PM",
+    "wednesday": "11 AM–11:30 PM",
+    "thursday": "11 AM–11:30 PM",
+    "friday": "11 AM–11:30 PM",
+    "saturday": "11 AM–11:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–11:30 PM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -60,504 +68,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qz_UwJYSrxsrQUurWThVJR5Q1XwRHGt0bcd8Rsrf_sS60_rNaVeP1MnWpnitem39-sGvVbuubQENlk2c3G-oaoOZfo6cGxG8X284moGi10-nz9K4lPbqx5FFrP-idweMsZErc=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfUt4f8IfpW0R3qtaxB5bRTpBUnW8uU1-V-jAY21RwP4Zi29w1XriBGzgqneAT0Txq84aHt8sJerDnvRfNHITdYX3WTGm_vpt_Laa7QqazI8qKi2T0KXRcBa9vzVnfvqq0OkPGx=w122-h92-k-no"
   },
   {
    "position": 2,
-   "place_id": "ChIJ7b3AI6UVrjsRwMRLIO92bYk",
-   "data_id": "0x3bae15a523c0bded:0x896d76ef204bc4c0",
-   "title": "Babaji Bites",
-   "description": "Tiny eatery with down-home cooking. Bright, petite restaurant turning out homestyle meals & snacks, as well as Chinese fare.",
-   "address": "HAL Old Airport Rd, opposite to water tank, Domlur I Stage, Domlur Village, Domlur, Bengaluru, Karnataka 560071",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "rating": 4.3,
-   "reviews": 365,
-   "website": "https://zoma.to/order/19596838",
-   "domain": "zoma.to",
-   "gps_coordinates": {
-    "latitude": 12.9611889,
-    "longitude": 77.6380326
-   },
-   "type": "North Indian restaurant",
-   "types": [
-    "North Indian restaurant",
-    "Restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 11 pm · Opens 11 am Mon",
-   "open_hours": {
-    "sunday": "11 am–11 pm",
-    "monday": "11 am–11 pm",
-    "tuesday": "11 am–11 pm",
-    "wednesday": "11 am–11 pm",
-    "thursday": "11 am–11 pm",
-    "friday": "11 am–11 pm",
-    "saturday": "11 am–11 pm"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/babaji-bites-domlur-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jWVPc7rcUqYU94MyYjPZXMFgU3OxqmYG46pvEJ6wg9EuOtEGIy2S3PKcrcls1nfasiU1H05wKNDbN8l_B6sO0OVvfoLCJ5hoVNlaXQT2jhX8CReqI%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RS9fNOtqGqZfKox0dxIVYwOg5fZ9CRwGR3ns_YRagetR5_yH257CvfYR4KX6hYXalOOfT8GWDE4lVJeHkXeH0nKEH2MQkHs1q1yEI7EtabXwbU0lDqDRuG0-GQ0iRDKcMy_s1wjw=w163-h92-k-no"
-  },
-  {
-   "position": 3,
-   "place_id": "ChIJ6eFicGYWrjsRR0oUUrRPpB0",
-   "data_id": "0x3bae16667062e1e9:0x1da44fb452144a47",
-   "title": "Tiger Trail Restaurant",
-   "description": "Hotel's Indian & international dining. Dishes from across the old tiger trail in north India & some international dishes in a hotel.",
-   "address": "Hotel Royal Orchid, Golf Avenue KGA Golf Course, 1, HAL Old Airport Rd, Domlur, Bengaluru, Karnataka 560071",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080 2286 5566",
-   "rating": 4,
-   "reviews": 918,
-   "website": "https://www.royalorchidhotels.com/hotel-royal-orchid-bangalore/dine",
-   "domain": "royalorchidhotels.com",
-   "gps_coordinates": {
-    "latitude": 12.957354,
-    "longitude": 77.644012
-   },
-   "type": "North Indian restaurant",
-   "types": [
-    "North Indian restaurant",
-    "Indian restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 11 pm · Opens 12 pm Mon",
-   "open_hours": {
-    "sunday": "12–3 pm, 7–11 pm",
-    "monday": "12–3 pm, 7–11 pm",
-    "tuesday": "12–3 pm, 7–11 pm",
-    "wednesday": "12–3 pm, 7–11 pm",
-    "thursday": "12–3 pm, 7–11 pm",
-    "friday": "12–3 pm, 7–11 pm",
-    "saturday": "12–3 pm, 7–11 pm"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/tiger-trail-royal-orchid-hotel-old-airport-road-indiranagar-bangalore-25281/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RptIquZZFUE364hlxhYxtYd0TvoCb2Q9SgxdJvRUnCcEHVBf5IttyLGX0TocBm1FBqm3oBvF-qaBKgMLrIZEiNGiQOW0fjOG-usiLxzwXRxGx9rYNBzNXcOd18bGHMFh8uYSY=w122-h92-k-no"
-  },
-  {
-   "position": 4,
-   "place_id": "ChIJYxR3cAAVrjsR7uyGXaVidjI",
-   "data_id": "0x3bae150070771463:0x327662a55d86ecee",
-   "title": "ATIL - Domlur",
-   "address": "24/A, K.R.Colony, Domlur I Stage, Domlur, Bengaluru, Karnataka 560071",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "083104 29501",
-   "rating": 4.7,
-   "reviews": 253,
-   "website": "https://www.instagram.com/atil_themangaloreproject?igsh=eGpudHNhcjltcDl1",
-   "domain": "instagram.com",
-   "gps_coordinates": {
-    "latitude": 12.9562467,
-    "longitude": 77.63639169999999
-   },
-   "type": "Seafood restaurant",
-   "types": [
-    "Seafood restaurant",
-    "Catering food and drink supplier",
-    "Fine dining restaurant",
-    "Fish restaurant",
-    "Non Vegetarian Restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 10:30 pm · Opens 12:30 pm Mon",
-   "open_hours": {
-    "sunday": "12:30–3:30 pm, 6:30–10:30 pm",
-    "monday": "12:30–3:30 pm, 6:30–10:30 pm",
-    "tuesday": "12:30–3:30 pm, 6:30–10:30 pm",
-    "wednesday": "12:30–3:30 pm, 6:30–10:30 pm",
-    "thursday": "12:30–3:30 pm, 6:30–10:30 pm",
-    "friday": "12:30–3:30 pm, 6:30–10:30 pm",
-    "saturday": "12:30–3:30 pm, 6:30–10:30 pm"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/atil-domlur-domlur-koramangala-bangalore-1276317/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QX_7gPAVpXFSSwXXz8zg4TsfUpdazt8f7VIDdlwJhzuBUcw0mm_4c92IWLKfen5i7e5GMGk9awNgkp26kBcVfvLWMkuez37RivVQSmLTZw6lPmeK-OlXq6Dl5lvM88uXO3D4_xvPYTyu8=w199-h92-k-no"
-  },
-  {
-   "position": 5,
-   "place_id": "ChIJB9cynhEUrjsRXZYozJ3GBww",
-   "data_id": "0x3bae14119e32d707:0xc07c69dcc28965d",
-   "title": "Vembanad",
-   "description": "Colonial-style eatery for Kerala fare. Hotel's colonial-style restaurant with a wood-carved ceiling plating traditional Kerala cuisine.",
-   "address": "138/28, Off, Intermediate Ring Rd, opposite Embassy Golf Links, Krishna Reddy Layout, Amarjyoti Layout, Domlur, Bengaluru, Karnataka 560071",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080 4047 7777",
-   "rating": 4.6,
-   "reviews": 1941,
-   "website": "https://thepaulbangalore.in/restaurants/vembanad.html",
-   "domain": "thepaulbangalore.in",
-   "gps_coordinates": {
-    "latitude": 12.9537976,
-    "longitude": 77.6397047
-   },
-   "type": "Kerala restaurant",
-   "types": [
-    "Kerala restaurant",
-    "Fine dining restaurant",
-    "South Indian restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 11 pm · Opens 12 pm Mon",
-   "open_hours": {
-    "sunday": "12–3:30 pm, 7–11 pm",
-    "monday": "12–3:30 pm, 7–11 pm",
-    "tuesday": "12–3:30 pm, 7–11 pm",
-    "wednesday": "12–3:30 pm, 7–11 pm",
-    "thursday": "12–3:30 pm, 7–11 pm",
-    "friday": "12–3:30 pm, 7–11 pm",
-    "saturday": "12–3:30 pm, 7–11 pm"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/vembanad-the-paul-bangalore-domlur-indiranagar-bangalore-687332/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TyEEOQaqasXUZki5Jpd9rsigI1zsS0yRU1LvwwdwsnxZ_c97RCKx-vbln-1lVy-0wZZ1Ty55wP2jOvxxtf0MWSWUL2JniBtkaQW6lxNSB7uZnbPVKmC76ja2N4h3DIb_MAoew=w122-h92-k-no"
-  },
-  {
-   "position": 6,
-   "place_id": "ChIJH9_37PETrjsRwzg8dSOY3qU",
-   "data_id": "0x3bae13f1ecf7df1f:0xa5de9823753c38c3",
-   "title": "Ravyaa Kitchen",
-   "address": "Shop No. 03, Santhosh Rifco Apartment, Wind Tunnel Rd, Murugeshpalya, Bengaluru, Karnataka 560017",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080952 61234",
-   "rating": 4.7,
-   "reviews": 1124,
-   "gps_coordinates": {
-    "latitude": 12.9577285,
-    "longitude": 77.6540224
-   },
-   "type": "North Indian restaurant",
-   "types": [
-    "North Indian restaurant",
-    "Indian restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly",
-    "Identifies as women-owned"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 12 am",
-   "open_hours": {
-    "sunday": "9 am–12 am",
-    "monday": "9 am–12 am",
-    "tuesday": "9 am–12 am",
-    "wednesday": "9 am–12 am",
-    "thursday": "9 am–12 am",
-    "friday": "9 am–12 am",
-    "saturday": "9 am–12 am"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/ravyaa-kitchen-old-airport-road-indiranagar-bangalore-386283/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Assistive hearing loop",
-       "value": "Does not have assistive hearing loop"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RgEHvaQ1WH_2ufkSlveoXW7jiOcLicVgogrUWqkJtpy0EP0YAmkXIdcSzrg_jnndiiqPZ-UOg4gBDZgARj35BweE_CWQ4xXpbIUWvbcE8IuAwRUxJZqz-ImpfUbV7rMfhXSDU=w163-h92-k-no"
-  },
-  {
-   "position": 7,
-   "place_id": "ChIJP_DbI0UVrjsR4Mfk3VtzRv8",
-   "data_id": "0x3bae154523dbf03f:0xff46735bdde4c7e0",
-   "title": "Snacking",
-   "address": "19, HAL Old Airport Rd, Domlur I Stage, Domlur Village, Domlur, Bengaluru, Karnataka 560071",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "rating": 4.9,
-   "reviews": 65,
-   "gps_coordinates": {
-    "latitude": 12.9614571,
-    "longitude": 77.63724669999999
-   },
-   "type": "Restaurant",
-   "types": [
-    "Restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Open 24 hours",
-   "open_hours": {
-    "sunday": "Open 24 hours",
-    "monday": "Open 24 hours",
-    "tuesday": "Open 24 hours",
-    "wednesday": "Open 24 hours",
-    "thursday": "Open 24 hours",
-    "friday": "Open 24 hours",
-    "saturday": "Open 24 hours"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T9onzQkHHDnOlbBMcCozlukoOdjJYObYEG5JX9J7yi-6aYczgMJCmwLdk4wKAOzkManqnBEmdJc4g3nTJ_Jdo4xLNdRfKcWEkCohcxj2WKPMGfqoQfSl2vRrCSwiy5USYDMMneAH0UkBLg=w80-h92-k-no"
-  },
-  {
-   "position": 8,
-   "place_id": "ChIJdWBesa8VrjsRfEG2pRwlJTQ",
-   "data_id": "0x3bae15afb15e6075:0x3425251ca5b6417c",
-   "title": "Limelight",
-   "description": "Airy hotel cafe with buffet comfort food. Informal fast-food buffet set in a light-filled dining area with colourful decor inside a hotel.",
-   "address": "Hotel Royal Orchid Bangalore, 1, HAL Old Airport Rd, adjoining KGA Golf Course, Embassy Golf Links Business Park, Domlur, Bengaluru, Karnataka 560071",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "099029 54007",
-   "rating": 4.3,
-   "reviews": 1377,
-   "website": "http://www.royalorchidhotels.com/hotel-royal-orchid-bangalore/dine",
-   "domain": "royalorchidhotels.com",
-   "gps_coordinates": {
-    "latitude": 12.9571285,
-    "longitude": 77.6439851
-   },
-   "type": "Bistro",
-   "types": [
-    "Bistro",
-    "Buffet restaurant",
-    "Vegetarian restaurant"
-   ],
-   "hours": "Open now",
-   "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/limelight-royal-orchid-hotel-kanakapura-road-330023",
-    "source": "eazydiner.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RGbapFdVwMiiaRmF9T9IoU1T_i0crJOwLlP3afMue3lic7gn3l2L7-SC1FHMmtjQUw2zO74wHPk6nqI1-5u44ibOEg2FRZskIo6R8kl2k6moXn3OS11tS9szkf2KPUGhvJlkfpGA=w137-h92-k-no"
-  },
-  {
-   "position": 9,
-   "place_id": "ChIJ-7nuGmwUrjsRr6TgD-2Yrds",
-   "data_id": "0x3bae146c1aeeb9fb:0xdbad98ed0fe0a4af",
-   "title": "Sidewalk Cafe & Bar",
-   "description": "Global menus in a hotel lobby space. This village-style restaurant serves a variety of Indian and global food in the lobby of a hotel.",
-   "address": "139/28, off Intermediate Ring Road, opposite Embassy Golf Links, Krishna Reddy Layout, Domlur Layout, Bengaluru, Karnataka 560071",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080 4047 7777",
-   "rating": 4.6,
-   "reviews": 1106,
-   "website": "https://www.thepaulbangalore.in/restaurants/sidewalk-cafe-bar.html",
-   "domain": "thepaulbangalore.in",
-   "gps_coordinates": {
-    "latitude": 12.9537895,
-    "longitude": 77.6394572
-   },
-   "type": "Eclectic restaurant",
-   "types": [
-    "Eclectic restaurant",
-    "Bar",
-    "Cafe"
-   ],
-   "open_state": "Open",
-   "hours": "Open 24 hours",
-   "open_hours": {
-    "sunday": "Open 24 hours",
-    "monday": "Open 24 hours",
-    "tuesday": "Open 24 hours",
-    "wednesday": "Open 24 hours",
-    "thursday": "Open 24 hours",
-    "friday": "Open 24 hours",
-    "saturday": "Open 24 hours"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/the-sidewalk-cafe-the-paul-bangalore-domlur-indiranagar-bangalore-687331/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RiwXAA9N76FCSVu7FWRQTzgouVUVUx10HbapWmj1a84F8hbb1_kwSXC7VIPOHnlYGP8PD6rydF6-nVU4LulUt_h_ifJl9DvQBG6aEcqPN0HtrsDzZYmg-zWjgvYpc95WhAkRF7wg=w163-h92-k-no"
-  },
-  {
-   "position": 10,
-   "place_id": "ChIJmYFyxAUUrjsRQ2009RsA3cM",
-   "data_id": "0x3bae1405c4728199:0xc3dd001bf5346d43",
-   "title": "Big Pitcher Indiranagar",
-   "description": "Hip brewpub with bar fare & events. Cool, sizable hangout for bar bites and house-brewed beers, plus pub quizzes and stand-up comedy.",
-   "address": "Ward No.88, L R Arcade, No.4121, HAL Old Airport Rd, next to The Leela Palace, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560008",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "095909 05000",
-   "rating": 4.4,
-   "reviews": 30915,
-   "website": "https://www.bigpitcher.co.in/indiranagar-best-pub-bangalore/",
-   "domain": "bigpitcher.co.in",
-   "gps_coordinates": {
-    "latitude": 12.9602204,
-    "longitude": 77.6468902
-   },
-   "type": "Brewery",
-   "types": [
-    "Brewery",
-    "Bar",
-    "Barbecue restaurant",
-    "Brewpub",
-    "Cocktail bar",
-    "Dance club",
-    "Night club",
-    "Pub",
-    "Restaurant",
-    "Sports bar"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 1 am",
-   "open_hours": {
-    "sunday": "11 am–1 am",
-    "monday": "11 am–1 am",
-    "tuesday": "11 am–1 am",
-    "wednesday": "11 am–1 am",
-    "thursday": "11 am–1 am",
-    "friday": "11 am–1 am",
-    "saturday": "11 am–1 am"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/big-pitcher-kodihalli-indiranagar-bangalore-19385/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Ty5JEjUSaWXqdRDp0JxmAacPVjPt0IP06h_1fyxY6eI07J3Fer75RmtVT3T9VFiRNcIabsIkSYx4UEU2PTum95Ja-9vn66dvvs4U1wOAKv7q1vQdS3YJr_QSdXCNQ43G9DWtv3=w138-h92-k-no"
-  },
-  {
-   "position": 11,
    "place_id": "ChIJt6I4ZQYUrjsR94dGcLTUbOc",
    "data_id": "0x3bae14066538a2b7:0xe76cd4b4704687f7",
    "title": "Jamavar",
@@ -568,31 +82,40 @@
    "timezone": "Asia/Calcutta",
    "phone": "089519 74426",
    "rating": 4.5,
-   "reviews": 1328,
+   "reviews": 1351,
    "website": "https://www.theleela.com/the-leela-palace-bengaluru/restaurants/jamavar?utm_source=GMBlisting&utm_medium=organic&utm_campaign=gbp-leela-palace-bengaluru-jamavar&utm_content=restaurant-website-click",
    "domain": "theleela.com",
    "gps_coordinates": {
     "latitude": 12.9602157,
     "longitude": 77.6485172
    },
-   "type": "Restaurant",
+   "type": "Indian restaurant",
    "types": [
+    "Indian restaurant",
     "Restaurant"
    ],
    "highlights": [
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 11:30 pm",
+   "hours": "Open · Closes 3:30 PM · Reopens 7 PM",
    "open_hours": {
-    "sunday": "12–3:30 pm, 7–11:30 pm",
-    "monday": "12–3:30 pm, 7–11:30 pm",
-    "tuesday": "12–3:30 pm, 7–11:30 pm",
-    "wednesday": "12–3:30 pm, 7–11:30 pm",
-    "thursday": "12–3:30 pm, 7–11:30 pm",
-    "friday": "12–3:30 pm, 7–11:30 pm",
-    "saturday": "12–3:30 pm, 7–11:30 pm"
+    "sunday": "12–3:30 PM, 7–11:30 PM",
+    "monday": "12–3:30 PM, 7–11:30 PM",
+    "tuesday": "12–3:30 PM, 7–11:30 PM",
+    "wednesday": "12–3:30 PM, 7–11:30 PM",
+    "thursday": "12–3:30 PM, 7–11:30 PM",
+    "friday": "12–3:30 PM, 7–11:30 PM",
+    "saturday": "12–3:30 PM, 7–11:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3:30 PM, 7–11:30 PM"
+    }
+   ],
    "reservation": {
     "link": "https://www.theleela.com/the-leela-palace-bengaluru/restaurants/jamavar?utm_source=GMBlisting&utm_medium=organic&utm_campaign=gbp-leela-palace-bengaluru-jamavar&utm_content=restaurant-reservation-click",
     "source": "theleela.com"
@@ -620,95 +143,55 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SoAigCyuSWob_sle4i3f6RI_tSCU4x1PN6PHFW7QGT3I7aDcULf7T0yTXGbtRdvP7qOhHhWgocKnu1z76d3mXjMXDT-J4dTvPHotCSPvR6dHTyJ039Fjh2GXCGT_gW4nvLEvMYmA=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLffkVWBYv9Ww7AAt_5x0OXp0gE1eXMImgrEXix7pil2K4eIscdt5chss6mfiAZOQS2VhBD9LzVFSi31jTMc0DeRxLs8aFK3SuKJGRaBr4sTC2fAOBaZ7-rlNMDrV0s9wuoJU_YOhA=w122-h92-k-no"
   },
   {
-   "position": 12,
-   "place_id": "ChIJi7UwawAVrjsRiZuZrrdxYOs",
-   "data_id": "0x3bae15006b30b58b:0xeb6071b7ae999b89",
-   "title": "Toastid Co",
-   "address": "225, 1st Main Rd, Stage 2, Domlur, Bengaluru, Karnataka 560008",
+   "position": 3,
+   "place_id": "ChIJB9cynhEUrjsRXZYozJ3GBww",
+   "data_id": "0x3bae14119e32d707:0xc07c69dcc28965d",
+   "title": "Vembanad",
+   "description": "Colonial-style eatery for Kerala fare. Hotel's colonial-style restaurant with a wood-carved ceiling plating traditional Kerala cuisine.",
+   "address": "138/28, Off, Intermediate Ring Rd, opposite Embassy Golf Links, Krishna Reddy Layout, Amarjyoti Layout, Domlur, Bengaluru, Karnataka 560071",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "070190 46039",
+   "phone": "080 4047 7777",
    "rating": 4.6,
-   "reviews": 251,
-   "website": "https://www.instagram.com/toastid_co?igsh=MWtuMndxZDdxZWx3cA%3D%3D&utm_source=qr",
-   "domain": "instagram.com",
+   "reviews": 1952,
+   "website": "https://thepaulbangalore.in/restaurants/vembanad.html",
+   "domain": "thepaulbangalore.in",
    "gps_coordinates": {
-    "latitude": 12.9663979,
-    "longitude": 77.6372226
+    "latitude": 12.9537976,
+    "longitude": 77.6397047
    },
-   "type": "Toast restaurant",
+   "type": "Kerala restaurant",
    "types": [
-    "Toast restaurant",
-    "Cafe",
-    "Coffee shop",
-    "Continental restaurant",
-    "Sandwich shop"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly",
-    "Identifies as women-owned"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 9:30 am Tue",
-   "open_hours": {
-    "sunday": "9:30 am–10 pm",
-    "monday": "Closed",
-    "tuesday": "9:30 am–10 pm",
-    "wednesday": "9:30 am–10 pm",
-    "thursday": "9:30 am–10 pm",
-    "friday": "9:30 am–10 pm",
-    "saturday": "9:30 am–10 pm"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/toastid-co-domlur-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_hARAqzqqbhoHqkYQYATBdiUGKIHKWi3zTnCINLW1jq2i1p7U-TBQIZ79p3gLUIbO6jD3lNEcXNgQLRahuSq4EpE8g8Tmpj1JH6T8FZHUWbRY1dxZs%3D",
-    "source": "district.in"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RhQj-HXKWKo1KyzGaIxTKcAVmvxD-ped5VmiMIMT1atc5a5m9dPCm2q9zrBEx-iwE8Njh5VFkHjSUQvoSbL1IyLygmehQ6G1vqXtZrUGEuLjDwazSXukMleza8NvePrfyG6-8APnzeTfzE=w80-h106-k-no"
-  },
-  {
-   "position": 13,
-   "place_id": "ChIJxcoyZ1MVrjsRMYBwmeyU4mY",
-   "data_id": "0x3bae15536732cac5:0x66e294ec99708031",
-   "title": "Gawky Goose",
-   "address": "#77, Wind Tunnel Rd, Murugeshpalya, Muniyappa Layout, Bengaluru, Karnataka 560017",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "099017 87273",
-   "rating": 4.2,
-   "reviews": 3558,
-   "website": "https://www.gawkygoose.com/",
-   "domain": "gawkygoose.com",
-   "gps_coordinates": {
-    "latitude": 12.9540402,
-    "longitude": 77.65277999999999
-   },
-   "type": "Restaurant",
-   "types": [
-    "Restaurant",
-    "Bar"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
+    "Kerala restaurant",
+    "Fine dining restaurant",
+    "South Indian restaurant"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 12 am",
+   "hours": "Open · Closes 3:30 PM · Reopens 7 PM",
    "open_hours": {
-    "sunday": "12 pm–12 am",
-    "monday": "12 pm–12 am",
-    "tuesday": "12 pm–12 am",
-    "wednesday": "12 pm–12 am",
-    "thursday": "12 pm–1 am",
-    "friday": "12 pm–1 am",
-    "saturday": "12 pm–1 am"
+    "sunday": "12–3:30 PM, 7–11 PM",
+    "monday": "12–3:30 PM, 7–11 PM",
+    "tuesday": "12–3:30 PM, 7–11 PM",
+    "wednesday": "12–3:30 PM, 7–11 PM",
+    "thursday": "12–3:30 PM, 7–11 PM",
+    "friday": "12–3:30 PM, 7–11 PM",
+    "saturday": "12–3:30 PM, 7–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3:30 PM, 7–11 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/gawky-goose-airport-road-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_h74s9N6gnMswLcAQv-hin5jQ5U_xtlRZ8JlL4vglYol1FfEuM9MVZjKQa2Noi0PFsd6jP4ulLx9AnURoF3_d7evl4EO50zniKfGdO9kFlQqgKo8vg%3D",
-    "source": "district.in"
+    "link": "https://www.zomato.com/bangalore/vembanad-the-paul-bangalore-domlur-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -733,195 +216,161 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TuV1Has0QAI_jEpZglPv2apQrN4grSGY0wcL6FGpIzLYAojvNXdubz_zAuvj1eVIMHLv3D44DuZlCNtg74VSa8PvpP9j-zJkbEI0tXikA5iTss2AKH88VpAGZtXocZHIYsfhSb=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsZF3AL9-JPwsDXQQTKLVU41bAc0JH7oWntuoF8zf3oOek1HJ24hlyXxXIRmD3gwIVbBSygXNwetWjvFXdHO8mXZTy8Pe4NAZQP8XyECD3urvhGfmttrXK3V1wRODEccSt7Mk=w122-h92-k-no"
   },
   {
-   "position": 14,
-   "place_id": "ChIJWc4PGBIUrjsRYgutOGPN_WU",
-   "data_id": "0x3bae1412180fce59:0x65fdcd6338ad0b62",
-   "title": "Avanti Restaurant",
-   "address": "XJ2Q+WXQ, 100 Feet Rd, Krishna Reddy Layout, Amarjyoti Layout, Domlur, Bengaluru, Karnataka 560071",
+   "position": 4,
+   "place_id": "ChIJYxR3cAAVrjsR7uyGXaVidjI",
+   "data_id": "0x3bae150070771463:0x327662a55d86ecee",
+   "title": "ATIL - Domlur",
+   "address": "24/A, K.R.Colony, Domlur I Stage, Domlur, Bengaluru, Karnataka 560071",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "rating": 4.4,
-   "reviews": 142,
-   "is_unclaimed_listing": true,
+   "phone": "083104 29501",
+   "rating": 4.7,
+   "reviews": 260,
+   "website": "https://www.instagram.com/atil_themangaloreproject?igsh=eGpudHNhcjltcDl1",
+   "domain": "instagram.com",
    "gps_coordinates": {
-    "latitude": 12.952335,
-    "longitude": 77.639982
+    "latitude": 12.9562467,
+    "longitude": 77.63639169999999
    },
-   "type": "Andhra restaurant",
+   "type": "Seafood restaurant",
    "types": [
-    "Andhra restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 11:30 pm",
-   "open_hours": {
-    "sunday": "7 am–11:30 pm",
-    "monday": "7 am–11:30 pm",
-    "tuesday": "7 am–11:30 pm",
-    "wednesday": "7 am–11:30 pm",
-    "thursday": "7 am–11:30 pm",
-    "friday": "7 am–11:30 pm",
-    "saturday": "7 am–11:30 pm"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RiFpZEuZOdFrhM4jkQrtJcyyMI6L1LqdhwDPcSST5kDZE9mYy0wFEfe6dQVwhb6vCBJznEgo-0fnBZlBvQuM_H-KGbhPiHnlPpBHIrC87g6QtubbXzp4bLGX23H_k271YBb-rh=w80-h106-k-no"
-  },
-  {
-   "position": 15,
-   "place_id": "ChIJM0sanq4VrjsRi0v1LROr5Ig",
-   "data_id": "0x3bae15ae9e1a4b33:0x88e4ab132df54b8b",
-   "title": "PizzaExpress Indiranagar",
-   "address": "952, 12th Main Rd, North, Sodepur, Appareddipalya, Domlur, Bengaluru, Karnataka 560008",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "098925 75992",
-   "rating": 4.8,
-   "reviews": 2772,
-   "website": "https://stores.gourmetinvestments.com/store-pages/pizzaexpress-indiranagar-bangalore/",
-   "domain": "stores.gourmetinvestments.com",
-   "gps_coordinates": {
-    "latitude": 12.970219,
-    "longitude": 77.6390941
-   },
-   "type": "Pizza restaurant",
-   "types": [
-    "Pizza restaurant",
-    "Bar",
-    "Cafe",
-    "Family restaurant",
-    "Fast food restaurant",
+    "Seafood restaurant",
+    "Catering food and drink supplier",
     "Fine dining restaurant",
-    "Italian restaurant",
-    "Pizza delivery",
-    "Pizza takeaway",
-    "Restaurant"
+    "Fish restaurant",
+    "Non Vegetarian Restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 11:30 pm",
+   "hours": "Open · Closes 3:30 PM · Reopens 6:30 PM",
    "open_hours": {
-    "sunday": "11:30 am–11:30 pm",
-    "monday": "11:30 am–11:30 pm",
-    "tuesday": "11:30 am–11:30 pm",
-    "wednesday": "11:30 am–11:30 pm",
-    "thursday": "11:30 am–11:30 pm",
-    "friday": "11:30 am–11:30 pm",
-    "saturday": "11:30 am–11:30 pm"
+    "sunday": "12:30–3:30 PM, 6:30–10:30 PM",
+    "monday": "12:30–3:30 PM, 6:30–10:30 PM",
+    "tuesday": "12:30–3:30 PM, 6:30–10:30 PM",
+    "wednesday": "12:30–3:30 PM, 6:30–10:30 PM",
+    "thursday": "12:30–3:30 PM, 6:30–10:30 PM",
+    "friday": "12:30–3:30 PM, 6:30–10:30 PM",
+    "saturday": "12:30–3:30 PM, 6:30–10:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12:30–3:30 PM, 6:30–10:30 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://widget.reservego.co/reserveBrands/67d7aa4f30a68f1bb1cdbaf1?source=6",
-    "source": "reservego.co"
+    "link": "https://www.swiggy.com/restaurants/atil-domlur-domlur-koramangala-bangalore-1276317/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
    },
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TB55ASwZauIQQKrFa5Xl-9dMJ4U5rPom5fJt9uuZRKdTQjXGZNijudVgTbfogy_7O3H0THQnhPsYgfBfu12FZI4e7vksNSxtQZaxuXae47Z7gUh74Sn-bx7uaXAX5G0ro2FlrOzw=w143-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeSQgZtNKQv694tBXHf6swQO4pxtj_WaCEGoaAKp7OZ-3F4H7jLfTyoqZM5-5UPnTKmsoQPMqNhvvkegSY5489C-f9-jS3J2zWlr9vVhOlwXCLULWJAS_vwDYAzTqe4-qC84WyJZSZIkKc=w199-h92-k-no"
   },
   {
-   "position": 16,
-   "place_id": "ChIJK7aICxoVrjsRnjZbF0TjvNo",
-   "data_id": "0x3bae151a0b88b62b:0xdabce344175b369e",
-   "title": "Barbeque Nation - Indiranagar",
-   "description": "Chain restaurant for grilled meals. Tableside cooking & buffet specials are prepared at this popular national chain barbeque venue.",
-   "address": "4005, 100 Feet Rd, HAL 2nd Stage, Stage 2, Indiranagar, Bengaluru, Karnataka 560071",
+   "position": 5,
+   "place_id": "ChIJ-7nuGmwUrjsRr6TgD-2Yrds",
+   "data_id": "0x3bae146c1aeeb9fb:0xdbad98ed0fe0a4af",
+   "title": "Sidewalk Cafe & Bar",
+   "description": "Global menus in a hotel lobby space. This village-style restaurant serves a variety of Indian and global food in the lobby of a hotel.",
+   "address": "139/28, off Intermediate Ring Road, opposite Embassy Golf Links, Krishna Reddy Layout, Domlur Layout, Bengaluru, Karnataka 560071",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "080 6405 8001",
-   "rating": 4.2,
-   "reviews": 22178,
-   "website": "https://www.barbequenation.com/restaurants/bangalore/indiranagar?utm_source=GMB&utm_medium=Indiranagar&utm_campaign=GMB_Indiranagar",
-   "domain": "barbequenation.com",
+   "phone": "080 4047 7777",
+   "rating": 4.6,
+   "reviews": 1113,
+   "website": "https://www.thepaulbangalore.in/restaurants/sidewalk-cafe-bar.html",
+   "domain": "thepaulbangalore.in",
    "gps_coordinates": {
-    "latitude": 12.9626604,
-    "longitude": 77.6414496
+    "latitude": 12.9537895,
+    "longitude": 77.6394572
    },
-   "type": "Barbecue restaurant",
+   "type": "Eclectic restaurant",
    "types": [
-    "Barbecue restaurant",
-    "Buffet restaurant",
-    "Family restaurant",
-    "Indian restaurant",
-    "Restaurant"
+    "Eclectic restaurant",
+    "Bar",
+    "Cafe"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 10:45 pm · Opens 12 pm Mon",
+   "hours": "Open 24 hours",
    "open_hours": {
-    "sunday": "12–3:45 pm, 6:30–10:45 pm",
-    "monday": "12–3:45 pm, 6:30–10:45 pm",
-    "tuesday": "12–3:45 pm, 6:30–10:45 pm",
-    "wednesday": "12–3:45 pm, 6:30–10:45 pm",
-    "thursday": "12–3:45 pm, 6:30–10:45 pm",
-    "friday": "12–3:45 pm, 6:30–10:45 pm",
-    "saturday": "12–3:45 pm, 6:30–10:45 pm"
+    "sunday": "Open 24 hours",
+    "monday": "Open 24 hours",
+    "tuesday": "Open 24 hours",
+    "wednesday": "Open 24 hours",
+    "thursday": "Open 24 hours",
+    "friday": "Open 24 hours",
+    "saturday": "Open 24 hours"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "Open 24 hours"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/sidewalk-cafe-bar-the-paul-bangalore-domlur-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
       {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TICLfEbeI1QanVjYR9Ru1K2IDveklqMMFrdMCJNEohVrihwvpAe_nW7T2bW38csp5YLr_YL0deShtr-bI8EdvAgp_hUzuK_xj50upNBqZ1bYoizfBaYqQrjXy8A1nlSBKPLzE=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdPqLvn03HGgPPnemOQYrF1EHH3Vrm5crG4EkT4qM-WQC7vXt_KRkmnDZsVwwCgCI5CQ3wYNnWUeu491YJOib2uUBuaHHdFOMJxYLlnb6-3I3XACu_AwwVGnF3SRdLbsUyEW6vQLw=w137-h92-k-no"
   },
   {
-   "position": 17,
-   "place_id": "ChIJc0JAFaUWrjsRRXSXJPX7YFo",
-   "data_id": "0x3bae16a515404273:0x5a60fbf524977445",
-   "title": "Toit",
-   "description": "Rustic microbrewery with facility tours. Brick-walled microbrewery offering naturally crafted beers, hearty pub grub & brewery tours.",
-   "address": "6/2, 100 Feet Rd, near Drops Total Spirites, Binnamangala, Stage 1, Indiranagar, Bengaluru, Karnataka 560038",
+   "position": 6,
+   "place_id": "ChIJdWBesa8VrjsRfEG2pRwlJTQ",
+   "data_id": "0x3bae15afb15e6075:0x3425251ca5b6417c",
+   "title": "Limelight",
+   "description": "Airy hotel cafe with buffet comfort food. Informal fast-food buffet set in a light-filled dining area with colourful decor inside a hotel.",
+   "address": "Hotel Royal Orchid Bangalore, 1, HAL Old Airport Rd, adjoining KGA Golf Course, Embassy Golf Links Business Park, Domlur, Bengaluru, Karnataka 560071",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "090197 13388",
-   "rating": 4.5,
-   "reviews": 62681,
-   "website": "https://toit.in/restaurant/toit-bangalore/",
-   "domain": "toit.in",
+   "phone": "099029 54007",
+   "rating": 4.3,
+   "reviews": 1414,
+   "website": "https://campaign.regentarewards.com/limelight?utm_source=google&utm_medium=organic&utm_campaign=hotel_pages_2026",
+   "domain": "campaign.regentarewards.com",
    "gps_coordinates": {
-    "latitude": 12.9795441,
-    "longitude": 77.6406542
+    "latitude": 12.9571285,
+    "longitude": 77.6439851
    },
-   "type": "Brewpub",
+   "type": "Bistro",
    "types": [
-    "Brewpub",
-    "American restaurant",
-    "Bar",
-    "Italian restaurant",
-    "Pizza restaurant",
-    "Pub"
+    "Bistro",
+    "Buffet restaurant",
+    "Vegetarian restaurant"
    ],
-   "open_state": "Open",
-   "hours": "Open · Closes 1 am",
-   "open_hours": {
-    "sunday": "8:30 am–1 am",
-    "monday": "8:30 am–1 am",
-    "tuesday": "8:30 am–1 am",
-    "wednesday": "8:30 am–1 am",
-    "thursday": "8:30 am–1 am",
-    "friday": "8:30 am–1 am",
-    "saturday": "8:30 am–1 am"
-   },
+   "hours": "Open now",
    "reservation": {
-    "link": "https://toit.in/bangalore-reservation/",
-    "source": "toit.in"
+    "link": "https://www.zomato.com/bangalore/limelight-royal-orchid-hotel-airport-road-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
       {
        "title": "Wheelchair-accessible entrance",
        "value": "Has wheelchair-accessible entrance"
@@ -937,10 +386,285 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TX_-Ssbm5ulHsmNoqacXnf4p7pQ_6KOKlJaULitaTp5pYXKDu2P82yAPwxMNY9TkToxEIxnhbDagEw-5IlQ7vjPGqH_dTvuZdiL4Lubugj_GDdPfR48BAbBrtS-nJEJ6OqDfOt=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdiOpU6GLgg29WZMu2cU0zWzRvHmV55xTVmQodUQVYKxA9Crced_tb2zVUC_F8bKmz1vZw1D_EFGiewEBUjjcdegt6bKtDlow_FAX3E58dW0FY9CqSstHLPseV5PErZn_SPqAtxDg=w137-h92-k-no"
   },
   {
-   "position": 18,
+   "position": 7,
+   "place_id": "ChIJmYFyxAUUrjsRQ2009RsA3cM",
+   "data_id": "0x3bae1405c4728199:0xc3dd001bf5346d43",
+   "title": "Big Pitcher Indiranagar",
+   "description": "Hip brewpub with bar fare & events. Cool, sizable hangout for bar bites and house-brewed beers, plus pub quizzes and stand-up comedy.",
+   "address": "Ward No.88, L R Arcade, No.4121, HAL Old Airport Rd, next to The Leela Palace, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560008",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "095909 05000",
+   "rating": 4.4,
+   "reviews": 31118,
+   "website": "https://www.bigpitcher.co.in/indiranagar-best-pub-bangalore/",
+   "domain": "bigpitcher.co.in",
+   "gps_coordinates": {
+    "latitude": 12.9602204,
+    "longitude": 77.6468902
+   },
+   "type": "Brewery",
+   "types": [
+    "Brewery",
+    "Bar",
+    "Barbecue restaurant",
+    "Brewpub",
+    "Cocktail bar",
+    "Dance club",
+    "Night club",
+    "Pub",
+    "Restaurant",
+    "Sports bar"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
+   "open_hours": {
+    "sunday": "11 AM–1 AM",
+    "monday": "11 AM–1 AM",
+    "tuesday": "11 AM–1 AM",
+    "wednesday": "11 AM–1 AM",
+    "thursday": "11 AM–1 AM",
+    "friday": "11 AM–1 AM",
+    "saturday": "11 AM–1 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–1 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.eazydiner.com/bengaluru/big-pitcher-splitwood-old-airport-road-east-bengaluru-640081",
+    "source": "eazydiner.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeLxZhOVc1erhukDr70S4AAlGJ1EA8-FrCEHu9bYgBS6yimxqO3YyrqR2rjtu8jRkpBFuwvcI-UfwYBjLu45WMF17dlY22K-lzg7pvt7xr53BinJ1eQnyfvSCEqD_IFeoXJaI0t=w137-h92-k-no"
+  },
+  {
+   "position": 8,
+   "place_id": "ChIJ7b3AI6UVrjsRwMRLIO92bYk",
+   "data_id": "0x3bae15a523c0bded:0x896d76ef204bc4c0",
+   "title": "Babaji Bites",
+   "description": "Tiny eatery with down-home cooking. Bright, petite restaurant turning out homestyle meals & snacks, as well as Chinese fare.",
+   "address": "HAL Old Airport Rd, opposite to water tank, Domlur I Stage, Domlur Village, Domlur, Bengaluru, Karnataka 560071",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "rating": 4.3,
+   "reviews": 365,
+   "website": "https://zoma.to/order/19596838",
+   "domain": "zoma.to",
+   "gps_coordinates": {
+    "latitude": 12.9611889,
+    "longitude": 77.6380326
+   },
+   "type": "North Indian restaurant",
+   "types": [
+    "North Indian restaurant",
+    "Restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "11 AM–11 PM",
+    "monday": "11 AM–11 PM",
+    "tuesday": "11 AM–11 PM",
+    "wednesday": "11 AM–11 PM",
+    "thursday": "11 AM–11 PM",
+    "friday": "11 AM–11 PM",
+    "saturday": "11 AM–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/babaji-bites-domlur-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYZ489hQNp17ug94ImXzgvefq8WwWdufNlLUf0PNxYBNosdLsnrWzCgOIumVnEbfh5R3dZB3f21_rVA6GvCzZf6OUTx0OohfEneSNJcSYVOTLKR1KUA%3D",
+    "source": "district.in"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcMHSY_IjB9qYfTxKrtSvHxP1v6EFMIw5ZXzDkeynkiGahg2jSZbvGkMBGJutlMVwjZp9k-zx2IuJFN_QjKHWfBH02KyjIb9dSb2Sd1ggg-qiWFZp6R9pvsAfGQK22SMw3x4G4cvQ=w163-h92-k-no"
+  },
+  {
+   "position": 9,
+   "place_id": "ChIJ6eFicGYWrjsRR0oUUrRPpB0",
+   "data_id": "0x3bae16667062e1e9:0x1da44fb452144a47",
+   "title": "Tiger Trail Restaurant",
+   "description": "Hotel's Indian & international dining. Dishes from across the old tiger trail in north India & some international dishes in a hotel.",
+   "address": "Hotel Royal Orchid, Golf Avenue KGA Golf Course, 1, HAL Old Airport Rd, Domlur, Bengaluru, Karnataka 560071",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "080 2286 5566",
+   "rating": 4,
+   "reviews": 920,
+   "website": "https://campaign.regentarewards.com/tiger-trail?utm_source=google&utm_medium=organic&utm_campaign=hotel_pages_2026",
+   "domain": "campaign.regentarewards.com",
+   "gps_coordinates": {
+    "latitude": 12.957354,
+    "longitude": 77.644012
+   },
+   "type": "North Indian restaurant",
+   "types": [
+    "North Indian restaurant",
+    "Indian restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Closes soon · 3 PM · Reopens 7 PM",
+   "open_hours": {
+    "sunday": "12–3 PM, 7–11 PM",
+    "monday": "12–3 PM, 7–11 PM",
+    "tuesday": "12–3 PM, 7–11 PM",
+    "wednesday": "12–3 PM, 7–11 PM",
+    "thursday": "12–3 PM, 7–11 PM",
+    "friday": "12–3 PM, 7–11 PM",
+    "saturday": "12–3 PM, 7–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3 PM, 7–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/tiger-trail-royal-orchid-hotel-airport-road-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd1ZnFpi7tyPQW7zqGMF7XQXNbs50QQkcws7S2T-5rxm8Rw5ZY7Wt2YHiNwcqV_d2ETRcsbT2ywwGDP-NE0Ht4d7FEGxpzCmE414W7o0TFRg3mSJ90zRFil2rEBuvq1wVBdoS8=w122-h92-k-no"
+  },
+  {
+   "position": 10,
+   "place_id": "ChIJH9_37PETrjsRwzg8dSOY3qU",
+   "data_id": "0x3bae13f1ecf7df1f:0xa5de9823753c38c3",
+   "title": "Ravyaa Kitchen",
+   "address": "Shop No. 03, Santhosh Rifco Apartment, Wind Tunnel Rd, Murugeshpalya, Bengaluru, Karnataka 560017",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "080952 61234",
+   "rating": 4.6,
+   "reviews": 1132,
+   "gps_coordinates": {
+    "latitude": 12.9577285,
+    "longitude": 77.6540224
+   },
+   "type": "North Indian restaurant",
+   "types": [
+    "North Indian restaurant",
+    "Indian restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly",
+    "Identifies as women-owned"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
+   "open_hours": {
+    "sunday": "9 AM–12 AM",
+    "monday": "9 AM–12 AM",
+    "tuesday": "9 AM–12 AM",
+    "wednesday": "9 AM–12 AM",
+    "thursday": "9 AM–12 AM",
+    "friday": "9 AM–12 AM",
+    "saturday": "9 AM–12 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–12 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/ravyaa-kitchen-old-airport-road-indiranagar-bangalore-386283/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Assistive hearing loop",
+       "value": "Does not have assistive hearing loop"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcUoTF9uw7x9anzfIQecFjsZi7yaT7ycQuPrrbWX8QBGhhu1qLgw2-T-8E67ra7yZOlFBCZEsDskudQ3sM68Mu_dQpCQlVP1S4AK8MNnbfshh628WObXgTnyZecy2u16ImsW0o=w163-h92-k-no"
+  },
+  {
+   "position": 11,
    "place_id": "ChIJ_xFUFG0VrjsRWn6J8b-p1jI",
    "data_id": "0x3bae156d145411ff:0x32d6a9bff1897e5a",
    "title": "Nimma Mane",
@@ -950,7 +674,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "098800 77366",
    "rating": 4.5,
-   "reviews": 216,
+   "reviews": 220,
    "gps_coordinates": {
     "latitude": 12.961231,
     "longitude": 77.6380262
@@ -962,6 +686,7 @@
    "highlights": [
     "LGBTQ+ friendly"
    ],
+   "hours": "Open now",
    "extensions": [
     {
      "title": "Accessibility",
@@ -977,50 +702,57 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RZZ_QoHVgLaT6QOYY6ilMBPr18gV0Nr6dvcPnBkzaL9VJKEFvk_jlUy9hmKQlBXlGNN-EVzZPRyplU0oXSsDTuTieIa7-Hz_KSxFFJEYyJp4vgscxii1Qk2pTnIGiWALp-bDdY=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfeJst40NrKyaViYSj8vl74fkQNazeOZ-P5Fwino0Tub6eXA1wNVnEXL2oyT9TEszoWeM4tv2i31xeIcVe5ZQ7v9_PsI2sxRvTznoIPR8ST2pj_Jb-0SUG5PcrcSfRlZec3tLSo=w122-h92-k-no"
   },
   {
-   "position": 19,
-   "place_id": "ChIJ15_znX4VrjsRjaSPI-tsQns",
-   "data_id": "0x3bae157e9df39fd7:0x7b426ceb238fa48d",
-   "title": "SETA at Hilton Embassy GolfLinks",
-   "address": "Lobby level, off Intermediate Ring Road, Embassy Golf Links Business Park, Challaghatta, Bengaluru, Karnataka 560071",
+   "position": 12,
+   "place_id": "ChIJ84MVfAYUrjsRtlFdAqVxbi0",
+   "data_id": "0x3bae14067c1583f3:0x2d6e71a5025d51b6",
+   "title": "Citrus",
+   "description": "Global cuisine in bright & breezy joint. Asian & European cuisine join Indian a la carte & buffet meals at this lively hotel venue.",
+   "address": "Lobby level, The Leela Palace, 23, HAL Old Airport Rd, HAL 2nd Stage, Kodihalli, Bengaluru, Karnataka 560008",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "080503 13003",
-   "rating": 4.6,
-   "reviews": 391,
-   "website": "https://www.hilton.com/en/hotels/blrrehi-hilton-bangalore-embassy-golflinks/dining",
-   "domain": "hilton.com",
+   "phone": "089519 74424",
+   "rating": 4.3,
+   "reviews": 2361,
+   "website": "https://www.theleela.com/the-leela-palace-bengaluru/restaurants/citrus?utm_source=GMBlisting&utm_medium=organic&utm_campaign=gbp-leela-palace-bengaluru-citrus&utm_content=restaurant-website-click",
+   "domain": "theleela.com",
    "gps_coordinates": {
-    "latitude": 12.9488893,
-    "longitude": 77.6453801
+    "latitude": 12.9602296,
+    "longitude": 77.64853889999999
    },
-   "type": "Asian fusion restaurant",
+   "type": "Eclectic restaurant",
    "types": [
-    "Asian fusion restaurant",
-    "Asian restaurant",
-    "Bar",
-    "Mediterranean restaurant"
+    "Eclectic restaurant",
+    "Breakfast restaurant",
+    "Buffet restaurant",
+    "Fine dining restaurant",
+    "Indian restaurant"
    ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 6:30 pm Mon",
+   "open_state": "Open",
+   "hours": "Open · Closes 4 PM · Reopens 7 PM",
    "open_hours": {
-    "sunday": "Closed",
-    "monday": "6:30–11:30 pm",
-    "tuesday": "6:30–11:30 pm",
-    "wednesday": "6:30–11:30 pm",
-    "thursday": "6:30–11:30 pm",
-    "friday": "6:30–11:30 pm",
-    "saturday": "6:30–11:30 pm"
+    "sunday": "12:30–4 PM, 7–10:30 PM",
+    "monday": "12–3:30 PM, 7–10:30 PM",
+    "tuesday": "12–3:30 PM, 7–10:30 PM",
+    "wednesday": "12–3:30 PM, 7–10:30 PM",
+    "thursday": "12–3:30 PM, 7–10:30 PM",
+    "friday": "12–3:30 PM, 7–10:30 PM",
+    "saturday": "12–3:30 PM, 7–10:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3:30 PM, 7–10:30 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.tablecheck.com/hilton-bangalore-embassy-golflinks-seta/reserve?utm_source=google&rwg_token=AE37R_jFhUPM7Nal_9E95l8sD4VWoGsH81grs33XW-mp-Jx27YMrVYBIXyhOgiaEObJK893TGLfi6ol4q8drvKwTe_u9CrIGpsuew4vLD6me3ReN6Y_PdPA%3D",
-    "source": "tablecheck.com"
+    "link": "https://www.theleela.com/the-leela-palace-bengaluru/restaurants/citrus?utm_source=GMBlisting&utm_medium=organic&utm_campaign=gbp-leela-palace-bengaluru-citrus&utm_content=restaurant-reservation-click",
+    "source": "theleela.com"
    },
    "extensions": [
     {
@@ -1041,18 +773,14 @@
       {
        "title": "Wheelchair-accessible toilet",
        "value": "Has wheelchair-accessible toilet"
-      },
-      {
-       "title": "Assistive hearing loop",
-       "value": "Does not have assistive hearing loop"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SsaS2hDuMKawYunX88Bjo4RW_RpwOHp2DTr5-kjJZ02Irr3oHok-bCpYixQmfGVz0HdwUNA5VdPUyyCibbGAl7ebrC2VYbHt8y-Y0ct7pP-QhK1x-jmDKRtqj2TonQa99tE_gF=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdt0-bTJoZRbBG4auqSlHb5OdPsAhWBSaWww3iU3muk0xvQTNZ14Ynd4P6TzgXuIj9a8sSx7EGe20Ozvdz6VL4O6nIZ5xcDt7AzY2lgs0TFVOV2EGZ80lLxbsx_OEk_hTxPvMzr=w138-h92-k-no"
   },
   {
-   "position": 20,
+   "position": 13,
    "place_id": "ChIJ53gdzK8VrjsRibMfwfYzChI",
    "data_id": "0x3bae15afcc1d78e7:0x120a33f6c11fb389",
    "title": "Chilli & Chives",
@@ -1062,7 +790,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "080 4126 6222",
    "rating": 4.5,
-   "reviews": 998,
+   "reviews": 1032,
    "gps_coordinates": {
     "latitude": 12.9684067,
     "longitude": 77.6361436
@@ -1073,16 +801,24 @@
     "Asian restaurant"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 11 pm · Opens 11 am Mon",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "sunday": "11 am–11 pm",
-    "monday": "11 am–11 pm",
-    "tuesday": "11 am–11 pm",
-    "wednesday": "11 am–11 pm",
-    "thursday": "11 am–11 pm",
-    "friday": "11 am–11 pm",
-    "saturday": "11 am–11 pm"
+    "sunday": "11 AM–11 PM",
+    "monday": "11 AM–11 PM",
+    "tuesday": "11 AM–11 PM",
+    "wednesday": "11 AM–11 PM",
+    "thursday": "11 AM–11 PM",
+    "friday": "11 AM–11 PM",
+    "saturday": "11 AM–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–11 PM"
+    }
+   ],
    "reservation": {
     "link": "https://www.swiggy.com/restaurants/chilli-and-chives-indiranagar-bangalore-484064/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
     "source": "swiggy.com"
@@ -1106,7 +842,476 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SjzQiOgvh6YLTddUUIYCSA-EXOaogSXEqC0GNnr1JEVRHv_vSYjeKueZ1U3h8ot4JCJsmArU00qn0onb77dFEfxe85_tJPM0nrrAywO9rnvfHUoFi_883DqHlZH7M55tWISDSJ_g=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLebND1gV_SEhVr8Sh4gHr3GCybKhBTgwQxOZIRoCjCHzYVF3oysTLFh5vDcvchM9aJ5FrjLzsoqAQAbrcciGG06AHG9RUgZrP-GVPi8kMUBw61v-J-M-avGYWtu8ntkzirXiu4cxQ=w122-h92-k-no"
+  },
+  {
+   "position": 14,
+   "place_id": "ChIJQ2PJnHkVrjsRiZLTrn9pXrI",
+   "data_id": "0x3bae15799cc96343:0xb25e697faed39289",
+   "title": "Rosmarino Neapolitan Pizza & Trattoria",
+   "address": "Unit Nos 21, 22, 23, Carlton Towers, 1, HAL Old Airport Rd, HAL 2nd Stage, Indiranagar, Kodihalli, Bengaluru, Karnataka 560008",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "096060 19838",
+   "rating": 4.8,
+   "reviews": 291,
+   "website": "http://rosmarino.in/",
+   "domain": "rosmarino.in",
+   "gps_coordinates": {
+    "latitude": 12.9608662,
+    "longitude": 77.6438257
+   },
+   "type": "Italian restaurant",
+   "types": [
+    "Italian restaurant",
+    "Charcuterie",
+    "Pizza delivery",
+    "Restaurant",
+    "Southern Italian restaurant",
+    "Wine bar"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Closes soon · 3 PM · Reopens 5:30 PM",
+   "open_hours": {
+    "sunday": "12–3 PM, 5:30–11:30 PM",
+    "monday": "Closed",
+    "tuesday": "12–3 PM, 7–11 PM",
+    "wednesday": "12–3 PM, 5:30–11 PM",
+    "thursday": "12–3 PM, 5:30–11 PM",
+    "friday": "12–3 PM, 5:30–11 PM",
+    "saturday": "12–3 PM, 5:30–11:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3 PM, 5:30–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/rosmarino-neapolitan-pizza-trattoria-domlur-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeFSnh4fanLlUnKc2gCa-J8A3FOdLDBhyY8ys4CJjS-bysnvBtrFRjOK8f5TfOaP-Vj4jYhvEspP6S21BKaFRzGF86M-o3oudfYcz7hxW2kVbFlrOTJb9oamZzLtWBF6Y202_FiDhgvenkw=w80-h94-k-no"
+  },
+  {
+   "position": 15,
+   "place_id": "ChIJo52D31cVrjsRPIyDsI7ywds",
+   "data_id": "0x3bae1557df839da3:0xdbc1f28eb0838c3c",
+   "title": "Navathanyam",
+   "address": "First Floor, 288, 3rd Cross Rd, Stage 2, Domlur, Bengaluru, Karnataka 560071",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "090082 66663",
+   "rating": 4.4,
+   "reviews": 905,
+   "gps_coordinates": {
+    "latitude": 12.9666802,
+    "longitude": 77.6369711
+   },
+   "type": "Vegetarian restaurant",
+   "types": [
+    "Vegetarian restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "7:30 AM–11 PM",
+    "monday": "11 AM–4 PM, 6–11 PM",
+    "tuesday": "11 AM–4 PM, 6–11 PM",
+    "wednesday": "11 AM–4 PM, 6–11 PM",
+    "thursday": "11 AM–4 PM, 6–11 PM",
+    "friday": "11 AM–4 PM, 6–11 PM",
+    "saturday": "7:30 AM–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–4 PM, 6–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/navathanyam-indiranagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc8BNbTBj2gvhhUQlfjKwgUQ4CXQn80AR3RVCEObTz-ROFAAcyygOxpiu_R_PfMgwcl_cRZLhfHS3DkyYg2z0g3pRT9hybfYXbWH08of1G1vL-c9IuDoiJ7rXImu0bRBnOCjZeG=w163-h92-k-no"
+  },
+  {
+   "position": 16,
+   "place_id": "ChIJKyAMes0VrjsRjJI-NeeMqy0",
+   "data_id": "0x3bae15cd7a0c202b:0x2dab8ce7353e928c",
+   "title": "Coracle",
+   "address": "Bangalore International Center, 7, 4th Main Rd, Stage 2, Domlur, Bengaluru, Karnataka 560071",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "096116 52064",
+   "rating": 4.5,
+   "reviews": 216,
+   "website": "https://bangaloreinternationalcentre.org/bic-cafe/",
+   "domain": "bangaloreinternationalcentre.org",
+   "gps_coordinates": {
+    "latitude": 12.9667405,
+    "longitude": 77.635397
+   },
+   "type": "Kerala restaurant",
+   "types": [
+    "Kerala restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 3:30 PM · Reopens 5:30 PM",
+   "open_hours": {
+    "sunday": "11 AM–3:30 PM, 5:30–10 PM",
+    "monday": "12–3:30 PM, 5:30–10:30 PM",
+    "tuesday": "12–3:30 PM, 5:30–10:30 PM",
+    "wednesday": "12–3:30 PM, 5:30–10 PM",
+    "thursday": "12–3:30 PM, 5:30–10 PM",
+    "friday": "12–3:30 PM, 5:30–10 PM",
+    "saturday": "12–3:30 PM, 5:30–10 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3:30 PM, 5:30–10 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/coracle-domlur-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYYd4T3yaXTQJa4E7i1agDImNJwb9hOq_0VZJI8ccIpoR8DiL8XhQeR0f13KBJLDyHNhx7wIVcPLgpeWoVqK-3SmcK3wOHS0jq6aQOFjkftX_uOyXKs%3D",
+    "source": "district.in"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLftaZB4UGYKQhpLBqry6m49SbIwkSBImP9t00lKOpB-lv1zadjUbvUopXPChmARe2Cv9U9eoG5TPFy1JtNL-gP4OR2GhWMjmMECqEzqhrKTCU5ujbvLytLJ8YUKa97EhnSfSsC9=w80-h106-k-no"
+  },
+  {
+   "position": 17,
+   "place_id": "ChIJ116PQYIVrjsRf3FiXYSq07w",
+   "data_id": "0x3bae1582418f5ed7:0xbcd3aa845d62717f",
+   "title": "KOKO",
+   "address": "Prestige Icon, 4121/S HAL, 2nd Stage Kodihalli, Jeevan Bima Nagar, Bengaluru, Karnataka 560008",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "098443 04747",
+   "rating": 4.4,
+   "reviews": 1022,
+   "website": "https://www.turiya.co/360/KOKO/Bengaluru/",
+   "domain": "turiya.co",
+   "gps_coordinates": {
+    "latitude": 12.9602704,
+    "longitude": 77.6479489
+   },
+   "type": "Asian restaurant",
+   "types": [
+    "Asian restaurant",
+    "Chinese restaurant",
+    "Japanese restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 4 PM · Reopens 7 PM",
+   "open_hours": {
+    "sunday": "12–4 PM, 7 PM–1 AM",
+    "monday": "12–4 PM, 7 PM–1 AM",
+    "tuesday": "12–4 PM, 7 PM–1 AM",
+    "wednesday": "12–4 PM, 7 PM–1 AM",
+    "thursday": "12–4 PM, 7 PM–1 AM",
+    "friday": "12–4 PM, 7 PM–1 AM",
+    "saturday": "12–4 PM, 7 PM–1 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–4 PM, 7 PM–1 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/koko-airport-road-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYZ87DZrhx1221KkAVAGumIrTLeHWTTjd7TE6uTdhRIvqfS89Z0CP-Cmj2y_jGoLaRvxlBBwWrqHOsPRHEoVhP9PL2lM_aYEIwZqCgM55JymLmpjj_k%3D",
+    "source": "district.in"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfg00kp7SNwBnL05HVrHh_WJ6v3kzI23WxFm1QNmoDA_FVoHTB18xnwyD1mamKUT8dZwmUgAxDfA-ugJjyYEQjoH2dm3v2DyWJ0S3Z1p63LSbxmtWOUopnbehgKA4ayE92KWUPLNPz49KdG=w122-h92-k-no"
+  },
+  {
+   "position": 18,
+   "place_id": "ChIJr0fS_u0XrjsRrg3cXuIsJaU",
+   "data_id": "0x3bae17edfed247af:0xa5252ce25edc0dae",
+   "title": "The Reservoire Indiranagar",
+   "address": "3rd and 4th Floor, No. 949, 12th Main Rd, HAL 2nd Stage, Appareddipalya, Indiranagar, Bengaluru, Karnataka 560008",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "091485 27999",
+   "rating": 4.5,
+   "reviews": 2642,
+   "website": "https://www.thereservoire.com/",
+   "domain": "thereservoire.com",
+   "gps_coordinates": {
+    "latitude": 12.9702488,
+    "longitude": 77.6391775
+   },
+   "type": "Cocktail bar",
+   "types": [
+    "Cocktail bar"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
+   "open_hours": {
+    "sunday": "11 AM–1 AM",
+    "monday": "11 AM–1 AM",
+    "tuesday": "11 AM–1 AM",
+    "wednesday": "11 AM–1 AM",
+    "thursday": "11 AM–1 AM",
+    "friday": "11 AM–1 AM",
+    "saturday": "11 AM–1 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–1 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/the-reservoire-1-indiranagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcdUXqT2gpx83xB4TysMxixNJ9rOpYgSpBOz3GrOfsLhI5Y6xyXzVqKWdKzPAXHnVv69nF6MgixZuqJ7eGcX23kcmX_lc3m5utYTvo89TKPupo2r3mdgkJ1GnvKAGN3CaiVn3nQqd0kAOru=w202-h92-k-no"
+  },
+  {
+   "position": 19,
+   "place_id": "ChIJTTNpriwVrjsRblO-da6xAXE",
+   "data_id": "0x3bae152cae69334d:0x7101b1ae75be536e",
+   "title": "No.10 Fort Cochin - Seafood Restaurant in Indiranagar, Bangalore",
+   "address": "1st Floor, 2020, 100 Feet Rd, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560008",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "090837 77666",
+   "rating": 4.5,
+   "reviews": 4899,
+   "website": "https://10fortcochin.com/",
+   "domain": "10fortcochin.com",
+   "gps_coordinates": {
+    "latitude": 12.9668522,
+    "longitude": 77.64164219999999
+   },
+   "type": "Seafood restaurant",
+   "types": [
+    "Seafood restaurant",
+    "Biryani restaurant",
+    "Brunch restaurant",
+    "Kerala restaurant",
+    "Lunch restaurant",
+    "Non Vegetarian Restaurant",
+    "Restaurant",
+    "South Indian restaurant",
+    "Vegetarian restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
+   "open_hours": {
+    "sunday": "8 AM–12 AM",
+    "monday": "8 AM–12 AM",
+    "tuesday": "8 AM–12 AM",
+    "wednesday": "8 AM–12 AM",
+    "thursday": "8 AM–12 AM",
+    "friday": "8 AM–12 AM",
+    "saturday": "8 AM–12 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–12 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/no-10-fort-cochin-indiranagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLehg6R7ISLafwBA_a8ciMQIxWQxRs8bBdFjRyX163xWuhnJbC8_Xxy9xBxYshz08j7FLi5Hcp0nuJgqpeesvVAucV4WtIj7wqc8diwlKyZ-NInzaMdxDRvSV-07DzKpTWTGeBh9-w=w163-h92-k-no"
+  },
+  {
+   "position": 20,
+   "place_id": "ChIJIVihkQ8UrjsR9FhE552-ZDs",
+   "data_id": "0x3bae140f91a15821:0x3b64be9de74458f4",
+   "title": "Jeff's",
+   "description": "Traditional-style theme pub in a hotel. Hotel's theme pub decked out in wood with a circular central bar and screen for sport and music.",
+   "address": "Hotel Royal Orchid, 1, HAL Old Airport Rd, adjoining KGA Golf Course, Domlur, Bengaluru, Karnataka 560071",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "091481 46225",
+   "rating": 4.1,
+   "reviews": 548,
+   "website": "http://www.royalorchidhotels.com/hotel-royal-orchid-bangalore/dine",
+   "domain": "royalorchidhotels.com",
+   "gps_coordinates": {
+    "latitude": 12.9573481,
+    "longitude": 77.6440495
+   },
+   "type": "Restaurant",
+   "types": [
+    "Restaurant",
+    "Lounge bar",
+    "Pub",
+    "Bar"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
+   "open_hours": {
+    "sunday": "11 AM–1 AM",
+    "monday": "11 AM–1 AM",
+    "tuesday": "11 AM–1 AM",
+    "wednesday": "11 AM–1 AM",
+    "thursday": "11 AM–1 AM",
+    "friday": "11 AM–1 AM",
+    "saturday": "11 AM–1 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–1 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/jeffs-airport-road-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcRMcmg6KJ9LgJHTdENS8jYjVkdqiv83Pc7V0gOYcln2cun-NmCChmIn0drjDI1p3J3qDBoVORAxfGNK6phvjjTzZFHBKBVvDJP0mEOHipdCkbqWp4UKVNp5g8PV2ORj05ITzkc=w138-h92-k-no"
   }
  ]
 }

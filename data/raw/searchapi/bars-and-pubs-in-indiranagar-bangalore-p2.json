@@ -3,364 +3,76 @@
  "ll": "@12.9716,77.6412,14z",
  "page": 2,
  "engine": "google_maps",
- "fetchedAt": "2026-10-04T18:29:16.472Z",
+ "fetchedAt": "2026-11-22T08:37:43.030Z",
  "results": [
   {
    "position": 1,
-   "place_id": "ChIJNyq8wKUWrjsRRnrVyj_jLOQ",
-   "data_id": "0x3bae16a5c0bc2a37:0xe42ce33fcad57a46",
-   "title": "Doff Estd. 2011",
-   "description": "Lively sports bar with football on TV. High-energy pub with Indian & foreign beers, plus casual bites & lots of TVs showing football.",
-   "address": "Doffpub , 654, 2nd, 10th A Main Rd, above BIBA, Stage 1, Indiranagar, Bengaluru, Karnataka 560038",
+   "place_id": "ChIJoSoNC-EXrjsRO1nlFXOe1eM",
+   "data_id": "0x3bae17e10b0d2aa1:0xe3d59e7315e5593b",
+   "title": "House of Commons",
+   "address": "1st Floor, 1131, 100 Feet Rd, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560008",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "091139 10316",
-   "rating": 4.2,
-   "reviews": 4854,
+   "phone": "089519 26488",
+   "rating": 4.6,
+   "reviews": 3207,
+   "website": "https://houseofcommons.in/",
+   "domain": "houseofcommons.in",
    "gps_coordinates": {
-    "latitude": 12.9773763,
-    "longitude": 77.64070339999999
+    "latitude": 12.969882,
+    "longitude": 77.64158599999999
    },
-   "type": "Pub",
+   "type": "Bar",
    "types": [
-    "Pub",
     "Bar",
-    "Beer hall",
-    "Coffee store",
-    "Lounge bar",
-    "North Indian restaurant",
-    "Pizza restaurant",
-    "Restaurant",
-    "Sports bar"
+    "Restaurant"
    ],
    "highlights": [
-    "Identifies as women-owned"
+    "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 12:30 am · Opens 9:30 am Mon",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "9:30 am–12:30 am",
-    "monday": "9:30 am–12:30 am",
-    "tuesday": "9:30 am–12:30 am",
-    "wednesday": "9:30 am–12:30 am",
-    "thursday": "9:30 am–12:30 am",
-    "friday": "9:30 am–12:30 am",
-    "saturday": "9:30 am–12:30 am"
+    "sunday": "10:30 AM–1 AM",
+    "monday": "10:30 AM–1 AM",
+    "tuesday": "10:30 AM–1 AM",
+    "wednesday": "10:30 AM–1 AM",
+    "thursday": "10:30 AM–1 AM",
+    "friday": "10:30 AM–1 AM",
+    "saturday": "10:30 AM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10:30 AM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/doff-pub-and-cafe-indiranagar-bangalore-471044/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://widget.reservego.co/reserveOutlets/671b18622455defd385ce45d?source=6",
+    "source": "reservego.co"
    },
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
       {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
       },
       {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmObiJv0rrVk27vZvISOUjVeE5BDR6qXqZPSD9BLB5MFkr7FUozK23o-_F_qe1xfyKNjUZIzbSAh0UJTCWsjPNStXoWLneNsQ057ABpKNz17J69NiSjdZYzLr8n2P4oeHWR7ijrP=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfgqheZ8uW6M4Hv15J5HKaYKiRGNqAuUzKqFr3JU2n-jQWZYnWSVFMbkTsI6ANfdOZhQZmQY84HIi5g6djRwZ81lixmL4sMewMeMMQcSg2ttRNs1rNCbjDT1-5rXXLgy7YUinVB=w122-h92-k-no"
   },
   {
    "position": 2,
-   "place_id": "ChIJiQcR6qcWrjsRGfk60-LXyrI",
-   "data_id": "0x3bae16a7ea110789:0xb2cad7e2d33af919",
-   "title": "Pecos Stones 2.0",
-   "description": "Retro rock pub with big screen sports. Funky nightspot with a rock feel, a collection of classic rock posters and local artists' work.",
-   "address": "1st floor, 765, 100 Feet Rd, HAL 2nd Stage, Appareddipalya, Indiranagar, Bengaluru, Karnataka 560008",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "099865 24411",
-   "rating": 4.3,
-   "reviews": 4189,
-   "website": "http://www.pecospub.com/",
-   "domain": "pecospub.com",
-   "gps_coordinates": {
-    "latitude": 12.9707795,
-    "longitude": 77.6410255
-   },
-   "type": "Pub",
-   "types": [
-    "Pub"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 10:30 am Mon",
-   "open_hours": {
-    "sunday": "10:30 am–11:30 pm",
-    "monday": "10:30 am–11:30 pm",
-    "tuesday": "10:30 am–11:30 pm",
-    "wednesday": "10:30 am–11:30 pm",
-    "thursday": "10:30 am–11:30 pm",
-    "friday": "10:30 am–11:30 pm",
-    "saturday": "10:30 am–11:30 pm"
-   },
-   "reservation": {
-    "link": "https://www.zomato.com/bangalore/pecos-stones-indiranagar-bangalore/book?ref=google_place_action",
-    "source": "zomato.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmPZ-s8sssFHaZH16rh5Y8XKzcQstfs4PuaLJ5t0MNh79sDEJl-i24d5wo20rak5iNYQFFQwvnNDN_TOw_k4-x5KSwJDji8as_POiMTAjoKl5rsLaN-VH62HT_uU2NfBAYlqevVhNg=w122-h92-k-no"
-  },
-  {
-   "position": 3,
-   "place_id": "ChIJ23MwSgYXrjsRSD83SzhRHZQ",
-   "data_id": "0x3bae17064a3073db:0x941d51384b373f48",
-   "title": "Amicii Bar & Kitchen",
-   "address": "Metro Pillar 56-57, 840/1, 100 Feet Rd, 1st Stage, Indira Nagar 1st Stage, H Colony, Indiranagar, Bengaluru, Karnataka 560038",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "091481 52787",
-   "rating": 4.6,
-   "reviews": 1236,
-   "website": "https://www.amicii.in/",
-   "domain": "amicii.in",
-   "gps_coordinates": {
-    "latitude": 12.980727,
-    "longitude": 77.6410099
-   },
-   "type": "Bar",
-   "types": [
-    "Bar",
-    "Cocktail bar"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 1 am",
-   "open_hours": {
-    "sunday": "12 pm–1 am",
-    "monday": "12 pm–1 am",
-    "tuesday": "12 pm–1 am",
-    "wednesday": "12 pm–1 am",
-    "thursday": "12 pm–1 am",
-    "friday": "12 pm–1 am",
-    "saturday": "12 pm–1 am"
-   },
-   "reservation": {
-    "link": "https://www.zomato.com/bangalore/amicii-indiranagar-bangalore/book?utm_source=rwg&dineIn-st={availability_slot_start_seconds}&ctx_covers={resources_party_size}",
-    "source": "zomato.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmN-zRFIpD6s4sGCQmYx9Vf9DSw8q_Kvf1OAXPV5t78ABSQEFH6_zw4n8fE07Nwc3Vtv-V5YCK3PzdM4FrFd2aidqoc0gAebC353kaR6TOjGE5q7LlyBaWyBdObdoIS8rFjZnwcdEk41DJw=w123-h92-k-no"
-  },
-  {
-   "position": 4,
-   "place_id": "ChIJD2yY_PcXrjsRd3Z7MoF4IFU",
-   "data_id": "0x3bae17f7fc986c0f:0x55207881327b7677",
-   "title": "Native Bar and Coastal kitchen",
-   "address": "421Q, Shri Krishna Temple Rd, Indira Nagar 1st Stage, Stage 1, Indiranagar, Bengaluru, Karnataka 560038",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "099723 80399",
-   "rating": 4.2,
-   "reviews": 585,
-   "gps_coordinates": {
-    "latitude": 12.9792296,
-    "longitude": 77.6423782
-   },
-   "type": "Bar & grill",
-   "types": [
-    "Bar & grill"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 1 am",
-   "open_hours": {
-    "sunday": "11 am–1 am",
-    "monday": "11 am–1 am",
-    "tuesday": "11 am–1 am",
-    "wednesday": "11 am–1 am",
-    "thursday": "11 am–1 am",
-    "friday": "11 am–1 am",
-    "saturday": "11 am–1 am"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/native-bar-and-indian-kitchen-indiranagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_iuG0HW1YMBppSLjh8nQ6P8MHFY4ANlTaHOSNwooJ7eNl2-SW4EgSKrCjKZJq_S688hJDiQzh09jg6j1ULZ121a6N-RjYp9MRpeSffU6M1LUWQEM90%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmO1qBl40GIOKAX7kFKcf3m0fBpERxywmZ2ulxH15tlPzJQJuSWvkIPCJdDSbNukCy22e0zbx9dhey1mB_qkeVocdRnIk1G-9S1_1d4usR6snB-IbASNHW6fMpfzLDQFFDvUD0uB5A=w122-h92-k-no"
-  },
-  {
-   "position": 5,
-   "place_id": "ChIJy77XBwgXrjsR7NZcaIlHZQI",
-   "data_id": "0x3bae170807d7becb:0x2654789685cd6ec",
-   "title": "Arena Brewhouse Bangalore",
-   "description": "Global pub fare in buzzy surrounds. Popular brewpub offering a global pub menu, craft beers & cocktails in chill, stylish surrounds.",
-   "address": "48, 100 Feet Rd, Defence Colony, Indiranagar, Bengaluru, Karnataka 560038",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "096060 02821",
-   "rating": 4.3,
-   "reviews": 3706,
-   "gps_coordinates": {
-    "latitude": 12.9767501,
-    "longitude": 77.6412364
-   },
-   "type": "Brewpub",
-   "types": [
-    "Brewpub"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 1 am",
-   "open_hours": {
-    "sunday": "8:30 am–1 am",
-    "monday": "12 pm–1 am",
-    "tuesday": "12 pm–1 am",
-    "wednesday": "12 pm–1 am",
-    "thursday": "12 pm–1 am",
-    "friday": "12 pm–1 am",
-    "saturday": "12 pm–1 am"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/arena-brewhouse-2-indiranagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_g5l_af9plDFwAOl-pigQemdaecvq_4zkHEta41bNeeKxllk8qwOgLAGMS6sHGXS1ZiYgC_4LOrZYsU74awoFMGOP4LrwUJyU5z5WfbfcbjKhGsPig%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeM6lOQ5xz3LMOd4U0rHwoisoIaoO1bHHYwJHe-pa2AlMK7kmMYZde9LP1lSegeqmfQZRAqU8S35QtQcOzcDLidiKlBvxDgWUUbvidte7Wa3nckX9lKeim929OMqrmT3mgEMj4-IA=w163-h92-k-no"
-  },
-  {
-   "position": 6,
-   "place_id": "ChIJt_WR6sMXrjsRiQactCLvdGg",
-   "data_id": "0x3bae17c3ea91f5b7:0x6874ef22b49c0689",
-   "title": "The Italian Bar by La Gioia",
-   "address": "2nd Floor, 1085, 12th Main Rd, Doopanahalli, Indiranagar, Bengaluru, Karnataka 560008",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "099000 92301",
-   "rating": 4.8,
-   "reviews": 43,
-   "website": "https://lagioiaristorante.com/",
-   "domain": "lagioiaristorante.com",
-   "gps_coordinates": {
-    "latitude": 12.9698308,
-    "longitude": 77.6383736
-   },
-   "type": "Bar",
-   "types": [
-    "Bar",
-    "Cocktail bar",
-    "Restaurant",
-    "Wine bar"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11:30 am Mon",
-   "open_hours": {
-    "sunday": "11 am–11:30 pm",
-    "monday": "11:30 am–11:30 pm",
-    "tuesday": "11:30 am–11:30 pm",
-    "wednesday": "11:30 am–11:30 pm",
-    "thursday": "11:30 am–11:30 pm",
-    "friday": "11:30 am–11:30 pm",
-    "saturday": "11:30 am–11:30 pm"
-   },
-   "reservation": {
-    "link": "https://lagioiaristorante.com/table-reservation/",
-    "source": "lagioiaristorante.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Assistive hearing loop",
-       "value": "Does not have assistive hearing loop"
-      },
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "No wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNeOnp7UhAKrMsL3N9igOJOK9gkvF7wzSdcbc_G2ujzFtjuX4IokFlWbH80AYmwiLDqFRZ_ffFpAxABpFlSB-T9GVpAPJQ7avYq1QpjEPRNyPDMRAl28SBhO_9vcQwxbRh0SFE9aSx3LwHl=w176-h92-k-no"
-  },
-  {
-   "position": 7,
    "place_id": "ChIJzSPScacWrjsRkobVP4vXwjg",
    "data_id": "0x3bae16a771d223cd:0x38c2d78b3fd58692",
    "title": "Jimi's",
@@ -371,7 +83,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "096865 02804",
    "rating": 4.1,
-   "reviews": 3317,
+   "reviews": 3329,
    "is_unclaimed_listing": true,
    "gps_coordinates": {
     "latitude": 12.9701844,
@@ -382,19 +94,27 @@
     "Pub"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 12 am · Opens 11 am Mon",
+   "hours": "Open · Closes 12 AM",
    "open_hours": {
-    "sunday": "11 am–12 am",
-    "monday": "11 am–12 am",
-    "tuesday": "11 am–12 am",
-    "wednesday": "11 am–12 am",
-    "thursday": "11 am–12 am",
-    "friday": "11 am–12 am",
-    "saturday": "11 am–12 am"
+    "sunday": "11 AM–12 AM",
+    "monday": "11 AM–12 AM",
+    "tuesday": "11 AM–12 AM",
+    "wednesday": "11 AM–12 AM",
+    "thursday": "11 AM–12 AM",
+    "friday": "11 AM–12 AM",
+    "saturday": "11 AM–12 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–12 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/jimis-beer-cafe-indiranagar-334995",
-    "source": "eazydiner.com"
+    "link": "https://www.zomato.com/bangalore/jimis-beer-cafe-indiranagar/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -407,47 +127,58 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe082glKEByOWS78SfWMrCiJo8yTL-8NxttZXVEj7Bv-z2E7DBzeLkp0P1_1MtH7_ofYdZXWgSuWB78Ohd2Yhb_7bj5XCa0c6SzZoQbfNBmRMzPfpCUeBo2lugEAfL_3zsj6dUclg=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeuM0So2cdC8X_Ihrwt06VZ6ojJT3fyrkgOcGGD4jWNL6ZsxP_gH91CccQMZKTjHWe8Z1FP1Vd_LdmEydEhzU5OSdgj2SQ713U2DkMbgCbgHDmKZfqr7FUPoIwao3ILlXqDU1TOgA=w122-h92-k-no"
   },
   {
-   "position": 8,
-   "place_id": "ChIJT54no0kXrjsRq2iE94ZHuis",
-   "data_id": "0x3bae1749a3279e4f:0x2bba4786f78468ab",
-   "title": "Quarter Peter Indiranagar",
-   "address": "Main Rd, 12th Main, 100 Feet Rd, HAL 2nd Stage, Doopanahalli, Indiranagar, Bengaluru, Karnataka 560008",
+   "position": 3,
+   "place_id": "ChIJJ2KLR8MXrjsRf-1RRJVFHp0",
+   "data_id": "0x3bae17c3478b6227:0x9d1e45954451ed7f",
+   "title": "The Porcupine",
+   "address": "Binnamangala, 838/A, 100 Feet Rd, First Stage, Indiranagar, Bengaluru, Karnataka 560038",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "rating": 3.9,
-   "reviews": 865,
+   "phone": "089041 97772",
+   "rating": 4.4,
+   "reviews": 340,
+   "website": "https://www.theporcupine.in/",
+   "domain": "theporcupine.in",
    "gps_coordinates": {
-    "latitude": 12.9698067,
-    "longitude": 77.64095809999999
+    "latitude": 12.9802391,
+    "longitude": 77.64094109999999
    },
-   "type": "Pub",
+   "type": "Bar",
    "types": [
-    "Pub",
+    "Bar",
     "Restaurant"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 1 am",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "12 pm–1 am",
-    "monday": "12 pm–1 am",
-    "tuesday": "12 pm–1 am",
-    "wednesday": "12 pm–1 am",
-    "thursday": "12 pm–1 am",
-    "friday": "12 pm–1 am",
-    "saturday": "12 pm–1 am"
+    "sunday": "12 PM–1 AM",
+    "monday": "12 PM–1 AM",
+    "tuesday": "12 PM–1 AM",
+    "wednesday": "12 PM–1 AM",
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/quarter-peter-indiranagar-koramangala-bangalore-1256506/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.zomato.com/bangalore/the-porcupine-indiranagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf3qieJwFkn72VLpgLPVgYAUytQ_ljYkGr2snZZtlijqvICltztvSypvqBGY6FmX3I5-fVgy_Swh6QYpioU2ylhzo3-rI_2is0_3bT0PxFIc9ve_rtX1l8vU9SlMy5iZl6vi6dgDal7XfqZ=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcxuKXI8ZaZJSqZ8Y1HiGb22I6d6QJYA_zQEKzgOF_iPUDoXTwQK4jOOrIkblOHpOzpmL694B4mYuI6UtpnpKIEd-jxejeyqs75ujkMbFP2dQlMxCI_BzfIGh18ILq29pKwgE-qly3jja0=w122-h92-k-no"
   },
   {
-   "position": 9,
+   "position": 4,
    "place_id": "ChIJqUzp5BYXrjsR67U3Fn_ohP4",
    "data_id": "0x3bae1716e4e94ca9:0xfe84e87f1637b5eb",
    "title": "403 Forbidden Bar",
@@ -456,8 +187,8 @@
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "phone": "090713 17446",
-   "rating": 4.4,
-   "reviews": 409,
+   "rating": 4.3,
+   "reviews": 419,
    "website": "https://403forbiddenbar.com/",
    "domain": "403forbiddenbar.com",
    "gps_coordinates": {
@@ -473,16 +204,24 @@
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 12:30 am · Opens 9 am Mon",
+   "hours": "Open · Closes 12:30 AM",
    "open_hours": {
-    "sunday": "9 am–12:30 am",
-    "monday": "9 am–12:30 am",
-    "tuesday": "9 am–12:30 am",
-    "wednesday": "9 am–12:30 am",
-    "thursday": "9 am–12:30 am",
-    "friday": "9 am–12:30 am",
-    "saturday": "9 am–12:30 am"
+    "sunday": "9 AM–12:30 AM",
+    "monday": "Closed",
+    "tuesday": "9 AM–12:30 AM",
+    "wednesday": "9 AM–12:30 AM",
+    "thursday": "9 AM–12:30 AM",
+    "friday": "9 AM–12:30 AM",
+    "saturday": "9 AM–12:30 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–12:30 AM"
+    }
+   ],
    "reservation": {
     "link": "https://widget.reservego.co/reserveOutlets/693a3938b315c4fcbb9cfdbc",
     "source": "reservego.co"
@@ -514,26 +253,24 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNw9Oo9EykG-BvvY9lMUFHYP1cPJ14apP1iKAZFvt--pOc3T12Ojmcjr2mpLmDucixbCtVLvuR2iAY73jxtZ7I9t0VDyiWxAMzXPTTdm72K27588RVSrcy9Li8QcnMRO-6-Oz8H09FTkesY=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdWvFabcImxdmyd7c255uzLMx_Fv5tT8WLVsYfJT6fDbsV30l3-IBjvrfbCt81_09LaBp8-WZWlHP2z3MHvlQEJ8i_bvzszXTTv9Cg5PgSKBZLmGcKK0U_2_wybVQVwpxyify223gHsj505=w138-h92-k-no"
   },
   {
-   "position": 10,
-   "place_id": "ChIJHZ6blS0XrjsRSp8-w00RYDA",
-   "data_id": "0x3bae172d959b9e1d:0x3060114dc33e9f4a",
-   "title": "Daffy's Brewgarden",
-   "description": "Stylish spot for cocktails & pub grub. Cocktails, craft beer & a menu of bar bites are served in this chic pub that has a terrace.",
-   "address": "Ground Floor, 48, 100 Feet Rd, Defence Colony, Indiranagar, Bengaluru, Karnataka 560038",
+   "position": 5,
+   "place_id": "ChIJy77XBwgXrjsR7NZcaIlHZQI",
+   "data_id": "0x3bae170807d7becb:0x2654789685cd6ec",
+   "title": "Arena Brewhouse Bangalore",
+   "description": "Global pub fare in buzzy surrounds. Popular brewpub offering a global pub menu, craft beers & cocktails in chill, stylish surrounds.",
+   "address": "48, 100 Feet Rd, Defence Colony, Indiranagar, Bengaluru, Karnataka 560038",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "098803 36262",
-   "rating": 4.4,
-   "reviews": 508,
-   "website": "https://www.instagram.com/daffysbrewgardenblr/",
-   "domain": "instagram.com",
+   "phone": "096060 02821",
+   "rating": 4.3,
+   "reviews": 3758,
    "gps_coordinates": {
-    "latitude": 12.9767657,
-    "longitude": 77.6412512
+    "latitude": 12.9767501,
+    "longitude": 77.6412364
    },
    "type": "Brewpub",
    "types": [
@@ -543,24 +280,36 @@
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 1 am",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "8:30 am–1 am",
-    "monday": "12 pm–1 am",
-    "tuesday": "12 pm–1 am",
-    "wednesday": "12 pm–1 am",
-    "thursday": "12 pm–1 am",
-    "friday": "12 pm–1 am",
-    "saturday": "12 pm–1 am"
+    "sunday": "8:30 AM–1 AM",
+    "monday": "12 PM–1 AM",
+    "tuesday": "12 PM–1 AM",
+    "wednesday": "12 PM–1 AM",
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/daffys-indiranagar-east-bengaluru-673018",
-    "source": "eazydiner.com"
+    "link": "https://www.zomato.com/bangalore/arena-brewhouse-2-indiranagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
       {
        "title": "Wheelchair-accessible entrance",
        "value": "Has wheelchair-accessible entrance"
@@ -568,52 +317,305 @@
       {
        "title": "Wheelchair-accessible seating",
        "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNXKxc_i-xIxAYj8clrAyVk8qtcRPlb0UKTLaoT15ivvGfz8DGLFvsBnsTmELwXue-O9vTeunq3owuwsYQgy4Pu-77Ycy9nFBfHDscf-287wUDJltuuv6aNcLV-GKUxLrv1CosyFg=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLesGOpNHi_0jvDdFsYJffTV0zgy5OWXX8zev9CftrL6K41qmMWriEgDVxls10eVQNMkZphkRxrLUNAANrHKm1_vZfbW2WX8Am8pys331toR6fckNt9v5d-WKmpGMYXT8tF6sNoniw=w163-h92-k-no"
   },
   {
-   "position": 11,
-   "place_id": "ChIJf6SVHwAXrjsRJHsAGWul3Ns",
-   "data_id": "0x3bae17001f95a47f:0xdbdca56b19007b24",
-   "title": "Bar Wild",
-   "address": "XJCQ+3C6, 12th A Main Rd, Doopanahalli, Indiranagar, Bengaluru, Karnataka 560008",
+   "position": 6,
+   "place_id": "ChIJm4gg91cXrjsR85Wl9pIcVGg",
+   "data_id": "0x3bae1757f720889b:0x68541c92f6a595f3",
+   "title": "Elongos Pub & Grub",
+   "description": "Casual pub serving drinks & snacks. Down-to-earth eatery specialising in pub fare, plus cocktails, shared plates & vegetarian options.",
+   "address": "3 floor, Surya enclave, 1206, 100 Feet Rd, HAL 2nd Stage, Doopanahalli, Indiranagar, Bengaluru, Karnataka 560008",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "093531 22964",
-   "rating": 4.6,
-   "reviews": 56,
-   "is_unclaimed_listing": true,
+   "phone": "094498 27428",
+   "rating": 4.2,
+   "reviews": 485,
+   "website": "https://www.facebook.com/elongosfoodiespub/menu",
+   "domain": "facebook.com",
    "gps_coordinates": {
-    "latitude": 12.9701648,
-    "longitude": 77.63850769999999
+    "latitude": 12.9651303,
+    "longitude": 77.6414078
+   },
+   "type": "Pub",
+   "types": [
+    "Pub"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11:30 PM",
+   "open_hours": {
+    "sunday": "10:30 AM–11:30 PM",
+    "monday": "10:30 AM–11:30 PM",
+    "tuesday": "10:30 AM–11:30 PM",
+    "wednesday": "10:30 AM–11:30 PM",
+    "thursday": "10:30 AM–11:30 PM",
+    "friday": "10:30 AM–11:30 PM",
+    "saturday": "10:30 AM–11:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10:30 AM–11:30 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfhb_FRNMvIuGATqlGosQEriKhD478a-egKMGV67rMK2cvUfdD-XYAj82VgLxCq8Pp8TfWXDn8AP4W1i7eg254xu5t63Ksurf9JEtvRbFTllJFsgUOiQnLMxhRtGBgEGzq0JtE5=w200-h92-k-no"
+  },
+  {
+   "position": 7,
+   "place_id": "ChIJD2yY_PcXrjsRd3Z7MoF4IFU",
+   "data_id": "0x3bae17f7fc986c0f:0x55207881327b7677",
+   "title": "Native Bar and Coastal kitchen",
+   "address": "421Q, Shri Krishna Temple Rd, Indira Nagar 1st Stage, Stage 1, Indiranagar, Bengaluru, Karnataka 560038",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "099723 80399",
+   "rating": 4.2,
+   "reviews": 599,
+   "gps_coordinates": {
+    "latitude": 12.9792296,
+    "longitude": 77.6423782
+   },
+   "type": "Bar & grill",
+   "types": [
+    "Bar & grill"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
+   "open_hours": {
+    "sunday": "11 AM–1 AM",
+    "monday": "11 AM–1 AM",
+    "tuesday": "11 AM–1 AM",
+    "wednesday": "11 AM–1 AM",
+    "thursday": "11 AM–1 AM",
+    "friday": "11 AM–1 AM",
+    "saturday": "11 AM–1 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–1 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/native-bar-and-indian-kitchen-indiranagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYbIxZ0SeD-5KQtbjjEa-plcI0ODe-Cf2dSfWT7xBxUi507utB041tsMSNgC3lpwGW8PMu9gFxfan1cMkSJR9xCuQ2kr4Q3n_75vnipHZ2p7K3izZ8o%3D",
+    "source": "district.in"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeWKLYCYvjTc6rAfC6cP4HBlOTRGuxhWHT-GgyoGGDE8c10K3oJCWnLasOxbvUGCf6GR9DcVNYaVlwqBJDJET52x9UtqeXwEadaYwBVK95MEb9wf44rqrtgcuLKHgEdcHZJfiZ9rg=w122-h92-k-no"
+  },
+  {
+   "position": 8,
+   "place_id": "ChIJC4jSzucVrjsR_TuLOhxNGCk",
+   "data_id": "0x3bae15e7ced2880b:0x29184d1c3a8b3bfd",
+   "title": "SOKA Cocktail Bar",
+   "address": "No.210, A cross, 1st Main Rd, 2nd stage Indiranagar, Stage 2, Domlur, Bengaluru, Karnataka 560071",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "093530 45053",
+   "rating": 4.3,
+   "reviews": 459,
+   "website": "https://www.sokabar.com/",
+   "domain": "sokabar.com",
+   "gps_coordinates": {
+    "latitude": 12.965116,
+    "longitude": 77.6383883
+   },
+   "type": "Cocktail bar",
+   "types": [
+    "Cocktail bar"
+   ],
+   "open_state": "Closed",
+   "hours": "Closed · Opens 5 PM",
+   "open_hours": {
+    "sunday": "5 PM–1 AM",
+    "monday": "5 PM–1 AM",
+    "tuesday": "5 PM–1 AM",
+    "wednesday": "5 PM–1 AM",
+    "thursday": "5 PM–1 AM",
+    "friday": "5 PM–1 AM",
+    "saturday": "5 PM–1 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "5 PM–1 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/soka-cocktail-bar-indiranagar-bangalore-914729/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeuS3za8vE5YDTzRPUlC-dspelH1hQx4Fjj80Uawa8uWUWatyeqTYQ3ksa9eRHTeb1QktMjMK4UDebdhoLl-bYPp1mu7hnQEZ6f1gsQ2aoTm42V0xrMBHl9j9dBfgXzG_Mn-4lpvIiv1eMm=w122-h92-k-no"
+  },
+  {
+   "position": 9,
+   "place_id": "ChIJT54no0kXrjsRq2iE94ZHuis",
+   "data_id": "0x3bae1749a3279e4f:0x2bba4786f78468ab",
+   "title": "Quarter Peter Indiranagar",
+   "address": "Main Rd, 12th Main, 100 Feet Rd, HAL 2nd Stage, Doopanahalli, Indiranagar, Bengaluru, Karnataka 560008",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "rating": 3.9,
+   "reviews": 918,
+   "gps_coordinates": {
+    "latitude": 12.9698067,
+    "longitude": 77.64095809999999
+   },
+   "type": "Pub",
+   "types": [
+    "Pub",
+    "Restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
+   "open_hours": {
+    "sunday": "12 PM–1 AM",
+    "monday": "12 PM–1 AM",
+    "tuesday": "12 PM–1 AM",
+    "wednesday": "12 PM–1 AM",
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/quarter-peter-indiranagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLemrAaR_j26qq7i8KsneE7nUEr2H-GgBTr_W51_XQy_TqGB8sBVbuEkcKzzmx8reGBF0bsHrDsgN8aBksZ1YipAfcWxOQHo4Hiw4RZejYXpvHvb2ZAyRSDwC74yj99-UDYZZLa1WWptEfU=w163-h92-k-no"
+  },
+  {
+   "position": 10,
+   "place_id": "ChIJnThp-6kWrjsRC7l6znbm4kk",
+   "data_id": "0x3bae16a9fb69389d:0x49e2e676ce7ab90b",
+   "title": "Bombay Brasserie | Indira Nagar",
+   "description": "Globally-influenced Indian brasserie. Vibrant contemporary brasserie serving modern interpretations of Indian food with juices.",
+   "address": "First & Second Floor, 2989/B, 2989/B, 12th Main Rd, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560008",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "088844 00700",
+   "rating": 4.3,
+   "reviews": 9900,
+   "website": "https://www.bombaybrasserie.in/index.php#locations",
+   "domain": "bombaybrasserie.in",
+   "gps_coordinates": {
+    "latitude": 12.970125,
+    "longitude": 77.64582
    },
    "type": "Bar",
    "types": [
-    "Bar"
+    "Bar",
+    "Indian restaurant",
+    "Fine dining restaurant",
+    "Modern Indian restaurant",
+    "North Indian restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 12:30 am · Opens 5 pm Mon",
+   "hours": "Open · Closes 12 AM",
    "open_hours": {
-    "sunday": "5 pm–12:30 am",
-    "monday": "5 pm–12:30 am",
-    "tuesday": "5 pm–12:30 am",
-    "wednesday": "5 pm–12:30 am",
-    "thursday": "5 pm–12:30 am",
-    "friday": "5 pm–12:30 am",
-    "saturday": "5 pm–12:30 am"
+    "sunday": "12 PM–12 AM",
+    "monday": "12–11:30 PM",
+    "tuesday": "12–11:30 PM",
+    "wednesday": "12–11:30 PM",
+    "thursday": "12–11:30 PM",
+    "friday": "12 PM–12 AM",
+    "saturday": "12 PM–12 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/bar-wild-indiranagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_iv6Zm4_RGWZdNd4Yita07jjbASvYlawOb1TaKOleqGtrSbtNYN7mnV8LmEhRhiTfYotr0XWm4QwnTJphwZxsr3QC4mUbowVmrrtomGGDlJe8nLnqc%3D",
-    "source": "district.in"
+    "link": "https://widget.reservego.co/reserveBrands/64b8d1846fb5aed64bab6d82?source=9&city=Bangalore&cityselector=fixed",
+    "source": "reservego.co"
    },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMZm0_-quCLCqVljy5ZZnRFRL-EZZ-9_3YvUZzEGAcd4SsaNT6LL-7mUOmjx6qNyepiStASgm_wyRn-DvqPsG99bkx-lkS4ETcqZt4FkQ0Tj8RTe-w6o5jUXddAIy7PHPTcRDo-UEIWMb0X=w137-h92-k-no"
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc58WNccoJdzr8iq3itNW6CV8e8e_Ncjdg2PnVnURR6VizGmTbDaSj72orVPiXPGk8sb1arbpWcY61xizXpf_fFqdlCVedshZxAG-4-lGlVffn02zXj-Z2uWN2ocWow-qEv38a4=w122-h92-k-no"
   },
   {
-   "position": 12,
+   "position": 11,
    "place_id": "ChIJr1xXjN8XrjsRZWB3rrZtEn4",
    "data_id": "0x3bae17df8c575caf:0x7e126db6ae776065",
    "title": "Indiranagar Social",
@@ -623,7 +625,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "092280 35641",
    "rating": 4,
-   "reviews": 5158,
+   "reviews": 5221,
    "website": "https://socialoffline.in/restaurant/indiranagar/",
    "domain": "socialoffline.in",
    "gps_coordinates": {
@@ -643,16 +645,24 @@
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 12:30 am · Opens 9 am Mon",
+   "hours": "Open · Closes 12:30 AM",
    "open_hours": {
-    "sunday": "9 am–12:30 am",
-    "monday": "9 am–12:30 am",
-    "tuesday": "9 am–12:30 am",
-    "wednesday": "9 am–12:30 am",
-    "thursday": "9 am–12:30 am",
-    "friday": "9 am–12:30 am",
-    "saturday": "9 am–12:30 am"
+    "sunday": "9 AM–12:30 AM",
+    "monday": "9 AM–12:30 AM",
+    "tuesday": "9 AM–12:30 AM",
+    "wednesday": "9 AM–12:30 AM",
+    "thursday": "9 AM–12:30 AM",
+    "friday": "9 AM–12:30 AM",
+    "saturday": "9 AM–12:30 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–12:30 AM"
+    }
+   ],
    "reservation": {
     "link": "https://widget.reservego.co/reserveOutlets/64c4881afeb22296eea2fd20?source=6",
     "source": "reservego.co"
@@ -684,10 +694,100 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMOPAmsJj5GqYzXhWN9_RFkzMln8IL-htM3XPh06Omf86A9kmdf-vYHFlEg9Of8aeiVts07d8t6ndSpNjCGFTvojcAQaQLbuyk0LdCcBca4_pinzGmwK5TwdNCrT_P0JNQ1p7LisA=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfj3O0Zj3te3XIjFZF61kdMCE8F-HiPgy5oJCxtRPn5oc8H40kT4WLtzqhSzzgprs6HtTeQMrPbWd8lhXPyuxOyxU3S57L62wdCxgX0OT3avTaneIGXu7uLGiFe0DWybAkaz6KgVGp0O0ii=w138-h92-k-no"
+  },
+  {
+   "position": 12,
+   "place_id": "ChIJf6SVHwAXrjsRJHsAGWul3Ns",
+   "data_id": "0x3bae17001f95a47f:0xdbdca56b19007b24",
+   "title": "Bar Wild",
+   "address": "XJCQ+3C6, 12th A Main Rd, Doopanahalli, Indiranagar, Bengaluru, Karnataka 560008",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "093531 22964",
+   "rating": 4.6,
+   "reviews": 60,
+   "is_unclaimed_listing": true,
+   "gps_coordinates": {
+    "latitude": 12.9701648,
+    "longitude": 77.63850769999999
+   },
+   "type": "Bar",
+   "types": [
+    "Bar"
+   ],
+   "open_state": "Closed",
+   "hours": "Closed · Opens 5 PM",
+   "open_hours": {
+    "sunday": "5 PM–12:30 AM",
+    "monday": "5 PM–12:30 AM",
+    "tuesday": "5 PM–12:30 AM",
+    "wednesday": "5 PM–12:30 AM",
+    "thursday": "5 PM–12:30 AM",
+    "friday": "5 PM–12:30 AM",
+    "saturday": "5 PM–12:30 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "5 PM–12:30 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/bar-wild-indiranagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdaRJBv7Qupd6MAB0yGQMU1jrd2MZ796RV57cfStUh2SZEyvFPON7RUmrXAQ0YpZLfX3WbiilefILo8IXplzzBnDyigaXFic1ZLqrzYtQ7z0bYJ1SoVGe3A8QoCMzEeTI6oGui8PEkkZrDE=w137-h92-k-no"
   },
   {
    "position": 13,
+   "place_id": "ChIJn3sIIMEXrjsR6CJWQJFpuiE",
+   "data_id": "0x3bae17c120087b9f:0x21ba6991405622e8",
+   "title": "Mini bar",
+   "address": "Ground floor, 1080, 12th Main Rd, HAL 2nd Stage, Appareddipalya, Indiranagar, Bengaluru, Karnataka 560008",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "rating": 3.9,
+   "reviews": 155,
+   "gps_coordinates": {
+    "latitude": 12.9701579,
+    "longitude": 77.63840429999999
+   },
+   "type": "Bar",
+   "types": [
+    "Bar"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
+   "open_hours": {
+    "sunday": "12 PM–1 AM",
+    "monday": "12 PM–1 AM",
+    "tuesday": "12 PM–1 AM",
+    "wednesday": "12 PM–1 AM",
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/mini-bar-indiranagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcUtJ9Gsut4e7ZXpnCGg6-ssuSPZa9qm6t8B6EvJi1gNCIxZgRSsiNfy0PZwYbdQBt-D6yj5vqb16VJDietVd6LGVsbaWWdW4u3rt7GQ9t3qjCsB6o_lPoNUDPn-F5x1u7Dhq53loFwv7Km=w80-h106-k-no"
+  },
+  {
+   "position": 14,
    "place_id": "ChIJGfJ6BQAVrjsRvGsow-ng6vM",
    "data_id": "0x3bae1500057af219:0xf3eae0e9c3286bbc",
    "title": "CHIN LUNG BREWERY INDIRANAGAR",
@@ -696,7 +796,7 @@
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "rating": 4.4,
-   "reviews": 3347,
+   "reviews": 3621,
    "website": "https://chinlung.co.in/",
    "domain": "chinlung.co.in",
    "gps_coordinates": {
@@ -709,24 +809,229 @@
     "Bar"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 1 am",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "10 am–1 am",
-    "monday": "10 am–1 am",
-    "tuesday": "10 am–1 am",
-    "wednesday": "10 am–1 am",
-    "thursday": "10 am–1 am",
-    "friday": "10 am–1 am",
-    "saturday": "10 am–1 am"
+    "sunday": "10 AM–1 AM",
+    "monday": "10 AM–1 AM",
+    "tuesday": "10 AM–1 AM",
+    "wednesday": "10 AM–1 AM",
+    "thursday": "10 AM–1 AM",
+    "friday": "10 AM–1 AM",
+    "saturday": "10 AM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10 AM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/chin-lung-brewery-indiranagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_gDzUsojBmnfHV-GZWsYS5WcZXRYmWFMtesn8eJGVQP3a2IqqR9HYRwEWFsf8aEHeTDm9AAt-zk3CvGozP4u8E_sXTG8RXDj5IlYYcAE64tfdHXe-g%3D",
-    "source": "district.in"
+    "link": "https://www.zomato.com/bangalore/chin-lung-brewery-indiranagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMMadVikGDx2WRYR_BuzmI7JdZ9TxRe_6ywshfylyu52pkjxnFXFtMXRNdB1bA53VTW3FjRHBSJcafAolZPbPe4xPk4Rhh7m959Qw9hB4Zx9vGAG_1N5PKF7fVA5rl0LeJ9YQDFWwImyjU=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcUgHOCJ3yvngjt1e2kw5ysUfjXSUCybeLlDzVOJ10TxSfUAYkd5uSpqWUIdLM6H6zA191CdRV0oBVuT9h2XxCZsqIXLUURCwM5NvnHfrihlcBInJyD2uFOsYm2ibgZIYM26HGXgF2cIws=w138-h92-k-no"
   },
   {
-   "position": 14,
+   "position": 15,
+   "place_id": "ChIJPy2HGPMXrjsR92XaiQBG7XA",
+   "data_id": "0x3bae17f318872d3f:0x70ed460089da65f7",
+   "title": "Mirth Blr",
+   "address": "2nd floor, Ashok Terrace, 303, 100 Feet Rd, Indira Nagar 1st Stage, Stage 1, Indiranagar, Bengaluru, Karnataka 560038",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "072045 49001",
+   "rating": 4.6,
+   "reviews": 248,
+   "gps_coordinates": {
+    "latitude": 12.9800409,
+    "longitude": 77.6404608
+   },
+   "type": "Cocktail bar",
+   "types": [
+    "Cocktail bar"
+   ],
+   "open_state": "Closed",
+   "hours": "Closed · Opens 5:30 PM",
+   "open_hours": {
+    "sunday": "5:30 PM–12:30 AM",
+    "monday": "5:30 PM–12:30 AM",
+    "tuesday": "5:30 PM–12:30 AM",
+    "wednesday": "5:30 PM–12:30 AM",
+    "thursday": "5:30 PM–1 AM",
+    "friday": "5:30 PM–1 AM",
+    "saturday": "5:30 PM–1 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "5:30 PM–1 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/mirth-1-indiranagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYajx9mneAwhB3zm8roOfUwwXgInXyhhcaykxjWI1iExr4g3lwcmrqOwUXP-4eP0bEk2joy1qz_GRbxEUVRqZWfe-KEn_UjbfFsSmg6TMJkMtQoLSkI%3D",
+    "source": "district.in"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf1pTlfSJVqwy--uyc6AgcPasA9UhI6ogAtlpDw8J80g3oGtYLko8immQ8kD3imVyM515f7vSDMKDgIlg3EvjIMBpfLIz2swaFw1fLkw-zn-XTc2GUe5jKyUhsaL6s28Dp0J21OgS9NhDcf=w137-h92-k-no"
+  },
+  {
+   "position": 16,
+   "place_id": "ChIJ85IJkKcWrjsRDcVh5mERk6s",
+   "data_id": "0x3bae16a7900992f3:0xab931161e661c50d",
+   "title": "Chianti, Indiranagar",
+   "description": "Chic & classic Italian restaurant. Stylish Italian with a wooden floor & beamed ceiling serving Italian classics & pizzas.",
+   "address": "960, 12th Main Rd, near Gold Gym, HAL 2nd Stage, Doopanahalli, Indiranagar, Bengaluru, Karnataka 560008",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "080 4126 5000",
+   "rating": 4.5,
+   "reviews": 8868,
+   "website": "http://chiantiristorante.in/",
+   "domain": "chiantiristorante.in",
+   "gps_coordinates": {
+    "latitude": 12.9699611,
+    "longitude": 77.6402246
+   },
+   "type": "Italian restaurant",
+   "types": [
+    "Italian restaurant",
+    "Dessert restaurant",
+    "Fine dining restaurant",
+    "Pizza restaurant",
+    "Wine bar"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11:30 PM",
+   "open_hours": {
+    "sunday": "12–11:30 PM",
+    "monday": "12–3:30 PM, 6:30–10:30 PM",
+    "tuesday": "12–3:30 PM, 6:30–10:30 PM",
+    "wednesday": "12–3:30 PM, 6:30–10:30 PM",
+    "thursday": "12–3:30 PM, 6:30–10:30 PM",
+    "friday": "12–3:30 PM, 6:30–11:30 PM",
+    "saturday": "12–11:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3:30 PM, 6:30–11:30 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.chiantiristorante.in/reservations",
+    "source": "chiantiristorante.in"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd401v-mFy2F1JVS77nWknt7W20AAUFqaid2VrUmut-YhEO13QxzDQg7HMFzMihYxaAM7c5GCjz5JyuW300bU7J3ogyYXhxft57tGt1uJ-NEawY2YVPDJpWdFrt25GP5A=w122-h92-k-no"
+  },
+  {
+   "position": 17,
+   "place_id": "ChIJHZ6blS0XrjsRSp8-w00RYDA",
+   "data_id": "0x3bae172d959b9e1d:0x3060114dc33e9f4a",
+   "title": "Daffy's Brewgarden",
+   "description": "Stylish spot for cocktails & pub grub. Cocktails, craft beer & a menu of bar bites are served in this chic pub that has a terrace.",
+   "address": "Ground Floor, 48, 100 Feet Rd, Defence Colony, Indiranagar, Bengaluru, Karnataka 560038",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "098803 36262",
+   "rating": 4.4,
+   "reviews": 546,
+   "website": "https://www.instagram.com/daffysbrewgardenblr/",
+   "domain": "instagram.com",
+   "gps_coordinates": {
+    "latitude": 12.9767657,
+    "longitude": 77.6412512
+   },
+   "type": "Brewpub",
+   "types": [
+    "Brewpub"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
+   "open_hours": {
+    "sunday": "8:30 AM–1 AM",
+    "monday": "12 PM–1 AM",
+    "tuesday": "12 PM–1 AM",
+    "wednesday": "12 PM–1 AM",
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/daffys-brewgarden-indiranagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfVkpWMjmub6FHe67jRYuMJf_rYT_0i3MqnV6Db_fWcTEIO9VTlDM50CLHs7U49QahP8kEgD2Mf99JcOP1C73whoPLxz_PWqmkAjLgi5ubldRJSEDc7QjQGFjPruMRqpAKkKdtEhA=w122-h92-k-no"
+  },
+  {
+   "position": 18,
    "place_id": "ChIJZ2l596cWrjsRL4fIVCyDUdc",
    "data_id": "0x3bae16a7f7796967:0xd751832c54c8872f",
    "title": "Elvnthrtyone",
@@ -736,7 +1041,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "080 4965 3387",
    "rating": 4.2,
-   "reviews": 522,
+   "reviews": 521,
    "is_unclaimed_listing": true,
    "gps_coordinates": {
     "latitude": 12.9698678,
@@ -748,16 +1053,24 @@
     "Restaurant"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 1 am",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "11 am–1 am",
-    "monday": "11 am–1 am",
-    "tuesday": "11 am–1 am",
-    "wednesday": "11 am–1 am",
-    "thursday": "11 am–1 am",
-    "friday": "11 am–1 am",
-    "saturday": "11 am–1 am"
+    "sunday": "11 AM–1 AM",
+    "monday": "11 AM–1 AM",
+    "tuesday": "11 AM–1 AM",
+    "wednesday": "11 AM–1 AM",
+    "thursday": "11 AM–1 AM",
+    "friday": "11 AM–1 AM",
+    "saturday": "11 AM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–1 AM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -773,151 +1086,98 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNw3gLdE2B9-4nioIcwWDeqxejzqOQR9DMaiGAGwTcVNIIDWOyKguyV260iKJZww1JsSK2lUre5f6mlo4Je2ydsEV2tWfiv4r9l6lRGyJ894KXyWSB8k6RAI7qi0vGIOENodWxz4Q=w137-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfXHVuZdge8tH9EtbA5PBcSKHy6KTQnZZsRdsfTF4utHOJO9aveFJ8i_ZUkAWG681NBGu3bXC1flphdvpf3wvvegBvKx1aByWkgENvYWiNQADy2q_Qb1OY128ShmWSJ0CehrV2eUQ=w137-h92-k-no"
   },
   {
-   "position": 15,
-   "place_id": "ChIJPy2HGPMXrjsR92XaiQBG7XA",
-   "data_id": "0x3bae17f318872d3f:0x70ed460089da65f7",
-   "title": "Mirth Blr",
-   "address": "2nd floor, Ashok Terrace, 303, 100 Feet Rd, Indira Nagar 1st Stage, Stage 1, Indiranagar, Bengaluru, Karnataka 560038",
+   "position": 19,
+   "place_id": "ChIJr7rVPJYXrjsRD6OOrxp7EoM",
+   "data_id": "0x3bae17963cd5baaf:0x83127b1aaf8ea30f",
+   "title": "M S CORNER Bar & Restaurant",
+   "address": "114/7, Chinmaya Mission Hospital Rd, Ulsoor, Lakshipuram, Indiranagar, Bengaluru, Karnataka 560008",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "072045 49001",
-   "rating": 4.6,
-   "reviews": 232,
+   "rating": 4.8,
+   "reviews": 26,
    "gps_coordinates": {
-    "latitude": 12.9800409,
-    "longitude": 77.6404608
-   },
-   "type": "Cocktail bar",
-   "types": [
-    "Cocktail bar"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 12:30 am · Opens 5:30 pm Mon",
-   "open_hours": {
-    "sunday": "5:30 pm–12:30 am",
-    "monday": "5:30 pm–12:30 am",
-    "tuesday": "5:30 pm–12:30 am",
-    "wednesday": "5:30 pm–12:30 am",
-    "thursday": "5:30 pm–1 am",
-    "friday": "Closed",
-    "saturday": "5:30 pm–1 am"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/mirth-1-indiranagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_g3NcspOKG2ZBEkG7cgbrTUzQwlT_GvF6pvFJQAGpOFke0AIBTOE-S2qT-3noi-eH-rjSZbDX-qQuJU1LP0JFop2cXawnGOo-aRi3WL7UeIgFakz9U%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmPdpetS8E4UInVOT8HQ6htRNVo_Y5fwup0k4EADWsfEKbJuyMA44ZWpeJ0np1JRNiub0D-GcIhAvQ6x8RRO4oCVzBGIY5azoxkvIZZdmI2kXRs0o2TlTqw7eNy6zjBNs9DmtEyDgq-ucn8R=w137-h92-k-no"
-  },
-  {
-   "position": 16,
-   "place_id": "ChIJnThp-6kWrjsRC7l6znbm4kk",
-   "data_id": "0x3bae16a9fb69389d:0x49e2e676ce7ab90b",
-   "title": "Bombay Brasserie",
-   "description": "Globally-influenced Indian brasserie. Vibrant contemporary brasserie serving modern interpretations of Indian food with juices.",
-   "address": "First & Second Floor, 2989/B, 2989/B, 12th Main Rd, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560008",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "088844 00700",
-   "rating": 4.3,
-   "reviews": 9863,
-   "website": "https://www.bombaybrasserie.in/index.php#locations",
-   "domain": "bombaybrasserie.in",
-   "gps_coordinates": {
-    "latitude": 12.970125,
-    "longitude": 77.64582
+    "latitude": 12.9786549,
+    "longitude": 77.6290387
    },
    "type": "Bar",
    "types": [
     "Bar",
-    "North Indian restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
+    "Restaurant"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 12 am · Opens 12 pm Mon",
+   "hours": "Open · Closes 12 AM",
    "open_hours": {
-    "sunday": "12 pm–12 am",
-    "monday": "12–11:30 pm",
-    "tuesday": "12–11:30 pm",
-    "wednesday": "12–11:30 pm",
-    "thursday": "12–11:30 pm",
-    "friday": "12 pm–12 am",
-    "saturday": "12 pm–12 am"
+    "sunday": "10 AM–12 AM",
+    "monday": "10 AM–12 AM",
+    "tuesday": "10 AM–12 AM",
+    "wednesday": "10 AM–12 AM",
+    "thursday": "10 AM–12 AM",
+    "friday": "10 AM–12 AM",
+    "saturday": "10 AM–12 AM"
    },
-   "reservation": {
-    "link": "https://widget.reservego.co/reserveBrands/64b8d1846fb5aed64bab6d82?source=9&city=Bangalore&cityselector=fixed",
-    "source": "reservego.co"
-   },
-   "extensions": [
+   "holiday_hours": [
     {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      }
-     ]
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10 AM–12 AM"
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd9fx-QB7Ufb87WLJ4rQZNVmXlZYSVrN6jQnzKF_V39b83VsMDBynKkSCdS7gSq9JwiF-n59Kk58F3ZPbBGtPSmydogkldFlzuTtjj-0x9JMGeFfhqe7kpOw4HisxeNgOfD63GkoA=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf7glzUSynBNt6x36A0v6U35Wgic7KOAf484zhffpR3SGAUEiSoKhPyIk07wwEelBUcNhQoIMKL6aubrlkXSYe4x18USYmSL-CYrPWVLmC3Mprr2EuTaVHjZHEbWxZPoRHc4Zb1=w122-h92-k-no"
   },
   {
-   "position": 17,
-   "place_id": "ChIJm4gg91cXrjsR85Wl9pIcVGg",
-   "data_id": "0x3bae1757f720889b:0x68541c92f6a595f3",
-   "title": "Elongos Pub & Grub",
-   "description": "Casual pub serving drinks & snacks. Down-to-earth eatery specialising in pub fare, plus cocktails, shared plates & vegetarian options.",
-   "address": "3 floor, Surya enclave, 1206, 100 Feet Rd, HAL 2nd Stage, Doopanahalli, Indiranagar, Bengaluru, Karnataka 560008",
+   "position": 20,
+   "place_id": "ChIJny1G2KkWrjsRj_INv9hxCTg",
+   "data_id": "0x3bae16a9d8462d9f:0x380971d8bf0df28f",
+   "title": "The Fatty Bao",
+   "description": "Bright Pan-Asian hot spot with a patio. Buzzy Pan-Asian restaurant & cocktail bar with a colorful, bohemian style serving sushi & more.",
+   "address": "Third Floor, 610, 12th Main Rd, 7th Cross, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560008",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "094498 27428",
-   "rating": 4.2,
-   "reviews": 474,
-   "website": "https://www.facebook.com/elongosfoodiespub/menu",
-   "domain": "facebook.com",
+   "phone": "077383 15848",
+   "rating": 4.3,
+   "reviews": 6807,
+   "website": "https://widget.reservego.co/reserveOutlets/64a41219c0fd5976db1ed80a?source=6",
+   "domain": "widget.reservego.co",
    "gps_coordinates": {
-    "latitude": 12.9651303,
-    "longitude": 77.6414078
+    "latitude": 12.9705121,
+    "longitude": 77.64528349999999
    },
-   "type": "Pub",
+   "type": "Bar",
    "types": [
-    "Pub"
+    "Bar",
+    "Asian restaurant",
+    "Pan-Asian restaurant",
+    "Dessert restaurant",
+    "Restaurant"
    ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 10:30 am Mon",
+   "open_state": "Open",
+   "hours": "Open · Closes 11:30 PM",
    "open_hours": {
-    "sunday": "10:30 am–11:30 pm",
-    "monday": "10:30 am–11:30 pm",
-    "tuesday": "10:30 am–11:30 pm",
-    "wednesday": "10:30 am–11:30 pm",
-    "thursday": "10:30 am–11:30 pm",
-    "friday": "10:30 am–11:30 pm",
-    "saturday": "10:30 am–11:30 pm"
+    "sunday": "12–11:30 PM",
+    "monday": "12–11 PM",
+    "tuesday": "12–11 PM",
+    "wednesday": "12–11 PM",
+    "thursday": "12–11 PM",
+    "friday": "12–11:30 PM",
+    "saturday": "12–11:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–11:30 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.eazydiner.com/bengaluru/the-fatty-bao-indiranagar-east-bengaluru-656352",
+    "source": "eazydiner.com"
    },
    "extensions": [
     {
@@ -928,159 +1188,21 @@
        "value": "Has wheelchair-accessible car park"
       },
       {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmN93jtIQu4lDyW34y73b5dTzUEnj8dMKT0-wlnZPYVnX1iRhvtb8SdK6Vs8LpcY9wD9R8zLs01uackbSH5xhxsUI0aRbx7gjo8-5xz9zuAmIq97C5SE2H7k8iys5wHB5A6pS5i7XQ=w200-h92-k-no"
-  },
-  {
-   "position": 18,
-   "place_id": "ChIJn3sIIMEXrjsR6CJWQJFpuiE",
-   "data_id": "0x3bae17c120087b9f:0x21ba6991405622e8",
-   "title": "Mini bar",
-   "address": "Ground floor, 1080, 12th Main Rd, HAL 2nd Stage, Appareddipalya, Indiranagar, Bengaluru, Karnataka 560008",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "rating": 3.9,
-   "reviews": 136,
-   "gps_coordinates": {
-    "latitude": 12.9701579,
-    "longitude": 77.63840429999999
-   },
-   "type": "Bar",
-   "types": [
-    "Bar"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 1 am",
-   "open_hours": {
-    "sunday": "12 pm–1 am",
-    "monday": "12 pm–1 am",
-    "tuesday": "12 pm–1 am",
-    "wednesday": "12 pm–1 am",
-    "thursday": "12 pm–1 am",
-    "friday": "12 pm–1 am",
-    "saturday": "12 pm–1 am"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/mini-bar-indiranagar-bangalore-1363415/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfR5Iz6P30N6vEsDDuTuvZVSLwR62haGULW8xnWW4G_eEgrFUmifYzI1oLp53sSSfygU1pSzJQyhnBmPGunbuWuoNEqCdByO5116tfwYNJLSm8FbsmLKPyvgKh7zCUY2ibgQR54EuALSvxu=w80-h106-k-no"
-  },
-  {
-   "position": 19,
-   "place_id": "ChIJKSfMkacWrjsRSoI2f6aETsA",
-   "data_id": "0x3bae16a791cc2729:0xc04e84a67f36824a",
-   "title": "PlanB",
-   "description": "Casual international eatery & bar. Relaxed, brick-walled diner & bar serving international fare like burgers, nachos & tacos.",
-   "address": "1136, 100 Feet Rd, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560008",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "096200 08498",
-   "rating": 4.1,
-   "reviews": 7266,
-   "gps_coordinates": {
-    "latitude": 12.9690828,
-    "longitude": 77.6415774
-   },
-   "type": "Bar & grill",
-   "types": [
-    "Bar & grill",
-    "Beer hall",
-    "Restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 1 am",
-   "open_hours": {
-    "sunday": "12 pm–1 am",
-    "monday": "12 pm–1 am",
-    "tuesday": "12 pm–1 am",
-    "wednesday": "12 pm–1 am",
-    "thursday": "12 pm–1 am",
-    "friday": "12 pm–1 am",
-    "saturday": "12 pm–1 am"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/plan-b-indiranagar/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_iQxT0HF9gfZKr03O-MifamXLmuLOBOehyTJarSQvqjnGA95mHjrXzraz739uHi1uBDGzkcHLG9GwsZqyPogBNLjcVSLg%3D%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfPiaWrqFa-a_YbRmJP-tl5Si3V0GKfsMQYGxxIAEuy6l-w78UYfDt-hwe_CVCYoHMJVDkDVDYlnMSQ8-7E5BaFZw-92ofqgA0l5jifWF-bM5FmSb5kHdLz2svQcpKImofJcMLw=w92-h92-k-no"
-  },
-  {
-   "position": 20,
-   "place_id": "ChIJqwAjOQAVrjsR0uSIXyQW80Y",
-   "data_id": "0x3bae1500392300ab:0x46f316245f88e4d2",
-   "title": "Vesparo",
-   "address": "KRISHVI Evara, 2018, 100 Feet Rd, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560008",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "089044 05343",
-   "rating": 4.3,
-   "reviews": 1236,
-   "website": "https://vesparo.in/",
-   "domain": "vesparo.in",
-   "gps_coordinates": {
-    "latitude": 12.9664764,
-    "longitude": 77.6417233
-   },
-   "type": "Bar",
-   "types": [
-    "Bar",
-    "Eclectic restaurant",
-    "Cocktail bar",
-    "Disco club",
-    "Event venue",
-    "Family restaurant",
-    "Fine dining restaurant",
-    "Lounge bar",
-    "Non Vegetarian Restaurant",
-    "Vegetarian restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 1 am",
-   "open_hours": {
-    "sunday": "12 pm–1 am",
-    "monday": "12 pm–1 am",
-    "tuesday": "12 pm–1 am",
-    "wednesday": "12 pm–1 am",
-    "thursday": "12 pm–1 am",
-    "friday": "12 pm–1 am",
-    "saturday": "12 pm–1 am"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/vesparo-indiranagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_gnqXofkp9E6Cx-TP-606sz9Y0Wmjtuea8SEyvAt9SERdWA38pvPSH1l4loxu9NGviv1mwK0yZqEfn0Wdlk48Sjp78YtcPLnDm0YT8zb7bskynI_Js%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
       {
        "title": "Wheelchair-accessible toilet",
        "value": "Has wheelchair-accessible toilet"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe_nxjIMATzxANTJEEHCXBwKgaE_Yof10FD35W6Koy4XARfiAF6S035P6Krfb4SiIHqbplVMJVL5adqxtwa9OVkqwcBNN79n8oqxa8RGvNA9xjw0kusGWlsO7b1VPATcXKU_JzEob6mEhvI=w152-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdtcv8_LDiQv8Lxy6dVo-lQ1gCXOALiDIPCMlYTK9QxsRp8QdZ59bNduWVAFKE0-YikZ9aNZk7gyiCkjC-QHzQ6Tf2HsMHsQxxlLJnk8Wc_0mhQSxJ-VXrxL1acwM3GmlqdgHjqUg=w122-h92-k-no"
   }
  ]
 }

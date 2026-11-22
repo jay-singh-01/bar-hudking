@@ -3,42 +3,47 @@
  "ll": "@12.925,77.5567,14z",
  "page": 2,
  "engine": "google_maps",
- "fetchedAt": "2026-10-04T18:43:39.176Z",
+ "fetchedAt": "2026-11-22T08:38:40.185Z",
  "results": [
   {
    "position": 1,
-   "place_id": "ChIJdYHMKIcVrjsRxj3nAtIkFW0",
-   "data_id": "0x3bae158728cc8175:0x6d1524d202e73dc6",
-   "title": "Rasoi Restaurant",
-   "address": "No. 86, Shakthi Arcade, 22nd Main Rd, Siddanna Layout, Banashankari 2nd Stage, Banashankari, Bengaluru, Karnataka 560070",
+   "place_id": "ChIJJcrsvyE-rjsR_CvD7ATdCYw",
+   "data_id": "0x3bae3e21bfecca25:0x8c09dd04ecc32bfc",
+   "title": "Venkateshwara Mess",
+   "description": "Classic dishes in a simple eatery. Unpretentious operation with a casual atmosphere serving hearty traditional cuisine.",
+   "address": "349/71, 10th Main Rd, 1st Block, Dasarhalli, Banashankari 1st Stage, Banashankari, Bengaluru, Karnataka 560050",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "097380 19114",
-   "rating": 4.1,
-   "reviews": 983,
+   "rating": 4.7,
+   "reviews": 2993,
    "gps_coordinates": {
-    "latitude": 12.9269227,
-    "longitude": 77.56455369999999
+    "latitude": 12.9418909,
+    "longitude": 77.5559064
    },
-   "type": "North Indian restaurant",
+   "type": "South Indian restaurant",
    "types": [
-    "North Indian restaurant",
-    "Indian restaurant",
-    "Restaurant",
-    "Vegetarian restaurant"
+    "South Indian restaurant"
    ],
    "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "hours": "Closed · Opens 12 PM Mon",
    "open_hours": {
-    "monday": "12–4 pm, 7–11 pm",
-    "tuesday": "12–4 pm, 7–11 pm",
-    "wednesday": "12–4 pm, 7–11 pm",
-    "thursday": "12–4 pm, 7–11 pm",
-    "friday": "12–4 pm, 7–11 pm",
-    "saturday": "12–4 pm, 7–11 pm",
-    "sunday": "6:30–11 pm"
+    "sunday": "Closed",
+    "monday": "12–4 PM, 7–10:30 PM",
+    "tuesday": "12–4 PM, 7–10:30 PM",
+    "wednesday": "12–4 PM, 7–10:30 PM",
+    "thursday": "12–4 PM, 7–10:30 PM",
+    "friday": "12–4 PM, 7–10:30 PM",
+    "saturday": "12–4 PM, 7–10:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–4 PM, 7–10:30 PM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -58,66 +63,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhGVguLoicmZ9vKf9hZNaAWiyZ7i8B7kz0N1_bIrKqYfdfxtcAzbtDDLQrybWHYB21wkU4vmi8ZpH8luE_hs-KT7lsdwaVLOxc4mrJV6i51_HaJRc5UBwxAgdyf3FggDfsV9TYzIX_caATsQONXH9wE8p707W0Uv79NtdSh4c22aLnBXwpeJQHLV=w92-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQTGKO-k5tjthOZk50tTI3Muv4pozEoZqb_4hMN4vsffmIC-c3ZedAX_HrHrNbLMlDP67ly543pBbdV1m-SGvlYv-L_mjSW61Sk7YQAE8vo5uRv3E9znmA9XiMdathURf13YufDg=w186-h92-k-no"
   },
   {
    "position": 2,
-   "place_id": "ChIJYy5haxU-rjsRpD8EY9qad5g",
-   "data_id": "0x3bae3e156b612e63:0x98779ada63043fa4",
-   "title": "Aithal's Mithra Koota",
-   "address": "28, 50 Feet Main Rd, 1st phase Girinagar, II Phase, Banashankari 1st Stage, Banashankari, Bengaluru, Karnataka 560085",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "093412 21050",
-   "rating": 4.4,
-   "reviews": 3304,
-   "gps_coordinates": {
-    "latitude": 12.9433002,
-    "longitude": 77.5409373
-   },
-   "type": "Restaurant",
-   "types": [
-    "Restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 6:30 am",
-   "open_hours": {
-    "monday": "6:30 am–9 pm",
-    "tuesday": "6:30 am–9 pm",
-    "wednesday": "6:30 am–9 pm",
-    "thursday": "6:30 am–9 pm",
-    "friday": "6:30 am–9 pm",
-    "saturday": "6:30 am–9 pm",
-    "sunday": "6:30 am–1 pm"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/aithals-mithra-koota-giri-nagar-indiranagar-bangalore-889129/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TdjEUhhLsEMSZPT2FdUu8pavN6Maww57z6mlyTbH09gfwvhfHEcCpU32yoOll7JIW9UxzIGZ_CI3LD84sCEVBwZo5AD37sNRc17jte4as4tLAspZNG51qPSZZdkYuM6arx30KTdw=w204-h92-k-no"
-  },
-  {
-   "position": 3,
    "place_id": "ChIJB7DlESI-rjsRmpYro7ZIMpw",
    "data_id": "0x3bae3e2211e5b007:0x9c3248b6a32b969a",
    "title": "Srinivasa Upahara",
@@ -127,7 +76,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "096636 99938",
    "rating": 4.1,
-   "reviews": 3331,
+   "reviews": 3338,
    "is_unclaimed_listing": true,
    "gps_coordinates": {
     "latitude": 12.9419395,
@@ -138,17 +87,25 @@
     "South Indian restaurant",
     "Vegetarian restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 6:30 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 10:30 PM",
    "open_hours": {
-    "monday": "6:30 am–10:30 pm",
-    "tuesday": "6:30 am–10:30 pm",
-    "wednesday": "6:30 am–10:30 pm",
-    "thursday": "6:30 am–10:30 pm",
-    "friday": "6:30 am–10:30 pm",
-    "saturday": "6:30 am–10:30 pm",
-    "sunday": "6:30 am–10:30 pm"
+    "sunday": "6:30 AM–10:30 PM",
+    "monday": "6:30 AM–10:30 PM",
+    "tuesday": "6:30 AM–10:30 PM",
+    "wednesday": "6:30 AM–10:30 PM",
+    "thursday": "6:30 AM–10:30 PM",
+    "friday": "6:30 AM–10:30 PM",
+    "saturday": "6:30 AM–10:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "6:30 AM–10:30 PM"
+    }
+   ],
    "reservation": {
     "link": "https://www.swiggy.com/restaurants/srinivasa-upahara-banashankari-basaveshwar-nagar-bangalore-728255/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
     "source": "swiggy.com"
@@ -172,61 +129,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SnccXRBs63g4TFeZybHqSfq3QU310Cf1mmED8MVHIFoypRPYx9tWu8jehTZWlTC59U8L3_zWxz0BMzuqD_TU1-4PbHgMOmGU5PGsrYtJfVYtQHR0milFMBRUFCW83dpk_FDZyk9A=w204-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe7SzfMjzD6N0auHA9rT5Zur6boInBbi_TRRQk7pa7vOW5yeoAknU-_C-ZMRnbL5EavQeL0Lw4NUQOwNUkBrNtoFbyqgXIW2YUPO37_fpikOOazVNktpAoXE_fkhvgGd9zpi6EtIg=w204-h92-k-no"
   },
   {
-   "position": 4,
-   "place_id": "ChIJwaAaxBcVrjsRa3TH8m9izBg",
-   "data_id": "0x3bae1517c41aa0c1:0x18cc626ff2c7746b",
-   "title": "HighDrate Restopub Banashankari",
-   "address": "631, Master Hirannaiah Rd, Siddanna Layout, Banashankari 2nd Stage, Banashankari, Bengaluru, Karnataka 560070",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "rating": 4.2,
-   "reviews": 558,
-   "website": "https://www.instagram.com/highdrate_blr/",
-   "domain": "instagram.com",
-   "gps_coordinates": {
-    "latitude": 12.9244989,
-    "longitude": 77.5655251
-   },
-   "type": "Restaurant",
-   "types": [
-    "Restaurant",
-    "Bar",
-    "Pub"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am",
-   "open_hours": {
-    "monday": "11 am–12 am",
-    "tuesday": "11 am–12 am",
-    "wednesday": "11 am–12 am",
-    "thursday": "11 am–12 am",
-    "friday": "11 am–12 am",
-    "saturday": "11 am–12 am",
-    "sunday": "11 am–12 am"
-   },
-   "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/highdrate-resto-pub-banashankari-south-bengaluru-686118",
-    "source": "eazydiner.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S6KUy2dwA_qetpKgje7pH_YuZrdTs2ghvu3NbctzGjIDNq6GmV5tcz2s1ipsYc2NUqQ5tHKBjUByWh854nw1D94Nh6MALJK3wD18N4Fshoprh7SaQHJk0YUgrwNe1lihp7dVRs=w80-h106-k-no"
-  },
-  {
-   "position": 5,
+   "position": 3,
    "place_id": "ChIJzWYGx-IVrjsRV95ZKSkPWSg",
    "data_id": "0x3bae15e2c70666cd:0x28590f292959de57",
    "title": "Adyar Ananda Bhavan - A2B",
@@ -236,7 +142,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "081104 29918",
    "rating": 4.5,
-   "reviews": 48434,
+   "reviews": 48992,
    "website": "https://a2b.world/",
    "domain": "a2b.world",
    "gps_coordinates": {
@@ -254,17 +160,25 @@
     "Lunch restaurant",
     "South Indian restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 6 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 10:30 PM",
    "open_hours": {
-    "monday": "6 am–10:30 pm",
-    "tuesday": "6 am–10:30 pm",
-    "wednesday": "6 am–10:30 pm",
-    "thursday": "6 am–10:30 pm",
-    "friday": "6 am–10:30 pm",
-    "saturday": "6 am–10:30 pm",
-    "sunday": "7 am–10:30 pm"
+    "sunday": "7 AM–10:30 PM",
+    "monday": "6 AM–10:30 PM",
+    "tuesday": "6 AM–10:30 PM",
+    "wednesday": "6 AM–10:30 PM",
+    "thursday": "6 AM–10:30 PM",
+    "friday": "6 AM–10:30 PM",
+    "saturday": "6 AM–10:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "6 AM–10:30 PM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -284,343 +198,50 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9REttWUVcv0qqtJIlI0r7fLLtuAtW5B7urPwlCAjQfafdNnmAGR8ayD0VoKlIv5tZhnjsCf1U74A1YskfPMP_LwdPdw0WD2vgAZ00b4HG4cLMapWfbpdXe5_efxzFRWInTgoAb6lA=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcljOD_1ygGApwRrGQB5eQKUo66CAsI3N1kYw8_hE4-04BK3Zi3EFpl9tBpuxAJmts215omMXOtAPzWDKYpv7fIObLo_OVBt0qPEC_ZNkDwUb8Vv8qY1EaUVJugAmnEH-8okg=w122-h92-k-no"
   },
   {
-   "position": 6,
-   "place_id": "ChIJB2BCtZoVrjsR5Ic03p3oeOg",
-   "data_id": "0x3bae159ab5426007:0xe878e89dde3487e4",
-   "title": "Meloghrano",
-   "address": "3801, 13th Cross, Thyagaraja Nagar, Banashankari 2nd Stage, Banashankari, Bengaluru, Karnataka 560070",
+   "position": 4,
+   "place_id": "ChIJK9LiXG8_rjsRQnaiLY8zq7I",
+   "data_id": "0x3bae3f6f5ce2d22b:0xb2ab338f2da27642",
+   "title": "Silent Woods - Non Veg Fine Dine",
+   "address": "3rd Block, 82, Banashankari 3rd Stage, 6, Bengaluru, Karnataka 560085",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "076766 40373",
-   "rating": 4.5,
-   "reviews": 741,
+   "rating": 4.8,
+   "reviews": 25,
    "gps_coordinates": {
-    "latitude": 12.9288505,
-    "longitude": 77.5670188
+    "latitude": 12.927606,
+    "longitude": 77.549092
    },
-   "type": "Italian restaurant",
+   "type": "Fine dining restaurant",
    "types": [
-    "Italian restaurant",
-    "Cafe",
-    "Modern European restaurant"
+    "Fine dining restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 9 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "monday": "9 am–12 am",
-    "tuesday": "9 am–12 am",
-    "wednesday": "9 am–12 am",
-    "thursday": "9 am–12 am",
-    "friday": "9 am–12 am",
-    "saturday": "9 am–12 am",
-    "sunday": "9 am–12 am"
+    "sunday": "12–11 PM",
+    "monday": "12–11 PM",
+    "tuesday": "12–11 PM",
+    "wednesday": "12–11 PM",
+    "thursday": "12–11 PM",
+    "friday": "12–11 PM",
+    "saturday": "12–11 PM"
    },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/meloghrano-cafe-basavanagudi-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jWcq9dRJh3idMAGKlMGjUKoQ8h3mUcIMAJYyRumrykoAXF3Xh9d_q34S1FU1CElP5lUDjy7zeaculVQiIO5o6qYvfVH9_7Nr0gNnUGwqTvn14lFg0%3D",
-    "source": "district.in"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q7W-BlmrlWKKoliYzj7jmMSicAoX5XmoTEbkTJThncedoGeUVYK0_1qqHPG19okJYmtJUMeIknukUEPr5W7fGZHck1ICvH5rK8Qm6HYxJi9bX34x3TQTZI9odr6TwQLPYf-UU=w122-h92-k-no"
-  },
-  {
-   "position": 7,
-   "place_id": "ChIJb4IKawUVrjsRBbSWsFq2YBs",
-   "data_id": "0x3bae15056b0a826f:0x1b60b65ab096b405",
-   "title": "Bahamani’s DRINK AND DINE",
-   "address": "30th, 14th Cross Rd, Siddanna Layout, Banashankari 2nd Stage, Banashankari, Bengaluru, Karnataka 560070",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "070190 46550",
-   "rating": 4.2,
-   "reviews": 253,
-   "website": "https://www.instagram.com/bahamani_s?igsh=bm4wNmpwa3QyYWQz&utm_source=qr",
-   "domain": "instagram.com",
-   "gps_coordinates": {
-    "latitude": 12.9291146,
-    "longitude": 77.5627579
-   },
-   "type": "Biryani restaurant",
-   "types": [
-    "Biryani restaurant"
-   ],
-   "highlights": [
-    "Identifies as women-owned"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12:30 pm",
-   "open_hours": {
-    "monday": "12:30–11:30 pm",
-    "tuesday": "12:30–11:30 pm",
-    "wednesday": "12:30–11:30 pm",
-    "thursday": "12:30–11:30 pm",
-    "friday": "12:30–11:30 pm",
-    "saturday": "12:30–11:30 pm",
-    "sunday": "12:30–11:30 pm"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rxr78YPeXSpbrR-IDHJwed7Ls7tlD6tzMaoJC6Pd2SO2E3eSsYItVll5TtH5f8opjBcd16tl7yAH1zgK0lEOxGRv32pbeYES0cCFKNN2dyIC9kiQ2PV0uNdwTIFAIg948KN-Va=w122-h92-k-no"
-  },
-  {
-   "position": 8,
-   "place_id": "ChIJ1603c1k_rjsRJOWQ9ceKJfU",
-   "data_id": "0x3bae3f597337add7:0xf5258ac7f590e524",
-   "title": "Shree karavalli Family Restaurant",
-   "address": "WGQX+3PM, 2nd B Main Rd, 1st phase Girinagar, Banashankari 3rd Stage, Banashankari, Bengaluru, Karnataka 560085",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "rating": 4.4,
-   "reviews": 32,
-   "gps_coordinates": {
-    "latitude": 12.9376741,
-    "longitude": 77.5492591
-   },
-   "type": "Family restaurant",
-   "types": [
-    "Family restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11:30 am Tue",
-   "open_hours": {
-    "monday": "Closed",
-    "tuesday": "11:30 am–3:45 pm, 7:30–10:30 pm",
-    "wednesday": "11:30 am–3:45 pm, 7:30–10:30 pm",
-    "thursday": "11:30 am–3:45 pm, 7:30–10:30 pm",
-    "friday": "11:30 am–3:45 pm, 7:30–10:30 pm",
-    "saturday": "11:30 am–3:45 pm, 7:30–10:30 pm",
-    "sunday": "11:30 am–3:45 pm, 7:30–10:30 pm"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TGOB0_oaCsfzijmXhlkE0UPWZdlTnPGHrXaMHP19uctPuCVeUh37HgCDYc8s_CZG01Q14Xsx1-nTKOqgnCGaune60s2kM7APv10dlrqdKs_2Us3ttIjIx4zE45r_H5VumHw0VF=w204-h92-k-no"
-  },
-  {
-   "position": 9,
-   "place_id": "ChIJySiaK4cVrjsRbOA3K541qUg",
-   "data_id": "0x3bae15872b9a28c9:0x48a9359e2b37e06c",
-   "title": "SLV Swadista",
-   "address": "WHG7+MVC, 21st Main Rd, Siddanna Layout, Banashankari 2nd Stage, Banashankari, Bengaluru, Karnataka 560070",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "099001 66783",
-   "rating": 4,
-   "reviews": 1110,
-   "is_unclaimed_listing": true,
-   "gps_coordinates": {
-    "latitude": 12.9266833,
-    "longitude": 77.5646357
-   },
-   "type": "South Indian restaurant",
-   "types": [
-    "South Indian restaurant",
-    "Breakfast restaurant",
-    "Coffee shop",
-    "North Indian restaurant",
-    "Vegetarian restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 7 am",
-   "open_hours": {
-    "monday": "7 am–9 pm",
-    "tuesday": "7 am–9 pm",
-    "wednesday": "7 am–9 pm",
-    "thursday": "7 am–9 pm",
-    "friday": "7 am–9 pm",
-    "saturday": "7 am–9 pm",
-    "sunday": "7 am–12:30 pm"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/slv-swadishta-south-indian-banashankari-jayanagar-bangalore-1754/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
+   "holiday_hours": [
     {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–11 PM"
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RqpqgN3tIpv2t9DBpR8Lq96pyyBWZOKii3GPTeADacyZ4IC5uIZuPk9oBT1wMit4qW6SywUeQtx2hjI3R583fkn1P70KNKOnA5A3n-uwKHX_Y8c9DeW7EiTeoJPZ3pQBQMqOP3=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeVGr_CUEciuS7YOV7lfsiP7JpWHOeHNlev2UUM1JbslEbvBYdGZoXssB2ZZZVNFvIsW1JZ9puc-dP-IKyR6cFTTaS-o-rYbk0A6IeXeOf2Thpz0xpTiU-6-spoQkp604-qJzOQ=w184-h92-k-no"
   },
   {
-   "position": 10,
-   "place_id": "ChIJyaEB_Ys_rjsR9PtglmWdeCs",
-   "data_id": "0x3bae3f8bfd01a1c9:0x2b789d659660fbf4",
-   "title": "Sardarji Londonwaley - Pure Veg",
-   "address": "MH Towers, 80 Feet Rd, Mysore Bank Colony, Phase 1, Banashankari 1st Stage, Banashankari, Bengaluru, Karnataka 560050",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "099722 51313",
-   "rating": 4.2,
-   "reviews": 904,
-   "gps_coordinates": {
-    "latitude": 12.9386153,
-    "longitude": 77.5540417
-   },
-   "type": "North Indian restaurant",
-   "types": [
-    "North Indian restaurant",
-    "Buffet restaurant",
-    "Children's party buffet"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am",
-   "open_hours": {
-    "monday": "11 am–4 pm, 6 pm–12 am",
-    "tuesday": "11 am–4 pm, 6 pm–12 am",
-    "wednesday": "11 am–4 pm, 6 pm–12 am",
-    "thursday": "11 am–4 pm, 6 pm–12 am",
-    "friday": "11 am–4 pm, 6 pm–12 am",
-    "saturday": "11 am–4 pm, 6 pm–12 am",
-    "sunday": "11 am–4 pm, 6 pm–12 am"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/sardarji-londonwaley-pure-veg-banashankari-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_gehwpnV4C4o6G6hroj6rR14ghWDKi6-6YM_FLvZpOCDZ3y_ltZN9rk3CwkljMnoos8_LDRCeDp9QKxI8_ycbnIfb7tpuJMPruwELsCSArSwZoH9pI%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RZtLUPIVWlxav7yJLqqbgur2iE0lpjwqmF4EMLCWGTwRliL5bI24SxCV5amF0NfDz5UBEHDNJbLhDpJeTcW1u4b53PYAaE0Dr2wWRBb_32DgwHUUzHK917qrjDRbqd3HTnPHWS=w122-h92-k-no"
-  },
-  {
-   "position": 11,
-   "place_id": "ChIJGzjadqcVrjsRChTAxBu2SFk",
-   "data_id": "0x3bae15a776da381b:0x5948b61bc4c0140a",
-   "title": "Taaza Thindi",
-   "address": "1004, 26th Main Rd, 4th T Block East, Jayanagara 9th Block, Jayanagar, Bengaluru, Karnataka 560041",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080 3120 2860",
-   "rating": 4.6,
-   "reviews": 37659,
-   "gps_coordinates": {
-    "latitude": 12.9228411,
-    "longitude": 77.5932826
-   },
-   "type": "South Indian restaurant",
-   "types": [
-    "South Indian restaurant",
-    "Breakfast restaurant",
-    "Coffee store",
-    "Fast food restaurant",
-    "Restaurant",
-    "Vegetarian restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 7 am",
-   "open_hours": {
-    "monday": "7 am–12 pm, 4:30–9:30 pm",
-    "tuesday": "7 am–12 pm, 4:30–9:30 pm",
-    "wednesday": "7 am–12 pm, 4:30–9:30 pm",
-    "thursday": "7 am–12 pm, 4:30–9:30 pm",
-    "friday": "7 am–12 pm, 4:30–9:30 pm",
-    "saturday": "7 am–12:30 pm, 4:30–9:30 pm",
-    "sunday": "7 am–12:30 pm, 4:30–9:30 pm"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tcp4eEHVKuw6SI09zD5EPZpRLNake-vQme-1l8hXdpQsIde1yan-G4HMM8jKpZCvzgC0spcTPoRm12s8fG2YFMuFDX5A7ieeAT03PCDb-iBX0Nkk71a0qx0gbpoGcLXqbzTzQ=w80-h106-k-no"
-  },
-  {
-   "position": 12,
-   "place_id": "ChIJ0UTzo_4_rjsRtDSu9xsglq8",
-   "data_id": "0x3bae3ffea3f344d1:0xaf96201bf7ae34b4",
-   "title": "Sri Krishna Vaibhava",
-   "address": "7/H, Nehru Rd, 1st phase Girinagar, II Phase, Banashankari 1st Stage, VHBCS, Bengaluru, Karnataka 560085",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "rating": 4.2,
-   "reviews": 1048,
-   "gps_coordinates": {
-    "latitude": 12.9420458,
-    "longitude": 77.54462099999999
-   },
-   "type": "Restaurant",
-   "types": [
-    "Restaurant",
-    "North Indian restaurant",
-    "Vegetarian restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 6 am",
-   "open_hours": {
-    "monday": "6 am–10:30 pm",
-    "tuesday": "6 am–10:30 pm",
-    "wednesday": "6 am–10:30 pm",
-    "thursday": "6 am–10:30 pm",
-    "friday": "6 am–10:30 pm",
-    "saturday": "6 am–10:30 pm",
-    "sunday": "6 am–10:30 pm"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SpLoL2dI4gktp5lpb-vRBFUXytoAK0Plnpjp_6DrXCy1fiT5Sp4Ai4FhcJzMtJo1oLb2gZlhtveL6YzfYVv34GKF4XhKxJU4AbjtNFYCQj759Mp_irqTdda0caSfk_fpX3iQJy=w122-h92-k-no"
-  },
-  {
-   "position": 13,
+   "position": 5,
    "place_id": "ChIJ9ZbQ44AVrjsRGIEDAmYCCi8",
    "data_id": "0x3bae1580e3d096f5:0x2f0a026602038118",
    "title": "Vinny's",
@@ -631,7 +252,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "080 2671 6795",
    "rating": 4.1,
-   "reviews": 5379,
+   "reviews": 5389,
    "gps_coordinates": {
     "latitude": 12.9243266,
     "longitude": 77.56472649999999
@@ -648,17 +269,25 @@
    "highlights": [
     "LGBTQ+ friendly"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "open_state": "Open",
+   "hours": "Open · Closes 11:45 PM",
    "open_hours": {
-    "monday": "12–11:45 pm",
-    "tuesday": "12–11:45 pm",
-    "wednesday": "12–11:45 pm",
-    "thursday": "12–11:45 pm",
-    "friday": "12–11:45 pm",
-    "saturday": "12–11:45 pm",
-    "sunday": "12–11:45 pm"
+    "sunday": "12–11:45 PM",
+    "monday": "12–11:45 PM",
+    "tuesday": "12–11:45 PM",
+    "wednesday": "12–11:45 PM",
+    "thursday": "12–11:45 PM",
+    "friday": "12–11:45 PM",
+    "saturday": "12–11:45 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–11:45 PM"
+    }
+   ],
    "reservation": {
     "link": "https://www.swiggy.com/restaurants/vinnys-new-york-style-pizza-banashankari-jayanagar-bangalore-24756/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
     "source": "swiggy.com"
@@ -690,100 +319,48 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SrJJUu4LBKfoXqAOr6x7XMrhzf_dsCwATWH_cdWmrHhnlimMKDo1fHn094xrDFbeHK6x7pf4CM62-oo-oWpnK3KfOqD95dl9TqjUHeacPV_skrZaMfHlTpNWtNfZfvPapna08=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc4krxeyi_KB5tSCtOq2I0h5VaMNfUsbuXpNAcw2FKrJeE1bQnMsM_l67Q2QGO9pqYAXVhb1i4NzoyOQeg8DuAMlN2XOD3GrDE0LQkRD2XXsg2mOjfOnbXl1AXVJ-bKaFcl8XQ=w122-h92-k-no"
   },
   {
-   "position": 14,
-   "place_id": "ChIJP-pYIgAVrjsRQHklaUTjHIw",
-   "data_id": "0x3bae15002258ea3f:0x8c1ce34469257940",
-   "title": "Local Panda",
-   "address": "94, 22nd Main Rd, Siddanna Layout, Banashankari 2nd Stage, Banashankari, Bengaluru, Karnataka 560070",
+   "position": 6,
+   "place_id": "ChIJ0UTzo_4_rjsRtDSu9xsglq8",
+   "data_id": "0x3bae3ffea3f344d1:0xaf96201bf7ae34b4",
+   "title": "Sri Krishna Vaibhava",
+   "address": "7/H, Nehru Rd, 1st phase Girinagar, II Phase, Banashankari 1st Stage, VHBCS, Bengaluru, Karnataka 560085",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "099867 18310",
-   "rating": 4.5,
-   "reviews": 426,
+   "rating": 4.2,
+   "reviews": 1063,
    "gps_coordinates": {
-    "latitude": 12.9263823,
-    "longitude": 77.5644329
-   },
-   "type": "Chinese restaurant",
-   "types": [
-    "Chinese restaurant",
-    "Vegetarian restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
-   "open_hours": {
-    "monday": "12–3:30 pm, 6–11 pm",
-    "tuesday": "12–3:30 pm, 6–11 pm",
-    "wednesday": "12–3:30 pm, 6–11 pm",
-    "thursday": "12–3:30 pm, 6–11 pm",
-    "friday": "12–3:30 pm, 6–11 pm",
-    "saturday": "12–3:30 pm, 6–11 pm",
-    "sunday": "12–3:30 pm, 6–11 pm"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QeinoFS0k8Rn58tutl2lUG8rnwpFDBYIfYcQUKIV0Y2d09dV-tVbKfvyY_CrSFAnVoremJMCoAnYi3WSI6i22b7kzXEi3TO5Nzc1Yp0BoOjsnB9oPm0hz6pbc3tLH3Rjm-BROXzA=w122-h92-k-no"
-  },
-  {
-   "position": 15,
-   "place_id": "ChIJX5qHBEQ-rjsREstvPRF0nn8",
-   "data_id": "0x3bae3e4404879a5f:0x7f9e74113d6fcb12",
-   "title": "Cafe Down The Alley",
-   "address": "12,29, main road, D'souza Nagar, Banashankari 3rd Stage, Hosakerehalli, Bengaluru, Karnataka 560085",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "074060 48982",
-   "rating": 4.1,
-   "reviews": 1954,
-   "website": "https://linktr.ee/CafeDownTheAlleyComicCafe",
-   "domain": "linktr.ee",
-   "gps_coordinates": {
-    "latitude": 12.9353145,
-    "longitude": 77.53289769999999
+    "latitude": 12.9420458,
+    "longitude": 77.54462099999999
    },
    "type": "Restaurant",
    "types": [
     "Restaurant",
-    "Coffee store",
-    "Comic cafe",
-    "Cafe"
+    "North Indian restaurant",
+    "Vegetarian restaurant"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 12:30 am · Reopens 10 am",
+   "hours": "Open · Closes 10:30 PM",
    "open_hours": {
-    "sunday": "10 am–12:30 am",
-    "monday": "10 am–12:30 am",
-    "tuesday": "10 am–12:30 am",
-    "wednesday": "10 am–12:30 am",
-    "thursday": "10 am–12:30 am",
-    "friday": "10 am–12:30 am",
-    "saturday": "10 am–12:30 am"
+    "sunday": "6 AM–10:30 PM",
+    "monday": "6 AM–10:30 PM",
+    "tuesday": "6 AM–10:30 PM",
+    "wednesday": "6 AM–10:30 PM",
+    "thursday": "6 AM–10:30 PM",
+    "friday": "6 AM–10:30 PM",
+    "saturday": "6 AM–10:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "6 AM–10:30 PM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -803,40 +380,355 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SNr43MuLJqIniQR8gJYjoiSxKyDKj0i-uCSTuDWiSL3-IeEJ1O1Jsbm36Z4J5D20-ZCihkEGxwGGCA35Hozchx4A2oKMFzBBC2dGiun9z9iJqhyJhT4sDFFbQ7rwzlQyWzRaE=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc5-Wb6h3GT0W2332BX2xgxYdnQDld8vc6eEomXXfb31fWeN1Ogh4akONN1ODiKixY6wuGvYR0QAuWf7QxWOmc0bubVgYOK2LMomyvLOTl4tzqg9CJzLtb_R0gEB_BXPB2A_f1J=w122-h92-k-no"
   },
   {
-   "position": 16,
-   "place_id": "ChIJ90C5vz0-rjsRv6m6MqpyKlk",
-   "data_id": "0x3bae3e3dbfb940f7:0x592a72aa32baa9bf",
-   "title": "Simple Thindies",
-   "address": "I Phase, 403, JP Rd, 1st phase Girinagar, Writers Colony, Giri Nagar, Banashankari 1st Stage, Banashankari, Bengaluru, Karnataka 560085",
+   "position": 7,
+   "place_id": "ChIJb4IKawUVrjsRBbSWsFq2YBs",
+   "data_id": "0x3bae15056b0a826f:0x1b60b65ab096b405",
+   "title": "Bahamani’s DRINK AND DINE",
+   "address": "30th, 14th Cross Rd, Siddanna Layout, Banashankari 2nd Stage, Banashankari, Bengaluru, Karnataka 560070",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "098451 79532",
+   "phone": "070190 46550",
    "rating": 4.2,
-   "reviews": 2137,
+   "reviews": 256,
+   "website": "https://www.instagram.com/bahamani_s?igsh=bm4wNmpwa3QyYWQz&utm_source=qr",
+   "domain": "instagram.com",
    "gps_coordinates": {
-    "latitude": 12.940542,
-    "longitude": 77.5462632
+    "latitude": 12.9291146,
+    "longitude": 77.5627579
    },
-   "type": "Fast food restaurant",
+   "type": "Biryani restaurant",
    "types": [
-    "Fast food restaurant",
-    "Tiffin center"
+    "Biryani restaurant"
+   ],
+   "highlights": [
+    "Identifies as women-owned"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11:30 PM",
+   "open_hours": {
+    "sunday": "12:30–11:30 PM",
+    "monday": "12:30–11:30 PM",
+    "tuesday": "12:30–11:30 PM",
+    "wednesday": "12:30–11:30 PM",
+    "thursday": "12:30–11:30 PM",
+    "friday": "12:30–11:30 PM",
+    "saturday": "12:30–11:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12:30–11:30 PM"
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcqfB3u9PJQau-QCml8eL0oEYTd-I2RVUiM3HNbMys9iPYZ1bzU7ZlwXCzWI3InU1dL0X_1cQ2tVji9NfU0egDXvL2LLcyyTOITUVCsotsuGSumzcu-y8he8m9Q16VvgYoAdDBt=w122-h92-k-no"
+  },
+  {
+   "position": 8,
+   "place_id": "ChIJyaEB_Ys_rjsR9PtglmWdeCs",
+   "data_id": "0x3bae3f8bfd01a1c9:0x2b789d659660fbf4",
+   "title": "Sardarji Londonwaley - Pure Veg",
+   "address": "MH Towers, 80 Feet Rd, Mysore Bank Colony, Phase 1, Banashankari 1st Stage, Banashankari, Bengaluru, Karnataka 560050",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "099722 51313",
+   "rating": 4.1,
+   "reviews": 915,
+   "gps_coordinates": {
+    "latitude": 12.9386153,
+    "longitude": 77.5540417
+   },
+   "type": "North Indian restaurant",
+   "types": [
+    "North Indian restaurant",
+    "Buffet restaurant",
+    "Children's party buffet"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 4 PM · Reopens 6 PM",
+   "open_hours": {
+    "sunday": "11 AM–4 PM, 6 PM–12 AM",
+    "monday": "11 AM–4 PM, 6 PM–12 AM",
+    "tuesday": "11 AM–4 PM, 6 PM–12 AM",
+    "wednesday": "11 AM–4 PM, 6 PM–12 AM",
+    "thursday": "11 AM–4 PM, 6 PM–12 AM",
+    "friday": "11 AM–4 PM, 6 PM–12 AM",
+    "saturday": "11 AM–4 PM, 6 PM–12 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–4 PM, 6 PM–12 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/sardarji-londonwaley-pure-veg-banashankari-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYbO5rXEx6wXkQBzPl-eia1CXitirqWKHJ6a_MTRE3P2kTgXntc5MG2FyeEtm7PmacKVlgz9a3TaoZUL7xe2EerSIv9uImpjd8qkAssyJu5JTEKa5-I%3D",
+    "source": "district.in"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf1yaA9zRHV4p6aexhD1NGI8P5Rz3MEAv4rNXSVY1is9UqvbHF73ppDkFPIOz9HKbTc8YqtdNYfMsQVATd_f57183c2HRx3AGRzNvcweLGHkFhN5hGVCY3I9b0OCRra70f6cxG3=w122-h92-k-no"
+  },
+  {
+   "position": 9,
+   "place_id": "ChIJjVuXSxoVrjsRS3HXyKoKbAg",
+   "data_id": "0x3bae151a4b975b8d:0x86c0aaac8d7714b",
+   "title": "Neemsi Restaurant | JP Nagar",
+   "address": "Ground Floor, Sai Panorama, 15th Cross Rd, KR Layout, JP Nagar Phase 6, J. P. Nagar, Bengaluru, Karnataka 560078",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "096860 60429",
+   "rating": 4.8,
+   "reviews": 17281,
+   "website": "https://www.neemsirestaurant.com/",
+   "domain": "neemsirestaurant.com",
+   "gps_coordinates": {
+    "latitude": 12.9062087,
+    "longitude": 77.5825606
+   },
+   "type": "Vegetarian restaurant",
+   "types": [
+    "Vegetarian restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 5 PM · Reopens 6:30 PM",
+   "open_hours": {
+    "sunday": "12–5 PM, 6:30–11 PM",
+    "monday": "12–3:45 PM, 6:45–10:45 PM",
+    "tuesday": "12–3:45 PM, 6:45–10:45 PM",
+    "wednesday": "12–3:45 PM, 6:45–10:45 PM",
+    "thursday": "12–3:45 PM, 6:45–10:45 PM",
+    "friday": "12–4 PM, 6:45–11 PM",
+    "saturday": "12–5 PM, 6:30–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–4 PM, 6:45–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/neemsi-jp-nagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfx8ImCxgwP1fbCCPt_ZW6Z7x4C6CzNB1vPwbajkwrT4Wp5N0ZrFAnnVNrIKv1XjvsEtcOKNgHIxIw5gW8JiVTFokFmMcdi8p6-v_QUyyfe1gxwIOi-2uaDBy_rH_hh_746sCt2vrP82dIb=w122-h92-k-no"
+  },
+  {
+   "position": 10,
+   "place_id": "ChIJ09BYWgA_rjsR7JA3hNthAqk",
+   "data_id": "0x3bae3f005a58d0d3:0xa90261db843790ec",
+   "title": "Kadukal",
+   "address": "2, 1st Cross Rd, Veerabhadra Nagar, Banashankari 3rd Stage, Hosakerehalli, Bengaluru, Karnataka 560085",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "091805 62291",
+   "rating": 4.6,
+   "reviews": 212,
+   "gps_coordinates": {
+    "latitude": 12.9358706,
+    "longitude": 77.5364479
+   },
+   "type": "Seafood restaurant",
+   "types": [
+    "Seafood restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 4:30 PM · Reopens 6:30 PM",
+   "open_hours": {
+    "sunday": "12–4:30 PM, 6:30–11 PM",
+    "monday": "Closed",
+    "tuesday": "12–4:30 PM, 6:30–11 PM",
+    "wednesday": "12–4:30 PM, 6:30–11 PM",
+    "thursday": "12–4:30 PM, 6:30–11 PM",
+    "friday": "12–4:30 PM, 6:30–11 PM",
+    "saturday": "12–4:30 PM, 6:30–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–4:30 PM, 6:30–11 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      },
+      {
+       "title": "Assistive hearing loop",
+       "value": "Does not have assistive hearing loop"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcsM14-2GJ_uaIhyHnxnmWZDFcNDD3uFRZIK7RrX4QxUcjqFADXRTzy6hUaXVUfgEnZh4yt0cyAGkI5noROMxm_mq0z_HefjC5LUfsOSfekcDn0_RLqmQsXb21AKV4Q51lRUgGsP74RxJK7=w122-h92-k-no"
+  },
+  {
+   "position": 11,
+   "place_id": "ChIJ4aj8MDo-rjsRLDEj7iggtqQ",
+   "data_id": "0x3bae3e3a30fca8e1:0xa4b62028ee23312c",
+   "title": "NAMMURA OOTA",
+   "address": "747, 80 Feet Rd, Hosakerehalli Layout, Banashankari 3rd Stage, Banashankari, Bengaluru, Karnataka 560085",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "rating": 4.6,
+   "reviews": 934,
+   "is_unclaimed_listing": true,
+   "gps_coordinates": {
+    "latitude": 12.9333745,
+    "longitude": 77.5457241
+   },
+   "type": "Restaurant",
+   "types": [
+    "Restaurant",
+    "South Indian restaurant"
    ],
    "open_state": "Closed",
-   "hours": "Closed · Opens 7 am",
+   "hours": "Closed · Opens 12:30 PM Mon",
    "open_hours": {
-    "monday": "7 am–10 pm",
-    "tuesday": "7 am–10 pm",
-    "wednesday": "7 am–10 pm",
-    "thursday": "7 am–10 pm",
-    "friday": "7 am–10 pm",
-    "saturday": "7 am–10 pm",
-    "sunday": "7 am–12:30 pm"
+    "sunday": "Closed",
+    "monday": "12:30–3:30 PM",
+    "tuesday": "12:30–3:30 PM",
+    "wednesday": "12:30–3:30 PM",
+    "thursday": "12:30–3:30 PM",
+    "friday": "12:30–3:30 PM",
+    "saturday": "12:30–3:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12:30–3:30 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfdT0WsejqbiCZ_9y4WNh37xKIysw7jyYTuHMTGJE7ZqKj-or6tnbgmz4WugY9CEZIo56M4tmFuwFLHZqLGSZlwfye8Lew5ZBpW2KIaEg1_32XHZ_Uwb2f7zo5RX0lwiBLaRAz4=w80-h106-k-no"
+  },
+  {
+   "position": 12,
+   "place_id": "ChIJdYHMKIcVrjsRxj3nAtIkFW0",
+   "data_id": "0x3bae158728cc8175:0x6d1524d202e73dc6",
+   "title": "Rasoi Restaurant",
+   "address": "No. 86, Shakthi Arcade, 22nd Main Rd, Siddanna Layout, Banashankari 2nd Stage, Banashankari, Bengaluru, Karnataka 560070",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "097380 19114",
+   "rating": 4.1,
+   "reviews": 981,
+   "gps_coordinates": {
+    "latitude": 12.9269227,
+    "longitude": 77.56455369999999
+   },
+   "type": "North Indian restaurant",
+   "types": [
+    "North Indian restaurant",
+    "Indian restaurant",
+    "Restaurant",
+    "Vegetarian restaurant"
+   ],
+   "open_state": "Closed",
+   "hours": "Closed · Opens 6:30 PM",
+   "open_hours": {
+    "sunday": "6:30–11 PM",
+    "monday": "12–4 PM, 7–11 PM",
+    "tuesday": "12–4 PM, 7–11 PM",
+    "wednesday": "12–4 PM, 7–11 PM",
+    "thursday": "12–4 PM, 7–11 PM",
+    "friday": "12–4 PM, 7–11 PM",
+    "saturday": "12–4 PM, 7–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–4 PM, 7–11 PM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -848,14 +740,285 @@
       {
        "title": "Wheelchair-accessible entrance",
        "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TEM6USPg6Mr4oD75HTUjznFLKZbViEvyuYoYRjjiX2G8wjiiXkTE8kNliIP9-38voXwxpnemdCdHmobJjCC7ZcqK4s42gUwn7AeMAYY_p1z9TTfhgd_tj2Oqzz4yO5CXg-1CKIPQ=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLczFE0F8f4WrSuzefGAlKFrdpFB2XiKdfjL4at9Ha77LV2r7uQN9a8390uwA5_TA100wPhy4rTOO95kfJwqTijpT4A2FEToNlo7jnnD2gGIOm5G0nFB4AcqZkIK62wHvhbscI00fg=w122-h92-k-no"
+  },
+  {
+   "position": 13,
+   "place_id": "ChIJ45uQcoEVrjsRUnXS3H8iTR0",
+   "data_id": "0x3bae158172909be3:0x1d4d227fdcd27552",
+   "title": "SLV Coffee Bar",
+   "address": "186, 24th Cross Rd, next to SLV hotel, Siddanna Layout, Banashankari 2nd Stage, Banashankari, Bengaluru, Karnataka 560070",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "089716 91805",
+   "rating": 4.4,
+   "reviews": 10381,
+   "gps_coordinates": {
+    "latitude": 12.9240784,
+    "longitude": 77.5663501
+   },
+   "type": "Breakfast restaurant",
+   "types": [
+    "Breakfast restaurant",
+    "Coffee shop",
+    "Fast food restaurant",
+    "Indian restaurant",
+    "South Indian restaurant",
+    "Vegetarian restaurant"
+   ],
+   "open_state": "Closed",
+   "hours": "Closed · Opens 6 AM Mon",
+   "open_hours": {
+    "sunday": "6 AM–12:30 PM",
+    "monday": "6 AM–8:30 PM",
+    "tuesday": "6 AM–8:30 PM",
+    "wednesday": "6 AM–8:30 PM",
+    "thursday": "6 AM–8:30 PM",
+    "friday": "6 AM–8:30 PM",
+    "saturday": "6 AM–8:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "6 AM–8:30 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf3cDKGcZA_kyiEWgfUodU57iZi0PHkgrJkN0oy78exT24X-te68h-qiapM7W3hAT31_3cI4BmmqGSVFNEvImQDDAF3qqF4Y-ifuHLg0IOftTuVH73I65oLll5Gvxbf_ZfaCPYr=w122-h92-k-no"
+  },
+  {
+   "position": 14,
+   "place_id": "ChIJ1603c1k_rjsRJOWQ9ceKJfU",
+   "data_id": "0x3bae3f597337add7:0xf5258ac7f590e524",
+   "title": "Shree karavalli Family Restaurant",
+   "address": "WGQX+3PM, 2nd B Main Rd, 1st phase Girinagar, Banashankari 3rd Stage, Banashankari, Bengaluru, Karnataka 560085",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "rating": 4.4,
+   "reviews": 29,
+   "gps_coordinates": {
+    "latitude": 12.9376741,
+    "longitude": 77.5492591
+   },
+   "type": "Family restaurant",
+   "types": [
+    "Family restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 3:45 PM · Reopens 7:30 PM",
+   "open_hours": {
+    "sunday": "11:30 AM–3:45 PM, 7:30–10:30 PM",
+    "monday": "Closed",
+    "tuesday": "11:30 AM–3:45 PM, 7:30–10:30 PM",
+    "wednesday": "11:30 AM–3:45 PM, 7:30–10:30 PM",
+    "thursday": "11:30 AM–3:45 PM, 7:30–10:30 PM",
+    "friday": "11:30 AM–3:45 PM, 7:30–10:30 PM",
+    "saturday": "11:30 AM–3:45 PM, 7:30–10:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:30 AM–3:45 PM, 7:30–10:30 PM"
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeWb_m9BimeJCaiMyCAROlwj4Qp7A7sm2NqS-Eo7BoLURwPibfvXMjzeqkVhZM6Hov8yAtbEZRfpUM7Ma35G7sloaoxfVdYPZVXB1MFw6uFnbKpHTv1POQGqTltTuZ3LNXWsxBn=w204-h92-k-no"
+  },
+  {
+   "position": 15,
+   "place_id": "ChIJl2brHboVrjsRRlomsysySVQ",
+   "data_id": "0x3bae15ba1deb6697:0x5449322bb3265a46",
+   "title": "Apna Dhaba Pure Veg",
+   "address": "38/A 1st main road, Mount Joy Rd, opposite m k dosa point, Hanumanthnagar, extension, Bengaluru, Karnataka 560004",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "096205 92116",
+   "rating": 4.3,
+   "reviews": 1307,
+   "website": "https://apnadhaba-taste.grexa.site/",
+   "domain": "apnadhaba-taste.grexa.site",
+   "gps_coordinates": {
+    "latitude": 12.9404253,
+    "longitude": 77.5643702
+   },
+   "type": "Indian restaurant",
+   "types": [
+    "Indian restaurant",
+    "Biryani restaurant",
+    "Dhaba",
+    "Family restaurant",
+    "Takeout restaurant",
+    "North Indian restaurant",
+    "Punjabi restaurant",
+    "Vegetarian restaurant"
+   ],
+   "highlights": [
+    "Identifies as women-owned"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 5:30 PM · Reopens 6:30 PM",
+   "open_hours": {
+    "sunday": "9 AM–5:30 PM, 6:30–10:45 PM",
+    "monday": "9 AM–5:30 PM, 6:30–11 PM",
+    "tuesday": "9 AM–5:30 PM, 6:30–10:45 PM",
+    "wednesday": "9 AM–5:30 PM, 6:30–10:45 PM",
+    "thursday": "9 AM–5:30 PM, 6:30–10:45 PM",
+    "friday": "9 AM–5:30 PM, 6:30–10:45 PM",
+    "saturday": "9 AM–5:30 PM, 6:30–10:45 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–5:30 PM, 6:30–10:45 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/apna-dhaba-basavanagudi-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYYa26PThEjJNSuNCpMSXshZ2jkbfMkRY9z4kc5emljXKfrH1TARbNSY-KeKBnYDc7NHrjE4UsxYTsbXMydL6EGdgXz81D_gGSvUHIRCUoVE_GrrKGE%3D",
+    "source": "district.in"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf5geAUZzG45wS9tJNmQ2_meEVPS86oTN4uMWWHqiEyZB3y2yPX_suo6zxqLyOomiwXXyEkjygVTKsfE7On7uiVFrstnDtHP9c-jgKKaj8UhG3WP79rDcvRf6kC7FsNg3QX4R0=w122-h92-k-no"
+  },
+  {
+   "position": 16,
+   "place_id": "ChIJB8I6EC4_rjsRP0tY9p4q988",
+   "data_id": "0x3bae3f2e103ac207:0xcff72a9ef6584b3f",
+   "title": "Empire - Kitchens@ Banashankari",
+   "address": "216, Outer Ring Rd, Ittamadu, Banashankari 3rd Stage, Banashankari, Bengaluru, Karnataka 560085",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "080 4041 4141",
+   "rating": 4.3,
+   "reviews": 436,
+   "website": "https://www.hotelempire.in/",
+   "domain": "hotelempire.in",
+   "gps_coordinates": {
+    "latitude": 12.9270645,
+    "longitude": 77.5479019
+   },
+   "type": "Restaurant",
+   "types": [
+    "Restaurant",
+    "Food court"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 3:30 AM",
+   "open_hours": {
+    "sunday": "11 AM–3:30 AM",
+    "monday": "11 AM–3:30 AM",
+    "tuesday": "11 AM–3:30 AM",
+    "wednesday": "11 AM–3:30 AM",
+    "thursday": "11 AM–3:30 AM",
+    "friday": "11 AM–3:30 AM",
+    "saturday": "11 AM–3:30 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–3:30 AM"
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcAqEL9umAjFzlt3fx7rmnFqRQrjjE42_3gpszpf3C0CX2iz8c6SMSGjDqIvgUMIQ7bYZz8cYbz9AlICTEAJLvi13zyp4Oi9RWHmQ0LIgg2FqNYizWawL25klZQpcMQM1bkmY9jwkc076Gp=w122-h92-k-no"
   },
   {
    "position": 17,
+   "place_id": "ChIJO4o1QgA_rjsRbuJUTJLid6c",
+   "data_id": "0x3bae3f0042358a3b:0xa777e2924c54e26e",
+   "title": "Suri's Kitchen - Non veg Restaurant",
+   "address": "Landmark Near Kusuma Hospital, 193, 50 Feet Main Rd, Nagendra Block, Banashankari 3rd Stage, Banashankari, Bengaluru, Karnataka 560050",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "079750 31318",
+   "rating": 4.1,
+   "reviews": 226,
+   "gps_coordinates": {
+    "latitude": 12.9420974,
+    "longitude": 77.5504491
+   },
+   "type": "Non Vegetarian Restaurant",
+   "types": [
+    "Non Vegetarian Restaurant",
+    "Restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "7 AM–11 PM",
+    "monday": "Closed",
+    "tuesday": "11 AM–11 PM",
+    "wednesday": "11 AM–11 PM",
+    "thursday": "11 AM–11 PM",
+    "friday": "11 AM–11 PM",
+    "saturday": "11 AM–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/suris-kitchen-2-banashankari-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYZKaU5LXQnoY8RoD_lIxjFlH6LvbM2gnnXriR-AitxRaU-Zobc8dJSZbXudIFHpcpxV5Fj5l7XE0lsrDL4kYJ7i27GJeXpo0oy58zx3hg1d7pXRSMo%3D",
+    "source": "district.in"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLec-MQbQywSA6clr4VTAqZlFaOeRN9Vwwuw-InB-pilqbyOejShGcPtPlSlPNZVmxLX5AOMvH5Mq9mjPMJuGuaWRyvNLWQuQgPJYVBANfLxnoWryW8X3-X9EbIfKfXgEEq23eKOcB6vRVR2=w138-h92-k-no"
+  },
+  {
+   "position": 18,
    "place_id": "ChIJbYkYQkIVrjsRdA946eU8I1U",
    "data_id": "0x3bae15424218896d:0x55233ce5e9780f74",
    "title": "Sea Spice By 7 Star",
@@ -866,7 +1029,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "080 2671 5060",
    "rating": 4.3,
-   "reviews": 419,
+   "reviews": 430,
    "website": "https://www.shettygardenia.com/m/restaurant/sea-spice-by-7-star.html",
    "domain": "shettygardenia.com",
    "gps_coordinates": {
@@ -877,20 +1040,28 @@
    "types": [
     "Seafood restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "monday": "11 am–11 pm",
-    "tuesday": "11 am–11 pm",
-    "wednesday": "11 am–11 pm",
-    "thursday": "11 am–11 pm",
-    "friday": "11 am–11 pm",
-    "saturday": "11 am–11 pm",
-    "sunday": "11 am–11 pm"
+    "sunday": "11 AM–11 PM",
+    "monday": "11 AM–11 PM",
+    "tuesday": "11 AM–11 PM",
+    "wednesday": "11 AM–11 PM",
+    "thursday": "11 AM–11 PM",
+    "friday": "11 AM–11 PM",
+    "saturday": "11 AM–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–11 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/sea-spice-by-7-star-banashankari-indiranagar-bangalore-666144/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.district.in/dining/bangalore/sea-spice-by-7-star-banashankari-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYbzPJYduC8pPpbE6bWWy2l5RsScjiDFzAXQzDvWFaX0WuqMv_ZuizrZCaUlkUx3KFQh2NjCI6yP9eRlf48SliFNntk6xZeVRryvzbDqX6Ml59OYPbU%3D",
+    "source": "district.in"
    },
    "extensions": [
     {
@@ -903,125 +1074,120 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QIdFG3Np-IKwImeJzvj5QhAjKD8RMANORCGtzJGhhoVBWzjqYjeiZflHv3NVMfElOR4AlFR11a_xn8kgPQG0sqdsGcGQ5_eZBP2bWxRfmk0vJNywEnaNUUBN7gvUwlx3qw3r3u5Q=w122-h92-k-no"
-  },
-  {
-   "position": 18,
-   "place_id": "ChIJUd6zbgAVrjsRavLEr5aml_g",
-   "data_id": "0x3bae15006eb3de51:0xf897a696afc4f26a",
-   "title": "Mumbai Bytes - Banashankari BDA",
-   "address": "Shop No 74, Bda Complex, Siddanna Layout, Banashankari 2nd Stage, Banashankari, Bengaluru, Karnataka 560070",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "081233 37790",
-   "rating": 4.6,
-   "reviews": 85,
-   "website": "http://mumbaibytes.in/",
-   "domain": "mumbaibytes.in",
-   "gps_coordinates": {
-    "latitude": 12.9254965,
-    "longitude": 77.5647317
-   },
-   "type": "Maharashtrian Restaurant",
-   "types": [
-    "Maharashtrian Restaurant",
-    "Breakfast restaurant",
-    "Brunch restaurant",
-    "Dessert shop",
-    "Fast food restaurant",
-    "Indian restaurant",
-    "Indian takeaway",
-    "Sandwich shop",
-    "Vegetarian restaurant"
-   ],
-   "highlights": [
-    "Identifies as women-owned"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am",
-   "open_hours": {
-    "monday": "11 am–10:30 pm",
-    "tuesday": "11 am–10:30 pm",
-    "wednesday": "11 am–10:30 pm",
-    "thursday": "11 am–10:30 pm",
-    "friday": "11 am–10 pm",
-    "saturday": "11 am–10:30 pm",
-    "sunday": "11 am–10:30 pm"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QTR_uD9uv8enAQIhBFQa3DSvxkWM8juJY7-SQdD1GZmMzXVPAub-E2_MsX5QrKnhLGaKH0PRZAtJKQMoRZmAgS92Ck_48jkWS8dMnkOUJlGSzHQKsxz1KZr6wdBDBUZvOEHMxp_eNDwvQx=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLclXmkXuSfxI_CpP9N7cttuhh0LyZlWn2fZVtUvvjY6RGCN7hRBu06cc3N7UQIjR00k42_oK2Bcopt4TODPRfUTxwuY4JoX_dPavyEwE3gR1S83T6rZxaa14cajvu1tDndVV_x8hQ=w122-h92-k-no"
   },
   {
    "position": 19,
-   "place_id": "ChIJO4o1QgA_rjsRbuJUTJLid6c",
-   "data_id": "0x3bae3f0042358a3b:0xa777e2924c54e26e",
-   "title": "Suri's Kitchen - Non veg Restaurant",
-   "address": "Landmark Near Kusuma Hospital, 193, 50 Feet Main Rd, Nagendra Block, Banashankari 3rd Stage, Banashankari, Bengaluru, Karnataka 560050",
+   "place_id": "ChIJUS3ryxsVrjsR8-zbliXVuvQ",
+   "data_id": "0x3bae151bcbeb2d51:0xf4bad52596dbecf3",
+   "title": "Moai, Jayanagar - Redefined Vegetarian Dining",
+   "address": "790/43, 9th Main Rd, 4th T Block East, 4th Block, Jayanagar, Bengaluru, Karnataka 560011",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "079750 31318",
-   "rating": 4.1,
-   "reviews": 227,
+   "phone": "080 4736 3493",
+   "rating": 4.6,
+   "reviews": 7061,
+   "website": "https://www.moaiveg.com/",
+   "domain": "moaiveg.com",
    "gps_coordinates": {
-    "latitude": 12.9420974,
-    "longitude": 77.5504491
+    "latitude": 12.9250322,
+    "longitude": 77.5839606
    },
-   "type": "Non Vegetarian Restaurant",
+   "type": "Vegetarian restaurant",
    "types": [
-    "Non Vegetarian Restaurant",
-    "Restaurant"
+    "Vegetarian restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am Tue",
+   "open_state": "Open",
+   "hours": "Open · Closes 4 PM · Reopens 6:30 PM",
    "open_hours": {
-    "monday": "Closed",
-    "tuesday": "11 am–11 pm",
-    "wednesday": "11 am–11 pm",
-    "thursday": "11 am–11 pm",
-    "friday": "11 am–11 pm",
-    "saturday": "11 am–11 pm",
-    "sunday": "7 am–11 pm"
+    "sunday": "12–4 PM, 6:30–11:30 PM",
+    "monday": "12–4 PM, 6:30–11:30 PM",
+    "tuesday": "12–4 PM, 6:30–11:30 PM",
+    "wednesday": "12–4 PM, 6:30–11:30 PM",
+    "thursday": "12–4 PM, 6:30–11:30 PM",
+    "friday": "12–4 PM, 6:30–11:30 PM",
+    "saturday": "12–4 PM, 6:30–11:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–4 PM, 6:30–11:30 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/suris-kitchen-2-banashankari-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_gjNj7Nh-yvoql0hsn4AdwQz7sXtk5ytyXerRPRAd1IibEuN5aJJkyRxgMAgow_NPwZYbHjoGo2xyM0DdK_FwoqHsgwhmVIFhGm2-_kdPgE60sSDmA%3D",
-    "source": "district.in"
+    "link": "https://www.eazydiner.com/bengaluru/moai-redefined-vegetarian-dining-jayanagar-south-bengaluru-706860",
+    "source": "eazydiner.com"
    },
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Ste20jqwGL8fSGOPWfaSfOB2otqp-OCusCqEga26q92wB_c6vc5hApMgkHktV_8gESDsQu0tuAhuky12t60ov33UfHk4qR45flNtG4D6wWmgXb2g1K8C8lpb9aqrgRwze9SGZUmJUnE-nR=w122-h92-k-no"
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "No wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdZjGnGVN1rMNS1RMnhWGeaE7rsuqJqEHYqxy37yh7kjud8PFpQY6MdWVMg2V4gi-8C15MwzM2cLTtOygueviGu5br3h5Z4R7JtbH5gAVYn9xvlgoY6bnTkDCukdevBgyd0viNrVTQ0Wdnz=w122-h92-k-no"
   },
   {
    "position": 20,
-   "place_id": "ChIJK8fOMRk-rjsRqywkMqAPaBg",
-   "data_id": "0x3bae3e1931cec72b:0x18680fa032242cab",
-   "title": "Brahmin Cafe",
-   "description": "Low-key spot serving dosas & snacks. Cosy establishment dishing up dosas, idli rice cakes & snacks amid down-to-earth surrounds.",
-   "address": "6, 10th Main Rd, Opposite Banshankari stage 1 post office, 2nd Block, SBM Colony, Banashankari 1st Stage, Banashankari, Bengaluru, Karnataka 560050",
+   "place_id": "ChIJYy5haxU-rjsRpD8EY9qad5g",
+   "data_id": "0x3bae3e156b612e63:0x98779ada63043fa4",
+   "title": "Aithal's Mithra Koota",
+   "address": "28, 50 Feet Main Rd, 1st phase Girinagar, II Phase, Banashankari 1st Stage, Banashankari, Bengaluru, Karnataka 560085",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
+   "phone": "093412 21050",
    "rating": 4.4,
-   "reviews": 5812,
+   "reviews": 3321,
    "gps_coordinates": {
-    "latitude": 12.9412036,
-    "longitude": 77.5579731
+    "latitude": 12.9433002,
+    "longitude": 77.5409373
    },
-   "type": "Breakfast restaurant",
+   "type": "Restaurant",
    "types": [
-    "Breakfast restaurant",
-    "Cafe",
-    "Fast food restaurant",
-    "Vegetarian restaurant"
+    "Restaurant"
    ],
    "open_state": "Closed",
-   "hours": "Closed · Opens 6:30 am",
+   "hours": "Closed · Opens 6:30 AM Mon",
    "open_hours": {
-    "monday": "6:30 am–12 pm, 4–9 pm",
-    "tuesday": "6:30 am–12 pm, 4–9 pm",
-    "wednesday": "Closed",
-    "thursday": "6:30 am–12 pm, 4–9 pm",
-    "friday": "6:30 am–12 pm, 4–9 pm",
-    "saturday": "6:30 am–12 pm, 4–9 pm",
-    "sunday": "6:30 am–12 pm, 4–9 pm"
+    "sunday": "6:30 AM–1 PM",
+    "monday": "6:30 AM–9 PM",
+    "tuesday": "6:30 AM–9 PM",
+    "wednesday": "6:30 AM–9 PM",
+    "thursday": "6:30 AM–9 PM",
+    "friday": "6:30 AM–9 PM",
+    "saturday": "6:30 AM–9 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "6:30 AM–9 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/aithals-mithra-koota-giri-nagar-indiranagar-bangalore-889129/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
    },
    "extensions": [
     {
@@ -1042,7 +1208,7 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RScKUW-qnVfmvr-d-s4fGvVc30Ic1TrjkxDxYdyf_CUXNUvsEPWA1qQpEBrQimMpEb7lcx6A3dHxDvKtlx1MRPAKtS4FUoeIMLq3OTBBS31jZrhvVCxh5-urG77_6OfDRBC71k=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnkpvAtBEv097kCOKXzuV5iM1EBRIzPox-yQKZ6dth6201gJGi3O8iXIaJwIv-Xlcd4IU115CQM6rH6O7i1OJZv7d5ElqFmZxFFP8CuoZ34KzQf4O7tVO8tg1YvnDq4EOlxHOtQg=w204-h92-k-no"
   }
  ]
 }

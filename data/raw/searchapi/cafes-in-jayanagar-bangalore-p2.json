@@ -3,10 +3,388 @@
  "ll": "@12.9293,77.5852,14z",
  "page": 2,
  "engine": "google_maps",
- "fetchedAt": "2026-10-04T18:42:15.814Z",
+ "fetchedAt": "2026-11-22T08:39:11.327Z",
  "results": [
   {
    "position": 1,
+   "place_id": "ChIJte-cIyIVrjsRmqBdb_c10Ns",
+   "data_id": "0x3bae1522239cefb5:0xdbd035f76f5da09a",
+   "title": "Co,Ma - between Coffee and Matcha",
+   "address": "186/6, 25th Cross Rd, Jayanagar 3rd Block, Jayanagar, Bengaluru, Karnataka 560011",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "rating": 4.6,
+   "reviews": 275,
+   "website": "https://www.instagram.com/coma.blr?igsh=MWV6bnAxeXdieWt5OA==",
+   "domain": "instagram.com",
+   "gps_coordinates": {
+    "latitude": 12.9316968,
+    "longitude": 77.5833273
+   },
+   "type": "Cafe",
+   "types": [
+    "Cafe",
+    "Coffee shop"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly",
+    "Identifies as women-owned"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 9:30 PM",
+   "open_hours": {
+    "sunday": "10 AM–9:30 PM",
+    "monday": "10 AM–9:30 PM",
+    "tuesday": "10 AM–9:30 PM",
+    "wednesday": "10 AM–9:30 PM",
+    "thursday": "10 AM–9:30 PM",
+    "friday": "10 AM–9:30 PM",
+    "saturday": "10 AM–9:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10 AM–9:30 PM"
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeri0yaytEW9yuVr9b057FtNjuCGkxiZYTUCm2ReVY2-zzDhoESMoGiZZHU3kFr_1cji4gDA5ZaQt_oXmQ5crd6WIfRSeKy9W4I1tT5IqDhY6qUS8RraOq2ue1NA0rfzPL-iDznwwUKiCUM=w80-h106-k-no"
+  },
+  {
+   "position": 2,
+   "place_id": "ChIJ94FBtCEVrjsR4w5cIh0T9t0",
+   "data_id": "0x3bae1521b44181f7:0xddf6131d225c0ee3",
+   "title": "WAAW Cafe Jayanagar",
+   "address": "145, 6th C Main Road, 4th Block, Jayanagar, Bengaluru, Karnataka 560011",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "086601 97670",
+   "rating": 4.4,
+   "reviews": 468,
+   "gps_coordinates": {
+    "latitude": 12.9290007,
+    "longitude": 77.5817247
+   },
+   "type": "Cafe",
+   "types": [
+    "Cafe",
+    "Fast food restaurant",
+    "Ice cream shop",
+    "Pizza restaurant",
+    "Restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "10:45 AM–11 PM",
+    "monday": "11 AM–11 PM",
+    "tuesday": "11 AM–11 PM",
+    "wednesday": "11 AM–11 PM",
+    "thursday": "11 AM–11 PM",
+    "friday": "11 AM–11 PM",
+    "saturday": "10:45 AM–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–11 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Assistive hearing loop",
+       "value": "Does not have assistive hearing loop"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "No wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfG9Qi8OIPkjzInjGGbf5BUU12BsDxFrCHkXmGwMLSnaroJYJnWYWkGIceFVVnssZORuOw9JnqXnU3wcsuMA4Mq-vtTd4YOPV9d8GanvbTvYkr90_EUoOZaUxsN25i2_NZfipobm3qig7-_=w122-h92-k-no"
+  },
+  {
+   "position": 3,
+   "place_id": "ChIJswGty8MVrjsR1VWHCmtA548",
+   "data_id": "0x3bae15c3cbad01b3:0x8fe7406b0a8755d5",
+   "title": "Beanlore - Jayanagar",
+   "address": "85, 5th Main Rd, 6th Block, 5th Block, Jayanagar, Bengaluru, Karnataka 560041",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "080 4736 2636",
+   "rating": 4,
+   "reviews": 701,
+   "gps_coordinates": {
+    "latitude": 12.9191948,
+    "longitude": 77.5809127
+   },
+   "type": "Cafe",
+   "types": [
+    "Cafe"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10 PM",
+   "open_hours": {
+    "sunday": "8:30 AM–10 PM",
+    "monday": "8:30 AM–10 PM",
+    "tuesday": "8:30 AM–10 PM",
+    "wednesday": "8:30 AM–10 PM",
+    "thursday": "8:30 AM–10 PM",
+    "friday": "8:30 AM–10 PM",
+    "saturday": "8:30 AM–10 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8:30 AM–10 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.eazydiner.com/bengaluru/beanlore-coffee-roasters-jayanagar-jayanagar-south-bengaluru-710705",
+    "source": "eazydiner.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdRQbZ2cKSRo5IxFO0LD1jhN3bLrbgxIcK67nivUFGyPFY40QitLLO4Fum_Xh-0xBkDoN9HUCF-4VWAxfh4fsg_ZH9wBziYOrx8k7UaU2HJd2tDsWoBIRTEvYh04tjXJkB9IhT1-Cjkre45=w163-h92-k-no"
+  },
+  {
+   "position": 4,
+   "place_id": "ChIJKTTLa6IVrjsR8db4v-SDXNo",
+   "data_id": "0x3bae15a26bcb3429:0xda5c83e4bff8d6f1",
+   "title": "Eshanya Rooftop Cafe - Jayanagar 4th Block",
+   "address": "16, Aurobindo Marg, 4th T Block East, 4th Block, Jayanagar, Bengaluru, Karnataka 560011",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "088842 77402",
+   "rating": 4,
+   "reviews": 8390,
+   "gps_coordinates": {
+    "latitude": 12.9290322,
+    "longitude": 77.58620169999999
+   },
+   "type": "Continental restaurant",
+   "types": [
+    "Continental restaurant",
+    "Coffee shop",
+    "Fast food restaurant",
+    "Vegetarian restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10:30 PM",
+   "open_hours": {
+    "sunday": "10:30 AM–10:30 PM",
+    "monday": "10:30 AM–10:30 PM",
+    "tuesday": "10:30 AM–10:30 PM",
+    "wednesday": "10:30 AM–10:30 PM",
+    "thursday": "10:30 AM–10:30 PM",
+    "friday": "10:30 AM–10:30 PM",
+    "saturday": "10:30 AM–10:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10:30 AM–10:30 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/eshanya-rooftop-cafe-jayanagar-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYaSl8N5HwFWrpSqTVNEokkaLVyvkyWwkh2kXbApAKr9CrhcaaY2wmC3_C6TeJvMA8z4_c9CYi8ZuqxUAoRRLVUKdKztWo9JZ1uvkBosa_fb1pzBU10%3D",
+    "source": "district.in"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLclxhbcn-yRbX8LqOvUxh7dY74Tjg6Y4tJAMZFX0hnbd0OXPDNw1d9KdY-nyEqFukK7MIwRZ5fOAFl8rFeepIsJ2kDOq7-EqOnmgI-rgImeOnbQP4uPzgnQpqcTvYEq0BljRLnO=w159-h92-k-no"
+  },
+  {
+   "position": 5,
+   "place_id": "ChIJi7gozBIVrjsRSWYVQ_TzV60",
+   "data_id": "0x3bae1512cc28b88b:0xad57f3f443156649",
+   "title": "Kapoor’s Cafe Jayanagar",
+   "description": "Casual restaurant with vegetarian fare. Classic, laid-back spot offering Punjabi cuisine, vegetarian dishes & village-style seating.",
+   "address": "329, 10th A Main Rd, Jaya Nagar 1st Block, Jayanagar East, Jayanagar, Bengaluru, Karnataka 560011",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "081976 72502",
+   "rating": 4.2,
+   "reviews": 10868,
+   "gps_coordinates": {
+    "latitude": 12.9327425,
+    "longitude": 77.585065
+   },
+   "type": "Punjabi restaurant",
+   "types": [
+    "Punjabi restaurant",
+    "Restaurant",
+    "Vegetarian restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "9:30 AM–11 PM",
+    "monday": "9:30 AM–11 PM",
+    "tuesday": "9:30 AM–11 PM",
+    "wednesday": "9:30 AM–11 PM",
+    "thursday": "9:30 AM–11 PM",
+    "friday": "9:30 AM–11 PM",
+    "saturday": "9:30 AM–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9:30 AM–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/kapoors-cafe-jayanagar-bangalore-102324/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfmP18Gf0VvcAqO39EHTVt3xMhtJO0KPTZqhx28afLaxruB6pAfrJGfgbHT0APinoIDpZ04asGsI1qxENdAqZ-VIDXS3jDwjKzT-kuPF8pj7PV1qhiaBGL7WOpkkKrJtcxjsdR4fg=w122-h92-k-no"
+  },
+  {
+   "position": 6,
+   "place_id": "ChIJa7s9RksVrjsRzacWxVmsgCY",
+   "data_id": "0x3bae154b463dbb6b:0x2680ac59c516a7cd",
+   "title": "Namma Filter Coffee @ Jayanagar",
+   "address": "No. 176/42, Dinakaran Complex, 22nd Cross, near NMKRV College, Jayanagar 3rd Block, Jayanagar, Bengaluru, Karnataka 560011",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "072043 16416",
+   "rating": 4.3,
+   "reviews": 3112,
+   "website": "https://nammafiltercoffee.in/",
+   "domain": "nammafiltercoffee.in",
+   "gps_coordinates": {
+    "latitude": 12.9328672,
+    "longitude": 77.5827814
+   },
+   "type": "Cafe",
+   "types": [
+    "Cafe",
+    "Coffee store"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
+   "open_hours": {
+    "sunday": "6 AM–1 AM",
+    "monday": "6 AM–1 AM",
+    "tuesday": "6 AM–1 AM",
+    "wednesday": "6 AM–1 AM",
+    "thursday": "6 AM–1 AM",
+    "friday": "6 AM–1 AM",
+    "saturday": "6 AM–1 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "6 AM–1 AM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeOun__NopoYGQyXtsxtS47LxP2UAmkx8k9mary3-mZTVwqfuZhRGDi1IyW2GaOImCQNZH81M9lECQntYkBjUt-JyxPCH06phiv7W1jc7AykZR4B9MPaendFtij5l9xZiIqdWOw=w80-h106-k-no"
+  },
+  {
+   "position": 7,
    "place_id": "ChIJs6MQyP4VrjsRJmfH9LglW_c",
    "data_id": "0x3bae15fec810a3b3:0xf75b25b8f4c76726",
    "title": "Brewing Untold Stories",
@@ -16,7 +394,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "084316 94143",
    "rating": 4.4,
-   "reviews": 456,
+   "reviews": 457,
    "website": "https://brewinguntoldstories.food/",
    "domain": "brewinguntoldstories.food",
    "gps_coordinates": {
@@ -38,20 +416,28 @@
    "highlights": [
     "LGBTQ+ friendly"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 10 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "monday": "10 am–11 pm",
-    "tuesday": "10 am–11 pm",
-    "wednesday": "10 am–11 pm",
-    "thursday": "10 am–11 pm",
-    "friday": "10 am–11 pm",
-    "saturday": "10 am–11 pm",
-    "sunday": "10 am–11 pm"
+    "sunday": "10 AM–11 PM",
+    "monday": "10 AM–11 PM",
+    "tuesday": "10 AM–11 PM",
+    "wednesday": "10 AM–11 PM",
+    "thursday": "10 AM–11 PM",
+    "friday": "10 AM–11 PM",
+    "saturday": "10 AM–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10 AM–11 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/brewing-untold-stories-jayanagar-south-bengaluru-699394",
-    "source": "eazydiner.com"
+    "link": "https://www.swiggy.com/restaurants/brewing-untold-stories-jayanagar-koramangala-bangalore-986804/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
    },
    "extensions": [
     {
@@ -72,166 +458,101 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmM3Jm8oAHem5FQ7I7YC4jvkiZ6fdnWjQZCUTwUh5Mb6QUIqt0fT6NyPrm4DgBG5xQNiEH24EhcKpRwi2qFj9g7M6ZooSrBmTC7-RQEM12uqL43y5y2wUUghe_uFEQTmJ8VDtpfPM-oABl6L=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcS_BDz0L0UgAxL7e0OjHXUPPoR-ds2OD2zHokt2roqbO8Go7C_pE5CI4dFWUihyHpCUMgLYxpWCG2Gx97omyJI_oz64bDLYfsZzF_3aP6OBtdRThPFCH40Tp0CmwQPlI-UeAWTTZHfgCTJ=w122-h92-k-no"
   },
   {
-   "position": 2,
-   "place_id": "ChIJKTTLa6IVrjsR8db4v-SDXNo",
-   "data_id": "0x3bae15a26bcb3429:0xda5c83e4bff8d6f1",
-   "title": "Eshanya Rooftop Cafe - Jayanagar 4th Block",
-   "address": "16, Aurobindo Marg, 4th T Block East, 4th Block, Jayanagar, Bengaluru, Karnataka 560011",
+   "position": 8,
+   "place_id": "ChIJwcMwvy0VrjsRhBr-JIPrC6Y",
+   "data_id": "0x3bae152dbf30c3c1:0xa60beb8324fe1a84",
+   "title": "Cafe Arena",
+   "address": "1st Floor, Equitas Small Finance Bank, 88/B, 4th T Block East, Jayanagara 9th Block, Jayanagar, Bengaluru, Karnataka 560041",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "088842 77402",
-   "rating": 4.1,
-   "reviews": 8361,
+   "phone": "074114 20121",
+   "rating": 4.5,
+   "reviews": 374,
    "gps_coordinates": {
-    "latitude": 12.9290322,
-    "longitude": 77.58620169999999
+    "latitude": 12.9220463,
+    "longitude": 77.59354139999999
    },
-   "type": "Continental restaurant",
+   "type": "Coffee shop",
    "types": [
-    "Continental restaurant",
-    "Coffee shop",
-    "Fast food restaurant",
-    "Vegetarian restaurant"
+    "Coffee shop"
    ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 10:30 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 10 PM",
    "open_hours": {
-    "monday": "10:30 am–10:30 pm",
-    "tuesday": "10:30 am–10:30 pm",
-    "wednesday": "10:30 am–10:30 pm",
-    "thursday": "10:30 am–10:30 pm",
-    "friday": "10:30 am–10:30 pm",
-    "saturday": "10:30 am–10:30 pm",
-    "sunday": "10:30 am–10:30 pm"
+    "sunday": "11 AM–10 PM",
+    "monday": "11 AM–10 PM",
+    "tuesday": "11 AM–10 PM",
+    "wednesday": "11 AM–10 PM",
+    "thursday": "11 AM–10 PM",
+    "friday": "11 AM–10 PM",
+    "saturday": "11 AM–10 PM"
    },
-   "extensions": [
+   "holiday_hours": [
     {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      }
-     ]
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–10 PM"
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMpHQ9kC80R3Va9GJhU44xil63CbcpMiGA7Vh30VSkNFfHRckqvTtMjZCCaGjUFTG6b8KKMVynlEVnEoqk0fzdYBlbAXCKieYzy2vXZU9Q1GNKApTnQKVSxfQKudf891H4Pqu4f=w127-h92-k-no"
-  },
-  {
-   "position": 3,
-   "place_id": "ChIJswGty8MVrjsR1VWHCmtA548",
-   "data_id": "0x3bae15c3cbad01b3:0x8fe7406b0a8755d5",
-   "title": "Beanlore - Jayanagar",
-   "address": "85, 5th Main Rd, 6th Block, 5th Block, Jayanagar, Bengaluru, Karnataka 560041",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080 4736 2636",
-   "rating": 4.1,
-   "reviews": 646,
-   "gps_coordinates": {
-    "latitude": 12.9191948,
-    "longitude": 77.5809127
-   },
-   "type": "Cafe",
-   "types": [
-    "Cafe"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 8:30 am",
-   "open_hours": {
-    "monday": "8:30 am–10 pm",
-    "tuesday": "8:30 am–10 pm",
-    "wednesday": "8:30 am–10 pm",
-    "thursday": "8:30 am–10 pm",
-    "friday": "8:30 am–10 pm",
-    "saturday": "8:30 am–10 pm",
-    "sunday": "8:30 am–10 pm"
-   },
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/beanlore-coffee-roasters-jayanagar-bangalore-1294906/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "link": "https://www.swiggy.com/restaurants/cafe-arena-jayanagar-bangalore-1056937/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
     "source": "swiggy.com"
    },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmPTsyzv9eBl2E28VoGusCw2vmtTejjq7hFnui9gX-6_pBtN0szVNh9a8_JXXz730gS-eNnUEOwDY3KXlMWS27Qt48LPJ-kqCvprShPPeE-t5R2cNm79NE2y0ZixXD2hKYiR7H5A2XInQQzO=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdnP6JayNqxgLnxVvD2Mo-0MDnrK9unGSRayouhCv9nfVeim_3slLBCyEB3Zby8vQ9Mew1xiu476Fl_0V2EGU_58MtA988hFDpVWY-jP7Jn2qp8b6cMSvKay-UTPzg1z9TTHXFGuQ=w138-h92-k-no"
   },
   {
-   "position": 4,
-   "place_id": "ChIJeTLvKnYVrjsRUi6G2Jc-k20",
-   "data_id": "0x3bae15762aef3279:0x6d933e97d8862e52",
-   "title": "Toffee And Talk - Best Cafe in Jayanagar Bangalore",
-   "address": "36th Cross, 20th Main Rd, Jayanagar, Bengaluru, Karnataka 560041",
+   "position": 9,
+   "place_id": "ChIJx71SFusVrjsRLemfwZzm4l4",
+   "data_id": "0x3bae15eb1652bdc7:0x5ee2e69cc19fe92d",
+   "title": "King's Coffee Co. Jayanagar 4th Block (BDA Complex)",
+   "address": "246, 9th A Main Rd, near BDA complex, behind dosa camp, Jaya Nagar 1st Block, Jayanagar 3rd Block, Jayanagar, Bengaluru, Karnataka 560011",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "070227 11397",
    "rating": 4.5,
-   "reviews": 663,
-   "website": "https://toffeeandtalk.com/",
-   "domain": "toffeeandtalk.com",
+   "reviews": 419,
+   "website": "https://kingscoffeeco.in/",
+   "domain": "kingscoffeeco.in",
    "gps_coordinates": {
-    "latitude": 12.9231582,
-    "longitude": 77.5906605
+    "latitude": 12.9312404,
+    "longitude": 77.584262
    },
-   "type": "Cafe",
+   "type": "Coffee shop",
    "types": [
-    "Cafe"
+    "Coffee shop"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 10 am",
+   "highlights": [
+    "LGBTQ+ friendly",
+    "Identifies as women-owned"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "monday": "10 am–10 pm",
-    "tuesday": "10 am–10 pm",
-    "wednesday": "10 am–10 pm",
-    "thursday": "10 am–10 pm",
-    "friday": "10 am–10 pm",
-    "saturday": "10 am–10 pm",
-    "sunday": "10 am–10 pm"
+    "sunday": "7 AM–11 PM",
+    "monday": "7 AM–11 PM",
+    "tuesday": "7 AM–11 PM",
+    "wednesday": "7 AM–11 PM",
+    "thursday": "7 AM–11 PM",
+    "friday": "7 AM–11 PM",
+    "saturday": "7 AM–11 PM"
    },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/toffee-talk-jayanagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_hOr0GK5KJyIF5UDK2dAyzEiCNKXz_r6P_n5F0H9_OoKqVzoAQ26qVoYdNH9aE4Vr9a3SgeqsvK9-1W9sUUZT1CvsDKWlyrlle9Ur9tzmfHudprrYA%3D",
-    "source": "district.in"
-   },
-   "extensions": [
+   "holiday_hours": [
     {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "7 AM–11 PM"
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmPMqN6n8jZ5rASo95TxxnhOgvfla1o3xoL7WXfesBisEClFYOLxvWK0591djWIcgqym08EfwUCjClMMWfuDUwljXrVH2eCBc_7FZSU7JjE72p-V7B6BXFCNK5tJxzS_K98vrijChBq8v1yj=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcL1PM0pZhRD8G3SVvlMcJ_wp7kQsICk5hxU7GVkvPA9FOUD4KbCUo_5kWk0qX3AQ3k04bMCo-zhXCkO3w-lLlsU5-jl70aMDBXUl5uXoUtjQs0uaU98irr3dUlXXXSpi0_yhD-Ku41__68=w122-h92-k-no"
   },
   {
-   "position": 5,
+   "position": 10,
    "place_id": "ChIJ3xLGpUEVrjsRw4-DP0uV2rs",
    "data_id": "0x3bae1541a5c612df:0xbbda954b3f838fc3",
    "title": "Café Amudham Restaurant Basavanagudi",
@@ -241,7 +562,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "090088 02101",
    "rating": 4.2,
-   "reviews": 4562,
+   "reviews": 4595,
    "gps_coordinates": {
     "latitude": 12.9402006,
     "longitude": 77.57992089999999
@@ -261,18 +582,26 @@
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 1 am · Reopens 6:30 am",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "6:30 am–1 am",
-    "monday": "6:30 am–1 am",
-    "tuesday": "6:30 am–1 am",
-    "wednesday": "6:30 am–1 am",
-    "thursday": "6:30 am–1 am",
-    "friday": "6:30 am–1 am",
-    "saturday": "6:30 am–1 am"
+    "sunday": "6:30 AM–1 AM",
+    "monday": "6:30 AM–1 AM",
+    "tuesday": "6:30 AM–1 AM",
+    "wednesday": "6:30 AM–1 AM",
+    "thursday": "6:30 AM–1 AM",
+    "friday": "6:30 AM–1 AM",
+    "saturday": "6:30 AM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "6:30 AM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/cafe-amudham-basavanagudi-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jp88JOam4JgrMV7DNyOUo7tr0wakqxM8HX5N3xSdzUXBNQMpUtU2B_1wDA_ww3NIOOAw9PVInWXR2KiqNkIO5HernjcmxBfJRflhAEqh0ZjJOXjT0%3D",
+    "link": "https://www.district.in/dining/bangalore/cafe-amudham-basavanagudi-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYY3N7eQ5JgAdw3frbFAD9P8OP0Jg4TKE_ZeJB_vTQAe4dAOys5Ygf6hjAjVXnN-wspxVETdMMWFvVn8oG_KRQ4vpciuz7ro81KXtmFhbv-jOqwM0iE%3D",
     "source": "district.in"
    },
    "extensions": [
@@ -306,45 +635,110 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmN9lrLOvnCiHjztuNZTkgT7gSsPfMCvLY_YNx8iLCwCM7iTMfgJ1iMNB8rSOcThHctHUp1J2l_lV4fdHSCqoCZHbs_QPw5xufoa5imVUG1Up1aw8DTQdf6o958PiXO3qfZYHU4i=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfV24GFwUpbOYdExpDK4xCeEcP3bJtJlkqPysorvVbTUoe2aJuQlT_jpr5STuPry4VA-AN-_zvsDQPwU2Jl2Ae1O3dqjfyCCnYZl15WxvEXaxcLF2pOkpd3zV3FQBPx5aWOIHXZ=w122-h92-k-no"
   },
   {
-   "position": 6,
-   "place_id": "ChIJ94FBtCEVrjsR4w5cIh0T9t0",
-   "data_id": "0x3bae1521b44181f7:0xddf6131d225c0ee3",
-   "title": "WAAW Cafe Jayanagar",
-   "address": "145, 6th C Main Road, 4th Block, Jayanagar, Bengaluru, Karnataka 560041",
+   "position": 11,
+   "place_id": "ChIJDSq65SQVrjsRdSnhs0JNxn0",
+   "data_id": "0x3bae1524e5ba2a0d:0x7dc64d42b3e12975",
+   "title": "Offbeat Cafe",
+   "address": "25, 3rd Main Rd, 7th Block, Jayanagar, Bengaluru, Karnataka 560070",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "086601 97670",
-   "rating": 4.4,
-   "reviews": 461,
+   "phone": "097319 81818",
+   "rating": 4.3,
+   "reviews": 246,
+   "website": "https://offbeatstudio.cafe/",
+   "domain": "offbeatstudio.cafe",
    "gps_coordinates": {
-    "latitude": 12.9290007,
-    "longitude": 77.5817247
+    "latitude": 12.9297829,
+    "longitude": 77.5795966
    },
    "type": "Cafe",
    "types": [
     "Cafe",
-    "Fast food restaurant",
-    "Ice cream shop",
-    "Pizza restaurant",
-    "Restaurant"
+    "Art studio",
+    "Bistro",
+    "Dog cafe",
+    "Restaurant",
+    "Yoga studio"
    ],
    "highlights": [
-    "LGBTQ+ friendly"
+    "LGBTQ+ friendly",
+    "Identifies as women-owned"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 10:30 PM",
    "open_hours": {
-    "monday": "11 am–11 pm",
-    "tuesday": "11 am–11 pm",
-    "wednesday": "11 am–11 pm",
-    "thursday": "11 am–11 pm",
-    "friday": "11 am–11 pm",
-    "saturday": "10:45 am–11 pm",
-    "sunday": "10:45 am–11 pm"
+    "sunday": "8 AM–10:30 PM",
+    "monday": "8 AM–10:30 PM",
+    "tuesday": "8 AM–10:30 PM",
+    "wednesday": "8 AM–10:30 PM",
+    "thursday": "8 AM–10:30 PM",
+    "friday": "8 AM–10:30 PM",
+    "saturday": "8 AM–10:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–10:30 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/offbeat-jayanagar-bangalore",
+    "source": "zomato.com"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcOxDeM_Ttn7hhQ_CAumHWnUEes76tTLgRov1C8gcppqMY6rL_KXYzp4sx2b4ABiYmFdDjyNjjW_Jw5L0esttFDyR4Fs76wosnxXwZPDt7jJk4XnTB2VWmpBt8PhNLa3nLYH_hMYNZknXX6=w80-h106-k-no"
+  },
+  {
+   "position": 12,
+   "place_id": "ChIJKQrtLl4VrjsRKIiVqMfkO34",
+   "data_id": "0x3bae155e2eed0a29:0x7e3be4c7a8958828",
+   "title": "Mugshot cafe Tea Bench",
+   "address": "4th T Block East, Jayanagar, Bengaluru, Karnataka 560041",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "079750 47772",
+   "rating": 4.8,
+   "reviews": 285,
+   "gps_coordinates": {
+    "latitude": 12.927203,
+    "longitude": 77.5921759
+   },
+   "type": "Cafe",
+   "types": [
+    "Cafe"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly",
+    "Identifies as women-owned"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10 PM",
+   "open_hours": {
+    "sunday": "10 AM–10 PM",
+    "monday": "10 AM–10 PM",
+    "tuesday": "10 AM–10 PM",
+    "wednesday": "10 AM–10 PM",
+    "thursday": "10 AM–10 PM",
+    "friday": "10 AM–10 PM",
+    "saturday": "10 AM–10 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10 AM–10 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/mugshot-cafe-tee-bench-jayanagar-bangalore-774645/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
    },
    "extensions": [
     {
@@ -373,211 +767,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOgiOnPr4N0l8AT3BSxLmTQMqrETNyoBwSoENB1yna5sjC2OsTv7KGj9kBltMDQSQ4tqMYex82tgFwxMZ8HvJO1CiyisJ9orx-Oz6EI5gVGmmScYuymOC6i3WzBzAt2CWtRJ0koFYha9nRi=w80-h106-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd6MS5altn2J1hqDzTZmKlWBTiCfc092gno-_k9SBXBgw5eD_ko-k6u8XNR6qM-mU0H6awcJl6GMwdSFBw2MtHT0sUK9fo0Fv2l3ZkTEd_AODP9lNyNN8tJESS1MXBqbCZvkgt9ROc2uh43=w80-h106-k-no"
   },
   {
-   "position": 7,
-   "place_id": "ChIJi7gozBIVrjsRSWYVQ_TzV60",
-   "data_id": "0x3bae1512cc28b88b:0xad57f3f443156649",
-   "title": "Kapoor’s Cafe Jayanagar",
-   "description": "Casual restaurant with vegetarian fare. Classic, laid-back spot offering Punjabi cuisine, vegetarian dishes & village-style seating.",
-   "address": "329, 10th A Main Rd, Jaya Nagar 1st Block, Jayanagar East, Jayanagar, Bengaluru, Karnataka 560011",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "093641 51457",
-   "rating": 4.2,
-   "reviews": 10813,
-   "gps_coordinates": {
-    "latitude": 12.9327425,
-    "longitude": 77.585065
-   },
-   "type": "Punjabi restaurant",
-   "types": [
-    "Punjabi restaurant",
-    "Restaurant",
-    "Vegetarian restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 9:30 am",
-   "open_hours": {
-    "monday": "9:30 am–11 pm",
-    "tuesday": "9:30 am–11 pm",
-    "wednesday": "9:30 am–11 pm",
-    "thursday": "9:30 am–11 pm",
-    "friday": "9:30 am–11 pm",
-    "saturday": "9:30 am–11 pm",
-    "sunday": "9:30 am–11 pm"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/kapoors-cafe-jayanagar-bangalore-102324/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNYsW8AkIDjjTO746RsXIPF4AisVSiO-uyVg3rWQW34Hqo3nijY-vA9-LDum0J90VXqpbPcSAA4d2AM5KlsJ29O0qeqDo8PLkXepcKeztP2ixzqXKaPk2NuhRxe8v3l7FEfZWSXgw=w122-h92-k-no"
-  },
-  {
-   "position": 8,
-   "place_id": "ChIJj5RMPB0VrjsRZFp6SFqtstA",
-   "data_id": "0x3bae151d3c4c948f:0xd0b2ad5a487a5a64",
-   "title": "1966 - The Mumbai Cafe @ Jayanagar",
-   "address": "Ground floor, No.19 (Old No.136, 6th A Main Road, 4th Block, Jayanagar, Bengaluru, Karnataka 560011",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "082960 39799",
-   "rating": 4.4,
-   "reviews": 891,
-   "gps_coordinates": {
-    "latitude": 12.9294346,
-    "longitude": 77.58166589999999
-   },
-   "type": "Maharashtrian Restaurant",
-   "types": [
-    "Maharashtrian Restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 9 am",
-   "open_hours": {
-    "monday": "9 am–11 pm",
-    "tuesday": "9 am–11 pm",
-    "wednesday": "9 am–11 pm",
-    "thursday": "9 am–11 pm",
-    "friday": "9 am–11 pm",
-    "saturday": "9 am–11 pm",
-    "sunday": "9 am–11 pm"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/1966-the-mumbai-cafe-1-jayanagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_gO2LTNBQJew_ZIJH7ba6QNSOs_I9V4c-kACb-Zv-LZnRrhxOyxIVjHDieh6cX_m6P9GXvX8rwZspICi7tUPwycYx01LYxQCaOtugaZqI32gbJ-nPM%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOr9l5RX5zGozTQwJCziWHwuYe7_yKaGmSR5nhUm6ANtKM75k025Vr1bY7MOqL3cFZHafSdtYbNRo1fb_iVeNlUQbVbFdQUnQ0itrGIVxmhTAlEsFiIqfjMVRGUhTc5-jluTYa5YrYZ1Uyw=w80-h106-k-no"
-  },
-  {
-   "position": 9,
-   "place_id": "ChIJDSq65SQVrjsRdSnhs0JNxn0",
-   "data_id": "0x3bae1524e5ba2a0d:0x7dc64d42b3e12975",
-   "title": "Offbeat Cafe",
-   "address": "25, 3rd Main Rd, 7th Block, Jayanagar, Bengaluru, Karnataka 560070",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "097319 81818",
-   "rating": 4.3,
-   "reviews": 167,
-   "website": "https://offbeatstudio.cafe/",
-   "domain": "offbeatstudio.cafe",
-   "gps_coordinates": {
-    "latitude": 12.9297829,
-    "longitude": 77.5795966
-   },
-   "type": "Cafe",
-   "types": [
-    "Cafe",
-    "Art studio",
-    "Bistro",
-    "Dog cafe",
-    "Restaurant",
-    "Yoga studio"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly",
-    "Identifies as women-owned"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 8 am",
-   "open_hours": {
-    "monday": "8 am–10:30 pm",
-    "tuesday": "8 am–10:30 pm",
-    "wednesday": "8 am–10:30 pm",
-    "thursday": "8 am–10:30 pm",
-    "friday": "8 am–10:30 pm",
-    "saturday": "8 am–10:30 pm",
-    "sunday": "8 am–10:30 pm"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/offbeat-cafe-jayanagar-koramangala-bangalore-1408515/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMGM0j7mnAo5Ak0jYeIXzcz8kfMBVXXevPOKfARdIV3-iuYCGoKNr_dCA4ERMza9xU2UWmrNHirafzrC9PddNZwakNNEVVgxaKJyf7vdf-f1lNKuXIN-Gqc79nlNgC55ZdRFjmYbEk_vM0=w80-h106-k-no"
-  },
-  {
-   "position": 10,
-   "place_id": "ChIJx71SFusVrjsRLemfwZzm4l4",
-   "data_id": "0x3bae15eb1652bdc7:0x5ee2e69cc19fe92d",
-   "title": "King's Coffee Co. Jayanagar 4th Block (BDA Complex)",
-   "address": "246, 9th A Main Rd, near BDA complex, behind dosa camp, Jaya Nagar 1st Block, Jayanagar 3rd Block, Jayanagar, Bengaluru, Karnataka 560011",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "rating": 4.5,
-   "reviews": 407,
-   "website": "https://kingscoffeeco.in/",
-   "domain": "kingscoffeeco.in",
-   "gps_coordinates": {
-    "latitude": 12.9312404,
-    "longitude": 77.584262
-   },
-   "type": "Coffee shop",
-   "types": [
-    "Coffee shop"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly",
-    "Identifies as women-owned"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 7 am",
-   "open_hours": {
-    "monday": "7 am–11 pm",
-    "tuesday": "7 am–11 pm",
-    "wednesday": "7 am–11 pm",
-    "thursday": "7 am–11 pm",
-    "friday": "7 am–11 pm",
-    "saturday": "7 am–11 pm",
-    "sunday": "7 am–11 pm"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMEqsJIvQe9JCUEyj67xypK9Iz_zFd_iyRnPxUk78CSJHn4igGQsW3EKxzlOOgkjG4PeY4D3RzRkNqJBWfI2xHn8Jy8OsQGidGTykMDz42kLuuQS5N7aXfjSjBR5RgXvqIJSmtxaqvFMGMG=w163-h92-k-no"
-  },
-  {
-   "position": 11,
+   "position": 13,
    "place_id": "ChIJvVq4sZcVrjsRLPZLTfH4FUw",
    "data_id": "0x3bae1597b1b85abd:0x4c15f8f14d4bf62c",
    "title": "Java City",
@@ -587,7 +780,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "094482 77761",
    "rating": 3.7,
-   "reviews": 1332,
+   "reviews": 1329,
    "gps_coordinates": {
     "latitude": 12.9349611,
     "longitude": 77.58284019999999
@@ -596,21 +789,87 @@
    "types": [
     "Cafe"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "monday": "11 am–11 pm",
-    "tuesday": "11 am–11 pm",
-    "wednesday": "11 am–11 pm",
-    "thursday": "11 am–11 pm",
-    "friday": "11 am–11 pm",
-    "saturday": "11 am–11 pm",
-    "sunday": "11 am–11 pm"
+    "sunday": "11 AM–11 PM",
+    "monday": "11 AM–11 PM",
+    "tuesday": "11 AM–11 PM",
+    "wednesday": "11 AM–11 PM",
+    "thursday": "11 AM–11 PM",
+    "friday": "11 AM–11 PM",
+    "saturday": "11 AM–11 PM"
    },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOsZAIujC0xxySDe7pDXZyhqUIFWoOGMgr801qeNS3lm00KdUqSyZBWAXgNlbTKSSLgHwqzyFnRloak7_LBYZ6rcx4PUPX-2w2KErO2bFReF5Fh-Bx0U9VliRyKo6J7uGnMbY-Y=w80-h106-k-no"
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–11 PM"
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcu5OnUidFymjN0loE3MT4-BrEPgBOnScv9dm01AnE_Ej8rYTOT_YdmlvP_HXP679Afq3sCEV_p3iyFAWutC3ZJYhset_2q9t2mwtGa9CPCQSgbAa7ats3EtvsrjzBwyrzjFT88=w80-h106-k-no"
   },
   {
-   "position": 12,
+   "position": 14,
+   "place_id": "ChIJ4Txz0ccVrjsRb5tbC5ujw4M",
+   "data_id": "0x3bae15c7d1733ce1:0x83c3a39b0b5b9b6f",
+   "title": "Mathas Coffee",
+   "address": "First Block, Ashoka Pillar Rd, next to Maiya Hospital, 1st Block, Jayanagar, Bengaluru, Karnataka 560011",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "098451 25436",
+   "rating": 4.2,
+   "reviews": 323,
+   "website": "http://www.mathascoffee.com/",
+   "domain": "mathascoffee.com",
+   "gps_coordinates": {
+    "latitude": 12.9427761,
+    "longitude": 77.5854016
+   },
+   "type": "Coffee shop",
+   "types": [
+    "Coffee shop"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 9 PM",
+   "open_hours": {
+    "sunday": "6 AM–9 PM",
+    "monday": "6 AM–9 PM",
+    "tuesday": "6 AM–9 PM",
+    "wednesday": "6 AM–9 PM",
+    "thursday": "6 AM–9 PM",
+    "friday": "6 AM–9 PM",
+    "saturday": "6 AM–9 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "6 AM–9 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/mathas-coffee-jayanagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYYS2ZsmP1sg6SYVyVRZkCZJwGpLy0HlxF0lqY9USKA4hgmURNfP20dwBkaqaOuhT6ZgAGVc-MthGjP1Oj886EmIsDmaQ134dnZlu6wvLWCJIp5UnLU%3D",
+    "source": "district.in"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcrL3yTVdpWofv9VpOe0EdpYNhkjqQ6-AMHi51gn47Qgo4g1-qo-k3eieotXTYuP3cscawJV-6o-Rkp2bveCNCgfG08UcX2ovG_L3VTwxNHMwVUvx-p0EP9t24dZYrfXGtGEdcm=w122-h92-k-no"
+  },
+  {
+   "position": 15,
    "place_id": "ChIJQTZA9p8VrjsRQxak6CEZqAU",
    "data_id": "0x3bae159ff6403641:0x5a81921e8a41643",
    "title": "Go Native Jayanagar",
@@ -621,7 +880,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "081477 76276",
    "rating": 4.3,
-   "reviews": 9957,
+   "reviews": 10036,
    "website": "https://gonative.in/",
    "domain": "gonative.in",
    "gps_coordinates": {
@@ -637,19 +896,27 @@
     "Restaurant",
     "Vegetarian cafe and deli"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 10 PM",
    "open_hours": {
-    "monday": "11 am–10 pm",
-    "tuesday": "11 am–10 pm",
-    "wednesday": "11 am–10 pm",
-    "thursday": "11 am–10 pm",
-    "friday": "11 am–10 pm",
-    "saturday": "8 am–10 pm",
-    "sunday": "8 am–10 pm"
+    "sunday": "8 AM–10 PM",
+    "monday": "11 AM–10 PM",
+    "tuesday": "11 AM–10 PM",
+    "wednesday": "11 AM–10 PM",
+    "thursday": "11 AM–10 PM",
+    "friday": "11 AM–10 PM",
+    "saturday": "8 AM–10 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–10 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/go-native-jayanagar/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jzSXh35j8kQdsq23v2CyU-zKSYQwn9gQH3gGR0CU29RxoLXw_m1BjmV_w4iiNh8mgcKgIpUfriDY1SStGs3zimoMzDeL4RUEXqFjxlPVpKuZwEdFo%3D",
+    "link": "https://www.district.in/dining/bangalore/go-native-jayanagar/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYb_VVlYl7Wv2LDmnrfqjCSrjFRaYaauhS3Xt_YBLnKyEwCY2VHLI9aNkXg8AsLoLprsvg5Z9lSASWQdlJvPrHFC6EFhjdYOBs1AvtyrPwUYHIZwi78%3D",
     "source": "district.in"
    },
    "extensions": [
@@ -663,167 +930,60 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmPtWxp8MhgKGC66soAC84TzR5ZNa663m-GxmTOMWSdyqsmUo2s0xLeHfEoA-pyqMHHPlaGku-qbIQ4fFdLDHZX4VoLfbt2k4lDNkDQlY1dsTkaDHeM8eSfIc7FwMUGAUU8d44DG=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcniy0Uk-t8aiW4bOAZ0bhKeCIZyZX9y4rE9PiZ1p9sPSyWJYP-CnKYcsf4wJAroakiI8iyy5LPEilVkZYeZOrGS7FeCJ9rPhsmagh_6QBmfbBrjmX8m4L9lZb8HePilxeGrvoI=w138-h92-k-no"
   },
   {
-   "position": 13,
-   "place_id": "ChIJwcMwvy0VrjsRhBr-JIPrC6Y",
-   "data_id": "0x3bae152dbf30c3c1:0xa60beb8324fe1a84",
-   "title": "Cafe Arena",
-   "address": "1st Floor, Equitas Small Finance Bank, 88/B, 4th T Block East, Jayanagara 9th Block, Jayanagar, Bengaluru, Karnataka 560041",
+   "position": 16,
+   "place_id": "ChIJHbOjdp4VrjsRdyPFxG5cEio",
+   "data_id": "0x3bae159e76a3b31d:0x2a125c6ec4c52377",
+   "title": "Sypp-Everyday Specialty Coffee",
+   "address": "Ground floor, Poornima Tower # 52 (New # 20, West, 7th B Main Rd, opposite SBI INTOUCH, 4th Block, Jayanagar, Bengaluru, Karnataka 560011",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "074114 20121",
-   "rating": 4.5,
-   "reviews": 375,
+   "phone": "093530 33310",
+   "rating": 4.7,
+   "reviews": 282,
+   "website": "https://www.syppcoffee.com/",
+   "domain": "syppcoffee.com",
    "gps_coordinates": {
-    "latitude": 12.9220463,
-    "longitude": 77.59354139999999
-   },
-   "type": "Coffee shop",
-   "types": [
-    "Coffee shop"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am",
-   "open_hours": {
-    "monday": "11 am–10 pm",
-    "tuesday": "11 am–10 pm",
-    "wednesday": "11 am–10 pm",
-    "thursday": "11 am–10 pm",
-    "friday": "11 am–10 pm",
-    "saturday": "11 am–10 pm",
-    "sunday": "11 am–10 pm"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/cafe-arena-jayanagar-bangalore-1056937/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmPJ8UvnHDMY_i36OeZNeIYmJNL2Ml2qK621UnGKHkQ7UTblQjP2OQRwblwjPIo955HQFxLGT9cGIAw53uQk_zqSiuMGbM9UlCACys08vbFQXDaH5eAkxt7hTTdYbHDNTV8u8Y2GEw=w138-h92-k-no"
-  },
-  {
-   "position": 14,
-   "place_id": "ChIJ0Qtan2kVrjsRAx29jZOQ-s0",
-   "data_id": "0x3bae15699f5a0bd1:0xcdfa90938dbd1d03",
-   "title": "Cafe Coffee day - Jayanagar",
-   "address": "Garla Garnet Building, 519/A, 9th Main Rd, 4th Block, Jayanagar, Bengaluru, Karnataka 560011",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "1800 102 5093",
-   "rating": 4,
-   "reviews": 3720,
-   "website": "https://www.cafecoffeeday.com/",
-   "domain": "cafecoffeeday.com",
-   "gps_coordinates": {
-    "latitude": 12.9259661,
-    "longitude": 77.5838966
+    "latitude": 12.9299047,
+    "longitude": 77.5824145
    },
    "type": "Cafe",
    "types": [
-    "Cafe",
-    "Coffee shop",
-    "Takeout restaurant",
-    "Pastry shop",
-    "Restaurant",
-    "Sandwich shop"
+    "Cafe"
    ],
    "highlights": [
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 1:45 am · Reopens 8 am",
+   "hours": "Open · Closes 10:30 PM",
    "open_hours": {
-    "sunday": "8 am–1:45 am",
-    "monday": "8 am–1:45 am",
-    "tuesday": "8 am–1:45 am",
-    "wednesday": "8 am–1:45 am",
-    "thursday": "8 am–1:45 am",
-    "friday": "8 am–1:45 am",
-    "saturday": "8 am–1:45 am"
+    "sunday": "8 AM–10:30 PM",
+    "monday": "8 AM–10:30 PM",
+    "tuesday": "8 AM–10:30 PM",
+    "wednesday": "8 AM–10:30 PM",
+    "thursday": "8 AM–10:30 PM",
+    "friday": "8 AM–10:30 PM",
+    "saturday": "8 AM–10:30 PM"
    },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/cafe-coffee-day-jayanagar-bangalore-7035/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
+   "holiday_hours": [
     {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "No wheelchair-accessible toilet"
-      }
-     ]
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–10:30 PM"
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmP2O7RvkcRDqIg8unuzAjuNCNLGpg2g7HGyCUC77pnMJ5NeEtMdj02jd73QO4G2ptrkuHNNRZubqbwF6yNbWhzItpOvX5ZW2xlw2yBkf2T0Wr5VJzYqoRUdzGEz7H4RJ-kR83XR4Q=w122-h92-k-no"
-  },
-  {
-   "position": 15,
-   "place_id": "ChIJ4Txz0ccVrjsRb5tbC5ujw4M",
-   "data_id": "0x3bae15c7d1733ce1:0x83c3a39b0b5b9b6f",
-   "title": "Mathas Coffee",
-   "address": "First Block, Ashoka Pillar Rd, next to Maiya Hospital, 1st Block, Jayanagar, Bengaluru, Karnataka 560011",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "098451 25436",
-   "rating": 4.2,
-   "reviews": 312,
-   "website": "http://www.mathascoffee.com/",
-   "domain": "mathascoffee.com",
-   "gps_coordinates": {
-    "latitude": 12.9427761,
-    "longitude": 77.5854016
-   },
-   "type": "Coffee shop",
-   "types": [
-    "Coffee shop"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 6 am",
-   "open_hours": {
-    "monday": "6 am–9 pm",
-    "tuesday": "6 am–9 pm",
-    "wednesday": "6 am–9 pm",
-    "thursday": "6 am–9 pm",
-    "friday": "6 am–9 pm",
-    "saturday": "6 am–9 pm",
-    "sunday": "6 am–9 pm"
-   },
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/mathas-coffee-jayanagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jx7Pi9OFVGLsgi4JpqGH_ubZr6xOlJOx-l5VmPkTB9XWOwdPYo2p0O8uZ2Wl8ECiJsgzIRsPx5vMRNf6gG17lsmK8W6cxLDaJXTdRJkjBOuSj82wI%3D",
+    "link": "https://www.district.in/dining/bangalore/syppcoffee-jayanagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYb_ZVbQwua1NiJpuLGGKvzae-kA8gHA_kQRRNtlwA21ZT_v6O3bMd6xyZxIMnSIm4rx6PfUkzUkFMw7nN3d54y1nujJR324AkhyXcLlxi4ODxZ4ens%3D",
     "source": "district.in"
    },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNhJsJi_AXfv7vOVHx1kRnN8A2YBaMOGGlWOYM0riwblYMIkOIvcijY9Kp2Y1ExGG56gbAWgTa1obI27FLsoUg5tGWoLbFY9yGGbEhComDtm3vJUyPVzq6-0ios0bV9gMMtlxBM=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeJNxNjjV9Gxm9U19Di2Ed73Dj0kb7bIllCPobvOT3akHLmym8s4yoHUAxnRHdNeVWIrfRN0biERVqTjYRznqVMpJ3a9dy4JinR8Fu0d0qPkSnAJkanFG6JnlXYiHtxGugHwlh3iTHMmvLz=w80-h142-k-no"
   },
   {
-   "position": 16,
+   "position": 17,
    "place_id": "ChIJj_p0CaQVrjsRKQwchm_wZww",
    "data_id": "0x3bae15a40974fa8f:0xc67f06f861c0c29",
    "title": "Qube Cafe - Jayanagar",
@@ -833,7 +993,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "063643 22494",
    "rating": 4.4,
-   "reviews": 385,
+   "reviews": 425,
    "website": "https://magicpin.in/Bangalore/Jayanagar/Restaurant/Qube-Cafe/store/1585a16/?utm_source=gbp",
    "domain": "magicpin.in",
    "gps_coordinates": {
@@ -853,20 +1013,28 @@
     "LGBTQ+ friendly",
     "Identifies as women-owned"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 9:30 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 10:30 PM",
    "open_hours": {
-    "monday": "9:30 am–10:30 pm",
-    "tuesday": "9:30 am–10:30 pm",
-    "wednesday": "9:30 am–10:30 pm",
-    "thursday": "9:30 am–10:30 pm",
-    "friday": "9:30 am–10:30 pm",
-    "saturday": "9:30 am–9:30 pm",
-    "sunday": "9:30 am–10:30 pm"
+    "sunday": "9:30 AM–10:30 PM",
+    "monday": "9:30 AM–10:30 PM",
+    "tuesday": "9:30 AM–10:30 PM",
+    "wednesday": "9:30 AM–10:30 PM",
+    "thursday": "9:30 AM–10:30 PM",
+    "friday": "9:30 AM–10:30 PM",
+    "saturday": "9:30 AM–9:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9:30 AM–10:30 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/qube-cafe-4-basavanagudi-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_hjaNwmP0eks2N-tIhWtnJPfznikqktbS0d3mD0f_n-KFDndWwyCImQz6IP5UVBx4_tS2uNgQgOpaeUDHOP9AzQuP4ao33M--mcJp_pydzUuCijovA%3D",
-    "source": "district.in"
+    "link": "https://www.zomato.com/bangalore/qube-cafe-4-basavanagudi-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -899,55 +1067,106 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmM19TgKhLotOEwkjcqZDZBYBm-KXhjgwTsLlIk5hUID26ggI7pvVsdHeJxbTosye3C70NVeLLuXnRZ1fHxfEXmH_cT42QoR-JaCJalWFkb2YR96XFbLkRv8cj5quupVG-L30xjt=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfp0cc9VhzXEwsG0c2f_8mtHjgyWVR0cj-wlzkCA6rqDjrQAsoJ_wnCfQo3cvgNmqBDBPQ4YvFSj2Z6uZNh6JwaSJweEFQZfV65Kpsu73vYta9qP47xe--Wzy_LyzTX-ldz-CTb=w122-h92-k-no"
   },
   {
-   "position": 17,
-   "place_id": "ChIJKQrtLl4VrjsRKIiVqMfkO34",
-   "data_id": "0x3bae155e2eed0a29:0x7e3be4c7a8958828",
-   "title": "Mugshot cafe Tea Bench",
-   "address": "4th T Block East, Jayanagar, Bengaluru, Karnataka 560041",
+   "position": 18,
+   "place_id": "ChIJT37o49gVrjsRhfZiEjN7sMw",
+   "data_id": "0x3bae15d8e3e87e4f:0xccb07b331262f685",
+   "title": "Snuzzles Cafe Jayanagar",
+   "address": "9, 32nd cross road, 9th Main Rd, 4th Block, Jayanagar, Bengaluru, Karnataka 560011",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "079750 47772",
-   "rating": 4.8,
-   "reviews": 286,
+   "phone": "088611 41291",
+   "rating": 4.7,
+   "reviews": 324,
+   "website": "https://snuzzles.in/",
+   "domain": "snuzzles.in",
    "gps_coordinates": {
-    "latitude": 12.927203,
-    "longitude": 77.5921759
+    "latitude": 12.9269067,
+    "longitude": 77.58440209999999
    },
    "type": "Cafe",
    "types": [
     "Cafe"
    ],
    "highlights": [
-    "LGBTQ+ friendly",
-    "Identifies as women-owned"
+    "LGBTQ+ friendly"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 10 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "monday": "10 am–10 pm",
-    "tuesday": "10 am–10 pm",
-    "wednesday": "10 am–10 pm",
-    "thursday": "10 am–10 pm",
-    "friday": "10 am–10 pm",
-    "saturday": "10 am–10 pm",
-    "sunday": "10 am–10 pm"
+    "sunday": "9:30 AM–11 PM",
+    "monday": "9:30 AM–10:30 PM",
+    "tuesday": "9:30 AM–10:30 PM",
+    "wednesday": "9:30 AM–10:30 PM",
+    "thursday": "9:30 AM–10:30 PM",
+    "friday": "9:30 AM–11 PM",
+    "saturday": "9:30 AM–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9:30 AM–11 PM",
+     "is_special_hours": true
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/mugshot-cafe-tee-bench-jayanagar-bangalore-774645/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.district.in/dining/bangalore/cafe-snuzzles-jayanagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYaYzV91hPZzLT1ez59DozM-PL0A-XgJixwGlozqUlMTR1jaSXk-a4vKCJ1ufveO6pS8xwbLGTjmTjbo4zAySkBMdiPWCX5Ho4TTNmlqSpvUstGKV1s%3D",
+    "source": "district.in"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdsnsi4IOh8Ll8HhN0Jvqx-cJqha0xBdY0ez_6D-swu9RavM7Y70bpiTdnqao_owHFDKRRddlhfMDLiRDmUttPbtqRbj3aDGqvYP-G-DP2y_klSRFcyBX6-ZWoNTp3ApnaF95szY2TMeH1O=w122-h92-k-no"
+  },
+  {
+   "position": 19,
+   "place_id": "ChIJj5RMPB0VrjsRZFp6SFqtstA",
+   "data_id": "0x3bae151d3c4c948f:0xd0b2ad5a487a5a64",
+   "title": "1966 - The Mumbai Cafe @ Jayanagar",
+   "address": "Ground floor, No.19 (Old No.136, 6th A Main Road, 4th Block, Jayanagar, Bengaluru, Karnataka 560011",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "082960 39799",
+   "rating": 4.4,
+   "reviews": 907,
+   "gps_coordinates": {
+    "latitude": 12.9294346,
+    "longitude": 77.58166589999999
+   },
+   "type": "Maharashtrian Restaurant",
+   "types": [
+    "Maharashtrian Restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "9 AM–11 PM",
+    "monday": "9 AM–11 PM",
+    "tuesday": "9 AM–11 PM",
+    "wednesday": "9 AM–11 PM",
+    "thursday": "9 AM–11 PM",
+    "friday": "9 AM–11 PM",
+    "saturday": "9 AM–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/1966-the-mumbai-cafe-1-jayanagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYZ1W321an92l3rrY6jCbHus2yaQ0UTYdt9uYoO016ckGcm_d2xRyzSXs4kkJ1OnI31ezqgvaPBqzwA9DnmF2gOxkISoziggFzWY7mKwf4W_cTm8y0U%3D",
+    "source": "district.in"
    },
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
-      {
-       "title": "Assistive hearing loop",
-       "value": "Does not have assistive hearing loop"
-      },
       {
        "title": "Wheelchair-accessible car park",
        "value": "No wheelchair-accessible car park"
@@ -959,6 +1178,73 @@
       {
        "title": "Wheelchair-accessible seating",
        "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc0vhRaPPnpwQDttfXWFoWrukH463eQbVGeb-ILaUUuGXZfO31OLW803b3F1Fgrx1V4FgC4wIEov9QuHsyyhCTNS8FPPsel5zXJITA8h3gyqZ1KfyTn7Wzt2ecGTBcmokQJFN0x=w80-h106-k-no"
+  },
+  {
+   "position": 20,
+   "place_id": "ChIJkdMKZnQVrjsRzhPdVTMdwPA",
+   "data_id": "0x3bae1574660ad391:0xf0c01d3355dd13ce",
+   "title": "BENKI COFFEE",
+   "address": "335, 36th A Cross Rd, 4th Block, 5th Block, Jayanagar, Bengaluru, Karnataka 560041",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "088843 78132",
+   "rating": 4.2,
+   "reviews": 872,
+   "gps_coordinates": {
+    "latitude": 12.9229908,
+    "longitude": 77.5836367
+   },
+   "type": "Coffee shop",
+   "types": [
+    "Coffee shop"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10 PM",
+   "open_hours": {
+    "sunday": "8 AM–10 PM",
+    "monday": "8 AM–10 PM",
+    "tuesday": "8 AM–10 PM",
+    "wednesday": "8 AM–10 PM",
+    "thursday": "8 AM–10 PM",
+    "friday": "8 AM–10 PM",
+    "saturday": "8 AM–10 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–10 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/benki-coffee-jayanagar-bangalore-376621/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
       },
       {
        "title": "Wheelchair-accessible toilet",
@@ -967,104 +1253,7 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmP3h7LRdIvEaMhC0g1JKRg1d8VDx9C3tKWwsam_La00MItRaaQpYZu3ZUvy4WYnyz8GLX4eQQEPfD-FRBcoySGa5hpUoVo58jDswNFTHc9hUPHN-bfzd-SQY2LaT7XBjVRXGnSN0jbjHDkR=w80-h106-k-no"
-  },
-  {
-   "position": 18,
-   "place_id": "ChIJR8x07goVrjsRSl71BRkZjVM",
-   "data_id": "0x3bae150aee74cc47:0x538d191905f55e4a",
-   "title": "Cafe Levista",
-   "address": "Jayanagar 4th Block 30th Cross Road, 7th Main Rd, 4th Block, Jayanagar, Bengaluru, Karnataka 560011",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "091644 56725",
-   "rating": 4.1,
-   "reviews": 290,
-   "is_unclaimed_listing": true,
-   "gps_coordinates": {
-    "latitude": 12.9289879,
-    "longitude": 77.58031249999999
-   },
-   "type": "Coffee shop",
-   "types": [
-    "Coffee shop"
-   ],
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/cafe-levista-1-jayanagar-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jrEKIqUf4egV7ABSuqhMS3kr2aGfU_nADds2bn3UsfV7CQ1rtCTuiI2kRsPSwIAP__wd73IJz9LVBEHp47Ny8aQVc9g0GAriecKV0DuEJwFjff4qQ%3D",
-    "source": "district.in"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMHCxfsCX83ATYI28sHRE0w-7A0FAMs1OuwOExg7wfEGSmRQs0XZOCy3yZX7fUCWwxQQsqFoeAtgREm9MuIxwfEXXHx4PaABad77iIPJyHlM2tTs9vYTYLqAih2mdIO8USbijReTA=w80-h106-k-no"
-  },
-  {
-   "position": 19,
-   "place_id": "ChIJw7KcKCgVrjsRDyoOQe4hPLE",
-   "data_id": "0x3bae1528289cb2c3:0xb13c21ee410e2a0f",
-   "title": "Just Coffee",
-   "address": "1445/A, 18th Main, 39th Cross Rd, 4th T Block East, Jayanagar, Bengaluru, Karnataka 560041",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "rating": 4.6,
-   "reviews": 283,
-   "gps_coordinates": {
-    "latitude": 12.9205131,
-    "longitude": 77.58968349999999
-   },
-   "type": "Coffee shop",
-   "types": [
-    "Coffee shop",
-    "Coffee store"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 6:30 am",
-   "open_hours": {
-    "monday": "6:30 am–9 pm",
-    "tuesday": "6:30 am–9 pm",
-    "wednesday": "6:30 am–9 pm",
-    "thursday": "6:30 am–9 pm",
-    "friday": "6:30 am–9 pm",
-    "saturday": "6:30 am–9 pm",
-    "sunday": "7:30 am–1 pm, 3:15–9 pm"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmPj92lHVljeV4tP-6UueCVE5zo_KtiBPe-TLpe34MNyWQ86b_cEl8O3I8Y2MhMbdJdo3Jy2qkCr0dh4hdyXznRcDYB3OZ7kADpz-5udvCjBb30cSuQU0KOHr493EeLQ0XB9rHzd=w80-h141-k-no"
-  },
-  {
-   "position": 20,
-   "place_id": "ChIJBbODRtYVrjsRciwbmh5Swt0",
-   "data_id": "0x3bae15d64683b305:0xddc2521e9a1b2c72",
-   "title": "Katte Kulture",
-   "address": "425, 18th Main Rd, 4th T Block East, Pattabhirama Nagar, Jayanagar, Bengaluru, Karnataka 560041",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "063602 44791",
-   "rating": 4.1,
-   "reviews": 583,
-   "gps_coordinates": {
-    "latitude": 12.925995,
-    "longitude": 77.589387
-   },
-   "type": "Coffee shop",
-   "types": [
-    "Coffee shop"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly",
-    "Identifies as women-owned"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 8 am",
-   "open_hours": {
-    "monday": "8 am–10 pm",
-    "tuesday": "8 am–10 pm",
-    "wednesday": "8 am–10 pm",
-    "thursday": "8 am–10 pm",
-    "friday": "8 am–10 pm",
-    "saturday": "8 am–10 pm",
-    "sunday": "8 am–10 pm"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOIZphgGpKm9s62zXO7kTiW30632Z-ssOFRW2v5p5UdXaLtIg-2v_dxsfrvDHPQzS5HdTZrKdUNwApnZFwkp0eWGcmzusGdbmsZnqZ7R2eLAoBseKbe88o1euHYiO19xTOZHrgL9hrGrtZE=w80-h106-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfzVvHlCmZCrLFAakAc6UHCgKes9yZILtIHORJaF8Z2fAfTXRVZWDLw26Z7DV05N4qMqeot2WaGhn30MlmSfL95cfilLdjZqlWlS6JI3rqLvRvL6QLrloMS2m-bV8p_jrKQ3UHDzw=w80-h174-k-no"
   }
  ]
 }

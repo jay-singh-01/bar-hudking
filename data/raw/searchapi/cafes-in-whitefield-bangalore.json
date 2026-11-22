@@ -2,336 +2,10 @@
  "q": "cafes in Whitefield Bangalore",
  "ll": "@12.9698,77.75,14z",
  "engine": "google_maps",
- "fetchedAt": "2026-10-04T18:28:06.290Z",
+ "fetchedAt": "2026-11-22T08:39:00.991Z",
  "results": [
   {
    "position": 1,
-   "place_id": "ChIJX04baGgTrjsRw4WgBajPHwM",
-   "data_id": "0x3bae1368681b4e5f:0x31fcfa805a085c3",
-   "title": "Farmhouse Kitchen & Bakery",
-   "description": "Casual spot for European fare & coffee. Relaxed, brick-lined venue with a rustic feel plating European provisions, plus coffee & smoothies.",
-   "address": "Lake View Farm, Main Road, Whitefield Main Rd, Varthur, Siddapura, Bengaluru, Karnataka 560066",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "096636 08436",
-   "rating": 4.2,
-   "reviews": 1470,
-   "website": "https://www.thefarmhouse-whitefield.com/",
-   "domain": "thefarmhouse-whitefield.com",
-   "gps_coordinates": {
-    "latitude": 12.9568007,
-    "longitude": 77.73299229999999
-   },
-   "type": "Cafe",
-   "types": [
-    "Cafe",
-    "Bakery and Cake Shop",
-    "Restaurant",
-    "Coffee shop",
-    "Free parking lot",
-    "Garden",
-    "Organic farm",
-    "Organic restaurant",
-    "Parking lot for motorcycles"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 12 am · Opens 10 am Tue",
-   "open_hours": {
-    "sunday": "9 am–12 am",
-    "monday": "Closed",
-    "tuesday": "10 am–10 pm",
-    "wednesday": "10 am–10 pm",
-    "thursday": "10 am–10 pm",
-    "friday": "10 am–12 am",
-    "saturday": "9 am–12 am"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/the-farmhouse-kitchen-and-bakery-whitefield-bangalore-348054/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Service options",
-     "items": [
-      {
-       "title": "No-contact delivery",
-       "value": "Has no-contact delivery"
-      },
-      {
-       "title": "Delivery",
-       "value": "Offers delivery"
-      },
-      {
-       "title": "On-site services",
-       "value": "On-site services available"
-      },
-      {
-       "title": "Takeaway",
-       "value": "Offers takeaway"
-      },
-      {
-       "title": "Dine-in",
-       "value": "Serves dine-in"
-      }
-     ]
-    },
-    {
-     "title": "Highlights",
-     "items": [
-      {
-       "title": "Great coffee",
-       "value": "Serves great coffee"
-      },
-      {
-       "title": "Great dessert",
-       "value": "Serves great dessert"
-      },
-      {
-       "title": "Great tea selection",
-       "value": "Has great tea selection"
-      }
-     ]
-    },
-    {
-     "title": "Popular for",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Popular for breakfast"
-      },
-      {
-       "title": "Lunch",
-       "value": "Popular for lunch"
-      },
-      {
-       "title": "Dinner",
-       "value": "Popular for dinner"
-      },
-      {
-       "title": "Solo dining",
-       "value": "Good for solo dining"
-      }
-     ]
-    },
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      }
-     ]
-    },
-    {
-     "title": "Offerings",
-     "items": [
-      {
-       "title": "Coffee",
-       "value": "Serves coffee"
-      },
-      {
-       "title": "Healthy options",
-       "value": "Serves healthy options"
-      },
-      {
-       "title": "Organic dishes",
-       "value": "Serves organic dishes"
-      },
-      {
-       "title": "Quick bite",
-       "value": "Quick bite"
-      },
-      {
-       "title": "Small plates",
-       "value": "Serves small plates"
-      },
-      {
-       "title": "Vegan options",
-       "value": "Serves vegan dishes"
-      },
-      {
-       "title": "Vegetarian options",
-       "value": "Serves vegetarian dishes"
-      }
-     ]
-    },
-    {
-     "title": "Dining options",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Serves breakfast"
-      },
-      {
-       "title": "Brunch",
-       "value": "Serves brunch"
-      },
-      {
-       "title": "Lunch",
-       "value": "Serves lunch"
-      },
-      {
-       "title": "Dinner",
-       "value": "Serves dinner"
-      },
-      {
-       "title": "Counter service",
-       "value": "Has counter service"
-      },
-      {
-       "title": "Dessert",
-       "value": "Serves dessert"
-      },
-      {
-       "title": "Seating",
-       "value": "Has seating"
-      },
-      {
-       "title": "Table service",
-       "value": "Has table service"
-      }
-     ]
-    },
-    {
-     "title": "Amenities",
-     "items": [
-      {
-       "title": "Restroom",
-       "value": "Has restroom"
-      }
-     ]
-    },
-    {
-     "title": "Atmosphere",
-     "items": [
-      {
-       "title": "Casual",
-       "value": "Casual"
-      },
-      {
-       "title": "Cozy",
-       "value": "Cozy"
-      },
-      {
-       "title": "Quiet",
-       "value": "Quiet"
-      },
-      {
-       "title": "Romantic",
-       "value": "Romantic"
-      },
-      {
-       "title": "Trendy",
-       "value": "Trendy"
-      },
-      {
-       "title": "Upmarket",
-       "value": "Upmarket"
-      }
-     ]
-    },
-    {
-     "title": "Crowd",
-     "items": [
-      {
-       "title": "Family friendly",
-       "value": "Family friendly"
-      },
-      {
-       "title": "Groups",
-       "value": "Good for groups"
-      },
-      {
-       "title": "LGBTQ+ friendly",
-       "value": "LGBTQ+ friendly"
-      },
-      {
-       "title": "Tourists",
-       "value": "Popular with tourists"
-      }
-     ]
-    },
-    {
-     "title": "Planning",
-     "items": [
-      {
-       "title": "Brunch reservations recommended",
-       "value": "Brunch reservations recommended"
-      },
-      {
-       "title": "Accepts reservations",
-       "value": "Accepts reservations"
-      }
-     ]
-    },
-    {
-     "title": "Payments",
-     "items": [
-      {
-       "title": "Credit cards",
-       "value": "Accepts credit cards"
-      },
-      {
-       "title": "Debit cards",
-       "value": "Accepts debit cards"
-      },
-      {
-       "title": "Google Pay",
-       "value": "Accepts Google Pay"
-      },
-      {
-       "title": "NFC mobile payments",
-       "value": "Accepts NFC mobile payments"
-      }
-     ]
-    },
-    {
-     "title": "Children",
-     "items": [
-      {
-       "title": "Good for kids",
-       "value": "Good for kids"
-      },
-      {
-       "title": "High chairs",
-       "value": "High chairs available"
-      },
-      {
-       "title": "Kids' menu",
-       "value": "Has kids' menu"
-      }
-     ]
-    },
-    {
-     "title": "Parking",
-     "items": [
-      {
-       "title": "Free parking lot",
-       "value": "Free parking lot"
-      },
-      {
-       "title": "Free street parking",
-       "value": "Free street parking"
-      },
-      {
-       "title": "Paid parking lot",
-       "value": "Paid parking lot"
-      },
-      {
-       "title": "Paid street parking",
-       "value": "Paid street parking"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmPW3b_cE4CFmmelr67sT9RwSbnyW2UMLBpzccX-FCVicZ3MM_naP4u-w1u3dVOT2YowqglycSCk0aNU7UT8OFQPeFTd7w-dbGX-CSr-05qJlS_7qX0urY6xsplwKufiSQ_ahQ4=w189-h92-k-no"
-  },
-  {
-   "position": 2,
    "place_id": "ChIJAwl7EnoRrjsR62wk66pFEH4",
    "data_id": "0x3bae117a127b0903:0x7e1045aaeb246ceb",
    "title": "Hard Rock Cafe Whitefield",
@@ -342,7 +16,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "091366 40903",
    "rating": 4.5,
-   "reviews": 6210,
+   "reviews": 6248,
    "website": "https://cafe.hardrock.com/whitefield/",
    "domain": "cafe.hardrock.com",
    "gps_coordinates": {
@@ -361,92 +35,29 @@
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 12 am · Opens 12 pm Mon",
+   "hours": "Open · Closes 12 AM",
    "open_hours": {
-    "sunday": "12 pm–12 am",
-    "monday": "12 pm–12 am",
-    "tuesday": "12 pm–12 am",
-    "wednesday": "12 pm–12 am",
-    "thursday": "12 pm–12 am",
-    "friday": "12 pm–12 am",
-    "saturday": "12 pm–12 am"
+    "sunday": "12 PM–12 AM",
+    "monday": "12 PM–12 AM",
+    "tuesday": "12 PM–12 AM",
+    "wednesday": "12 PM–12 AM",
+    "thursday": "12 PM–12 AM",
+    "friday": "12 PM–12 AM",
+    "saturday": "12 PM–12 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/hard-rock-cafe-whitefield-bangalore-264925/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.zomato.com/bangalore/hard-rock-cafe-whitefield-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
-    {
-     "title": "Service options",
-     "items": [
-      {
-       "title": "Outdoor seating",
-       "value": "Has outdoor seating"
-      },
-      {
-       "title": "No-contact delivery",
-       "value": "Has no-contact delivery"
-      },
-      {
-       "title": "Delivery",
-       "value": "Offers delivery"
-      },
-      {
-       "title": "On-site services",
-       "value": "On-site services available"
-      },
-      {
-       "title": "Takeaway",
-       "value": "Offers takeaway"
-      },
-      {
-       "title": "Dine-in",
-       "value": "Serves dine-in"
-      }
-     ]
-    },
-    {
-     "title": "Highlights",
-     "items": [
-      {
-       "title": "Great beer selection",
-       "value": "Has great beer selection"
-      },
-      {
-       "title": "Great dessert",
-       "value": "Serves great dessert"
-      },
-      {
-       "title": "Great wine list",
-       "value": "Has great wine list"
-      },
-      {
-       "title": "Live music",
-       "value": "Has live music"
-      },
-      {
-       "title": "Sport",
-       "value": "Good for watching sport"
-      }
-     ]
-    },
-    {
-     "title": "Popular for",
-     "items": [
-      {
-       "title": "Lunch",
-       "value": "Popular for lunch"
-      },
-      {
-       "title": "Dinner",
-       "value": "Popular for dinner"
-      },
-      {
-       "title": "Solo dining",
-       "value": "Good for solo dining"
-      }
-     ]
-    },
     {
      "title": "Accessibility",
      "items": [
@@ -467,233 +78,12 @@
        "value": "Has wheelchair-accessible toilet"
       }
      ]
-    },
-    {
-     "title": "Offerings",
-     "items": [
-      {
-       "title": "Alcohol",
-       "value": "Serves alcohol"
-      },
-      {
-       "title": "Beer",
-       "value": "Serves beer"
-      },
-      {
-       "title": "Cocktails",
-       "value": "Serves cocktails"
-      },
-      {
-       "title": "Coffee",
-       "value": "Serves coffee"
-      },
-      {
-       "title": "Happy-hour drinks",
-       "value": "Serves happy-hour drinks"
-      },
-      {
-       "title": "Happy-hour food",
-       "value": "Serves happy-hour food"
-      },
-      {
-       "title": "Late-night food",
-       "value": "Serves late-night food"
-      },
-      {
-       "title": "Quick bite",
-       "value": "Quick bite"
-      },
-      {
-       "title": "Small plates",
-       "value": "Serves small plates"
-      },
-      {
-       "title": "Spirits",
-       "value": "Serves spirits"
-      },
-      {
-       "title": "Vegetarian options",
-       "value": "Serves vegetarian dishes"
-      },
-      {
-       "title": "Wine",
-       "value": "Serves wine"
-      }
-     ]
-    },
-    {
-     "title": "Dining options",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Serves breakfast"
-      },
-      {
-       "title": "Brunch",
-       "value": "Serves brunch"
-      },
-      {
-       "title": "Lunch",
-       "value": "Serves lunch"
-      },
-      {
-       "title": "Dinner",
-       "value": "Serves dinner"
-      },
-      {
-       "title": "Catering",
-       "value": "Has catering"
-      },
-      {
-       "title": "Counter service",
-       "value": "Has counter service"
-      },
-      {
-       "title": "Dessert",
-       "value": "Serves dessert"
-      },
-      {
-       "title": "Seating",
-       "value": "Has seating"
-      },
-      {
-       "title": "Table service",
-       "value": "Has table service"
-      }
-     ]
-    },
-    {
-     "title": "Amenities",
-     "items": [
-      {
-       "title": "Bar on site",
-       "value": "Has bar on site"
-      },
-      {
-       "title": "Restroom",
-       "value": "Has restroom"
-      }
-     ]
-    },
-    {
-     "title": "Atmosphere",
-     "items": [
-      {
-       "title": "Casual",
-       "value": "Casual"
-      },
-      {
-       "title": "Cozy",
-       "value": "Cozy"
-      },
-      {
-       "title": "Trendy",
-       "value": "Trendy"
-      },
-      {
-       "title": "Upmarket",
-       "value": "Upmarket"
-      }
-     ]
-    },
-    {
-     "title": "Crowd",
-     "items": [
-      {
-       "title": "Family friendly",
-       "value": "Family friendly"
-      },
-      {
-       "title": "Groups",
-       "value": "Good for groups"
-      },
-      {
-       "title": "LGBTQ+ friendly",
-       "value": "LGBTQ+ friendly"
-      },
-      {
-       "title": "Tourists",
-       "value": "Popular with tourists"
-      },
-      {
-       "title": "University students",
-       "value": "Popular with university students"
-      }
-     ]
-    },
-    {
-     "title": "Planning",
-     "items": [
-      {
-       "title": "Lunch reservations recommended",
-       "value": "Lunch reservations recommended"
-      },
-      {
-       "title": "Reservations required",
-       "value": "Reservations required"
-      },
-      {
-       "title": "Dinner reservations recommended",
-       "value": "Dinner reservations recommended"
-      },
-      {
-       "title": "Accepts reservations",
-       "value": "Accepts reservations"
-      }
-     ]
-    },
-    {
-     "title": "Payments",
-     "items": [
-      {
-       "title": "Credit cards",
-       "value": "Accepts credit cards"
-      },
-      {
-       "title": "Debit cards",
-       "value": "Accepts debit cards"
-      },
-      {
-       "title": "NFC mobile payments",
-       "value": "Accepts NFC mobile payments"
-      }
-     ]
-    },
-    {
-     "title": "Children",
-     "items": [
-      {
-       "title": "Good for kids",
-       "value": "Good for kids"
-      },
-      {
-       "title": "High chairs",
-       "value": "High chairs available"
-      },
-      {
-       "title": "Kids' menu",
-       "value": "Has kids' menu"
-      }
-     ]
-    },
-    {
-     "title": "Parking",
-     "items": [
-      {
-       "title": "Free parking lot",
-       "value": "Free parking lot"
-      },
-      {
-       "title": "Paid parking lot",
-       "value": "Paid parking lot"
-      }
-     ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfNQ1H36RR2GPY1ZDJMAH445G3XmsXq7GxS1XfH1SgJQ9s6QmwlgeyOXgVJSeRcGyo2x8LktpBmT7KWWa50jAI3rKuhKJyjJQQXEgIvnfjIyQQYQoy_f_RwwKdweFs1dp2rQoaA=w154-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfeJJm3EVtS-pGsYCfjtVNdK6tJQtELD5F44b5YdXeN7T51yL35MaRxwS6_rin7SaBZOoi1oQYsdUPPRANXiNn6Gy-nRcKQNaGtJcZu7p8h4jKGTPAOnWwhkftll3uukKR_IEGD=w154-h92-k-no"
   },
   {
-   "position": 3,
+   "position": 2,
    "place_id": "ChIJA2t-vlMPrjsRmjCRWcdBDmk",
    "data_id": "0x3bae0f53be7e6b03:0x690e41c75991309a",
    "title": "Café Fiori - Dining",
@@ -702,8 +92,8 @@
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "phone": "063676 26966",
-   "rating": 4.8,
-   "reviews": 259,
+   "rating": 4.7,
+   "reviews": 268,
    "website": "https://www.fioriartisanal.in/",
    "domain": "fioriartisanal.in",
    "gps_coordinates": {
@@ -721,90 +111,30 @@
     "LGBTQ+ friendly",
     "Identifies as women-owned"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am Tue",
+   "open_state": "Open",
+   "hours": "Open · Closes 10 PM",
    "open_hours": {
-    "sunday": "9 am–10 pm",
+    "sunday": "9 AM–10 PM",
     "monday": "Closed",
-    "tuesday": "11 am–10 pm",
-    "wednesday": "11 am–10 pm",
-    "thursday": "11 am–10 pm",
-    "friday": "9 am–10 pm",
-    "saturday": "9 am–10 pm"
+    "tuesday": "11 AM–10 PM",
+    "wednesday": "11 AM–10 PM",
+    "thursday": "11 AM–10 PM",
+    "friday": "9 AM–10 PM",
+    "saturday": "9 AM–10 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–10 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/cafe-fiori-whitefield-koramangala-bangalore-1208140/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.district.in/dining/bangalore/cafe-fiori-1-whitefield-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYaSG7eR6WFGlesL7H7fsGACiCBMQIpt6XIM_m0hyof10H5kdote1AaaVnCcfifb9hd4YZMB91p4Y3xhv52WqvD5-SH0QRDavhrWpvW4QMq0uMoDQwU%3D",
+    "source": "district.in"
    },
    "extensions": [
-    {
-     "title": "From the business",
-     "items": [
-      {
-       "title": "Identifies as women-owned",
-       "value": "Identifies as women-owned"
-      }
-     ]
-    },
-    {
-     "title": "Service options",
-     "items": [
-      {
-       "title": "Kerbside pickup",
-       "value": "Offers kerbside pickup"
-      },
-      {
-       "title": "No-contact delivery",
-       "value": "Has no-contact delivery"
-      },
-      {
-       "title": "Delivery",
-       "value": "Offers delivery"
-      },
-      {
-       "title": "Takeaway",
-       "value": "Offers takeaway"
-      },
-      {
-       "title": "Dine-in",
-       "value": "Serves dine-in"
-      }
-     ]
-    },
-    {
-     "title": "Highlights",
-     "items": [
-      {
-       "title": "Great coffee",
-       "value": "Serves great coffee"
-      },
-      {
-       "title": "Great dessert",
-       "value": "Serves great dessert"
-      }
-     ]
-    },
-    {
-     "title": "Popular for",
-     "items": [
-      {
-       "title": "Lunch",
-       "value": "Popular for lunch"
-      },
-      {
-       "title": "Dinner",
-       "value": "Popular for dinner"
-      },
-      {
-       "title": "Solo dining",
-       "value": "Good for solo dining"
-      },
-      {
-       "title": "Good for working on laptop",
-       "value": "Good for working on laptop"
-      }
-     ]
-    },
     {
      "title": "Accessibility",
      "items": [
@@ -821,194 +151,77 @@
        "value": "Has wheelchair-accessible seating"
       }
      ]
-    },
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdn1QTHZgMiyUcSNcKY7mMYqgCa2z9n4NXg_kbNJBlw6vOphh7AI7S4-9UKBVwIK6Z-fOGoGVKJ4d5LFlGIk4thbdzlXn6ffVyykvqDmrk7gupCBBCUc6x3TC1TIcU-raFrBXk5sh9thu8G=w122-h92-k-no"
+  },
+  {
+   "position": 3,
+   "place_id": "ChIJX04baGgTrjsRw4WgBajPHwM",
+   "data_id": "0x3bae1368681b4e5f:0x31fcfa805a085c3",
+   "title": "Farmhouse Kitchen & Bakery",
+   "description": "Casual spot for European fare & coffee. Relaxed, brick-lined venue with a rustic feel plating European provisions, plus coffee & smoothies.",
+   "address": "Lake View Farm, Main Road, Whitefield Main Rd, Varthur, Siddapura, Bengaluru, Karnataka 560066",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "096636 08436",
+   "rating": 4.2,
+   "reviews": 1500,
+   "website": "https://www.thefarmhouse-whitefield.com/",
+   "domain": "thefarmhouse-whitefield.com",
+   "gps_coordinates": {
+    "latitude": 12.9568007,
+    "longitude": 77.73299229999999
+   },
+   "type": "Cafe",
+   "types": [
+    "Cafe",
+    "Restaurant",
+    "Free parking lot",
+    "Garden",
+    "Organic farm",
+    "Organic restaurant",
+    "Parking lot for motorcycles"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "9 AM–11 PM",
+    "monday": "Closed",
+    "tuesday": "10 AM–10 PM",
+    "wednesday": "10 AM–10 PM",
+    "thursday": "10 AM–10 PM",
+    "friday": "10 AM–11 PM",
+    "saturday": "9 AM–11 PM"
+   },
+   "holiday_hours": [
     {
-     "title": "Offerings",
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10 AM–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/the-farmhouse-kitchen-and-bakery-whitefield-bangalore-348054/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
      "items": [
       {
-       "title": "Coffee",
-       "value": "Serves coffee"
-      },
-      {
-       "title": "Healthy options",
-       "value": "Serves healthy options"
-      },
-      {
-       "title": "Late-night food",
-       "value": "Serves late-night food"
-      },
-      {
-       "title": "Organic dishes",
-       "value": "Serves organic dishes"
-      },
-      {
-       "title": "Quick bite",
-       "value": "Quick bite"
-      },
-      {
-       "title": "Vegetarian options",
-       "value": "Serves vegetarian dishes"
-      }
-     ]
-    },
-    {
-     "title": "Dining options",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Serves breakfast"
-      },
-      {
-       "title": "Brunch",
-       "value": "Serves brunch"
-      },
-      {
-       "title": "Lunch",
-       "value": "Serves lunch"
-      },
-      {
-       "title": "Dinner",
-       "value": "Serves dinner"
-      },
-      {
-       "title": "Catering",
-       "value": "Has catering"
-      },
-      {
-       "title": "Dessert",
-       "value": "Serves dessert"
-      },
-      {
-       "title": "Seating",
-       "value": "Has seating"
-      },
-      {
-       "title": "Table service",
-       "value": "Has table service"
-      }
-     ]
-    },
-    {
-     "title": "Amenities",
-     "items": [
-      {
-       "title": "Gender-neutral toilets",
-       "value": "Has gender-neutral toilets"
-      },
-      {
-       "title": "Restroom",
-       "value": "Has restroom"
-      },
-      {
-       "title": "Wi-Fi",
-       "value": "Has Wi-Fi"
-      }
-     ]
-    },
-    {
-     "title": "Atmosphere",
-     "items": [
-      {
-       "title": "Casual",
-       "value": "Casual"
-      },
-      {
-       "title": "Cozy",
-       "value": "Cozy"
-      },
-      {
-       "title": "Quiet",
-       "value": "Quiet"
-      },
-      {
-       "title": "Trendy",
-       "value": "Trendy"
-      }
-     ]
-    },
-    {
-     "title": "Crowd",
-     "items": [
-      {
-       "title": "Family friendly",
-       "value": "Family friendly"
-      },
-      {
-       "title": "Groups",
-       "value": "Good for groups"
-      },
-      {
-       "title": "LGBTQ+ friendly",
-       "value": "LGBTQ+ friendly"
-      },
-      {
-       "title": "University students",
-       "value": "Popular with university students"
-      }
-     ]
-    },
-    {
-     "title": "Planning",
-     "items": [
-      {
-       "title": "Accepts reservations",
-       "value": "Accepts reservations"
-      }
-     ]
-    },
-    {
-     "title": "Payments",
-     "items": [
-      {
-       "title": "Credit cards",
-       "value": "Accepts credit cards"
-      },
-      {
-       "title": "Debit cards",
-       "value": "Accepts debit cards"
-      },
-      {
-       "title": "NFC mobile payments",
-       "value": "Accepts NFC mobile payments"
-      }
-     ]
-    },
-    {
-     "title": "Children",
-     "items": [
-      {
-       "title": "Good for kids",
-       "value": "Good for kids"
-      },
-      {
-       "title": "Kids' menu",
-       "value": "Has kids' menu"
-      }
-     ]
-    },
-    {
-     "title": "Parking",
-     "items": [
-      {
-       "title": "Free street parking",
-       "value": "Free street parking"
-      },
-      {
-       "title": "On-site parking",
-       "value": "On-site parking"
-      },
-      {
-       "title": "Paid parking garage",
-       "value": "Paid parking garage"
-      },
-      {
-       "title": "Paid parking lot",
-       "value": "Paid parking lot"
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmODe2lt_SDbH0-uYzp2ZbYX2comA_gKt6GS1BzOnz3hm-iXAHUxMfRqEKlx51ZwyimhBaqB1mcfVUDIeWxvs4yVSnBc2Uxx6q9xO291WeVtMWiLpkm2lcBJeprmyQgDxWDamr6qk4VuCXlZ=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfVEcc3kyn17zQ9nP4kA7KrEJwJwZzLepmtwPrUh-pLNBX3S-qDpI96tklnWzv2KEVxuZ5x-6rZtcAun9yH8WsiZD8d9PCb6ZXrqULH3O_3LCti7edLl6aVC-z685tPiTWShu4=w189-h92-k-no"
   },
   {
    "position": 4,
@@ -1022,7 +235,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "097422 93475",
    "rating": 4,
-   "reviews": 1767,
+   "reviews": 1786,
    "website": "http://facebook.com/lotlikecrepes",
    "domain": "facebook.com",
    "gps_coordinates": {
@@ -1038,85 +251,26 @@
     "Creperie",
     "Restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 7:30 am Mon",
+   "open_state": "Open",
+   "hours": "Open · Closes 9:30 PM",
    "open_hours": {
-    "sunday": "8 am–9:30 pm",
-    "monday": "7:30 am–9 pm",
-    "tuesday": "7:30 am–9:30 pm",
-    "wednesday": "7:30 am–9:30 pm",
-    "thursday": "8 am–9:30 pm",
-    "friday": "8 am–9:30 pm",
-    "saturday": "8 am–9:30 pm"
+    "sunday": "8 AM–9:30 PM",
+    "monday": "7:30 AM–9 PM",
+    "tuesday": "7:30 AM–9:30 PM",
+    "wednesday": "7:30 AM–9:30 PM",
+    "thursday": "8 AM–9:30 PM",
+    "friday": "8 AM–9:30 PM",
+    "saturday": "8 AM–9:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–9:30 PM"
+    }
+   ],
    "extensions": [
-    {
-     "title": "Service options",
-     "items": [
-      {
-       "title": "Outdoor seating",
-       "value": "Has outdoor seating"
-      },
-      {
-       "title": "No-contact delivery",
-       "value": "Has no-contact delivery"
-      },
-      {
-       "title": "Delivery",
-       "value": "Offers delivery"
-      },
-      {
-       "title": "On-site services",
-       "value": "On-site services available"
-      },
-      {
-       "title": "Takeaway",
-       "value": "Offers takeaway"
-      },
-      {
-       "title": "Dine-in",
-       "value": "Serves dine-in"
-      }
-     ]
-    },
-    {
-     "title": "Highlights",
-     "items": [
-      {
-       "title": "Great coffee",
-       "value": "Serves great coffee"
-      },
-      {
-       "title": "Great dessert",
-       "value": "Serves great dessert"
-      },
-      {
-       "title": "Great tea selection",
-       "value": "Has great tea selection"
-      }
-     ]
-    },
-    {
-     "title": "Popular for",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Popular for breakfast"
-      },
-      {
-       "title": "Lunch",
-       "value": "Popular for lunch"
-      },
-      {
-       "title": "Solo dining",
-       "value": "Good for solo dining"
-      },
-      {
-       "title": "Good for working on laptop",
-       "value": "Good for working on laptop"
-      }
-     ]
-    },
     {
      "title": "Accessibility",
      "items": [
@@ -1129,187 +283,9 @@
        "value": "Has wheelchair-accessible seating"
       }
      ]
-    },
-    {
-     "title": "Offerings",
-     "items": [
-      {
-       "title": "Coffee",
-       "value": "Serves coffee"
-      },
-      {
-       "title": "Healthy options",
-       "value": "Serves healthy options"
-      },
-      {
-       "title": "Quick bite",
-       "value": "Quick bite"
-      },
-      {
-       "title": "Small plates",
-       "value": "Serves small plates"
-      },
-      {
-       "title": "Vegan options",
-       "value": "Serves vegan dishes"
-      },
-      {
-       "title": "Vegetarian options",
-       "value": "Serves vegetarian dishes"
-      }
-     ]
-    },
-    {
-     "title": "Dining options",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Serves breakfast"
-      },
-      {
-       "title": "Brunch",
-       "value": "Serves brunch"
-      },
-      {
-       "title": "Lunch",
-       "value": "Serves lunch"
-      },
-      {
-       "title": "Dinner",
-       "value": "Serves dinner"
-      },
-      {
-       "title": "Catering",
-       "value": "Has catering"
-      },
-      {
-       "title": "Dessert",
-       "value": "Serves dessert"
-      },
-      {
-       "title": "Seating",
-       "value": "Has seating"
-      },
-      {
-       "title": "Table service",
-       "value": "Has table service"
-      }
-     ]
-    },
-    {
-     "title": "Amenities",
-     "items": [
-      {
-       "title": "Restroom",
-       "value": "Has restroom"
-      }
-     ]
-    },
-    {
-     "title": "Atmosphere",
-     "items": [
-      {
-       "title": "Casual",
-       "value": "Casual"
-      },
-      {
-       "title": "Cozy",
-       "value": "Cozy"
-      },
-      {
-       "title": "Quiet",
-       "value": "Quiet"
-      },
-      {
-       "title": "Romantic",
-       "value": "Romantic"
-      },
-      {
-       "title": "Trendy",
-       "value": "Trendy"
-      }
-     ]
-    },
-    {
-     "title": "Crowd",
-     "items": [
-      {
-       "title": "Groups",
-       "value": "Good for groups"
-      },
-      {
-       "title": "University students",
-       "value": "Popular with university students"
-      }
-     ]
-    },
-    {
-     "title": "Planning",
-     "items": [
-      {
-       "title": "Accepts reservations",
-       "value": "Accepts reservations"
-      }
-     ]
-    },
-    {
-     "title": "Payments",
-     "items": [
-      {
-       "title": "Credit cards",
-       "value": "Accepts credit cards"
-      },
-      {
-       "title": "Debit cards",
-       "value": "Accepts debit cards"
-      },
-      {
-       "title": "Google Pay",
-       "value": "Accepts Google Pay"
-      },
-      {
-       "title": "NFC mobile payments",
-       "value": "Accepts NFC mobile payments"
-      }
-     ]
-    },
-    {
-     "title": "Children",
-     "items": [
-      {
-       "title": "Good for kids",
-       "value": "Good for kids"
-      }
-     ]
-    },
-    {
-     "title": "Parking",
-     "items": [
-      {
-       "title": "Free parking lot",
-       "value": "Free parking lot"
-      },
-      {
-       "title": "Free street parking",
-       "value": "Free street parking"
-      },
-      {
-       "title": "Paid parking lot",
-       "value": "Paid parking lot"
-      }
-     ]
-    },
-    {
-     "title": "Pets",
-     "items": [
-      {
-       "title": "Dogs allowed outside",
-       "value": "Dogs allowed outside"
-      }
-     ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNnDlOCShRjp_rPfT6whZrfBAUJfUThDN2ujb1xfHurtwFlD4q1H2CaGw60E7rHuhQaEW4StXOBPSoA8nDq_bZwEL2lg6ABGA40lZ5Jt7n9Gv-weZOiv5wNEvoHqinRmtSSpBjTr027DY_w=w80-h106-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcHxP2gCKmPDvbq8xty27OGN3mL7zP-OwQCzcba_FisWJj_jXQNv-1M6xGzPoyTRiy4UVg4SjZolkuq21aEO4mrT5P7tfPQFVYxPZ4KvgazEeVgYND4v3lFqsi69SAVPvTEVsunc-pF6EA=w122-h92-k-no"
   },
   {
    "position": 5,
@@ -1322,7 +298,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "081054 11347",
    "rating": 4.7,
-   "reviews": 296,
+   "reviews": 338,
    "website": "https://chayachyll.com/",
    "domain": "chayachyll.com",
    "gps_coordinates": {
@@ -1335,228 +311,30 @@
     "Continental restaurant",
     "Pan-Asian restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 1 pm Mon",
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "sunday": "9 am–11 pm",
-    "monday": "1–10:30 pm",
-    "tuesday": "9 am–11 pm",
-    "wednesday": "1–10:30 pm",
-    "thursday": "9 am–11 pm",
-    "friday": "9 am–11 pm",
-    "saturday": "9 am–11 pm"
+    "sunday": "9 AM–11 PM",
+    "monday": "1–10:30 PM",
+    "tuesday": "9 AM–11 PM",
+    "wednesday": "1–10:30 PM",
+    "thursday": "9 AM–11 PM",
+    "friday": "9 AM–11 PM",
+    "saturday": "9 AM–11 PM"
    },
-   "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/chayachyll-whitefield-east-bengaluru-713716",
-    "source": "eazydiner.com"
-   },
-   "extensions": [
+   "holiday_hours": [
     {
-     "title": "Service options",
-     "items": [
-      {
-       "title": "On-site services",
-       "value": "On-site services available"
-      },
-      {
-       "title": "Takeaway",
-       "value": "Offers takeaway"
-      },
-      {
-       "title": "Dine-in",
-       "value": "Serves dine-in"
-      },
-      {
-       "title": "Delivery",
-       "value": "No delivery"
-      }
-     ]
-    },
-    {
-     "title": "Highlights",
-     "items": [
-      {
-       "title": "Great tea selection",
-       "value": "Has great tea selection"
-      }
-     ]
-    },
-    {
-     "title": "Popular for",
-     "items": [
-      {
-       "title": "Good for working on laptop",
-       "value": "Good for working on laptop"
-      }
-     ]
-    },
-    {
-     "title": "Offerings",
-     "items": [
-      {
-       "title": "Coffee",
-       "value": "Serves coffee"
-      },
-      {
-       "title": "Healthy options",
-       "value": "Serves healthy options"
-      },
-      {
-       "title": "Late-night food",
-       "value": "Serves late-night food"
-      },
-      {
-       "title": "Organic dishes",
-       "value": "Serves organic dishes"
-      },
-      {
-       "title": "Small plates",
-       "value": "Serves small plates"
-      },
-      {
-       "title": "Vegan options",
-       "value": "Serves vegan dishes"
-      },
-      {
-       "title": "Vegetarian options",
-       "value": "Serves vegetarian dishes"
-      }
-     ]
-    },
-    {
-     "title": "Dining options",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Serves breakfast"
-      },
-      {
-       "title": "Brunch",
-       "value": "Serves brunch"
-      },
-      {
-       "title": "Lunch",
-       "value": "Serves lunch"
-      },
-      {
-       "title": "Dinner",
-       "value": "Serves dinner"
-      },
-      {
-       "title": "Dessert",
-       "value": "Serves dessert"
-      },
-      {
-       "title": "Seating",
-       "value": "Has seating"
-      },
-      {
-       "title": "Table service",
-       "value": "Has table service"
-      }
-     ]
-    },
-    {
-     "title": "Amenities",
-     "items": [
-      {
-       "title": "Restroom",
-       "value": "Has restroom"
-      },
-      {
-       "title": "Wi-Fi",
-       "value": "Has Wi-Fi"
-      }
-     ]
-    },
-    {
-     "title": "Atmosphere",
-     "items": [
-      {
-       "title": "Casual",
-       "value": "Casual"
-      },
-      {
-       "title": "Cozy",
-       "value": "Cozy"
-      },
-      {
-       "title": "Trendy",
-       "value": "Trendy"
-      }
-     ]
-    },
-    {
-     "title": "Crowd",
-     "items": [
-      {
-       "title": "Family friendly",
-       "value": "Family friendly"
-      },
-      {
-       "title": "Groups",
-       "value": "Good for groups"
-      }
-     ]
-    },
-    {
-     "title": "Planning",
-     "items": [
-      {
-       "title": "Accepts reservations",
-       "value": "Accepts reservations"
-      }
-     ]
-    },
-    {
-     "title": "Payments",
-     "items": [
-      {
-       "title": "Credit cards",
-       "value": "Accepts credit cards"
-      },
-      {
-       "title": "Debit cards",
-       "value": "Accepts debit cards"
-      },
-      {
-       "title": "Google Pay",
-       "value": "Accepts Google Pay"
-      },
-      {
-       "title": "NFC mobile payments",
-       "value": "Accepts NFC mobile payments"
-      }
-     ]
-    },
-    {
-     "title": "Children",
-     "items": [
-      {
-       "title": "Good for kids",
-       "value": "Good for kids"
-      },
-      {
-       "title": "Kids' menu",
-       "value": "Has kids' menu"
-      }
-     ]
-    },
-    {
-     "title": "Parking",
-     "items": [
-      {
-       "title": "On-site parking",
-       "value": "On-site parking"
-      },
-      {
-       "title": "Paid parking lot",
-       "value": "Paid parking lot"
-      }
-     ]
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–11 PM"
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmPnKHMvMNx7RAZWn4daFd1WWXCcaq4qegu_BQkmL54r8fHwYLLFHCL3lubgOW6EGDmq1WeDbc2r69_scKojhOfXSUriRhCGovhfPTeZnc_L-7WtlJsoaDj_7WfvyruMDUPEbdH3tCo1uphC=w80-h106-k-no"
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/chayachyll-whitefield-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfl1oB3O9l3cJcN2cUWshniOvVIMlU4GaA1pmZNLXANp1mvItTeVjeF8teEX6Z_b3JnvMpxjB6Jrz3s1D2OdIfJvlBrcr88pe4MaQh0Ug-CwiqY72tDMYeaybBIyH246Stb4eEM8If8EGTp=w80-h106-k-no"
   },
   {
    "position": 6,
@@ -1568,7 +346,7 @@
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "rating": 3.9,
-   "reviews": 647,
+   "reviews": 645,
    "is_unclaimed_listing": true,
    "gps_coordinates": {
     "latitude": 12.98068,
@@ -1580,523 +358,29 @@
     "Coffee shop",
     "Restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 9 am Mon",
+   "open_state": "Open",
+   "hours": "Open · Closes 9 PM",
    "open_hours": {
-    "sunday": "9 am–9 pm",
-    "monday": "9 am–9 pm",
-    "tuesday": "9 am–9 pm",
-    "wednesday": "9 am–9 pm",
-    "thursday": "9 am–9 pm",
-    "friday": "9 am–9 pm",
-    "saturday": "9 am–9 pm"
+    "sunday": "9 AM–9 PM",
+    "monday": "9 AM–9 PM",
+    "tuesday": "9 AM–9 PM",
+    "wednesday": "9 AM–9 PM",
+    "thursday": "9 AM–9 PM",
+    "friday": "9 AM–9 PM",
+    "saturday": "9 AM–9 PM"
    },
-   "extensions": [
+   "holiday_hours": [
     {
-     "title": "Service options",
-     "items": [
-      {
-       "title": "Outdoor seating",
-       "value": "Has outdoor seating"
-      },
-      {
-       "title": "No-contact delivery",
-       "value": "Has no-contact delivery"
-      },
-      {
-       "title": "Delivery",
-       "value": "Offers delivery"
-      },
-      {
-       "title": "On-site services",
-       "value": "On-site services available"
-      },
-      {
-       "title": "Takeaway",
-       "value": "Offers takeaway"
-      },
-      {
-       "title": "Dine-in",
-       "value": "Serves dine-in"
-      }
-     ]
-    },
-    {
-     "title": "Highlights",
-     "items": [
-      {
-       "title": "Great coffee",
-       "value": "Serves great coffee"
-      },
-      {
-       "title": "Great dessert",
-       "value": "Serves great dessert"
-      },
-      {
-       "title": "Great tea selection",
-       "value": "Has great tea selection"
-      }
-     ]
-    },
-    {
-     "title": "Popular for",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Popular for breakfast"
-      },
-      {
-       "title": "Solo dining",
-       "value": "Good for solo dining"
-      },
-      {
-       "title": "Good for working on laptop",
-       "value": "Good for working on laptop"
-      }
-     ]
-    },
-    {
-     "title": "Offerings",
-     "items": [
-      {
-       "title": "Coffee",
-       "value": "Serves coffee"
-      },
-      {
-       "title": "Quick bite",
-       "value": "Quick bite"
-      },
-      {
-       "title": "Small plates",
-       "value": "Serves small plates"
-      },
-      {
-       "title": "Vegetarian options",
-       "value": "Serves vegetarian dishes"
-      }
-     ]
-    },
-    {
-     "title": "Dining options",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Serves breakfast"
-      },
-      {
-       "title": "Brunch",
-       "value": "Serves brunch"
-      },
-      {
-       "title": "Lunch",
-       "value": "Serves lunch"
-      },
-      {
-       "title": "Dessert",
-       "value": "Serves dessert"
-      },
-      {
-       "title": "Seating",
-       "value": "Has seating"
-      },
-      {
-       "title": "Table service",
-       "value": "Has table service"
-      }
-     ]
-    },
-    {
-     "title": "Amenities",
-     "items": [
-      {
-       "title": "Restroom",
-       "value": "Has restroom"
-      }
-     ]
-    },
-    {
-     "title": "Atmosphere",
-     "items": [
-      {
-       "title": "Casual",
-       "value": "Casual"
-      },
-      {
-       "title": "Cozy",
-       "value": "Cozy"
-      },
-      {
-       "title": "Quiet",
-       "value": "Quiet"
-      },
-      {
-       "title": "Romantic",
-       "value": "Romantic"
-      },
-      {
-       "title": "Trendy",
-       "value": "Trendy"
-      }
-     ]
-    },
-    {
-     "title": "Crowd",
-     "items": [
-      {
-       "title": "Groups",
-       "value": "Good for groups"
-      }
-     ]
-    },
-    {
-     "title": "Planning",
-     "items": [
-      {
-       "title": "Accepts reservations",
-       "value": "Accepts reservations"
-      }
-     ]
-    },
-    {
-     "title": "Payments",
-     "items": [
-      {
-       "title": "Credit cards",
-       "value": "Accepts credit cards"
-      },
-      {
-       "title": "Debit cards",
-       "value": "Accepts debit cards"
-      }
-     ]
-    },
-    {
-     "title": "Children",
-     "items": [
-      {
-       "title": "Good for kids",
-       "value": "Good for kids"
-      }
-     ]
-    },
-    {
-     "title": "Parking",
-     "items": [
-      {
-       "title": "Free parking lot",
-       "value": "Free parking lot"
-      },
-      {
-       "title": "Free street parking",
-       "value": "Free street parking"
-      }
-     ]
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–9 PM"
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMEq6Y8-on1XDcR3a4e2KynQIbFd3hSBqvJNC94u9R7p6VN2mi2RXuOtaN2LOtMLH8g3yq9fAvxvEDA77YTT5lfdJUoVWGi9gXina1u4sztA8VpzFAgfmWslzqDD5EhZPGKFnpA=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLez_oct8iKB24AGw9Tn7uKoXmo0EeMO_E1q8FuPxOFjUYSN837zUHr8YgrMcni8GbL1RSs2pmjGKRCnaqT-pgkqdTuLBW_xJeH2BRQwqqIWz3t9PwJeREuF0T8CiPIRINUF1dSryw=w163-h92-k-no"
   },
   {
    "position": 7,
-   "place_id": "ChIJ5ZEg0jMTrjsR7MT3Yd2b63c",
-   "data_id": "0x3bae1333d22091e5:0x77eb9bdd61f7c4ec",
-   "title": "Third Wave Coffee",
-   "address": "Plot No 207, Varthur Main Rd, Palm Meadows, Ramagondanahalli, Whitefield, Bengaluru, Karnataka 560066",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080957 99985",
-   "rating": 4.5,
-   "reviews": 1024,
-   "website": "https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-varthur-bengaluru/",
-   "domain": "thirdwavecoffeeroasters.com",
-   "gps_coordinates": {
-    "latitude": 12.9572984,
-    "longitude": 77.73677579999999
-   },
-   "type": "Cafe",
-   "types": [
-    "Cafe",
-    "Coffee roastery",
-    "Coffee shop",
-    "Coffee store"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 12 am · Opens 8 am Mon",
-   "open_hours": {
-    "sunday": "8 am–12 am",
-    "monday": "8 am–12 am",
-    "tuesday": "8 am–12 am",
-    "wednesday": "8 am–12 am",
-    "thursday": "8 am–12 am",
-    "friday": "8 am–12 am",
-    "saturday": "8 am–12 am"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/third-wave-coffee-1-varthur-main-road-whitefield-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jNtTdJBsJXqC3QTLaCKsIUgJPvYxTknR2jQ5FWo1X0fAnTOV6W5jmEsqu_5hFWWghiPhHVGWjSIwfIMrZ1mgjxqmoHNyFOxxUIP9ZJq8aO9PIOUMQ%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Service options",
-     "items": [
-      {
-       "title": "Outdoor seating",
-       "value": "Has outdoor seating"
-      },
-      {
-       "title": "No-contact delivery",
-       "value": "Has no-contact delivery"
-      },
-      {
-       "title": "Delivery",
-       "value": "Offers delivery"
-      },
-      {
-       "title": "On-site services",
-       "value": "On-site services available"
-      },
-      {
-       "title": "Takeaway",
-       "value": "Offers takeaway"
-      },
-      {
-       "title": "Dine-in",
-       "value": "Serves dine-in"
-      }
-     ]
-    },
-    {
-     "title": "Highlights",
-     "items": [
-      {
-       "title": "Great coffee",
-       "value": "Serves great coffee"
-      },
-      {
-       "title": "Great dessert",
-       "value": "Serves great dessert"
-      },
-      {
-       "title": "Great tea selection",
-       "value": "Has great tea selection"
-      }
-     ]
-    },
-    {
-     "title": "Popular for",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Popular for breakfast"
-      },
-      {
-       "title": "Solo dining",
-       "value": "Good for solo dining"
-      },
-      {
-       "title": "Good for working on laptop",
-       "value": "Good for working on laptop"
-      }
-     ]
-    },
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      }
-     ]
-    },
-    {
-     "title": "Offerings",
-     "items": [
-      {
-       "title": "Coffee",
-       "value": "Serves coffee"
-      },
-      {
-       "title": "Quick bite",
-       "value": "Quick bite"
-      },
-      {
-       "title": "Small plates",
-       "value": "Serves small plates"
-      },
-      {
-       "title": "Vegan options",
-       "value": "Serves vegan dishes"
-      },
-      {
-       "title": "Vegetarian options",
-       "value": "Serves vegetarian dishes"
-      }
-     ]
-    },
-    {
-     "title": "Dining options",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Serves breakfast"
-      },
-      {
-       "title": "Brunch",
-       "value": "Serves brunch"
-      },
-      {
-       "title": "Lunch",
-       "value": "Serves lunch"
-      },
-      {
-       "title": "Dinner",
-       "value": "Serves dinner"
-      },
-      {
-       "title": "Catering",
-       "value": "Has catering"
-      },
-      {
-       "title": "Dessert",
-       "value": "Serves dessert"
-      },
-      {
-       "title": "Seating",
-       "value": "Has seating"
-      },
-      {
-       "title": "Table service",
-       "value": "Has table service"
-      }
-     ]
-    },
-    {
-     "title": "Amenities",
-     "items": [
-      {
-       "title": "Restroom",
-       "value": "Has restroom"
-      },
-      {
-       "title": "Wi-Fi",
-       "value": "Has Wi-Fi"
-      }
-     ]
-    },
-    {
-     "title": "Atmosphere",
-     "items": [
-      {
-       "title": "Casual",
-       "value": "Casual"
-      },
-      {
-       "title": "Cozy",
-       "value": "Cozy"
-      },
-      {
-       "title": "Quiet",
-       "value": "Quiet"
-      },
-      {
-       "title": "Trendy",
-       "value": "Trendy"
-      },
-      {
-       "title": "Upmarket",
-       "value": "Upmarket"
-      }
-     ]
-    },
-    {
-     "title": "Crowd",
-     "items": [
-      {
-       "title": "Family friendly",
-       "value": "Family friendly"
-      },
-      {
-       "title": "Groups",
-       "value": "Good for groups"
-      },
-      {
-       "title": "LGBTQ+ friendly",
-       "value": "LGBTQ+ friendly"
-      },
-      {
-       "title": "University students",
-       "value": "Popular with university students"
-      }
-     ]
-    },
-    {
-     "title": "Planning",
-     "items": [
-      {
-       "title": "Accepts reservations",
-       "value": "Accepts reservations"
-      }
-     ]
-    },
-    {
-     "title": "Payments",
-     "items": [
-      {
-       "title": "Credit cards",
-       "value": "Accepts credit cards"
-      },
-      {
-       "title": "Debit cards",
-       "value": "Accepts debit cards"
-      },
-      {
-       "title": "Google Pay",
-       "value": "Accepts Google Pay"
-      },
-      {
-       "title": "NFC mobile payments",
-       "value": "Accepts NFC mobile payments"
-      }
-     ]
-    },
-    {
-     "title": "Children",
-     "items": [
-      {
-       "title": "Good for kids",
-       "value": "Good for kids"
-      }
-     ]
-    },
-    {
-     "title": "Parking",
-     "items": [
-      {
-       "title": "Free parking lot",
-       "value": "Free parking lot"
-      },
-      {
-       "title": "Free street parking",
-       "value": "Free street parking"
-      },
-      {
-       "title": "Paid parking lot",
-       "value": "Paid parking lot"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMVXfV-_wuQ4JRQI-VfYuJuTuqCvE0vQ3-U8fgXkxEJYyWGjWI1hcEWjqO0tzuUdFUuy3F7GyHXpiwLUkf_2oW5AgOHtk8mtHJaUXJP7q2PYRnqJLNUMTuMqIrI6t-DFIWymjo2=w163-h92-k-no"
-  },
-  {
-   "position": 8,
    "place_id": "ChIJxTQDVAUTrjsRfnR-Q8jVmlI",
    "data_id": "0x3bae1305540334c5:0x529ad5c8437e747e",
    "title": "Bake Stir Fry Cafe",
@@ -2106,7 +390,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "098306 70670",
    "rating": 4.6,
-   "reviews": 387,
+   "reviews": 403,
    "gps_coordinates": {
     "latitude": 12.9690207,
     "longitude": 77.7378129
@@ -2122,90 +406,30 @@
    "highlights": [
     "Identifies as women-owned"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 4 pm Mon",
+   "open_state": "Open",
+   "hours": "Open · Closes 10 PM",
    "open_hours": {
-    "sunday": "10 am–10 pm",
-    "monday": "4–10 pm",
-    "tuesday": "10 am–10 pm",
-    "wednesday": "10 am–10 pm",
-    "thursday": "10 am–10 pm",
-    "friday": "10 am–10 pm",
-    "saturday": "10 am–10 pm"
+    "sunday": "10 AM–10 PM",
+    "monday": "4–10 PM",
+    "tuesday": "10 AM–10 PM",
+    "wednesday": "10 AM–10 PM",
+    "thursday": "10 AM–10 PM",
+    "friday": "10 AM–10 PM",
+    "saturday": "10 AM–10 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10 AM–10 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/bake-stir-fry-cafe-whitefield-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_gw0R-qsUH9orWWW6PPeccmUzMEYvh_x5TqkESCxbNl6njNrqjdGsZwIl_Juj0YG8P_sf_uGxRsUv2aFKJjgS4u3o3hy2culY9sOgCfC7WAyh1jJdM%3D",
+    "link": "https://www.district.in/dining/bangalore/bake-stir-fry-cafe-whitefield-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYat-1oyEGecepOw9iLKXXo_bwnm7Uxw3Ra9kQCpOrPrxWG89S5Cabe4SSaJN8_DBxeKB_CzPNPbL8g8wVXqVMPcdazNAqEHJE4_Ok20cZ_Y40PBRcI%3D",
     "source": "district.in"
    },
    "extensions": [
-    {
-     "title": "From the business",
-     "items": [
-      {
-       "title": "Identifies as women-owned",
-       "value": "Identifies as women-owned"
-      }
-     ]
-    },
-    {
-     "title": "Service options",
-     "items": [
-      {
-       "title": "Outdoor seating",
-       "value": "Has outdoor seating"
-      },
-      {
-       "title": "Delivery",
-       "value": "Offers delivery"
-      },
-      {
-       "title": "Takeaway",
-       "value": "Offers takeaway"
-      },
-      {
-       "title": "Dine-in",
-       "value": "Serves dine-in"
-      }
-     ]
-    },
-    {
-     "title": "Highlights",
-     "items": [
-      {
-       "title": "Great coffee",
-       "value": "Serves great coffee"
-      },
-      {
-       "title": "Great dessert",
-       "value": "Serves great dessert"
-      },
-      {
-       "title": "Great tea selection",
-       "value": "Has great tea selection"
-      }
-     ]
-    },
-    {
-     "title": "Popular for",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Popular for breakfast"
-      },
-      {
-       "title": "Lunch",
-       "value": "Popular for lunch"
-      },
-      {
-       "title": "Solo dining",
-       "value": "Good for solo dining"
-      },
-      {
-       "title": "Good for working on laptop",
-       "value": "Good for working on laptop"
-      }
-     ]
-    },
     {
      "title": "Accessibility",
      "items": [
@@ -2230,169 +454,12 @@
        "value": "No wheelchair-accessible toilet"
       }
      ]
-    },
-    {
-     "title": "Offerings",
-     "items": [
-      {
-       "title": "Coffee",
-       "value": "Serves coffee"
-      },
-      {
-       "title": "Healthy options",
-       "value": "Serves healthy options"
-      },
-      {
-       "title": "Quick bite",
-       "value": "Quick bite"
-      },
-      {
-       "title": "Small plates",
-       "value": "Serves small plates"
-      },
-      {
-       "title": "Vegetarian options",
-       "value": "Serves vegetarian dishes"
-      }
-     ]
-    },
-    {
-     "title": "Dining options",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Serves breakfast"
-      },
-      {
-       "title": "Brunch",
-       "value": "Serves brunch"
-      },
-      {
-       "title": "Lunch",
-       "value": "Serves lunch"
-      },
-      {
-       "title": "Dinner",
-       "value": "Serves dinner"
-      },
-      {
-       "title": "Dessert",
-       "value": "Serves dessert"
-      },
-      {
-       "title": "Seating",
-       "value": "Has seating"
-      },
-      {
-       "title": "Table service",
-       "value": "Has table service"
-      }
-     ]
-    },
-    {
-     "title": "Amenities",
-     "items": [
-      {
-       "title": "Gender-neutral toilets",
-       "value": "Has gender-neutral toilets"
-      },
-      {
-       "title": "Restroom",
-       "value": "Has restroom"
-      }
-     ]
-    },
-    {
-     "title": "Atmosphere",
-     "items": [
-      {
-       "title": "Casual",
-       "value": "Casual"
-      },
-      {
-       "title": "Cozy",
-       "value": "Cozy"
-      },
-      {
-       "title": "Quiet",
-       "value": "Quiet"
-      },
-      {
-       "title": "Trendy",
-       "value": "Trendy"
-      }
-     ]
-    },
-    {
-     "title": "Crowd",
-     "items": [
-      {
-       "title": "Family friendly",
-       "value": "Family friendly"
-      },
-      {
-       "title": "Groups",
-       "value": "Good for groups"
-      },
-      {
-       "title": "University students",
-       "value": "Popular with university students"
-      }
-     ]
-    },
-    {
-     "title": "Planning",
-     "items": [
-      {
-       "title": "Accepts reservations",
-       "value": "Accepts reservations"
-      }
-     ]
-    },
-    {
-     "title": "Payments",
-     "items": [
-      {
-       "title": "Google Pay",
-       "value": "Accepts Google Pay"
-      }
-     ]
-    },
-    {
-     "title": "Children",
-     "items": [
-      {
-       "title": "Good for kids",
-       "value": "Good for kids"
-      },
-      {
-       "title": "High chairs",
-       "value": "High chairs available"
-      },
-      {
-       "title": "Kids' menu",
-       "value": "Has kids' menu"
-      }
-     ]
-    },
-    {
-     "title": "Parking",
-     "items": [
-      {
-       "title": "Free parking lot",
-       "value": "Free parking lot"
-      },
-      {
-       "title": "Free street parking",
-       "value": "Free street parking"
-      }
-     ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNazFsyz9V7mzxgKz9anB1D1orzdOvdBc5MQvcF-t2Jla4tzlXFyX6J547uCGWqFiiGelVosx-MVHLpL1Rr8wNJ8KwZ9-Xkisd1L08wMRk9CpMSarBv--TDPfomoxQ8w2a3iG6n=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeIotZCoygG2bOJvk1I_gcFQAhp9FZ8FGmPQ3DjsurmP05k_WKkdmtmUnC8CzbEufa0WvxpvK6H1WijxvNV8_SWgCo0B3MeIHPVf6ZWCEvsX7_7ZODSctuFRZXXWDqRJhkYWKee=w122-h92-k-no"
   },
   {
-   "position": 9,
+   "position": 8,
    "place_id": "ChIJi3s1EQcSrjsR9C0UvfDGXHE",
    "data_id": "0x3bae120711357b8b:0x715cc6f0bd142df4",
    "title": "Cafe Palmyra",
@@ -2403,7 +470,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "087928 19630",
    "rating": 4.3,
-   "reviews": 1131,
+   "reviews": 1135,
    "website": "https://www.palmmeadowsresort.com/",
    "domain": "palmmeadowsresort.com",
    "gps_coordinates": {
@@ -2418,89 +485,30 @@
     "Restaurant",
     "Fine dining restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 7 am Mon",
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "sunday": "7 am–11 pm",
-    "monday": "7 am–11 pm",
-    "tuesday": "7 am–11 pm",
-    "wednesday": "7 am–11 pm",
-    "thursday": "7 am–11 pm",
-    "friday": "7 am–11 pm",
-    "saturday": "7 am–11 pm"
+    "sunday": "7 AM–11 PM",
+    "monday": "7 AM–11 PM",
+    "tuesday": "7 AM–11 PM",
+    "wednesday": "7 AM–11 PM",
+    "thursday": "7 AM–11 PM",
+    "friday": "7 AM–11 PM",
+    "saturday": "7 AM–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "7 AM–11 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/cafe-palmyra-whitefield-indiranagar-bangalore-595850/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.zomato.com/bangalore/cafe-palmyra-whitefield/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
-    {
-     "title": "Service options",
-     "items": [
-      {
-       "title": "Outdoor seating",
-       "value": "Has outdoor seating"
-      },
-      {
-       "title": "No-contact delivery",
-       "value": "Has no-contact delivery"
-      },
-      {
-       "title": "Delivery",
-       "value": "Offers delivery"
-      },
-      {
-       "title": "On-site services",
-       "value": "On-site services available"
-      },
-      {
-       "title": "Takeaway",
-       "value": "Offers takeaway"
-      },
-      {
-       "title": "Dine-in",
-       "value": "Serves dine-in"
-      }
-     ]
-    },
-    {
-     "title": "Highlights",
-     "items": [
-      {
-       "title": "Great coffee",
-       "value": "Serves great coffee"
-      },
-      {
-       "title": "Great dessert",
-       "value": "Serves great dessert"
-      },
-      {
-       "title": "Great tea selection",
-       "value": "Has great tea selection"
-      }
-     ]
-    },
-    {
-     "title": "Popular for",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Popular for breakfast"
-      },
-      {
-       "title": "Lunch",
-       "value": "Popular for lunch"
-      },
-      {
-       "title": "Dinner",
-       "value": "Popular for dinner"
-      },
-      {
-       "title": "Solo dining",
-       "value": "Good for solo dining"
-      }
-     ]
-    },
     {
      "title": "Accessibility",
      "items": [
@@ -2521,221 +529,12 @@
        "value": "Has wheelchair-accessible toilet"
       }
      ]
-    },
-    {
-     "title": "Offerings",
-     "items": [
-      {
-       "title": "Alcohol",
-       "value": "Serves alcohol"
-      },
-      {
-       "title": "All you can eat",
-       "value": "Always offers all you can eat"
-      },
-      {
-       "title": "Beer",
-       "value": "Serves beer"
-      },
-      {
-       "title": "Cocktails",
-       "value": "Serves cocktails"
-      },
-      {
-       "title": "Coffee",
-       "value": "Serves coffee"
-      },
-      {
-       "title": "Halal food",
-       "value": "Serves halal food"
-      },
-      {
-       "title": "Late-night food",
-       "value": "Serves late-night food"
-      },
-      {
-       "title": "Quick bite",
-       "value": "Quick bite"
-      },
-      {
-       "title": "Small plates",
-       "value": "Serves small plates"
-      },
-      {
-       "title": "Spirits",
-       "value": "Serves spirits"
-      },
-      {
-       "title": "Vegan options",
-       "value": "Serves vegan dishes"
-      },
-      {
-       "title": "Vegetarian options",
-       "value": "Serves vegetarian dishes"
-      },
-      {
-       "title": "Wine",
-       "value": "Serves wine"
-      }
-     ]
-    },
-    {
-     "title": "Dining options",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Serves breakfast"
-      },
-      {
-       "title": "Brunch",
-       "value": "Serves brunch"
-      },
-      {
-       "title": "Lunch",
-       "value": "Serves lunch"
-      },
-      {
-       "title": "Dinner",
-       "value": "Serves dinner"
-      },
-      {
-       "title": "Counter service",
-       "value": "Has counter service"
-      },
-      {
-       "title": "Dessert",
-       "value": "Serves dessert"
-      },
-      {
-       "title": "Seating",
-       "value": "Has seating"
-      },
-      {
-       "title": "Table service",
-       "value": "Has table service"
-      }
-     ]
-    },
-    {
-     "title": "Amenities",
-     "items": [
-      {
-       "title": "Bar on site",
-       "value": "Has bar on site"
-      },
-      {
-       "title": "Restroom",
-       "value": "Has restroom"
-      }
-     ]
-    },
-    {
-     "title": "Atmosphere",
-     "items": [
-      {
-       "title": "Casual",
-       "value": "Casual"
-      },
-      {
-       "title": "Cozy",
-       "value": "Cozy"
-      },
-      {
-       "title": "Quiet",
-       "value": "Quiet"
-      },
-      {
-       "title": "Romantic",
-       "value": "Romantic"
-      },
-      {
-       "title": "Trendy",
-       "value": "Trendy"
-      },
-      {
-       "title": "Upmarket",
-       "value": "Upmarket"
-      }
-     ]
-    },
-    {
-     "title": "Crowd",
-     "items": [
-      {
-       "title": "Family friendly",
-       "value": "Family friendly"
-      },
-      {
-       "title": "Groups",
-       "value": "Good for groups"
-      },
-      {
-       "title": "Tourists",
-       "value": "Popular with tourists"
-      }
-     ]
-    },
-    {
-     "title": "Planning",
-     "items": [
-      {
-       "title": "Brunch reservations recommended",
-       "value": "Brunch reservations recommended"
-      },
-      {
-       "title": "Accepts reservations",
-       "value": "Accepts reservations"
-      }
-     ]
-    },
-    {
-     "title": "Payments",
-     "items": [
-      {
-       "title": "Credit cards",
-       "value": "Accepts credit cards"
-      },
-      {
-       "title": "Debit cards",
-       "value": "Accepts debit cards"
-      },
-      {
-       "title": "NFC mobile payments",
-       "value": "Accepts NFC mobile payments"
-      }
-     ]
-    },
-    {
-     "title": "Children",
-     "items": [
-      {
-       "title": "Good for kids",
-       "value": "Good for kids"
-      }
-     ]
-    },
-    {
-     "title": "Parking",
-     "items": [
-      {
-       "title": "Free parking lot",
-       "value": "Free parking lot"
-      },
-      {
-       "title": "Free street parking",
-       "value": "Free street parking"
-      },
-      {
-       "title": "Valet parking",
-       "value": "Valet parking"
-      }
-     ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOmGUk4GCE2HuE83J_CFVnSey5fYpBOd49qyzmdlMSvy-EghFK5JmlC6z3o_WIHDksNh-vsyecpVFDfIQhvVbX7ekHAQCPF_HyKPfpHFG2z7vMYkdnR6vSRQtbPNv6Is6V1ivfV=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeVlKk4yfnZPKIUJvYbOpIxN49W20f9FmMcTSuJK4GXwkmi5nUzQDgSgRSgMMwPsheoa_kJHUTMM1uUWRCgCjfQQ59OE-BQfzqpxKWAuftEFEBbGtTqLLH4x6pnthNAxpIcE4zG=w122-h92-k-no"
   },
   {
-   "position": 10,
+   "position": 9,
    "place_id": "ChIJuzM6WDkTrjsRduv5wYDLE1I",
    "data_id": "0x3bae1339583a33bb:0x5213cb80c1f9eb76",
    "title": "Paper & Pie",
@@ -2745,7 +544,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "090357 00874",
    "rating": 4.3,
-   "reviews": 1187,
+   "reviews": 1225,
    "website": "http://www.paperandpie.in/",
    "domain": "paperandpie.in",
    "gps_coordinates": {
@@ -2759,77 +558,26 @@
    "highlights": [
     "LGBTQ+ friendly"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 8 am Mon",
+   "open_state": "Open",
+   "hours": "Open · Closes 9:30 PM",
    "open_hours": {
-    "sunday": "8 am–10 pm",
-    "monday": "8 am–10 pm",
-    "tuesday": "8 am–10 pm",
-    "wednesday": "8 am–10 pm",
-    "thursday": "8 am–10 pm",
-    "friday": "8 am–10 pm",
-    "saturday": "8 am–10 pm"
+    "sunday": "8 AM–9:30 PM",
+    "monday": "8 AM–9:30 PM",
+    "tuesday": "8 AM–9:30 PM",
+    "wednesday": "8 AM–9:30 PM",
+    "thursday": "8 AM–9:30 PM",
+    "friday": "8 AM–9:30 PM",
+    "saturday": "8 AM–9:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–9:30 PM"
+    }
+   ],
    "extensions": [
-    {
-     "title": "Service options",
-     "items": [
-      {
-       "title": "Outdoor seating",
-       "value": "Has outdoor seating"
-      },
-      {
-       "title": "On-site services",
-       "value": "On-site services available"
-      },
-      {
-       "title": "Takeaway",
-       "value": "Offers takeaway"
-      },
-      {
-       "title": "Dine-in",
-       "value": "Serves dine-in"
-      }
-     ]
-    },
-    {
-     "title": "Highlights",
-     "items": [
-      {
-       "title": "Great coffee",
-       "value": "Serves great coffee"
-      },
-      {
-       "title": "Great dessert",
-       "value": "Serves great dessert"
-      },
-      {
-       "title": "Great tea selection",
-       "value": "Has great tea selection"
-      }
-     ]
-    },
-    {
-     "title": "Popular for",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Popular for breakfast"
-      },
-      {
-       "title": "Lunch",
-       "value": "Popular for lunch"
-      },
-      {
-       "title": "Solo dining",
-       "value": "Good for solo dining"
-      },
-      {
-       "title": "Good for working on laptop",
-       "value": "Good for working on laptop"
-      }
-     ]
-    },
     {
      "title": "Accessibility",
      "items": [
@@ -2844,325 +592,67 @@
       {
        "title": "Wheelchair-accessible toilet",
        "value": "Has wheelchair-accessible toilet"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    },
-    {
-     "title": "Offerings",
-     "items": [
-      {
-       "title": "Coffee",
-       "value": "Serves coffee"
-      },
-      {
-       "title": "Healthy options",
-       "value": "Serves healthy options"
-      },
-      {
-       "title": "Quick bite",
-       "value": "Quick bite"
-      },
-      {
-       "title": "Small plates",
-       "value": "Serves small plates"
-      },
-      {
-       "title": "Vegan options",
-       "value": "Serves vegan dishes"
-      },
-      {
-       "title": "Vegetarian options",
-       "value": "Serves vegetarian dishes"
-      }
-     ]
-    },
-    {
-     "title": "Dining options",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Serves breakfast"
-      },
-      {
-       "title": "Brunch",
-       "value": "Serves brunch"
-      },
-      {
-       "title": "Lunch",
-       "value": "Serves lunch"
-      },
-      {
-       "title": "Dinner",
-       "value": "Serves dinner"
-      },
-      {
-       "title": "Dessert",
-       "value": "Serves dessert"
-      },
-      {
-       "title": "Seating",
-       "value": "Has seating"
-      },
-      {
-       "title": "Table service",
-       "value": "Has table service"
-      }
-     ]
-    },
-    {
-     "title": "Amenities",
-     "items": [
-      {
-       "title": "Restroom",
-       "value": "Has restroom"
-      },
-      {
-       "title": "Wi-Fi",
-       "value": "Has Wi-Fi"
-      }
-     ]
-    },
-    {
-     "title": "Atmosphere",
-     "items": [
-      {
-       "title": "Casual",
-       "value": "Casual"
-      },
-      {
-       "title": "Cozy",
-       "value": "Cozy"
-      },
-      {
-       "title": "Quiet",
-       "value": "Quiet"
-      },
-      {
-       "title": "Romantic",
-       "value": "Romantic"
-      },
-      {
-       "title": "Trendy",
-       "value": "Trendy"
-      },
-      {
-       "title": "Upmarket",
-       "value": "Upmarket"
-      }
-     ]
-    },
-    {
-     "title": "Crowd",
-     "items": [
-      {
-       "title": "Groups",
-       "value": "Good for groups"
-      },
-      {
-       "title": "LGBTQ+ friendly",
-       "value": "LGBTQ+ friendly"
-      }
-     ]
-    },
-    {
-     "title": "Planning",
-     "items": [
-      {
-       "title": "Accepts reservations",
-       "value": "Accepts reservations"
-      }
-     ]
-    },
-    {
-     "title": "Payments",
-     "items": [
-      {
-       "title": "Credit cards",
-       "value": "Accepts credit cards"
-      },
-      {
-       "title": "Debit cards",
-       "value": "Accepts debit cards"
-      },
-      {
-       "title": "Google Pay",
-       "value": "Accepts Google Pay"
-      }
-     ]
-    },
-    {
-     "title": "Children",
-     "items": [
-      {
-       "title": "Good for kids",
-       "value": "Good for kids"
-      },
-      {
-       "title": "High chairs",
-       "value": "High chairs available"
-      }
-     ]
-    },
-    {
-     "title": "Parking",
-     "items": [
-      {
-       "title": "Free parking lot",
-       "value": "Free parking lot"
-      },
-      {
-       "title": "Free street parking",
-       "value": "Free street parking"
-      },
-      {
-       "title": "Paid parking lot",
-       "value": "Paid parking lot"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeIkMl3DqA7GJXjznbbeByvPcN80JRThd5ecwgIROEbYR7ocgyTtHmnjoxsF22SpMwX8lTn6cMIdGh8pwhkxbxBv7JS1XI_atyWu-lw_PJ8zV8uJeFFzMh7BY4nYJjJy4I3NpM3=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQ3IGhAtmrlnyfUJya9nN9ux2Mri8Ch91RvhY0GbGQPSUsoN_wcC1an1yBu3cZ2Xh4wDjdBc9ze076anZh7jjBRPbhsLNexPLf2DlI6MxD9r_qb4FJANwNCkxKMAf51jfTWaMy=w138-h92-k-no"
   },
   {
-   "position": 11,
-   "place_id": "ChIJLVJYDQARrjsRb9zJLllrwoQ",
-   "data_id": "0x3bae11000d58522d:0x84c26b592ec9dc6f",
-   "title": "The Chocolate Room, Whitefield",
-   "address": "ITPL Main Road, next to Bhima Jewellers, Whitefield, 9th Cross Rd, Hoodi, Bengaluru, Karnataka 560048",
+   "position": 10,
+   "place_id": "ChIJ5ZEg0jMTrjsR7MT3Yd2b63c",
+   "data_id": "0x3bae1333d22091e5:0x77eb9bdd61f7c4ec",
+   "title": "Third Wave Coffee - Varthur",
+   "address": "Plot No 207, Varthur Main Rd, Palm Meadows, Ramagondanahalli, Whitefield, Bengaluru, Karnataka 560066",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "081218 16105",
-   "rating": 4.2,
-   "reviews": 1193,
-   "website": "https://www.thechocolateroomindia.com/",
-   "domain": "thechocolateroomindia.com",
+   "phone": "080957 99985",
+   "rating": 4.5,
+   "reviews": 1058,
+   "website": "https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-varthur-bengaluru/",
+   "domain": "thirdwavecoffeeroasters.com",
    "gps_coordinates": {
-    "latitude": 12.9923214,
-    "longitude": 77.7197092
+    "latitude": 12.9572984,
+    "longitude": 77.73677579999999
    },
    "type": "Cafe",
    "types": [
     "Cafe",
-    "Restaurant",
-    "Chocolate cafe",
-    "Lounge bar"
+    "Coffee roastery",
+    "Coffee shop",
+    "Coffee store"
    ],
    "highlights": [
-    "LGBTQ+ friendly",
-    "Identifies as women-owned"
+    "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 1 am",
+   "hours": "Open · Closes 12 AM",
    "open_hours": {
-    "sunday": "11 am–1 am",
-    "monday": "11 am–1 am",
-    "tuesday": "11 am–1 am",
-    "wednesday": "11 am–1 am",
-    "thursday": "11 am–1 am",
-    "friday": "11 am–1 am",
-    "saturday": "11 am–1 am"
+    "sunday": "8 AM–12 AM",
+    "monday": "8 AM–12 AM",
+    "tuesday": "8 AM–12 AM",
+    "wednesday": "8 AM–12 AM",
+    "thursday": "8 AM–12 AM",
+    "friday": "8 AM–12 AM",
+    "saturday": "8 AM–12 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–12 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/the-chocolate-room-whitefield-335388",
-    "source": "eazydiner.com"
+    "link": "https://www.district.in/dining/bangalore/third-wave-coffee-1-varthur-main-road-whitefield-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYaMQ4zP9p50cjATq6e_o8aSc3c1a303V2Ps4Gge5mDYs3724pBuI29YfPCPxD6gCx8KZTboAIsrYwDIDPqeH3bn6TruK5BV8N_vC18hdl_jPUAWcws%3D",
+    "source": "district.in"
    },
    "extensions": [
     {
-     "title": "From the business",
-     "items": [
-      {
-       "title": "Identifies as women-owned",
-       "value": "Identifies as women-owned"
-      }
-     ]
-    },
-    {
-     "title": "Service options",
-     "items": [
-      {
-       "title": "Kerbside pickup",
-       "value": "Offers kerbside pickup"
-      },
-      {
-       "title": "No-contact delivery",
-       "value": "Has no-contact delivery"
-      },
-      {
-       "title": "Delivery",
-       "value": "Offers delivery"
-      },
-      {
-       "title": "Drive-through",
-       "value": "Has drive-through"
-      },
-      {
-       "title": "On-site services",
-       "value": "On-site services available"
-      },
-      {
-       "title": "Takeaway",
-       "value": "Offers takeaway"
-      },
-      {
-       "title": "Dine-in",
-       "value": "Serves dine-in"
-      }
-     ]
-    },
-    {
-     "title": "Highlights",
-     "items": [
-      {
-       "title": "Great coffee",
-       "value": "Serves great coffee"
-      },
-      {
-       "title": "Great dessert",
-       "value": "Serves great dessert"
-      },
-      {
-       "title": "Live music",
-       "value": "Has live music"
-      },
-      {
-       "title": "Rooftop seating",
-       "value": "Has rooftop seating"
-      },
-      {
-       "title": "Sport",
-       "value": "Good for watching sport"
-      }
-     ]
-    },
-    {
-     "title": "Popular for",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Popular for breakfast"
-      },
-      {
-       "title": "Dinner",
-       "value": "Popular for dinner"
-      },
-      {
-       "title": "Solo dining",
-       "value": "Good for solo dining"
-      }
-     ]
-    },
-    {
      "title": "Accessibility",
      "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      },
       {
        "title": "Wheelchair-accessible entrance",
        "value": "Has wheelchair-accessible entrance"
@@ -3176,340 +666,12 @@
        "value": "Has wheelchair-accessible toilet"
       }
      ]
-    },
-    {
-     "title": "Offerings",
-     "items": [
-      {
-       "title": "Coffee",
-       "value": "Serves coffee"
-      },
-      {
-       "title": "Halal food",
-       "value": "Serves halal food"
-      },
-      {
-       "title": "Healthy options",
-       "value": "Serves healthy options"
-      },
-      {
-       "title": "Late-night food",
-       "value": "Serves late-night food"
-      },
-      {
-       "title": "Private dining room",
-       "value": "Has private dining room"
-      },
-      {
-       "title": "Quick bite",
-       "value": "Quick bite"
-      },
-      {
-       "title": "Small plates",
-       "value": "Serves small plates"
-      },
-      {
-       "title": "Vegan options",
-       "value": "Serves vegan dishes"
-      },
-      {
-       "title": "Vegetarian options",
-       "value": "Serves vegetarian dishes"
-      }
-     ]
-    },
-    {
-     "title": "Dining options",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Serves breakfast"
-      },
-      {
-       "title": "Brunch",
-       "value": "Serves brunch"
-      },
-      {
-       "title": "Lunch",
-       "value": "Serves lunch"
-      },
-      {
-       "title": "Dinner",
-       "value": "Serves dinner"
-      },
-      {
-       "title": "Catering",
-       "value": "Has catering"
-      },
-      {
-       "title": "Dessert",
-       "value": "Serves dessert"
-      },
-      {
-       "title": "Seating",
-       "value": "Has seating"
-      },
-      {
-       "title": "Table service",
-       "value": "Has table service"
-      }
-     ]
-    },
-    {
-     "title": "Amenities",
-     "items": [
-      {
-       "title": "Restroom",
-       "value": "Has restroom"
-      },
-      {
-       "title": "Wi-Fi",
-       "value": "Has Wi-Fi"
-      }
-     ]
-    },
-    {
-     "title": "Atmosphere",
-     "items": [
-      {
-       "title": "Casual",
-       "value": "Casual"
-      },
-      {
-       "title": "Cozy",
-       "value": "Cozy"
-      },
-      {
-       "title": "Romantic",
-       "value": "Romantic"
-      },
-      {
-       "title": "Trendy",
-       "value": "Trendy"
-      },
-      {
-       "title": "Upmarket",
-       "value": "Upmarket"
-      }
-     ]
-    },
-    {
-     "title": "Crowd",
-     "items": [
-      {
-       "title": "Family friendly",
-       "value": "Family friendly"
-      },
-      {
-       "title": "Groups",
-       "value": "Good for groups"
-      },
-      {
-       "title": "LGBTQ+ friendly",
-       "value": "LGBTQ+ friendly"
-      },
-      {
-       "title": "University students",
-       "value": "Popular with university students"
-      }
-     ]
-    },
-    {
-     "title": "Planning",
-     "items": [
-      {
-       "title": "Accepts reservations",
-       "value": "Accepts reservations"
-      }
-     ]
-    },
-    {
-     "title": "Payments",
-     "items": [
-      {
-       "title": "Credit cards",
-       "value": "Accepts credit cards"
-      },
-      {
-       "title": "Debit cards",
-       "value": "Accepts debit cards"
-      },
-      {
-       "title": "Google Pay",
-       "value": "Accepts Google Pay"
-      },
-      {
-       "title": "NFC mobile payments",
-       "value": "Accepts NFC mobile payments"
-      }
-     ]
-    },
-    {
-     "title": "Children",
-     "items": [
-      {
-       "title": "Good for kids",
-       "value": "Good for kids"
-      },
-      {
-       "title": "Good for kids birthday",
-       "value": "Good for kids birthday"
-      },
-      {
-       "title": "High chairs",
-       "value": "High chairs available"
-      }
-     ]
-    },
-    {
-     "title": "Parking",
-     "items": [
-      {
-       "title": "Free parking lot",
-       "value": "Free parking lot"
-      },
-      {
-       "title": "Free street parking",
-       "value": "Free street parking"
-      },
-      {
-       "title": "Paid parking lot",
-       "value": "Paid parking lot"
-      },
-      {
-       "title": "Paid street parking",
-       "value": "Paid street parking"
-      },
-      {
-       "title": "Valet parking",
-       "value": "Valet parking"
-      }
-     ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmPUxMSWA84JcoWT2yclFNQdgDY7UzgSBX9IR_Jp7VVKsKuAlcskVKf3Isv2WwrXkP1ch1gstVA_JiQf3rMZhbFZD7sFellxkueLkDc22pGG1ta2M9LWCVYFWsqzX1KGtzxf-nfR=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeIuLSrq7E6c9IfTYEpXW33-YCHgqhdQOaW4CFUyO8ylzZRIVi0EQujYIsQx80oqOddHtPIFEzL1-c30MpNFAToMj3_sGcznZSDwyft1UYRicwQCEPAD2LNwGdSQQKsXSikffse=w122-h92-k-no"
   },
   {
-   "position": 12,
-   "place_id": "ChIJn8ULh78PrjsRqxeoKJP3AWE",
-   "data_id": "0x3bae0fbf870bc59f:0x6101f79328a817ab",
-   "title": "SMOOR Lounge - Whitefield",
-   "address": "64, SH 35, Phase 2, Narayanappa Garden, Whitefield, Bengaluru, Karnataka 560066",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080 2991 0560",
-   "rating": 4.4,
-   "reviews": 1612,
-   "website": "https://smoor.in/",
-   "domain": "smoor.in",
-   "gps_coordinates": {
-    "latitude": 12.9657805,
-    "longitude": 77.7492649
-   },
-   "type": "Chocolate cafe",
-   "types": [
-    "Chocolate cafe",
-    "Bakery and Cake Shop"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 1 am",
-   "open_hours": {
-    "sunday": "8 am–1 am",
-    "monday": "8 am–1 am",
-    "tuesday": "8 am–1 am",
-    "wednesday": "8 am–1 am",
-    "thursday": "8 am–1 am",
-    "friday": "8 am–1 am",
-    "saturday": "8 am–1 am"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/smoor-6-whitefield-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jkHsMKZboGYeMuau7XGT7U9hmLASTswctDfdGYNOQH1RB10tPS5fYXE15TBCxgOsAy6P6QdgiEbsGwHjfn7YneLVhFCLEv7BU5IUW-uUzuprflNh0%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Service options",
-     "items": [
-      {
-       "title": "No-contact delivery",
-       "value": "Has no-contact delivery"
-      },
-      {
-       "title": "Delivery",
-       "value": "Offers delivery"
-      },
-      {
-       "title": "In-store pick-up",
-       "value": "In-store pick-up for online orders"
-      },
-      {
-       "title": "On-site services",
-       "value": "On-site services available"
-      },
-      {
-       "title": "Takeaway",
-       "value": "Offers takeaway"
-      },
-      {
-       "title": "Dine-in",
-       "value": "Serves dine-in"
-      }
-     ]
-    },
-    {
-     "title": "Amenities",
-     "items": [
-      {
-       "title": "Restroom",
-       "value": "Has restroom"
-      }
-     ]
-    },
-    {
-     "title": "Planning",
-     "items": [
-      {
-       "title": "Quick visit",
-       "value": "Good for quick visit"
-      }
-     ]
-    },
-    {
-     "title": "Payments",
-     "items": [
-      {
-       "title": "Credit cards",
-       "value": "Accepts credit cards"
-      },
-      {
-       "title": "Debit cards",
-       "value": "Accepts debit cards"
-      },
-      {
-       "title": "NFC mobile payments",
-       "value": "Accepts NFC mobile payments"
-      }
-     ]
-    },
-    {
-     "title": "Parking",
-     "items": [
-      {
-       "title": "Free parking lot",
-       "value": "Free parking lot"
-      },
-      {
-       "title": "Paid parking lot",
-       "value": "Paid parking lot"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMj8fv8eWnhXoYOOwOkKsowL2x4u3EItPVQUIvVjIJfNcYL27H0QJpMfJEJBmBIhERxgsNGlDvjN3eXZ6_K3GjAdrq_Tgv_4sxJcA7kgs8EXfxBPfhlCR-WXNXZXvrI0jOo3Eo=w163-h92-k-no"
-  },
-  {
-   "position": 13,
+   "position": 11,
    "place_id": "ChIJk6_q-doRrjsRBEHCcaR-HDY",
    "data_id": "0x3bae11daf9eaaf93:0x361c7ea471c24104",
    "title": "abcoffee Brigade Tech Park",
@@ -3519,7 +681,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "077188 34353",
    "rating": 4.9,
-   "reviews": 124,
+   "reviews": 156,
    "website": "https://www.abcoffee.in/our-decks",
    "domain": "abcoffee.in",
    "gps_coordinates": {
@@ -3538,153 +700,33 @@
     "Restaurant",
     "Snack bar"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 7 am Mon",
+   "open_state": "Open",
+   "hours": "Open · Closes 6:30 PM",
    "open_hours": {
-    "sunday": "10:30 am–6:30 pm",
-    "monday": "7 am–7:30 pm",
-    "tuesday": "7 am–7:30 pm",
-    "wednesday": "7 am–7:30 pm",
-    "thursday": "7 am–7:30 pm",
-    "friday": "7 am–7:30 pm",
-    "saturday": "10:30 am–6:30 pm"
+    "sunday": "10:30 AM–6:30 PM",
+    "monday": "7 AM–7:30 PM",
+    "tuesday": "7 AM–7:30 PM",
+    "wednesday": "7 AM–7:30 PM",
+    "thursday": "7 AM–7:30 PM",
+    "friday": "7 AM–7:30 PM",
+    "saturday": "10:30 AM–6:30 PM"
    },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/abcoffee-whitefield-bangalore-943256/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
+   "holiday_hours": [
     {
-     "title": "Service options",
-     "items": [
-      {
-       "title": "Delivery",
-       "value": "Offers delivery"
-      },
-      {
-       "title": "Takeaway",
-       "value": "Offers takeaway"
-      },
-      {
-       "title": "Dine-in",
-       "value": "Serves dine-in"
-      }
-     ]
-    },
-    {
-     "title": "Highlights",
-     "items": [
-      {
-       "title": "Great coffee",
-       "value": "Serves great coffee"
-      },
-      {
-       "title": "Great dessert",
-       "value": "Serves great dessert"
-      }
-     ]
-    },
-    {
-     "title": "Popular for",
-     "items": [
-      {
-       "title": "Solo dining",
-       "value": "Good for solo dining"
-      }
-     ]
-    },
-    {
-     "title": "Offerings",
-     "items": [
-      {
-       "title": "Coffee",
-       "value": "Serves coffee"
-      },
-      {
-       "title": "Quick bite",
-       "value": "Quick bite"
-      },
-      {
-       "title": "Small plates",
-       "value": "Serves small plates"
-      }
-     ]
-    },
-    {
-     "title": "Dining options",
-     "items": [
-      {
-       "title": "Dessert",
-       "value": "Serves dessert"
-      }
-     ]
-    },
-    {
-     "title": "Atmosphere",
-     "items": [
-      {
-       "title": "Casual",
-       "value": "Casual"
-      },
-      {
-       "title": "Trendy",
-       "value": "Trendy"
-      }
-     ]
-    },
-    {
-     "title": "Crowd",
-     "items": [
-      {
-       "title": "Groups",
-       "value": "Good for groups"
-      },
-      {
-       "title": "University students",
-       "value": "Popular with university students"
-      }
-     ]
-    },
-    {
-     "title": "Payments",
-     "items": [
-      {
-       "title": "Credit cards",
-       "value": "Accepts credit cards"
-      },
-      {
-       "title": "Debit cards",
-       "value": "Accepts debit cards"
-      },
-      {
-       "title": "NFC mobile payments",
-       "value": "Accepts NFC mobile payments"
-      }
-     ]
-    },
-    {
-     "title": "Children",
-     "items": [
-      {
-       "title": "Good for kids",
-       "value": "Good for kids"
-      }
-     ]
-    },
-    {
-     "title": "Parking",
-     "items": [
-      {
-       "title": "Free street parking",
-       "value": "Free street parking"
-      }
-     ]
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "7 AM–7:30 PM"
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOSvXR2CCEljq4_Nue8zfu1z4Uc4biRtGHbsrGr2FOeni8dqJ-4eyDxBTVPf1DNWF6-5whi7nDfs41obaip7qTYbbTS4-hX2jOwe6DboitaBiTkEh3clT4NagdMjpC9JNkIPLXxvmNorU_u=w92-h92-k-no"
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/abcoffee-whitefield-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYZ-BRXcjXCTjE4dJLq0tDXVnajP2YQsWcnoin2ghKvxTSBwXbBloaCwkM7ucIf2lKhdPqzaRmJG77wYTgaUZeC44zlmLbPD_kQuSLABZTGzIbM13LA%3D",
+    "source": "district.in"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQ7DRZ4YFKWIseb3kEJSfLUx6Eh293V2nJ7Q6FL02NzN0TtLJ1ARw9L135yzOqgiMEEp7arr7tS6DfHglgsogoZK-d6e43i5fBRFqpE1MSbxd8MwxczHJvh-qDkvU_ctJaB5PNh123EmJL=w92-h92-k-no"
   },
   {
-   "position": 14,
+   "position": 12,
    "place_id": "ChIJsykr5KURrjsREIFoN2nXXpg",
    "data_id": "0x3bae11a5e42b29b3:0x985ed76937688110",
    "title": "Lavonne Café",
@@ -3694,7 +736,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "063665 69933",
    "rating": 4.4,
-   "reviews": 325,
+   "reviews": 335,
    "website": "http://lavonnecafe.com/",
    "domain": "lavonnecafe.com",
    "gps_coordinates": {
@@ -3705,199 +747,136 @@
    "types": [
     "Cafe"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am Mon",
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "sunday": "11 am–11 pm",
-    "monday": "11 am–11 pm",
-    "tuesday": "11 am–11 pm",
-    "wednesday": "11 am–11 pm",
-    "thursday": "11 am–11 pm",
-    "friday": "11 am–11 pm",
-    "saturday": "11 am–11 pm"
+    "sunday": "11 AM–11 PM",
+    "monday": "11 AM–11 PM",
+    "tuesday": "11 AM–11 PM",
+    "wednesday": "11 AM–11 PM",
+    "thursday": "11 AM–11 PM",
+    "friday": "11 AM–11 PM",
+    "saturday": "11 AM–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–11 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/lavonne-cafe-whitefield-bangalore-367603/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.zomato.com/bangalore/lavonne-1-itpl-main-road-whitefield-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfcGxmAROjXNvSdarR18EI-80TG1KYkFz87moGwxo78Z3xaEWihZ5H7e11JWtSNi18jjJqvXFa51sF16Qhq6OqHpxDs5vh6LOfulwGYOaMfFoAbk6tuzLRYptQ58wXgZU-xIX7L=w80-h100-k-no"
+  },
+  {
+   "position": 13,
+   "place_id": "ChIJIWGs-s4PrjsRdmlTwRe5rpM",
+   "data_id": "0x3bae0fcefaac6121:0x93aeb917c1536976",
+   "title": "SoLit Coffee Studio",
+   "address": "Survey No, 4 NAIDU LAYOUT, 12/12 KATHA NO, 492, Pattandur Agrahara, Whitefield, Bengaluru, Karnataka 560066",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "081440 99320",
+   "rating": 4.6,
+   "reviews": 67,
+   "gps_coordinates": {
+    "latitude": 12.9802934,
+    "longitude": 77.7502307
+   },
+   "type": "Cafe",
+   "types": [
+    "Cafe",
+    "Coffee shop"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10 PM",
+   "open_hours": {
+    "sunday": "9:30 AM–10 PM",
+    "monday": "10 AM–10 PM",
+    "tuesday": "11:30 AM–10 PM",
+    "wednesday": "11:30 AM–10 PM",
+    "thursday": "11:30 AM–10 PM",
+    "friday": "11:30 AM–10 PM",
+    "saturday": "9:30 AM–10 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:30 AM–10 PM"
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeCklUJCgnzn1CmIgn-adKJsOZBSpFxt9XKk48tNalrlrRdoyDdskv4FS5uKWqcVC2zTN5W2QsMklQ4bdxXFjg3FubGThzm36CXtrMDDlDsrkUVGQeg4O7PbbZCX1qU9m1wZM9wYA-TC-k=w138-h92-k-no"
+  },
+  {
+   "position": 14,
+   "place_id": "ChIJu2Cbv2YNrjsR7d_2yI9N3N4",
+   "data_id": "0x3bae0d66bf9b60bb:0xdedc4d8fc8f6dfed",
+   "title": "Third Wave Coffee - Nexus Whitefield",
+   "address": "Shop No, 62, Whitefield Main Rd, Prestige Ozone, Whitefield, Bengaluru, Karnataka 560066",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "081500 37059",
+   "rating": 4.5,
+   "reviews": 334,
+   "website": "https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-nexus-mall-bengaluru/",
+   "domain": "thirdwavecoffeeroasters.com",
+   "gps_coordinates": {
+    "latitude": 12.9599188,
+    "longitude": 77.7477787
+   },
+   "type": "Cafe",
+   "types": [
+    "Cafe",
+    "Coffee roastery",
+    "Coffee shop",
+    "Coffee store"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10 PM",
+   "open_hours": {
+    "sunday": "10 AM–10 PM",
+    "monday": "10 AM–10 PM",
+    "tuesday": "10 AM–10 PM",
+    "wednesday": "10 AM–10 PM",
+    "thursday": "10 AM–10 PM",
+    "friday": "10 AM–10 PM",
+    "saturday": "10 AM–10 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10 AM–10 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/third-wave-coffee-varthur-main-road-whitefield-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYaIvcthHD2wG4mP_FbkkTn-G2K_ThbVmOs5P1idjYYzqfRKykhjqGnTFF5XMfxh7q04ObXHRTZLfUwua2y68AtgeqSpDlAIN0MGaQWd5U5Ap3mNzh8%3D",
+    "source": "district.in"
    },
    "extensions": [
     {
-     "title": "Service options",
+     "title": "Accessibility",
      "items": [
       {
-       "title": "Delivery",
-       "value": "Offers delivery"
-      },
-      {
-       "title": "On-site services",
-       "value": "On-site services available"
-      },
-      {
-       "title": "Takeaway",
-       "value": "Offers takeaway"
-      },
-      {
-       "title": "Dine-in",
-       "value": "Serves dine-in"
-      }
-     ]
-    },
-    {
-     "title": "Highlights",
-     "items": [
-      {
-       "title": "Great coffee",
-       "value": "Serves great coffee"
-      },
-      {
-       "title": "Great dessert",
-       "value": "Serves great dessert"
-      },
-      {
-       "title": "Great tea selection",
-       "value": "Has great tea selection"
-      }
-     ]
-    },
-    {
-     "title": "Popular for",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Popular for breakfast"
-      },
-      {
-       "title": "Solo dining",
-       "value": "Good for solo dining"
-      },
-      {
-       "title": "Good for working on laptop",
-       "value": "Good for working on laptop"
-      }
-     ]
-    },
-    {
-     "title": "Offerings",
-     "items": [
-      {
-       "title": "Coffee",
-       "value": "Serves coffee"
-      },
-      {
-       "title": "Healthy options",
-       "value": "Serves healthy options"
-      },
-      {
-       "title": "Quick bite",
-       "value": "Quick bite"
-      },
-      {
-       "title": "Small plates",
-       "value": "Serves small plates"
-      }
-     ]
-    },
-    {
-     "title": "Dining options",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Serves breakfast"
-      },
-      {
-       "title": "Brunch",
-       "value": "Serves brunch"
-      },
-      {
-       "title": "Dinner",
-       "value": "Serves dinner"
-      },
-      {
-       "title": "Dessert",
-       "value": "Serves dessert"
-      },
-      {
-       "title": "Table service",
-       "value": "Has table service"
-      }
-     ]
-    },
-    {
-     "title": "Amenities",
-     "items": [
-      {
-       "title": "Restroom",
-       "value": "Has restroom"
-      }
-     ]
-    },
-    {
-     "title": "Atmosphere",
-     "items": [
-      {
-       "title": "Casual",
-       "value": "Casual"
-      },
-      {
-       "title": "Cozy",
-       "value": "Cozy"
-      },
-      {
-       "title": "Trendy",
-       "value": "Trendy"
-      }
-     ]
-    },
-    {
-     "title": "Crowd",
-     "items": [
-      {
-       "title": "Groups",
-       "value": "Good for groups"
-      },
-      {
-       "title": "University students",
-       "value": "Popular with university students"
-      }
-     ]
-    },
-    {
-     "title": "Payments",
-     "items": [
-      {
-       "title": "Credit cards",
-       "value": "Accepts credit cards"
-      },
-      {
-       "title": "Debit cards",
-       "value": "Accepts debit cards"
-      },
-      {
-       "title": "NFC mobile payments",
-       "value": "Accepts NFC mobile payments"
-      }
-     ]
-    },
-    {
-     "title": "Children",
-     "items": [
-      {
-       "title": "Good for kids",
-       "value": "Good for kids"
-      }
-     ]
-    },
-    {
-     "title": "Parking",
-     "items": [
-      {
-       "title": "Paid parking lot",
-       "value": "Paid parking lot"
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmONKu-SB_7I4sVenb0UYWLR5wjFHab_usMEMm7R6E9DCfqOLusa3QI9eu1Q6EvZumRxypVveyej-gnIlvi6I6QAMGsNfnGbvnpMZ2e3KA3PCsaPptoSYZ8lXz-XN8ao0EKc2Y7h=w80-h100-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLehilbTj6_k5MPgGssVP3IxmscEbZYjWM-Vs-xqbF41gM4vCPyS2OkOUpzgnMVXBKBvPrlWHfu2HpUf6XZhhs90PzZq7ObDnfECOifEZSfC172wELi5MaoyE60Ox5vKablReMW6UA=w122-h92-k-no"
   },
   {
    "position": 15,
@@ -3910,7 +889,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "090741 20066",
    "rating": 4.1,
-   "reviews": 545,
+   "reviews": 544,
    "gps_coordinates": {
     "latitude": 12.9796696,
     "longitude": 77.750801
@@ -3923,68 +902,29 @@
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 12 am · Opens 9 am Mon",
+   "hours": "Open · Closes 12 AM",
    "open_hours": {
-    "sunday": "9 am–12 am",
-    "monday": "9 am–12 am",
-    "tuesday": "9 am–12 am",
-    "wednesday": "9 am–12 am",
-    "thursday": "9 am–12 am",
-    "friday": "9 am–12 am",
-    "saturday": "9 am–12 am"
+    "sunday": "9 AM–12 AM",
+    "monday": "9 AM–12 AM",
+    "tuesday": "9 AM–12 AM",
+    "wednesday": "9 AM–12 AM",
+    "thursday": "9 AM–12 AM",
+    "friday": "9 AM–12 AM",
+    "saturday": "9 AM–12 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–12 AM"
+    }
+   ],
    "reservation": {
     "link": "https://www.swiggy.com/restaurants/cafe-bistro-whitefield-bangalore-813550/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
     "source": "swiggy.com"
    },
    "extensions": [
-    {
-     "title": "Service options",
-     "items": [
-      {
-       "title": "Kerbside pickup",
-       "value": "Offers kerbside pickup"
-      },
-      {
-       "title": "No-contact delivery",
-       "value": "Has no-contact delivery"
-      },
-      {
-       "title": "Delivery",
-       "value": "Offers delivery"
-      },
-      {
-       "title": "On-site services",
-       "value": "On-site services available"
-      },
-      {
-       "title": "Takeaway",
-       "value": "Offers takeaway"
-      },
-      {
-       "title": "Dine-in",
-       "value": "Serves dine-in"
-      }
-     ]
-    },
-    {
-     "title": "Highlights",
-     "items": [
-      {
-       "title": "Great coffee",
-       "value": "Serves great coffee"
-      }
-     ]
-    },
-    {
-     "title": "Popular for",
-     "items": [
-      {
-       "title": "Solo dining",
-       "value": "Good for solo dining"
-      }
-     ]
-    },
     {
      "title": "Accessibility",
      "items": [
@@ -4001,148 +941,161 @@
        "value": "No wheelchair-accessible seating"
       }
      ]
-    },
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcKj-9QJXgg2QMuJY9TrlUjS050WIOfd7vP-87TVmq12NehJujQ9b-OtPRLBSjx9jWG-CNzce9RRg-h3mrwjH-o8LQq0Tk5rXoQ7vprSc5XkWcOWhma5YM4JuEM8bGejMygQCew=w163-h92-k-no"
+  },
+  {
+   "position": 16,
+   "place_id": "ChIJLVJYDQARrjsRb9zJLllrwoQ",
+   "data_id": "0x3bae11000d58522d:0x84c26b592ec9dc6f",
+   "title": "The Chocolate Room, Whitefield",
+   "address": "ITPL Main Road, next to Bhima Jewellers, Whitefield, 9th Cross Rd, Hoodi, Bengaluru, Karnataka 560048",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "081218 16105",
+   "rating": 4.2,
+   "reviews": 1224,
+   "gps_coordinates": {
+    "latitude": 12.9923214,
+    "longitude": 77.7197092
+   },
+   "type": "Coffee shop",
+   "types": [
+    "Coffee shop"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly",
+    "Identifies as women-owned"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
+   "open_hours": {
+    "sunday": "11 AM–1 AM",
+    "monday": "11 AM–1 AM",
+    "tuesday": "11 AM–1 AM",
+    "wednesday": "11 AM–1 AM",
+    "thursday": "11 AM–1 AM",
+    "friday": "11 AM–1 AM",
+    "saturday": "11 AM–1 AM"
+   },
+   "holiday_hours": [
     {
-     "title": "Offerings",
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–1 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/the-chocolate-room-1-whitefield-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
      "items": [
       {
-       "title": "Coffee",
-       "value": "Serves coffee"
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
       },
       {
-       "title": "Prepared foods",
-       "value": "Sells prepared foods"
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
       },
       {
-       "title": "Quick bite",
-       "value": "Quick bite"
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
       },
       {
-       "title": "Small plates",
-       "value": "Serves small plates"
-      },
-      {
-       "title": "Vegetarian options",
-       "value": "Serves vegetarian dishes"
-      }
-     ]
-    },
-    {
-     "title": "Dining options",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Serves breakfast"
-      },
-      {
-       "title": "Brunch",
-       "value": "Serves brunch"
-      },
-      {
-       "title": "Lunch",
-       "value": "Serves lunch"
-      },
-      {
-       "title": "Dinner",
-       "value": "Serves dinner"
-      },
-      {
-       "title": "Dessert",
-       "value": "Serves dessert"
-      },
-      {
-       "title": "Seating",
-       "value": "Has seating"
-      },
-      {
-       "title": "Table service",
-       "value": "Has table service"
-      }
-     ]
-    },
-    {
-     "title": "Amenities",
-     "items": [
-      {
-       "title": "Restroom",
-       "value": "No restroom"
-      }
-     ]
-    },
-    {
-     "title": "Atmosphere",
-     "items": [
-      {
-       "title": "Casual",
-       "value": "Casual"
-      },
-      {
-       "title": "Trendy",
-       "value": "Trendy"
-      }
-     ]
-    },
-    {
-     "title": "Crowd",
-     "items": [
-      {
-       "title": "Family friendly",
-       "value": "Family friendly"
-      },
-      {
-       "title": "Groups",
-       "value": "Good for groups"
-      },
-      {
-       "title": "LGBTQ+ friendly",
-       "value": "LGBTQ+ friendly"
-      }
-     ]
-    },
-    {
-     "title": "Payments",
-     "items": [
-      {
-       "title": "Credit cards",
-       "value": "Accepts credit cards"
-      },
-      {
-       "title": "Google Pay",
-       "value": "Accepts Google Pay"
-      },
-      {
-       "title": "NFC mobile payments",
-       "value": "Accepts NFC mobile payments"
-      }
-     ]
-    },
-    {
-     "title": "Children",
-     "items": [
-      {
-       "title": "Good for kids",
-       "value": "Good for kids"
-      }
-     ]
-    },
-    {
-     "title": "Parking",
-     "items": [
-      {
-       "title": "Free parking lot",
-       "value": "Free parking lot"
-      },
-      {
-       "title": "Free street parking",
-       "value": "Free street parking"
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe4WupuPHNH_-5L9LIkU6Pf8h3vhi6o_OHy2RiJ8MVes3Vx5iMQIRbpO83gqYRGuj-cyQR3M_3KziK8EDFosUe3WHK_haNUSfxL9f_WOJqmHOZVicSfH0TAjcUy-5nHYfMkTl-b=w204-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLewYeYtyUI5D27S6qYfkQDgsjkKLA_r8rKM1A7y8c1GNOhuUKt4yPhP6cVYASrUF_E6BTW77jv_MlFAb9v3EI-pbn1nr6mXf_Ry0ZOJHY4Kb8laAuXUuKuCehtevLLQLiGeJdpTcw54FCY9=w92-h92-k-no"
   },
   {
-   "position": 16,
+   "position": 17,
+   "place_id": "ChIJpUkah2UTrjsRCJTBJM4kHL0",
+   "data_id": "0x3bae1365871a49a5:0xbd1c24ce24c19408",
+   "title": "Cafe Hasta Barista",
+   "address": "CR Enclave, 96, Thubarahalli Extention Rd, next to J24 & Diagonally, opp. SONESTAA MEADOWS, Thubarahalli, Whitefield, Bengaluru, Karnataka 560066",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "096869 62001",
+   "rating": 4.8,
+   "reviews": 89,
+   "gps_coordinates": {
+    "latitude": 12.94962,
+    "longitude": 77.7221101
+   },
+   "type": "Cafe",
+   "types": [
+    "Cafe",
+    "Juice shop",
+    "Pizza restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10 PM",
+   "open_hours": {
+    "sunday": "7:30 AM–10 PM",
+    "monday": "7:30 AM–10 PM",
+    "tuesday": "7:30 AM–10 PM",
+    "wednesday": "7:30 AM–10 PM",
+    "thursday": "7:30 AM–10 PM",
+    "friday": "7:30 AM–10 PM",
+    "saturday": "7:30 AM–10 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "7:30 AM–10 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/cafe-hasta-barista-whitefield-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYbC-t4KxkJFuNJyROviUeJ85vF7GiYnSTJP1XpEDPGMwAKoBlPcOZEQYrRtRIOraEjKTux2wzWXuGYxbxyP0su1s4jxW7wB90lSAXvcMZyWeO-pxfg%3D",
+    "source": "district.in"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Assistive hearing loop",
+       "value": "Does not have assistive hearing loop"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "No wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf2JgFWebvbvk97u_1IjQInCf4QCHgvUd7J0KsfBPvcDyWQ1i8APRUChYm8Adp2mDgzu2YsI2yIybb6Z3pYsRgd1gRyfCD0TBqKvK8-kvxrL6WCxvD2SHkLQ3hqoUDir3AffhnaKA_VQb3I=w80-h106-k-no"
+  },
+  {
+   "position": 18,
    "place_id": "ChIJL5dKDgARrjsR8d6sSxyUZZo",
    "data_id": "0x3bae11000e4a972f:0x9a65941c4bacdef1",
    "title": "Cafe Levista",
@@ -4151,7 +1104,7 @@
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "rating": 4.5,
-   "reviews": 125,
+   "reviews": 140,
    "website": "https://cafelevistasrisatyasaimetro.netlify.app/",
    "domain": "cafelevistasrisatyasaimetro.netlify.app",
    "gps_coordinates": {
@@ -4163,298 +1116,120 @@
     "Coffee shop"
    ],
    "open_state": "Closed",
-   "hours": "Closed · Opens 9 am Mon",
+   "hours": "Closed · Opens 6 AM Mon",
    "open_hours": {
     "sunday": "Closed",
-    "monday": "9 am–10:30 pm",
-    "tuesday": "9 am–10:30 pm",
-    "wednesday": "9 am–10:30 pm",
-    "thursday": "9 am–10:30 pm",
-    "friday": "9 am–10:30 pm",
-    "saturday": "9 am–10:30 pm"
+    "monday": "6 AM–10 PM",
+    "tuesday": "6 AM–10 PM",
+    "wednesday": "6 AM–10 PM",
+    "thursday": "6 AM–10 PM",
+    "friday": "6 AM–10 PM",
+    "saturday": "9 AM–10 PM"
    },
-   "extensions": [
+   "holiday_hours": [
     {
-     "title": "Service options",
-     "items": [
-      {
-       "title": "Delivery",
-       "value": "Offers delivery"
-      },
-      {
-       "title": "Drive-through",
-       "value": "Has drive-through"
-      },
-      {
-       "title": "Takeaway",
-       "value": "Offers takeaway"
-      },
-      {
-       "title": "Dine-in",
-       "value": "Serves dine-in"
-      },
-      {
-       "title": "On-site services",
-       "value": "On-site services not available"
-      }
-     ]
-    },
-    {
-     "title": "Highlights",
-     "items": [
-      {
-       "title": "Sport",
-       "value": "Good for watching sport"
-      }
-     ]
-    },
-    {
-     "title": "Popular for",
-     "items": [
-      {
-       "title": "Solo dining",
-       "value": "Good for solo dining"
-      }
-     ]
-    },
-    {
-     "title": "Offerings",
-     "items": [
-      {
-       "title": "Coffee",
-       "value": "Serves coffee"
-      },
-      {
-       "title": "Quick bite",
-       "value": "Quick bite"
-      },
-      {
-       "title": "Small plates",
-       "value": "Serves small plates"
-      },
-      {
-       "title": "Vegetarian options",
-       "value": "Serves vegetarian dishes"
-      },
-      {
-       "title": "Vegetarian options only",
-       "value": "Serves vegetarian options only"
-      }
-     ]
-    },
-    {
-     "title": "Dining options",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Serves breakfast"
-      },
-      {
-       "title": "Brunch",
-       "value": "Serves brunch"
-      },
-      {
-       "title": "Lunch",
-       "value": "Serves lunch"
-      },
-      {
-       "title": "Dinner",
-       "value": "Serves dinner"
-      },
-      {
-       "title": "Dessert",
-       "value": "Serves dessert"
-      },
-      {
-       "title": "Seating",
-       "value": "Has seating"
-      }
-     ]
-    },
-    {
-     "title": "Amenities",
-     "items": [
-      {
-       "title": "Wi-Fi",
-       "value": "Has Wi-Fi"
-      }
-     ]
-    },
-    {
-     "title": "Atmosphere",
-     "items": [
-      {
-       "title": "Casual",
-       "value": "Casual"
-      },
-      {
-       "title": "Trendy",
-       "value": "Trendy"
-      }
-     ]
-    },
-    {
-     "title": "Crowd",
-     "items": [
-      {
-       "title": "Family friendly",
-       "value": "Family friendly"
-      },
-      {
-       "title": "Groups",
-       "value": "Good for groups"
-      }
-     ]
-    },
-    {
-     "title": "Payments",
-     "items": [
-      {
-       "title": "Credit cards",
-       "value": "Accepts credit cards"
-      },
-      {
-       "title": "Debit cards",
-       "value": "Accepts debit cards"
-      },
-      {
-       "title": "Google Pay",
-       "value": "Accepts Google Pay"
-      },
-      {
-       "title": "NFC mobile payments",
-       "value": "Accepts NFC mobile payments"
-      }
-     ]
-    },
-    {
-     "title": "Children",
-     "items": [
-      {
-       "title": "Good for kids",
-       "value": "Good for kids"
-      },
-      {
-       "title": "High chairs",
-       "value": "High chairs available"
-      }
-     ]
-    },
-    {
-     "title": "Parking",
-     "items": [
-      {
-       "title": "Free street parking",
-       "value": "Free street parking"
-      }
-     ]
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "6 AM–10 PM"
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMzfahuq_ms8xBkUAEcK_3i3eSkXEEtit9sCcmwUEAp2wAoURf4N6jbfyk6FAqkvdc1O2egJ8Md832WliyDJ_aiPDXaLGWKG7hiEt337i1Y-_bz1kOZqrvNNnYpkjGW-u2rYmw_rPbvGm2K=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfPnQhKaG6lEBSrWLNeU4Tc44Jwjd9MW5T3b98Zv9BwEbblfklb-xiZn6T-KAE4N3Dlf0muZFR60W_yh9_c0MhI11uh-ggUnDNszax9doOP_DB5iU9WyiZaNUOkz1u1JixX7YQAItLiMiUu=w163-h92-k-no"
   },
   {
-   "position": 17,
-   "place_id": "ChIJaYLv714RrjsR3G3-pYMtJPQ",
-   "data_id": "0x3bae115eefef8269:0xf4242d83a5fe6ddc",
-   "title": "Third Wave Coffee",
-   "address": "Ground Floor, Forum Mall Whitefield, Whitefield Main Road, Hoodi, Thigalarapalya, Krishnarajapura, Bengaluru, Karnataka 560048",
+   "position": 19,
+   "place_id": "ChIJn8ULh78PrjsRqxeoKJP3AWE",
+   "data_id": "0x3bae0fbf870bc59f:0x6101f79328a817ab",
+   "title": "SMOOR Lounge - Whitefield",
+   "address": "64, SH 35, Phase 2, Narayanappa Garden, Whitefield, Bengaluru, Karnataka 560066",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "091087 44527",
-   "rating": 4.3,
-   "reviews": 1824,
-   "website": "https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-forum-shantiniketan-bengaluru/",
-   "domain": "thirdwavecoffeeroasters.com",
+   "phone": "080 2991 0560",
+   "rating": 4.4,
+   "reviews": 1662,
+   "website": "https://smoor.in/",
+   "domain": "smoor.in",
    "gps_coordinates": {
-    "latitude": 12.9895192,
-    "longitude": 77.72864
+    "latitude": 12.9657805,
+    "longitude": 77.7492649
    },
-   "type": "Cafe",
+   "type": "Chocolate cafe",
    "types": [
-    "Cafe",
-    "Coffee roastery",
-    "Coffee shop",
-    "Coffee store"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
+    "Chocolate cafe",
+    "Bakery and Cake Shop"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 1 am",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "9 am–1 am",
-    "monday": "9 am–1 am",
-    "tuesday": "9 am–1 am",
-    "wednesday": "9 am–1 am",
-    "thursday": "9 am–1 am",
-    "friday": "9 am–1 am",
-    "saturday": "9 am–1 am"
+    "sunday": "8 AM–1 AM",
+    "monday": "8 AM–1 AM",
+    "tuesday": "8 AM–1 AM",
+    "wednesday": "8 AM–1 AM",
+    "thursday": "8 AM–1 AM",
+    "friday": "8 AM–1 AM",
+    "saturday": "8 AM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/third-wave-coffee-whitefield-bangalore-108067/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "link": "https://www.zomato.com/bangalore/smoor-6-whitefield-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeepNbxKN7Z6UAN0IGot2OWaL8hDe-ga-Sq3KGQl2Vxo3LJCWy9WDIwMc4_JoowPMbU9M74TnjYGMF4K7t5nDrt3s9AYITf7C--28LBQ7RV46vm5mHR0vsnaBeAARN_nq26Gnip=w122-h92-k-no"
+  },
+  {
+   "position": 20,
+   "place_id": "ChIJA6ofa_kNrjsRYdD-Xd7yne8",
+   "data_id": "0x3bae0df96b1faa03:0xef9df2de5dfed061",
+   "title": "Glen's Bakehouse",
+   "address": "7A, Whitefield Main Rd, Narayanappa Garden, Whitefield, Bengaluru, Karnataka 560066",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "090359 82207",
+   "rating": 4.2,
+   "reviews": 12963,
+   "gps_coordinates": {
+    "latitude": 12.9672853,
+    "longitude": 77.7498056
+   },
+   "type": "Bakery and Cake Shop",
+   "types": [
+    "Bakery and Cake Shop",
+    "Breakfast restaurant",
+    "Pizza restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11:30 PM",
+   "open_hours": {
+    "sunday": "9 AM–11:30 PM",
+    "monday": "9 AM–11:30 PM",
+    "tuesday": "9 AM–11:30 PM",
+    "wednesday": "9 AM–11:30 PM",
+    "thursday": "9 AM–11:30 PM",
+    "friday": "9 AM–11:30 PM",
+    "saturday": "9 AM–11:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–11:30 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/glens-bakehouse-whitefield-bangalore-46461/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
     "source": "swiggy.com"
    },
    "extensions": [
-    {
-     "title": "Service options",
-     "items": [
-      {
-       "title": "Outdoor seating",
-       "value": "Has outdoor seating"
-      },
-      {
-       "title": "No-contact delivery",
-       "value": "Has no-contact delivery"
-      },
-      {
-       "title": "Delivery",
-       "value": "Offers delivery"
-      },
-      {
-       "title": "On-site services",
-       "value": "On-site services available"
-      },
-      {
-       "title": "Takeaway",
-       "value": "Offers takeaway"
-      },
-      {
-       "title": "Dine-in",
-       "value": "Serves dine-in"
-      }
-     ]
-    },
-    {
-     "title": "Highlights",
-     "items": [
-      {
-       "title": "Great coffee",
-       "value": "Serves great coffee"
-      },
-      {
-       "title": "Great dessert",
-       "value": "Serves great dessert"
-      },
-      {
-       "title": "Great tea selection",
-       "value": "Has great tea selection"
-      }
-     ]
-    },
-    {
-     "title": "Popular for",
-     "items": [
-      {
-       "title": "Solo dining",
-       "value": "Good for solo dining"
-      },
-      {
-       "title": "Good for working on laptop",
-       "value": "Good for working on laptop"
-      }
-     ]
-    },
     {
      "title": "Accessibility",
      "items": [
@@ -4463,717 +1238,13 @@
        "value": "Has wheelchair-accessible car park"
       },
       {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
        "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      }
-     ]
-    },
-    {
-     "title": "Offerings",
-     "items": [
-      {
-       "title": "Coffee",
-       "value": "Serves coffee"
-      },
-      {
-       "title": "Healthy options",
-       "value": "Serves healthy options"
-      },
-      {
-       "title": "Quick bite",
-       "value": "Quick bite"
-      },
-      {
-       "title": "Small plates",
-       "value": "Serves small plates"
-      },
-      {
-       "title": "Vegan options",
-       "value": "Serves vegan dishes"
-      },
-      {
-       "title": "Vegetarian options",
-       "value": "Serves vegetarian dishes"
-      }
-     ]
-    },
-    {
-     "title": "Dining options",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Serves breakfast"
-      },
-      {
-       "title": "Brunch",
-       "value": "Serves brunch"
-      },
-      {
-       "title": "Lunch",
-       "value": "Serves lunch"
-      },
-      {
-       "title": "Dinner",
-       "value": "Serves dinner"
-      },
-      {
-       "title": "Catering",
-       "value": "Has catering"
-      },
-      {
-       "title": "Dessert",
-       "value": "Serves dessert"
-      },
-      {
-       "title": "Seating",
-       "value": "Has seating"
-      },
-      {
-       "title": "Table service",
-       "value": "Has table service"
-      }
-     ]
-    },
-    {
-     "title": "Amenities",
-     "items": [
-      {
-       "title": "Restroom",
-       "value": "Has restroom"
-      },
-      {
-       "title": "Wi-Fi",
-       "value": "Has Wi-Fi"
-      }
-     ]
-    },
-    {
-     "title": "Atmosphere",
-     "items": [
-      {
-       "title": "Casual",
-       "value": "Casual"
-      },
-      {
-       "title": "Cozy",
-       "value": "Cozy"
-      },
-      {
-       "title": "Quiet",
-       "value": "Quiet"
-      },
-      {
-       "title": "Trendy",
-       "value": "Trendy"
-      },
-      {
-       "title": "Upmarket",
-       "value": "Upmarket"
-      }
-     ]
-    },
-    {
-     "title": "Crowd",
-     "items": [
-      {
-       "title": "Family friendly",
-       "value": "Family friendly"
-      },
-      {
-       "title": "Groups",
-       "value": "Good for groups"
-      },
-      {
-       "title": "LGBTQ+ friendly",
-       "value": "LGBTQ+ friendly"
-      },
-      {
-       "title": "University students",
-       "value": "Popular with university students"
-      }
-     ]
-    },
-    {
-     "title": "Planning",
-     "items": [
-      {
-       "title": "Accepts reservations",
-       "value": "Accepts reservations"
-      }
-     ]
-    },
-    {
-     "title": "Payments",
-     "items": [
-      {
-       "title": "Credit cards",
-       "value": "Accepts credit cards"
-      },
-      {
-       "title": "Debit cards",
-       "value": "Accepts debit cards"
-      },
-      {
-       "title": "Google Pay",
-       "value": "Accepts Google Pay"
-      },
-      {
-       "title": "NFC mobile payments",
-       "value": "Accepts NFC mobile payments"
-      }
-     ]
-    },
-    {
-     "title": "Children",
-     "items": [
-      {
-       "title": "Good for kids",
-       "value": "Good for kids"
-      }
-     ]
-    },
-    {
-     "title": "Parking",
-     "items": [
-      {
-       "title": "Paid parking lot",
-       "value": "Paid parking lot"
+       "value": "Has wheelchair-accessible entrance"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNqJPmB7_nZk0G5g2e38McSDYdIzzDExlD9Xm6btd8JW2kYOKeqovDQX3c_RatZfdH6fK1FFhaS-7EKOj3iRtgfw6OPuwWUdmGeUL9Jex-xMTIVAGN_8IY7JZqOqKnf7miuQAwiIo9l9qNY=w122-h92-k-no"
-  },
-  {
-   "position": 18,
-   "place_id": "ChIJk81jowsRrjsROM_gH-kYYrw",
-   "data_id": "0x3bae110ba363cd93:0xbc6218e91fe0cf38",
-   "title": "Issimo Cafe",
-   "address": "Primeco Union City, ITPL Main Rd, Sadara Mangala Industrial Area, Thigalarapalya, Whitefield, Bengaluru, Karnataka 560048",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "rating": 4.5,
-   "reviews": 71,
-   "gps_coordinates": {
-    "latitude": 12.9895909,
-    "longitude": 77.73261629999999
-   },
-   "type": "Cafe",
-   "types": [
-    "Cafe"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 8 am Mon",
-   "open_hours": {
-    "sunday": "Closed",
-    "monday": "8 am–7 pm",
-    "tuesday": "8 am–7 pm",
-    "wednesday": "8 am–7 pm",
-    "thursday": "8 am–7 pm",
-    "friday": "8 am–7 pm",
-    "saturday": "8 am–7 pm"
-   },
-   "extensions": [
-    {
-     "title": "Service options",
-     "items": [
-      {
-       "title": "Outdoor seating",
-       "value": "Has outdoor seating"
-      },
-      {
-       "title": "Delivery",
-       "value": "Offers delivery"
-      },
-      {
-       "title": "Takeaway",
-       "value": "Offers takeaway"
-      },
-      {
-       "title": "Dine-in",
-       "value": "Serves dine-in"
-      }
-     ]
-    },
-    {
-     "title": "Highlights",
-     "items": [
-      {
-       "title": "Great coffee",
-       "value": "Serves great coffee"
-      },
-      {
-       "title": "Great dessert",
-       "value": "Serves great dessert"
-      },
-      {
-       "title": "Great tea selection",
-       "value": "Has great tea selection"
-      }
-     ]
-    },
-    {
-     "title": "Popular for",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Popular for breakfast"
-      },
-      {
-       "title": "Solo dining",
-       "value": "Good for solo dining"
-      }
-     ]
-    },
-    {
-     "title": "Offerings",
-     "items": [
-      {
-       "title": "Coffee",
-       "value": "Serves coffee"
-      },
-      {
-       "title": "Quick bite",
-       "value": "Quick bite"
-      },
-      {
-       "title": "Small plates",
-       "value": "Serves small plates"
-      }
-     ]
-    },
-    {
-     "title": "Dining options",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Serves breakfast"
-      },
-      {
-       "title": "Dessert",
-       "value": "Serves dessert"
-      },
-      {
-       "title": "Seating",
-       "value": "Has seating"
-      }
-     ]
-    },
-    {
-     "title": "Atmosphere",
-     "items": [
-      {
-       "title": "Casual",
-       "value": "Casual"
-      },
-      {
-       "title": "Trendy",
-       "value": "Trendy"
-      }
-     ]
-    },
-    {
-     "title": "Crowd",
-     "items": [
-      {
-       "title": "Groups",
-       "value": "Good for groups"
-      },
-      {
-       "title": "University students",
-       "value": "Popular with university students"
-      }
-     ]
-    },
-    {
-     "title": "Payments",
-     "items": [
-      {
-       "title": "Credit cards",
-       "value": "Accepts credit cards"
-      },
-      {
-       "title": "Debit cards",
-       "value": "Accepts debit cards"
-      },
-      {
-       "title": "Google Pay",
-       "value": "Accepts Google Pay"
-      }
-     ]
-    },
-    {
-     "title": "Children",
-     "items": [
-      {
-       "title": "Good for kids",
-       "value": "Good for kids"
-      }
-     ]
-    },
-    {
-     "title": "Parking",
-     "items": [
-      {
-       "title": "Free parking lot",
-       "value": "Free parking lot"
-      },
-      {
-       "title": "Free street parking",
-       "value": "Free street parking"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOdKPC00J7zL5X22p0h5Uk8agrpQfTlMQuaHiymQXsuKZXW0HUPzNCnXUqrt2l9KarwKP6asKdAgSvGVKPlRUtJ5uQwFCUm5Ht7iw_ABmbrzjMQzd-tBWuZ19kzVID2KxBMOyA=w80-h94-k-no"
-  },
-  {
-   "position": 19,
-   "place_id": "ChIJ18x2Mq0RrjsRASTvAM96WN8",
-   "data_id": "0x3bae11ad3276ccd7:0xdf587acf00ef2401",
-   "title": "MALNAD COFFEE HUB",
-   "address": "TCS Anchor building, ITPL SEZ, Whitefield, Bengaluru, Karnataka 560066",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "rating": 4.9,
-   "reviews": 74,
-   "gps_coordinates": {
-    "latitude": 12.9843619,
-    "longitude": 77.737939
-   },
-   "type": "Cafe",
-   "types": [
-    "Cafe"
-   ],
-   "extensions": [
-    {
-     "title": "Service options",
-     "items": [
-      {
-       "title": "Takeaway",
-       "value": "Offers takeaway"
-      },
-      {
-       "title": "Dine-in",
-       "value": "Serves dine-in"
-      }
-     ]
-    },
-    {
-     "title": "Highlights",
-     "items": [
-      {
-       "title": "Great coffee",
-       "value": "Serves great coffee"
-      },
-      {
-       "title": "Great tea selection",
-       "value": "Has great tea selection"
-      }
-     ]
-    },
-    {
-     "title": "Offerings",
-     "items": [
-      {
-       "title": "Coffee",
-       "value": "Serves coffee"
-      },
-      {
-       "title": "Quick bite",
-       "value": "Quick bite"
-      },
-      {
-       "title": "Small plates",
-       "value": "Serves small plates"
-      }
-     ]
-    },
-    {
-     "title": "Atmosphere",
-     "items": [
-      {
-       "title": "Casual",
-       "value": "Casual"
-      }
-     ]
-    },
-    {
-     "title": "Crowd",
-     "items": [
-      {
-       "title": "Groups",
-       "value": "Good for groups"
-      }
-     ]
-    },
-    {
-     "title": "Payments",
-     "items": [
-      {
-       "title": "NFC mobile payments",
-       "value": "Accepts NFC mobile payments"
-      }
-     ]
-    },
-    {
-     "title": "Children",
-     "items": [
-      {
-       "title": "Good for kids",
-       "value": "Good for kids"
-      }
-     ]
-    },
-    {
-     "title": "Parking",
-     "items": [
-      {
-       "title": "Free street parking",
-       "value": "Free street parking"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOtTFKncdZT0eba0L6iWkaOId-Rs3lxBti8HybvfBDsUubk1138zYCvlt4iNuFAOk3AqswnAZM92FB3ehJmhmo1qUYY6HzP_7LX2a_JwLpeQ6g80gYGzPlPY5uUs-xP3ICGJ1s2jA=w122-h92-k-no"
-  },
-  {
-   "position": 20,
-   "place_id": "ChIJzfGgwqM9rjsR7XLO1jrQOBc",
-   "data_id": "0x3bae3da3c2a0f1cd:0x1738d03ad6ce72ed",
-   "title": "Bro Zone Cafe",
-   "address": "Site No: 157, 4th Cross Rd, Prasanth Layout, Prasanth Extension, Whitefield, Bengaluru, Karnataka 560066",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "rating": 4.4,
-   "reviews": 99,
-   "gps_coordinates": {
-    "latitude": 12.9831781,
-    "longitude": 77.74856729999999
-   },
-   "type": "Cafe",
-   "types": [
-    "Cafe",
-    "Breakfast restaurant",
-    "Coffee shop",
-    "Smoke shop",
-    "Tea store",
-    "Tiffin center"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly",
-    "Identifies as women-owned"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 7:30 am Mon",
-   "open_hours": {
-    "sunday": "7:30 am–11:30 pm",
-    "monday": "7:30 am–11:30 pm",
-    "tuesday": "7:30 am–11:30 pm",
-    "wednesday": "7:30 am–11:30 pm",
-    "thursday": "7:30 am–11:30 pm",
-    "friday": "7:30 am–11:30 pm",
-    "saturday": "7:30 am–11:30 pm"
-   },
-   "extensions": [
-    {
-     "title": "From the business",
-     "items": [
-      {
-       "title": "Identifies as women-owned",
-       "value": "Identifies as women-owned"
-      }
-     ]
-    },
-    {
-     "title": "Service options",
-     "items": [
-      {
-       "title": "Outdoor seating",
-       "value": "Has outdoor seating"
-      },
-      {
-       "title": "On-site services",
-       "value": "On-site services available"
-      },
-      {
-       "title": "Takeaway",
-       "value": "Offers takeaway"
-      },
-      {
-       "title": "Dine-in",
-       "value": "Serves dine-in"
-      }
-     ]
-    },
-    {
-     "title": "Highlights",
-     "items": [
-      {
-       "title": "Great coffee",
-       "value": "Serves great coffee"
-      },
-      {
-       "title": "Great tea selection",
-       "value": "Has great tea selection"
-      },
-      {
-       "title": "Sport",
-       "value": "Good for watching sport"
-      }
-     ]
-    },
-    {
-     "title": "Popular for",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Popular for breakfast"
-      },
-      {
-       "title": "Solo dining",
-       "value": "Good for solo dining"
-      }
-     ]
-    },
-    {
-     "title": "Offerings",
-     "items": [
-      {
-       "title": "Coffee",
-       "value": "Serves coffee"
-      },
-      {
-       "title": "Late-night food",
-       "value": "Serves late-night food"
-      },
-      {
-       "title": "Quick bite",
-       "value": "Quick bite"
-      },
-      {
-       "title": "Small plates",
-       "value": "Serves small plates"
-      },
-      {
-       "title": "Vegetarian options",
-       "value": "Serves vegetarian dishes"
-      }
-     ]
-    },
-    {
-     "title": "Dining options",
-     "items": [
-      {
-       "title": "Breakfast",
-       "value": "Serves breakfast"
-      },
-      {
-       "title": "Brunch",
-       "value": "Serves brunch"
-      },
-      {
-       "title": "Seating",
-       "value": "Has seating"
-      }
-     ]
-    },
-    {
-     "title": "Amenities",
-     "items": [
-      {
-       "title": "Wi-Fi",
-       "value": "Has Wi-Fi"
-      }
-     ]
-    },
-    {
-     "title": "Atmosphere",
-     "items": [
-      {
-       "title": "Casual",
-       "value": "Casual"
-      },
-      {
-       "title": "Trendy",
-       "value": "Trendy"
-      }
-     ]
-    },
-    {
-     "title": "Crowd",
-     "items": [
-      {
-       "title": "Family friendly",
-       "value": "Family friendly"
-      },
-      {
-       "title": "Groups",
-       "value": "Good for groups"
-      },
-      {
-       "title": "LGBTQ+ friendly",
-       "value": "LGBTQ+ friendly"
-      }
-     ]
-    },
-    {
-     "title": "Payments",
-     "items": [
-      {
-       "title": "Google Pay",
-       "value": "Accepts Google Pay"
-      },
-      {
-       "title": "NFC mobile payments",
-       "value": "Accepts NFC mobile payments"
-      }
-     ]
-    },
-    {
-     "title": "Children",
-     "items": [
-      {
-       "title": "Good for kids",
-       "value": "Good for kids"
-      },
-      {
-       "title": "Kids' menu",
-       "value": "Has kids' menu"
-      }
-     ]
-    },
-    {
-     "title": "Parking",
-     "items": [
-      {
-       "title": "Free parking lot",
-       "value": "Free parking lot"
-      },
-      {
-       "title": "Free street parking",
-       "value": "Free street parking"
-      }
-     ]
-    },
-    {
-     "title": "Pets",
-     "items": [
-      {
-       "title": "Dogs allowed inside",
-       "value": "Dogs allowed inside"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLecRoytqLPrEhEDbZwrbrN4IG2FPO5WphlhF4E-UaxeuTVw-LY6xid4XcXE45K3feU-9nNvu2HlHpXCl7Q0Lr3AQJldtgH15D97S8cm75YD_udgsg7MXrvTqdVzoY7LyvfP8bWo-CBdxwUc=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcxfdAgZaavjx3yc898IFRfbrCYRR3FNbHHYK8tPpHCW3K6U4hY0-FU1ja6Vn-Abz0XgJ64QDPgIWmlmMLstlCwSyBuM0oqF5wfo74CD45zQrAJo_bSyoQqz976SajvUOr-GPre8_VTa1Y=w163-h92-k-no"
   }
  ]
 }

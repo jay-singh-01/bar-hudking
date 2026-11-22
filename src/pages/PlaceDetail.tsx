@@ -12,7 +12,7 @@ import MiniMap from "../components/MiniMap";
 import EmptyState from "../components/EmptyState";
 import { usePlaces } from "../lib/places";
 import type { Place } from "../lib/types";
-import { approxPriceForTwo, formatINR, isComplete, isHiddenGem, sortPlaces, TYPE_META } from "../lib/discover";
+import { approxPriceForTwo, formatINR, isComplete, isGreatValue, isHiddenGem, priceBand, qualityScore, sortPlaces, TYPE_META } from "../lib/discover";
 import { describeDay, openStatus, todayIndex, WEEKDAY_LABELS } from "../lib/hours";
 import { formatDistance, haversineKm } from "../lib/geo";
 import { directionsUrl, googleMapsUrl, googleReviewsUrl, uberUrl } from "../lib/maps";
@@ -80,7 +80,8 @@ function HeroPhoto({ place }: { place: Place }) {
     };
   }, []);
 
-  const lowRes = place.photo?.startsWith("/photos/");
+  // Small inline thumbnails live in /photos/; full self-hosted photos in /photos/g/.
+  const lowRes = place.photo?.startsWith("/photos/") && !place.photo.startsWith("/photos/g/");
   return (
     <div ref={ref} className="absolute inset-0 will-change-transform">
       {lowRes ? (
@@ -202,6 +203,29 @@ export default function PlaceDetail() {
     return sortPlaces(sameType.length >= 4 ? sameType : close, "recommended", { ...ctx, coords: place }, "").slice(0, 10);
   }, [index, place, ctx]);
 
+  // Similar places anywhere in the city: same kind of place, shared cuisine
+  // and features, similar price — ranked by how alike they are and how good.
+  const similar = useMemo(() => {
+    if (!index || !place) return [];
+    const nearbyIds = new Set(nearby.map((p) => p.id));
+    const band = priceBand(place);
+    const cuisines = new Set(place.cuisine ?? []);
+    const features = new Set(place.features ?? []);
+    return index.places
+      .filter((p) => p.id !== place.id && !nearbyIds.has(p.id) && isComplete(p) && !p.status && !ctx.hiddenIds.has(p.id))
+      .map((p) => {
+        let s = p.type === place.type ? 2 : 0;
+        s += Math.min(2, (p.cuisine ?? []).filter((c) => cuisines.has(c)).length);
+        s += Math.min(1.5, (p.features ?? []).filter((f) => features.has(f)).length * 0.3);
+        if (band && priceBand(p) === band) s += 1;
+        return { p, s: s + (qualityScore(p) - 4) * 2 };
+      })
+      .filter((x) => x.s >= 3)
+      .sort((a, b) => b.s - a.s)
+      .slice(0, 10)
+      .map((x) => x.p);
+  }, [index, place, nearby, ctx.hiddenIds]);
+
   if (error) return <EmptyState icon="refresh" title="Couldn't load places" message={error} />;
   if (!index) return <div className="skeleton h-72 w-full" />;
   if (!place) {
@@ -251,7 +275,7 @@ export default function PlaceDetail() {
           <p className="text-[11px] font-semibold tracking-[0.16em] text-white/75 uppercase">
             {meta.label}
             {place.cuisine?.length ? ` · ${place.cuisine.slice(0, 2).join(", ")}` : ""}
-            {isHiddenGem(place) ? " · Hidden gem" : ""}
+            {isHiddenGem(place) ? " · Hidden gem" : isGreatValue(place) ? " · Great value" : ""}
           </p>
           <h1 className="font-display mt-1 text-[34px] leading-[1.05] font-semibold text-white">{place.name}</h1>
           <p className="mt-1.5 text-sm text-white/75">
@@ -442,6 +466,16 @@ export default function PlaceDetail() {
           <Block title="Also around here">
             <div className="no-scrollbar -mx-4 flex gap-3 overflow-x-auto px-4">
               {nearby.map((p) => (
+                <PlaceTile key={p.id} place={p} coords={ctx.coords} />
+              ))}
+            </div>
+          </Block>
+        )}
+
+        {similar.length > 0 && (
+          <Block title="You might also like">
+            <div className="no-scrollbar -mx-4 flex gap-3 overflow-x-auto px-4">
+              {similar.map((p) => (
                 <PlaceTile key={p.id} place={p} coords={ctx.coords} />
               ))}
             </div>

@@ -2,10 +2,70 @@
  "q": "best restaurants in BTM Layout Bangalore",
  "ll": "@12.9166,77.6101,14z",
  "engine": "google_maps",
- "fetchedAt": "2026-10-04T16:42:07.438Z",
+ "fetchedAt": "2026-11-22T08:40:03.042Z",
  "results": [
   {
    "position": 1,
+   "place_id": "ChIJTXf4zPQVrjsR1ByzpbQiQwY",
+   "data_id": "0x3bae15f4ccf8774d:0x64322b4a5b31cd4",
+   "title": "Olive Street Food Cafe - Btm Layout",
+   "address": "17th Main Rd, BTM 2nd Stage, MCHS Colony, BTM Layout 2nd Stage, BTM Layout, Bengaluru, Karnataka 560076",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "087144 40921",
+   "rating": 4.6,
+   "reviews": 11671,
+   "gps_coordinates": {
+    "latitude": 12.9139165,
+    "longitude": 77.6104632
+   },
+   "type": "Cafe",
+   "types": [
+    "Cafe"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11:30 PM",
+   "open_hours": {
+    "sunday": "11 AM–11:30 PM",
+    "monday": "11 AM–11:30 PM",
+    "tuesday": "11 AM–11:30 PM",
+    "wednesday": "11 AM–11:30 PM",
+    "thursday": "11 AM–11:30 PM",
+    "friday": "11 AM–11:30 PM",
+    "saturday": "11 AM–11:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–11:30 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeaJx-YuTsKy-6V3eYXcM2sI5_MDqOnis1Rg-UIMuWfWnvyt7aOtxU-vJ9iqyfeM7Kz40KE62mwXRU_LWVtTF-AeVTJMeVG_e3isLnlqP-fzyj65691TkQnCIRIkbGDiMYi32M=w123-h92-k-no"
+  },
+  {
+   "position": 2,
    "place_id": "ChIJTTQvLiQVrjsRFEhwVO4siiU",
    "data_id": "0x3bae15242e2f344d:0x258a2cee54704814",
    "title": "STORIES BREWERY & KITCHEN",
@@ -16,7 +76,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "080 4680 9326",
    "rating": 4.4,
-   "reviews": 8966,
+   "reviews": 9095,
    "website": "http://www.storiesbrewery.com/",
    "domain": "storiesbrewery.com",
    "gps_coordinates": {
@@ -28,19 +88,27 @@
     "Brewpub"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 1 am",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "12 pm–1 am",
-    "monday": "12 pm–1 am",
-    "tuesday": "12 pm–1 am",
-    "wednesday": "12 pm–1 am",
-    "thursday": "12 pm–1 am",
-    "friday": "Closed",
-    "saturday": "12 pm–1 am"
+    "sunday": "12 PM–1 AM",
+    "monday": "12 PM–1 AM",
+    "tuesday": "12 PM–1 AM",
+    "wednesday": "12 PM–1 AM",
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/stories-brewery-kitchen-btm-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_hdw92XdUBLBhrcd5SHtIz5XX9NkFUiG-AuCELvF75vPjsb9DPKcFwvU_gy221zKbU4ST5GEx2QzvQiYzm3k5Ix037wFV-fUWbtTLwHdMZhVeI9wDQ%3D",
-    "source": "district.in"
+    "link": "https://www.zomato.com/bangalore/stories-brewery-kitchen-btm-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -61,10 +129,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOJPCRox7cGQLnlVkSX46YXVETYJQNAvt4CgQRh2cJFeYn554S4fwkkNV5oqm3oLkzukx0_2FYTNGkGgLAAro5waPx7XeHPSkCNHO1FeadmpZYtmp_EN39uSg2TGK900ak94MD55Q=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcCq3jfdRcjujQMQK2uSYHwSbcgq6ZzhTA3fV25eeBDa7SSZZyaehOi1jO7R8Nt4c2juvP3OlZ20ORbG6Rnde1SlCSJpvkIW3JBXXFDD15BKgSiMliwyS42WzkPJTek70tImuo8lA=w138-h92-k-no"
   },
   {
-   "position": 2,
+   "position": 3,
    "place_id": "ChIJq6f21AMVrjsRO1dHggLeXYQ",
    "data_id": "0x3bae1503d4f6a7ab:0x845dde028247573b",
    "title": "AB's - Absolute Barbecues | BTM Layout, Bangalore",
@@ -75,7 +143,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "073373 83765",
    "rating": 4.2,
-   "reviews": 24661,
+   "reviews": 24715,
    "website": "https://www.absolutebarbecues.com/best-bbq-grill-restaurant-near-me/bangalore/btm-layout",
    "domain": "absolutebarbecues.com",
    "gps_coordinates": {
@@ -89,16 +157,24 @@
     "Dessert restaurant"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 11:30 pm",
+   "hours": "Open · Closes 4:30 PM · Reopens 6:30 PM",
    "open_hours": {
-    "sunday": "11:30 am–4:30 pm, 6:30–11:30 pm",
-    "monday": "11:30 am–4:30 pm, 6:30–11:30 pm",
-    "tuesday": "11:30 am–4:30 pm, 6:30–11:30 pm",
-    "wednesday": "11:30 am–4:30 pm, 6:30–11:30 pm",
-    "thursday": "11:30 am–4:30 pm, 6:30–11:30 pm",
-    "friday": "11:30 am–4:30 pm, 6:30–11:30 pm",
-    "saturday": "11:30 am–4:30 pm, 6:30–11:30 pm"
+    "sunday": "11:30 AM–4:30 PM, 6:30–11:30 PM",
+    "monday": "11:30 AM–4:30 PM, 6:30–11:30 PM",
+    "tuesday": "11:30 AM–4:30 PM, 6:30–11:30 PM",
+    "wednesday": "11:30 AM–4:30 PM, 6:30–11:30 PM",
+    "thursday": "11:30 AM–4:30 PM, 6:30–11:30 PM",
+    "friday": "11:30 AM–4:30 PM, 6:30–11:30 PM",
+    "saturday": "11:30 AM–4:30 PM, 6:30–11:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:30 AM–4:30 PM, 6:30–11:30 PM"
+    }
+   ],
    "reservation": {
     "link": "https://www.absolutebarbecues.com/bangalore/btm-layout",
     "source": "absolutebarbecues.com"
@@ -118,10 +194,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmPTagY8ImUFe5I6pAbR4VgKb3_zwp3fg8LQStR02C5-aciaHexInbqeoZJ5ka8hz3XNNycG1RD1s-4EHIp36G3c2_SNl_zFqU_aC1UvWnTzQFF7g3AQjaqqFcaeoikSIXT-VxI=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfyDd9N5NJlqHqjqmhrkIORJDanqUPcK73T2U9uiqrBh2MFhOGAwH_IDB3ecnm3NrHNnhgHIf2g8KNj0HqxdjCnpVZyxn8XmtFTlM7PB2aVb-bn0UGk9y3WqgXGyFagW5-N5fwr=w122-h92-k-no"
   },
   {
-   "position": 3,
+   "position": 4,
    "place_id": "ChIJQ0jOW7YVrjsRN2VuafAqN1w",
    "data_id": "0x3bae15b65bce4843:0x5c372af0696e6537",
    "title": "Castle Multi Cuisine Restaurant",
@@ -131,7 +207,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "090358 20137",
    "rating": 4.5,
-   "reviews": 2931,
+   "reviews": 2962,
    "website": "https://www.castlerestaurants.in/",
    "domain": "castlerestaurants.in",
    "gps_coordinates": {
@@ -147,18 +223,26 @@
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 12:45 am",
+   "hours": "Open · Closes 12:45 AM",
    "open_hours": {
-    "sunday": "12 pm–12:45 am",
-    "monday": "12 pm–12:45 am",
-    "tuesday": "12 pm–12:45 am",
-    "wednesday": "12 pm–12:45 am",
-    "thursday": "12 pm–12:45 am",
-    "friday": "12 pm–12:45 am",
-    "saturday": "12 pm–12:45 am"
+    "sunday": "12 PM–12:45 AM",
+    "monday": "12 PM–12:45 AM",
+    "tuesday": "12 PM–12:45 AM",
+    "wednesday": "12 PM–12:45 AM",
+    "thursday": "12 PM–12:45 AM",
+    "friday": "12 PM–12:45 AM",
+    "saturday": "12 PM–12:45 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12:45 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://reserve.zuyyu.com/castle-multi-cuisine-restaurant?rwg_token=AE37R_iumSte_YLV8l8R5oPWbYydAdaUKrCI7F2Bv2D29DEKlBUEcV3GVCG0j9hWK19_61kFPPgr9WH9RmA5GPcrFsJW86sXPL9RPl3psm6NXVjQyrVMNgU%3D",
+    "link": "https://reserve.zuyyu.com/castle-multi-cuisine-restaurant?rwg_token=ALcMQYZAi2EOcgWGRU0y05A8JW46Zt92mHria6UiNJzlr0Z8hYCA_P_4QkdzaEEtqX4ecj27m7v--nstNdimBiwWbz9nuzk5E_pWqecaD30orgHxi1Rdz7Y%3D",
     "source": "zuyyu.com"
    },
    "extensions": [
@@ -184,10 +268,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOsQKX2XNvbFbShw2rWrfn_yv1h4UHYMl_AsVDfY78NW1VxfN70nWY2j62TyUdmuc2a5mqcYHl9HTObnTziJNBnt8mWgMJWm4jTin32J1bua0TeYLUqi_pu2X_ugNspCLq4jBHR=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLexLCgOu15oybvqGGXN9dlEbzamdp3kSn-BxMM426dUq6uuD-3MO8SAUKXF4xOOpFPBN2O5G9DIENkHfozti8uhNQQruMBkm8bso_DS8F5X_VpazFkprNaLnCenbAttkmjeP49b=w138-h92-k-no"
   },
   {
-   "position": 4,
+   "position": 5,
    "place_id": "ChIJB_48idsVrjsRbhJxwsGW6vE",
    "data_id": "0x3bae15db893cfe07:0xf1ea96c1c271126e",
    "title": "The Watering Hole - BTM Layout Bangalore",
@@ -197,7 +281,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "095135 50412",
    "rating": 4.2,
-   "reviews": 1488,
+   "reviews": 1510,
    "website": "https://www.facebook.com/thewateringholebtm/",
    "domain": "facebook.com",
    "gps_coordinates": {
@@ -215,19 +299,27 @@
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 12 am",
+   "hours": "Open · Closes 12 AM",
    "open_hours": {
-    "sunday": "11 am–12 am",
-    "monday": "11 am–12 am",
-    "tuesday": "11 am–12 am",
-    "wednesday": "11 am–12 am",
-    "thursday": "11 am–12 am",
-    "friday": "11 am–12 am",
-    "saturday": "11 am–12 am"
+    "sunday": "11 AM–12 AM",
+    "monday": "11 AM–12 AM",
+    "tuesday": "11 AM–12 AM",
+    "wednesday": "11 AM–12 AM",
+    "thursday": "11 AM–12 AM",
+    "friday": "11 AM–12 AM",
+    "saturday": "11 AM–12 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–12 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/the-watering-hole-btm-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jiysA4QGK4nKnsRw-eBEDZjfNZOQGX5JExQiKTR8XLg1fVh5_ygOAO7Dx8de9ZVvoe5woctfh9IXXG17Shol9jsNZK_SZS_EB4NcGLTtYevGFxZ98%3D",
-    "source": "district.in"
+    "link": "https://www.zomato.com/bangalore/the-watering-hole-btm-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -248,10 +340,128 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOABTv4jFV57BtChx1QYWbQq_si2Cc6diZ3FH26rAEpLZJPeaC_9Iisnkc_1a8z0Vu3oUTSUoC87FuJk-RSnDzozYlgSHWZwmMTye3QsYNG6on1S0mp6ucfnDwzVXBR86iRoKE=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdTdvbn6SwCojjEKpILVxxyChMbxSzG7Cu0WxOlL1lYuoCVifMXMtmSYvrZ2GYUSiH8ltWncUew7gj4Gdk6XY2L1xNRBptZfkF-ELC9nYNNoFCK8iAXdFSOhOxJkYbOVdI7xFs=w163-h92-k-no"
   },
   {
-   "position": 5,
+   "position": 6,
+   "place_id": "ChIJy6UfUwAVrjsRn-uoVoKDi9A",
+   "data_id": "0x3bae1500531fa5cb:0xd08b838256a8eb9f",
+   "title": "Cafe Leo",
+   "address": "805/A, Mico employees, 7th Cross Rd, btm 2nd stage, nirmana sangha layout, Bengaluru, Karnataka 560076",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "rating": 4.8,
+   "reviews": 372,
+   "gps_coordinates": {
+    "latitude": 12.9139895,
+    "longitude": 77.6089011
+   },
+   "type": "Restaurant",
+   "types": [
+    "Restaurant",
+    "Chinese restaurant",
+    "Coffee shop",
+    "Continental restaurant",
+    "Indian restaurant",
+    "Steak house"
+   ],
+   "highlights": [
+    "Identifies as women-owned"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
+   "open_hours": {
+    "sunday": "12:30 PM–12 AM",
+    "monday": "6:30 PM–12 AM",
+    "tuesday": "1 PM–12 AM",
+    "wednesday": "1 PM–12 AM",
+    "thursday": "1 PM–12 AM",
+    "friday": "1 PM–12 AM",
+    "saturday": "1 PM–12 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "1 PM–12 AM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Assistive hearing loop",
+       "value": "Does not have assistive hearing loop"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "No wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeAeaA7WKf4Pd9uIaYtT9cWk3fbS5FkkoDDJhhVxW5qJ7MJN5DohWfOI79eeo6DjrMuKIYI6ZMvD9z4vXTgd7SG6ipiUEHL9KR8WeUlOE9B1gRZppPTgGY77todigN8lyBojo4vqQ=w122-h92-k-no"
+  },
+  {
+   "position": 7,
+   "place_id": "ChIJb4XRV_EVrjsRlaWd2vuPxhs",
+   "data_id": "0x3bae15f157d1856f:0x1bc68ffbda9da595",
+   "title": "Khukri",
+   "address": "114, ND, Fusion Mall, 73/74/113, 16th Main Rd, BTM 2nd Stage, Kuvempu Nagar, 2nd State, BTM Layout, Bengaluru, Karnataka 560076",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "063669 32998",
+   "rating": 4.5,
+   "reviews": 333,
+   "website": "https://khukri.co.in/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleAPyPppleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAad7R0OnmOurjE0rPiyyWMgIcATvjRFBafexSYrzjULV7Bl6pen8lGm12nog2g_aem_dD_yO-JfEEkDBCEUP-KngQ",
+   "domain": "khukri.co.in",
+   "gps_coordinates": {
+    "latitude": 12.9158031,
+    "longitude": 77.61028999999999
+   },
+   "type": "Nepalese restaurant",
+   "types": [
+    "Nepalese restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "12:30–11 PM",
+    "monday": "Closed",
+    "tuesday": "12:30–10:30 PM",
+    "wednesday": "12:30–10:30 PM",
+    "thursday": "12:30–10:30 PM",
+    "friday": "12:30–11 PM",
+    "saturday": "12:30–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12:30–11 PM"
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfM7RSqJAyKjMVSmpj1yDmVfGIfoSQgNS4bIG9Prs5yHlAeQ08piBYbrB57X7NwVkb7oOfjOSHGc2wl-rZaATW8AcTtPat9Gosv9KiqLWEEwKfpAKFFqgmQlCd8XqxFQ6q4YrA3TGR4RHuT=w163-h92-k-no"
+  },
+  {
+   "position": 8,
    "place_id": "ChIJF0k5SusVrjsR8yi9W0sdsS0",
    "data_id": "0x3bae15eb4a394917:0x2db11d4b5bbd28f3",
    "title": "The Legends",
@@ -274,243 +484,78 @@
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 12:30 am",
+   "hours": "Open · Closes 12:30 AM",
    "open_hours": {
-    "sunday": "11 am–12:30 am",
-    "monday": "11 am–12:30 am",
-    "tuesday": "11 am–12:30 am",
-    "wednesday": "11 am–12:30 am",
-    "thursday": "11 am–12:30 am",
-    "friday": "11 am–12:30 am",
-    "saturday": "11 am–12:30 am"
+    "sunday": "11 AM–12:30 AM",
+    "monday": "11 AM–12:30 AM",
+    "tuesday": "11 AM–12:30 AM",
+    "wednesday": "11 AM–12:30 AM",
+    "thursday": "11 AM–12:30 AM",
+    "friday": "11 AM–12:30 AM",
+    "saturday": "11 AM–12:30 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–12:30 AM"
+    }
+   ],
    "reservation": {
     "link": "https://www.swiggy.com/restaurants/the-legends-btm-layout-koramangala-bangalore-1240722/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
     "source": "swiggy.com"
    },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMNPQRR2ygCGqPsnujK7WAUzpt_Dm3qZzEPTpf4otTlImlp7C4gSDmrUYJ9jIfglqPtnuA_0kg9yO_ojiAh7wBDDSJUzd3HBR0uDPWXj8ZH48IagnzWRqpwfiNPGxVzWxypW1hRu1koE-5B=w122-h92-k-no"
-  },
-  {
-   "position": 6,
-   "place_id": "ChIJ96qrVtoVrjsRhND9ZkxHEVw",
-   "data_id": "0x3bae15da56abaaf7:0x5c11474c66fdd084",
-   "title": "Narmada Restaurant Bannerghatta",
-   "address": "No. 193/4A, 193/4B, Bannerghatta Rd, NS Palya, BTM Layout 2nd Stage, BTM Layout, Bengaluru, Karnataka 560076",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "097430 00923",
-   "rating": 4.4,
-   "reviews": 1072,
-   "gps_coordinates": {
-    "latitude": 12.9114889,
-    "longitude": 77.6001472
-   },
-   "type": "Andhra restaurant",
-   "types": [
-    "Andhra restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 2 am",
-   "open_hours": {
-    "sunday": "11 am–2 am",
-    "monday": "11 am–2 am",
-    "tuesday": "11 am–2 am",
-    "wednesday": "11 am–2 am",
-    "thursday": "11 am–2 am",
-    "friday": "11 am–2 am",
-    "saturday": "11 am–2 am"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/narmada-chain-of-restaurants-btm-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jH4TzmYMNT6_qCt0FMGsr43srx9hslAkdHbSiDjH6tj2MuxeK4kyavs8uqME8KWn7dpI-Q1uyEpFhszoB92xnZZ5Me7BCk5xS9MhaHBreoiofP_GQ%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmO0xfodQGzNRRPmp9FmfK3PhPubBwGaWCjBByvL38-7CFtoZ0xJiivEjBHU8apjGRDp-QqyLZ83LMATlY6vXXk3xy00KWoquUcjFvUApXOihfPwkHH32p8LTU0MBaaLQ6utt_qr3ZipTUoX=w122-h92-k-no"
-  },
-  {
-   "position": 7,
-   "place_id": "ChIJPwnkPgAVrjsRFL8SEOCCru4",
-   "data_id": "0x3bae15003ee4093f:0xeeae82e01012bf14",
-   "title": "Manbhavan Premium Thali Restaurant",
-   "address": "3rd Floor, food court, Vega City Mall Rd, Dollar Layout, BTM Layout 2nd Stage, BTM Layout, Bengaluru, Karnataka 560076",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "078928 07172",
-   "rating": 4.8,
-   "reviews": 1800,
-   "website": "https://www.manbhavanthali.com/",
-   "domain": "manbhavanthali.com",
-   "gps_coordinates": {
-    "latitude": 12.9077172,
-    "longitude": 77.60110929999999
-   },
-   "type": "Rajasthani Restaurant",
-   "types": [
-    "Rajasthani Restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 11 pm · Opens 12 pm Mon",
-   "open_hours": {
-    "sunday": "12–11 pm",
-    "monday": "12–11 pm",
-    "tuesday": "12–11 pm",
-    "wednesday": "12–11 pm",
-    "thursday": "12–11 pm",
-    "friday": "12–11 pm",
-    "saturday": "12–11 pm"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/manbhavan-btm-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_hCxoa5lj6GRNh-SIogqzXedgWBTLJRRqoaBLjlOgMW7qyxToIQGeHnpNAoYqpRILsyw473qGgRRtVjE5z_CriaK_9iquiPkf69JnD8Ot0n4lI_wZA%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmM7fi9VTma4lvkmyKr1DGWZhusRoq8UBh0Ov_U-U9L1r_Qlfc4Q9zt7KGKkBk7grIllhu9VENuRcXr0ea4uCwv2kCbG5riYL8jBv3vKGj0RQ9Etw-KaGDUaHq_UbJjdr3D_lkqt=w122-h92-k-no"
-  },
-  {
-   "position": 8,
-   "place_id": "ChIJUTkjbc4VrjsR4JG1gymOMgE",
-   "data_id": "0x3bae15ce6d233951:0x1328e2983b591e0",
-   "title": "Kailasam Veg Restaurant",
-   "address": "1/100, 20th Main Rd, near Gangothri Circle, Old Madiwala, Maruti Nagar, 1st Stage, BTM 1st Stage, Bengaluru, Karnataka 560029",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "090193 36604",
-   "rating": 4.4,
-   "reviews": 1659,
-   "website": "https://www.instagram.com/kailasam_vegrestaurant?igsh=MXV1bzBycXl5dGY1Nw==",
-   "domain": "instagram.com",
-   "gps_coordinates": {
-    "latitude": 12.9200439,
-    "longitude": 77.6131333
-   },
-   "type": "Vegetarian restaurant",
-   "types": [
-    "Vegetarian restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 12 am",
-   "open_hours": {
-    "sunday": "7 am–12 am",
-    "monday": "7 am–12 am",
-    "tuesday": "7 am–12 am",
-    "wednesday": "7 am–12 am",
-    "thursday": "7 am–12 am",
-    "friday": "7 am–12 am",
-    "saturday": "7 am–12 am"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/kailasam-madiwala-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jveq-aOhCANo7jjPmrYhc_RC6Yl9MozHA8-691hSN1vFAmSirnID4M5qYxZHrWNPDtINqX9e4iATqO25PoiWO-qqmEcO7VuE7vagX9u_Fu5liXMCc%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNa3BDYzJbh83E3Jta8rA3C-aTzT6e6kzvTEGzg12eJtFONpH-NbeF9civIYZv2PTU6p-4v3eDmHiet7VGOXADm3mjnms7-4xhP1_jDpCIC2sTaG_2O1dOX-GHNtMwHnUMy0YZF=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLffgNx9qMyTuYNkKLtApKj7t304s6p8pGrKqhPI6JGHT4-TvL8eemsF8pXXYvPTht3H8OQ7Fxx9sRybaDEUVeuqziZusVkkiAjPSxLXbHoTeHPJ5iSBJtOJjo3gIzLJOiq6c2ScX3O8qEbE=w122-h92-k-no"
   },
   {
    "position": 9,
-   "place_id": "ChIJ-4cl9dEVrjsRPJaFZ4V2J4Y",
-   "data_id": "0x3bae15d1f52587fb:0x862776856785963c",
-   "title": "Jamshedpuriya",
-   "address": "Jamshedpuriya, 7th Main Rd, New Extension, Abbaappa Layout, Stage 2, BTM Layout, Bengaluru, Karnataka 560076",
+   "place_id": "ChIJOceQXH4VrjsRDDsP0A_RQ3A",
+   "data_id": "0x3bae157e5c90c739:0x7043d10fd00f3b0c",
+   "title": "Secret Tadka",
+   "address": "Pillar Number: 117, Jayadeva Metro, 47,Ground Floor, 100 Feet Ring Rd, Vysya Bank Colony, BTM Layout 2nd Stage, Bengaluru, Karnataka 560076",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "073530 95896",
-   "rating": 4.5,
-   "reviews": 198,
+   "rating": 4.9,
+   "reviews": 16,
+   "website": "http://secrettadka.in/",
+   "domain": "secrettadka.in",
    "gps_coordinates": {
-    "latitude": 12.9081588,
-    "longitude": 77.6064712
+    "latitude": 12.9165576,
+    "longitude": 77.602786
    },
    "type": "North Indian restaurant",
    "types": [
-    "North Indian restaurant"
+    "North Indian restaurant",
+    "Bengali restaurant",
+    "Biryani restaurant",
+    "Chinese restaurant",
+    "Fast food restaurant"
    ],
    "highlights": [
     "Identifies as women-owned"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 11 pm · Opens 9 am Mon",
+   "hours": "Open · Closes 11:30 PM",
    "open_hours": {
-    "sunday": "9 am–11 pm",
-    "monday": "9 am–11 pm",
-    "tuesday": "9 am–11 pm",
-    "wednesday": "9 am–11 pm",
-    "thursday": "9 am–11 pm",
-    "friday": "9 am–11 pm",
-    "saturday": "9 am–11 pm"
+    "sunday": "11 AM–11:30 PM",
+    "monday": "11 AM–11:30 PM",
+    "tuesday": "11 AM–11:30 PM",
+    "wednesday": "11 AM–11:30 PM",
+    "thursday": "11 AM–11:30 PM",
+    "friday": "11 AM–11:30 PM",
+    "saturday": "11 AM–11:30 PM"
    },
-   "extensions": [
+   "holiday_hours": [
     {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–11:30 PM"
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOApsQcYb9B5ZGbu4Fl1zgC9cy3c3pyiGc5LTTPQwFvEopxddUN2LXBRhYslZwYdBXGOc_Iyf1LidWgEzRoSFbgZnKz56mkhlQDw_VoYrNTgyDNqzRY4XvHigEQni7kHKmlSRs=w80-h106-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcziaghs_REU7lEu2555OuhmD--Pr7hxHMgSJ_h2hSF09nHPOSyjPO1DVTPrJxvdRokeKSh-fy9S7fbh68YNyZXN0JlCmBqBgUju_RwSncjCSBSc9eva6EMjtTSc0vpo3gXislMOBbVxT_8=w122-h92-k-no"
   },
   {
    "position": 10,
@@ -524,7 +569,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "099029 20892",
    "rating": 4.1,
-   "reviews": 7861,
+   "reviews": 7974,
    "website": "https://punjabiswag.dotpe.in/store/1/delivery",
    "domain": "punjabiswag.dotpe.in",
    "gps_coordinates": {
@@ -548,19 +593,27 @@
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 1 am",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "11 am–1 am",
-    "monday": "11 am–1 am",
-    "tuesday": "11 am–1 am",
-    "wednesday": "11 am–1 am",
-    "thursday": "11 am–1 am",
-    "friday": "11 am–1 am",
-    "saturday": "11 am–1 am"
+    "sunday": "11 AM–1 AM",
+    "monday": "11 AM–1 AM",
+    "tuesday": "11 AM–1 AM",
+    "wednesday": "11 AM–1 AM",
+    "thursday": "11 AM–1 AM",
+    "friday": "11 AM–1 AM",
+    "saturday": "11 AM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/punjabi-swag-btm/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_gPMY6_D1XSVudo-2xtDe8S0MMTWEA9dm7nACdROKyz4a0vPo1eH_8uZWqvZXF_LixlIDM3h_yUhNOsNBapmGHxTX3XYg%3D%3D",
-    "source": "district.in"
+    "link": "https://www.zomato.com/bangalore/punjabi-swag-btm/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -581,7 +634,7 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOADI4-0-OY27AXKSFBzDwJfD8VThy4Qkke9okvHCm28tcZh4q5FcTTg5lH0wASIQottPiFeVTdyz3_8d7T7XJtHjo-8M6YYuaT8rnzn1J-5Qge0pGiPheFVl0HNKo3XcMbs6kI=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLccxrNqU24FcxZvuP8QlFM3295CTJpqbzKpfunnhtPVRS3GVHtcRWntW16_oAsw_7RycMjmyp1VY-V00FoBGhNZ7KIrMlj7uidaGeNnyhSc4RC8OiCPv--Mvq-n9egn0nPJ6Krm=w122-h92-k-no"
   },
   {
    "position": 11,
@@ -593,8 +646,8 @@
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "phone": "081978 36332",
-   "rating": 4.9,
-   "reviews": 85,
+   "rating": 4.8,
+   "reviews": 93,
    "gps_coordinates": {
     "latitude": 12.9139101,
     "longitude": 77.6109321
@@ -605,16 +658,24 @@
     "Fast food restaurant"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 11 pm · Opens 9:30 am Mon",
+   "hours": "Open · Closes 4 PM · Reopens 6:30 PM",
    "open_hours": {
-    "sunday": "9:30 am–4 pm, 6:30–11 pm",
-    "monday": "9:30 am–4 pm, 6:30–11 pm",
-    "tuesday": "9:30 am–4 pm, 6:30–11 pm",
-    "wednesday": "9:30 am–4 pm, 6:30–11 pm",
-    "thursday": "9:30 am–4 pm, 6:30–11 pm",
-    "friday": "9:30 am–4 pm, 6:30–11 pm",
-    "saturday": "9:30 am–4 pm, 6:30–11 pm"
+    "sunday": "9:30 AM–4 PM, 6:30–11 PM",
+    "monday": "9:30 AM–4 PM, 6:30–11 PM",
+    "tuesday": "9:30 AM–4 PM, 6:30–11 PM",
+    "wednesday": "9:30 AM–4 PM, 6:30–11 PM",
+    "thursday": "9:30 AM–4 PM, 6:30–11 PM",
+    "friday": "9:30 AM–4 PM, 6:30–11 PM",
+    "saturday": "9:30 AM–4 PM, 6:30–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9:30 AM–4 PM, 6:30–11 PM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -626,371 +687,57 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMD07kc8mgHQDM-9QX7Kb4Z8LlviheKU-HEMjlAAoiv3c2sHTuz0YFaG8y1V2kT4J7kf28kYKmDOqGRwYP7UR7K7reWepM6jlNrlrMSTtez5dwY3YLzjJCVSaqubm1crrsYT6op=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcSokjuyVNby5CrHTJm8CE-NUbJEHuaMeyxPjZfNTe6xJdKl_QZzsoPfL6nLk359AFrGmKw3ZqMKYCO6s8C1oK2nl092K8RLHk9GG3KWNc_f0sSjhfSCcj0FR7nEE8pEcP1Yygt=w163-h92-k-no"
   },
   {
    "position": 12,
-   "place_id": "ChIJObrubB0VrjsRkQaU_zFRhnk",
-   "data_id": "0x3bae151d6ceeba39:0x79865131ff940691",
-   "title": "Kababish Family Restaurant",
-   "address": "WJ54+QH2, 7th Main Rd, New Extension, Mahadeshwara Nagar, Stage 2, BTM Layout, Bengaluru, Karnataka 560076",
+   "place_id": "ChIJ-4cl9dEVrjsRPJaFZ4V2J4Y",
+   "data_id": "0x3bae15d1f52587fb:0x862776856785963c",
+   "title": "Jamshedpuriya",
+   "address": "Jamshedpuriya, 7th Main Rd, New Extension, Abbaappa Layout, Stage 2, BTM Layout, Bengaluru, Karnataka 560076",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "080507 32123",
-   "rating": 4,
-   "reviews": 1625,
-   "is_unclaimed_listing": true,
-   "gps_coordinates": {
-    "latitude": 12.9093796,
-    "longitude": 77.60640409999999
-   },
-   "type": "Kerala restaurant",
-   "types": [
-    "Kerala restaurant",
-    "Middle Eastern restaurant",
-    "Mughlai restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 12 am",
-   "open_hours": {
-    "sunday": "12 pm–12 am",
-    "monday": "12 pm–12 am",
-    "tuesday": "12 pm–12 am",
-    "wednesday": "12 pm–12 am",
-    "thursday": "12 pm–12 am",
-    "friday": "12 pm–12 am",
-    "saturday": "12 pm–12 am"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNpj5DR3CDvUBXgR2c3n-ksel9afNeWzJEgvFiXTeSHWdAZlECKdt-0sM8PH90MZhbsCS8gm2yjl8cv-qkuPTc7_4kzL9ZqtTX5QHxWLT95ZQ0nHSQmkVYjvtl6rnWjRI4rQs3t=w122-h92-k-no"
-  },
-  {
-   "position": 13,
-   "place_id": "ChIJ3QZxKf8UrjsRaQHjD8WJq-g",
-   "data_id": "0x3bae14ff297106dd:0xe8ab89c50fe30169",
-   "title": "Muthashy's Restaurant",
-   "address": "3/1 1st main 2nd cross maruthi Nagar, Madiwala, Bengaluru, Karnataka 560068",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "098441 62560",
-   "rating": 4.1,
-   "reviews": 6777,
-   "gps_coordinates": {
-    "latitude": 12.9266082,
-    "longitude": 77.6157719
-   },
-   "type": "Kerala restaurant",
-   "types": [
-    "Kerala restaurant",
-    "Breakfast restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 12 am",
-   "open_hours": {
-    "sunday": "8 am–12 am",
-    "monday": "8 am–12 am",
-    "tuesday": "8 am–12 am",
-    "wednesday": "8 am–12 am",
-    "thursday": "8 am–12 am",
-    "friday": "8 am–12 am",
-    "saturday": "8 am–12 am"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMFIb3rHkR0BKwaboiq3ZkSy024pCMwkwUen6gxGbe05PTwECFt105F0mPuwOq7l3QPwyi7LyGhXW1gQT1Tn2IVdNfOmqHp5SL27rTuiHjERJOFuiJGPoYZtKUQJNc7EKbtcXKS=w80-h106-k-no"
-  },
-  {
-   "position": 14,
-   "place_id": "ChIJbSEJGfwUrjsRfESfRwKnsDo",
-   "data_id": "0x3bae14fc1909216d:0x3ab0a702479f447c",
-   "title": "New Friends pub and Restaurant",
-   "address": "Door No:12/11, 20th Main Rd, Jay Bheema Nagar, 1st Stage, BTM 1st Stage, Bengaluru, Karnataka 560068",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080 2678 4129",
-   "rating": 4.1,
-   "reviews": 3265,
-   "gps_coordinates": {
-    "latitude": 12.916815,
-    "longitude": 77.6123784
-   },
-   "type": "Gastropub",
-   "types": [
-    "Gastropub"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 11 pm · Opens 11 am Mon",
-   "open_hours": {
-    "sunday": "11 am–11 pm",
-    "monday": "11 am–11 pm",
-    "tuesday": "11 am–11 pm",
-    "wednesday": "11 am–11 pm",
-    "thursday": "11 am–11 pm",
-    "friday": "11 am–11 pm",
-    "saturday": "11 am–11 pm"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      },
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMJXxdbGyIuoJUFP5JMzvUkdsE8cbYMExQVRU_NVjmIMn0WdNcM-QnLpu7uqC_31kdkXwK-0b6MpjpYa8nQVsf9j6m4rOMwO3HRT-duY5GZITYStu2WeQC42_gcSXBVgHeeo7Q=w117-h92-k-no"
-  },
-  {
-   "position": 15,
-   "place_id": "ChIJ6bOUREcVrjsRybqb9aqfYR4",
-   "data_id": "0x3bae15474494b3e9:0x1e619faaf59bbac9",
-   "title": "Fire fly restaurant",
-   "address": "Kodichikkanahalli Main Rd, BTM Layout III Stage, BTM Layout 2nd Stage, 7th stage, Bengaluru, Karnataka 560076",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "074063 29431",
-   "rating": 4.9,
-   "reviews": 82,
-   "gps_coordinates": {
-    "latitude": 12.8978077,
-    "longitude": 77.61432889999999
-   },
-   "type": "Chinese noodle restaurant",
-   "types": [
-    "Chinese noodle restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 10:30 pm · Opens 1 pm Mon",
-   "open_hours": {
-    "sunday": "1–10:30 pm",
-    "monday": "1–10:30 pm",
-    "tuesday": "1–10:30 pm",
-    "wednesday": "1–10:30 pm",
-    "thursday": "1–10:30 pm",
-    "friday": "1–10:30 pm",
-    "saturday": "1–10:30 pm"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/fire-fly-restaurant-1-bommanahalli-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_igYoDg0-F7_y5aGbMqsM2ustR40t68fA1LlsKf6p8cmrWZV2k9JZ_t1hJB63ktKEQ_byfkswLnKvEhYwgDUqAPpQfI0oKwRAdnoAiW8uEzkPiT5Bo%3D",
-    "source": "district.in"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOFDOna7mmHQl3pgbMe1JJhyL8fy6LVr_6k9oYyCRJ6FcVWh4W_m2rxnzOgtlxT3_dHS0O67uVHcj36q71JUHrTqVo3Pa7xvBKcDwibDJB6gkWrVA9nG2jFOZBor-T9gLkTmm_x=w122-h92-k-no"
-  },
-  {
-   "position": 16,
-   "place_id": "ChIJM2AYVLQVrjsRBQxslRJvmVU",
-   "data_id": "0x3bae15b454186033:0x55996f12956c0c05",
-   "title": "COORG STYLE PORK CORNER B T M",
-   "address": "168, 7th Main Rd, NS Palya, BTM Layout 2nd Stage, BTM Layout, Bengaluru, Karnataka 560076",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "098457 13893",
-   "rating": 4.9,
-   "reviews": 692,
-   "gps_coordinates": {
-    "latitude": 12.9060943,
-    "longitude": 77.60592199999999
-   },
-   "type": "Karnataka restaurant",
-   "types": [
-    "Karnataka restaurant",
-    "Takeout restaurant",
-    "Non Vegetarian Restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm Mon",
-   "open_hours": {
-    "sunday": "Closed",
-    "monday": "12–10:45 pm",
-    "tuesday": "12–10:45 pm",
-    "wednesday": "12–10:45 pm",
-    "thursday": "12–10:45 pm",
-    "friday": "12–10:45 pm",
-    "saturday": "12–10:45 pm"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOj5nMjfRzR-QDIIn15RU6pokHkyykTDpU-N3tHU3xxA3-bCf2Qkh3f7eq_e_aIopFjN13Z3BAptsYCsDWdGN96r57u3SfMi9-vl5rq63PVUI1oZPH3tO6yXjTWX9I9wwB_IUuaPDpaIM0f=w122-h92-k-no"
-  },
-  {
-   "position": 17,
-   "place_id": "ChIJq9vDfwAVrjsRmI7oo0vLnJc",
-   "data_id": "0x3bae15007fc3dbab:0x979ccb4ba3e88e98",
-   "title": "Mykos Craft Kitchen & Bar",
-   "address": "SRK Towers, 448/338, Bannerghatta Rd, Krishnaraju Layout, Amalodbhavi Nagar, Bilekahalli, Bengaluru, Karnataka 560076",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "072044 70378",
+   "phone": "073530 95896",
    "rating": 4.5,
-   "reviews": 6465,
-   "website": "https://www.mykosbangalore.com/",
-   "domain": "mykosbangalore.com",
+   "reviews": 201,
    "gps_coordinates": {
-    "latitude": 12.8975741,
-    "longitude": 77.5996845
+    "latitude": 12.9081588,
+    "longitude": 77.6064712
    },
-   "type": "Continental restaurant",
+   "type": "North Indian restaurant",
    "types": [
-    "Continental restaurant",
-    "Bar",
-    "Dance restaurant",
-    "Pub",
-    "Restaurant"
+    "North Indian restaurant"
+   ],
+   "highlights": [
+    "Identifies as women-owned"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 12:30 am",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "sunday": "12 pm–12:30 am",
-    "monday": "12 pm–12:30 am",
-    "tuesday": "12 pm–12:30 am",
-    "wednesday": "12 pm–12:30 am",
-    "thursday": "12 pm–12:30 am",
-    "friday": "12 pm–12:30 am",
-    "saturday": "12 pm–12:30 am"
+    "sunday": "9 AM–11 PM",
+    "monday": "9 AM–11 PM",
+    "tuesday": "9 AM–11 PM",
+    "wednesday": "9 AM–11 PM",
+    "thursday": "9 AM–11 PM",
+    "friday": "9 AM–11 PM",
+    "saturday": "9 AM–11 PM"
    },
-   "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/mykos-bannerghatta-road-south-bengaluru-692407",
-    "source": "eazydiner.com"
-   },
-   "extensions": [
+   "holiday_hours": [
     {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Assistive hearing loop",
-       "value": "Does not have assistive hearing loop"
-      },
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      }
-     ]
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–11 PM"
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOf-XhABwbwwLE9r1tZWAwJ3TDW8JPVIL4JcmQTnKEY2XJ45fvfvf2QlMOAeZdeEFCdpjaMxIZ3YhYQRrf9xrZKaNkB-wAZ0TimLBYRGhvzGrIRtQa8gKtSheqXqW7JMIJm6jyX=w115-h92-k-no"
-  },
-  {
-   "position": 18,
-   "place_id": "ChIJM5lBrOEVrjsRBIYtnbg2Bd0",
-   "data_id": "0x3bae15e1ac419933:0xdd0536b89d2d8604",
-   "title": "Sharief Bhai - Biryani & Mandi | BTM",
-   "address": "Shop 320, 7th Main Rd, BTM Layout 2nd Stage, BTM Layout, Bengaluru, Karnataka 560076",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080957 52222",
-   "rating": 4.3,
-   "reviews": 1565,
-   "website": "https://www.shariefbhai.com/",
-   "domain": "shariefbhai.com",
-   "gps_coordinates": {
-    "latitude": 12.9143009,
-    "longitude": 77.6063365
-   },
-   "type": "Biryani restaurant",
-   "types": [
-    "Biryani restaurant",
-    "Kebab shop",
-    "Shawarma restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 12 am",
-   "open_hours": {
-    "sunday": "11:30 am–12 am",
-    "monday": "11:30 am–12 am",
-    "tuesday": "11:30 am–12 am",
-    "wednesday": "11:30 am–12 am",
-    "thursday": "11:30 am–12 am",
-    "friday": "11:30 am–12 am",
-    "saturday": "11:30 am–12 am"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/sharief-bhai-biryani-btm-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_j4F_W3Ppxo9kXfMiypZjSHSvxUimUtv9xGrZygzeedP5NdVhBhUEkG75bN8SJtIk1jUZFFamT1dicC_2n5_q75Lq4JmeaNdYsJyZU2VBgr1JGlybU%3D",
-    "source": "district.in"
-   },
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
       {
-       "title": "Assistive hearing loop",
-       "value": "Has assistive hearing loop"
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
       },
       {
        "title": "Wheelchair-accessible entrance",
@@ -1007,62 +754,185 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOQD5r_QMwvCerTBnYdJ2LXZu6vaiTPAbzJOmjJdgsVyvW8HLe4hsqUHjMdEZzOb-1qhCjT-Ct3AChCPyj6D2Yn8xfV1IBRh-YrcOhQautXtrSJKMvMGYezeRNv5fgjupWabZR4=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeYTvTfM9MK2rEx8j_f8OktFFFMz4yXv-XQDL6mNJ4ALjZn_7hpj7ji2HlQq9e-FyVQmBXbsMG8rxv47Jk4SpMh8k6ve6psxVbC9bY_tleULNrOrJZ4LhH7sPpyX6Qnrh_oY5w=w80-h106-k-no"
   },
   {
-   "position": 19,
-   "place_id": "ChIJBcNVkXkVrjsRkaoetbuuUrs",
-   "data_id": "0x3bae15799155c305:0xbb52aebbb51eaa91",
-   "title": "Castle Restaurant",
-   "address": "11/7, Maruti nagar, 1st Cross Rd, Zuzuvadi, Madiwala, Bengaluru, Karnataka 560068",
+   "position": 13,
+   "place_id": "ChIJ6bOUREcVrjsRybqb9aqfYR4",
+   "data_id": "0x3bae15474494b3e9:0x1e619faaf59bbac9",
+   "title": "Fire fly restaurant",
+   "address": "Kodichikkanahalli Main Rd, BTM Layout III Stage, BTM Layout 2nd Stage, 7th stage, Bengaluru, Karnataka 560076",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "080504 50604",
-   "rating": 4.3,
-   "reviews": 2633,
+   "phone": "074063 29431",
+   "rating": 4.9,
+   "reviews": 83,
    "gps_coordinates": {
-    "latitude": 12.9268792,
-    "longitude": 77.6157781
+    "latitude": 12.8978077,
+    "longitude": 77.61432889999999
    },
-   "type": "Biryani restaurant",
+   "type": "Chinese noodle restaurant",
    "types": [
-    "Biryani restaurant"
+    "Chinese noodle restaurant"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 11:30 pm",
+   "hours": "Open · Closes 10:30 PM",
    "open_hours": {
-    "sunday": "12–11:30 pm",
-    "monday": "12–11:30 pm",
-    "tuesday": "12–11:30 pm",
-    "wednesday": "12–11:30 pm",
-    "thursday": "12–11:30 pm",
-    "friday": "12–11:30 pm",
-    "saturday": "12–11:30 pm"
+    "sunday": "1–10:30 PM",
+    "monday": "1–10:30 PM",
+    "tuesday": "1–10:30 PM",
+    "wednesday": "1–10:30 PM",
+    "thursday": "1–10:30 PM",
+    "friday": "1–10:30 PM",
+    "saturday": "1–10:30 PM"
    },
-   "extensions": [
+   "holiday_hours": [
     {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "1–10:30 PM"
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmP1C1kjwNSdOmuj8gkr46iRewElvQnKGD9oVfoZyc7IvjBmTrT2bLjNQyyQByMZi6hTszRdJ-npW0wpNuPjasnL7lfMBsAsoHNFOAsGMgIrVqE0RfOld95ihC5F2GLE6cm3MbKB2Q=w80-h106-k-no"
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/fire-fly-restaurant-1-bommanahalli-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYYoZKUBH44DD1kpEPEY-6MMuftn_K9coX2GcNYZ3dieVWnVF6EBr0B0wB9CQ1CdU7ZNraGVb9hc0AiMklrhFkuqsFSVgEe9m9G1Pft8vu9zpAJeb9k%3D",
+    "source": "district.in"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLefFo1O7fefVp7sVWDvI-k4T2U8V6jgMT94iU49dZQ3gvxFyxLa-YoKue1sMbL_ZUCYiAexq5132Toy4Md6W9dLZGygiv2-AfiY36uof5oOeY7vtdEID41JVbCuhdmWffR4N-cw=w122-h92-k-no"
   },
   {
-   "position": 20,
+   "position": 14,
+   "place_id": "ChIJ08WH22oVrjsRdNOMlV6pPP8",
+   "data_id": "0x3bae156adb87c5d3:0xff3ca95e958cd374",
+   "title": "GUNTURODU - BTM LAYOUT",
+   "address": "3rd Main Rd, Jai Bheem Nagar, Chikka Madivala, 1st Stage, BTM 1st Stage, Bengaluru, Karnataka 560068",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "090198 83124",
+   "rating": 4.3,
+   "reviews": 279,
+   "website": "https://www.gunturodu.com/",
+   "domain": "gunturodu.com",
+   "gps_coordinates": {
+    "latitude": 12.9195739,
+    "longitude": 77.6158097
+   },
+   "type": "Andhra restaurant",
+   "types": [
+    "Andhra restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "12–11 PM",
+    "monday": "12–11 PM",
+    "tuesday": "12–11 PM",
+    "wednesday": "12–11 PM",
+    "thursday": "12–11 PM",
+    "friday": "12–11 PM",
+    "saturday": "12–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–11 PM"
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfb0gb0I6v_M486TUaiIwInLr1_NPRgy3kO6s0ogDrYqDcu3NvR1blDg_CrmKhl0MnP5iNmPN7iUS-_XURqDKLzL_fB4cR8g_nsAhGdiPEwcDS6BUC5iVM5B8Euu1bwr_ufLKSZo27uz5gQ=w122-h92-k-no"
+  },
+  {
+   "position": 15,
+   "place_id": "ChIJsxF4PEYVrjsR58ghmGivReM",
+   "data_id": "0x3bae15463c7811b3:0xe345af689821c8e7",
+   "title": "The Baithak 16th Main",
+   "address": "Ground Floor, 16th Main, 949, 7th Cross Rd, Mahadeshwara Nagar, BTM Layout 2nd Stage, BTM Layout, Bengaluru, Karnataka 560076",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "rating": 5,
+   "reviews": 35,
+   "gps_coordinates": {
+    "latitude": 12.9139167,
+    "longitude": 77.6102427
+   },
+   "type": "Indian restaurant",
+   "types": [
+    "Indian restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "8 AM–11 PM",
+    "monday": "8 AM–11 PM",
+    "tuesday": "8 AM–11 PM",
+    "wednesday": "8 AM–11 PM",
+    "thursday": "8 AM–11 PM",
+    "friday": "8 AM–11 PM",
+    "saturday": "8 AM–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–11 PM"
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLejPhdRb7PNEVJtVk9rqNGODuoFSfR_IXkhGSLpxKTP57fa4VUGcscyYZOEhfNix7xPGTRzt6KlYCuOR_JyoO75_XqE3lYIMIU55qUjqDEZEROhvVXlXPNg--QKBojQmgT1C5_O5QRSkdQ=w122-h92-k-no"
+  },
+  {
+   "position": 16,
+   "place_id": "ChIJbbrSxt8VrjsRaO1ybMDx28w",
+   "data_id": "0x3bae15dfc6d2ba6d:0xccdbf1c06c72ed68",
+   "title": "BTM Pizza",
+   "address": "Liss Arcade, 16th Main Rd, Stage 2, BTM Layout 2nd Stage, BTM Layout, Bengaluru, Karnataka 560076",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "074111 61521",
+   "rating": 4.7,
+   "reviews": 386,
+   "website": "https://flavourslane.com/",
+   "domain": "flavourslane.com",
+   "gps_coordinates": {
+    "latitude": 12.9142122,
+    "longitude": 77.6099878
+   },
+   "type": "Pizza restaurant",
+   "types": [
+    "Pizza restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "12–11 PM",
+    "monday": "12–11 PM",
+    "tuesday": "12–11 PM",
+    "wednesday": "12–11 PM",
+    "thursday": "12–11 PM",
+    "friday": "12–11 PM",
+    "saturday": "11 AM–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/btm-pizza-restaurant-btm-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYa7q_sIhdRMtihL4Mtw3NP1Rt5uJj8fBkBspO0NitQoAgg27-y0TJMQBdCr67DVa3SqXFpjoef9bmYpdLfZL0cQA2sF4R7Y2Jqq_5BKoCz0CKetvjc%3D",
+    "source": "district.in"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdXik5I3Iv57vuPrY60zEd7QwxwkJmJ5lN9jhYTUI1_BSwWOaFzx-LKvwGtibiNyol3K7coUINjYZphu32_-37gUa8bSr2jfJmnsVkyGhPBiRsxIbQOJrgScCAxhkkkfj_5shwq9dPQ6OsN=w122-h92-k-no"
+  },
+  {
+   "position": 17,
    "place_id": "ChIJKUWuni4VrjsRvSAf1GOctOw",
    "data_id": "0x3bae152e9eae4529:0xecb49c63d41f20bd",
    "title": "Namaste",
@@ -1072,7 +942,7 @@
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "rating": 4.2,
-   "reviews": 7142,
+   "reviews": 7184,
    "website": "https://www.namastefoods.in/",
    "domain": "namastefoods.in",
    "gps_coordinates": {
@@ -1087,17 +957,25 @@
    "highlights": [
     "Identifies as women-owned"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 7 am Mon",
+   "open_state": "Open",
+   "hours": "Open · Closes 10 PM",
    "open_hours": {
-    "sunday": "7 am–10 pm",
-    "monday": "7 am–10 pm",
-    "tuesday": "7 am–10 pm",
-    "wednesday": "7 am–10 pm",
-    "thursday": "7 am–10 pm",
-    "friday": "7 am–10 pm",
-    "saturday": "7 am–10 pm"
+    "sunday": "7 AM–10 PM",
+    "monday": "7 AM–10 PM",
+    "tuesday": "7 AM–10 PM",
+    "wednesday": "7 AM–10 PM",
+    "thursday": "7 AM–10 PM",
+    "friday": "7 AM–10 PM",
+    "saturday": "7 AM–10 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "7 AM–10 PM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -1125,7 +1003,200 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmO-NRujP4C_cqEpAAijJZlygjFpUon2_jR9iRx94VE-CTnJ4Az8mZmJXkIBCbarb9pDySJNKFXs65KjUJFafoSaMGmF1zDpo4CG6mIqtMinUb3WVhdY6joRqE9KdvWSntjcbeyJQQ=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdi4bWFh6nXxgGq0ORtC0ykWPhCLXPUBCg8_oZncwYWdE9pD6lRotmgsEoYJH1_NVNdxwJJSVGX45tCskEZW0DlNwJZrlvJWhPZ_KJ3bSrvCRe_GXekGXDuvOAp_AWyNnsGwsd9JQ=w122-h92-k-no"
+  },
+  {
+   "position": 18,
+   "place_id": "ChIJpRpr-EAVrjsRPQGriUE7XAE",
+   "data_id": "0x3bae1540f86b1aa5:0x15c3b4189ab013d",
+   "title": "MONK'S BLR",
+   "address": "172/1, Srinivas Industrial Estate, Vega City Mall 6th Floor, Vega City Mall, Bannerghatta Rd, Bengaluru, Karnataka 560076",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "099644 11555",
+   "rating": 4.6,
+   "reviews": 450,
+   "gps_coordinates": {
+    "latitude": 12.9071606,
+    "longitude": 77.601174
+   },
+   "type": "South Asian restaurant",
+   "types": [
+    "South Asian restaurant",
+    "Chinese restaurant",
+    "Continental restaurant",
+    "Italian restaurant",
+    "Mexican restaurant",
+    "North Indian restaurant",
+    "South Indian restaurant",
+    "Thai restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 12:30 AM",
+   "open_hours": {
+    "sunday": "11:30 AM–12:30 AM",
+    "monday": "11:30 AM–12:30 AM",
+    "tuesday": "11:30 AM–12:30 AM",
+    "wednesday": "11:30 AM–12:30 AM",
+    "thursday": "11:30 AM–12:30 AM",
+    "friday": "11:30 AM–12:30 AM",
+    "saturday": "11:30 AM–12:30 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:30 AM–12:30 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/monks-bar-kitchen-community-bannerghatta-road-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Assistive hearing loop",
+       "value": "Does not have assistive hearing loop"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfyHo7JBbqa-LwOyYQeM0y0a8Zv4iUbePJ4E6WeK389xXjmMsupOY-HbSLjpumZ4Zi0kHU7lKe2d6nb2z4RG5CxzYKvZv_SSYzn8pqolKUVyLlLLspb4DyGwqaH-HCZo4Dka0YhTxwC4jg=w122-h92-k-no"
+  },
+  {
+   "position": 19,
+   "place_id": "ChIJbSEJGfwUrjsRfESfRwKnsDo",
+   "data_id": "0x3bae14fc1909216d:0x3ab0a702479f447c",
+   "title": "New Friends pub and Restaurant",
+   "address": "Door No:12/11, 20th Main Rd, Jay Bheema Nagar, 1st Stage, BTM 1st Stage, Bengaluru, Karnataka 560068",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "080 2678 4129",
+   "rating": 4.1,
+   "reviews": 3274,
+   "gps_coordinates": {
+    "latitude": 12.916815,
+    "longitude": 77.6123784
+   },
+   "type": "Gastropub",
+   "types": [
+    "Gastropub"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "11 AM–11 PM",
+    "monday": "11 AM–11 PM",
+    "tuesday": "11 AM–11 PM",
+    "wednesday": "11 AM–11 PM",
+    "thursday": "11 AM–11 PM",
+    "friday": "11 AM–11 PM",
+    "saturday": "11 AM–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–11 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeiQnzid6gkWtrMzzYZSfGv5Furtwv6dR_6w1tOnPL2h31uM45oVuA4tXFjvioBhZaqTDpmBiqa-vSpmlgYxNo3G4PO3GA-OUkYZuJqq4NLe4R_XTJTgFbNUrwEv-be8X23xaI=w117-h92-k-no"
+  },
+  {
+   "position": 20,
+   "place_id": "ChIJUTkjbc4VrjsR4JG1gymOMgE",
+   "data_id": "0x3bae15ce6d233951:0x1328e2983b591e0",
+   "title": "Kailasam Veg Restaurant",
+   "address": "1/100, 20th Main Rd, near Gangothri Circle, Old Madiwala, Maruti Nagar, 1st Stage, BTM 1st Stage, Bengaluru, Karnataka 560029",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "090193 36604",
+   "rating": 4.4,
+   "reviews": 1764,
+   "website": "https://www.instagram.com/kailasam_vegrestaurant?igsh=MXV1bzBycXl5dGY1Nw==",
+   "domain": "instagram.com",
+   "gps_coordinates": {
+    "latitude": 12.9200439,
+    "longitude": 77.6131333
+   },
+   "type": "Vegetarian restaurant",
+   "types": [
+    "Vegetarian restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
+   "open_hours": {
+    "sunday": "7 AM–12 AM",
+    "monday": "7 AM–12 AM",
+    "tuesday": "7 AM–12 AM",
+    "wednesday": "7 AM–12 AM",
+    "thursday": "7 AM–12 AM",
+    "friday": "7 AM–12 AM",
+    "saturday": "7 AM–12 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "7 AM–12 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/kailasam-madiwala-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf9WerDmv1xFG1JCV9NYttmo8gAsTREwOEvcN2cCvPCF0cOuCIqOw-ZBA3NoWyASw78sOepuscFR38X4c9b3zleECmS4yxZMv3s6d1-KFY6Jg3vrQ6bJMGiw6_rqg0psiWoWTgM=w138-h92-k-no"
   }
  ]
 }

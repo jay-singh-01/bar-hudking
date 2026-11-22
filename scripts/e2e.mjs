@@ -1,0 +1,500 @@
+// End-to-end walkthrough of the built app in headless Chrome at phone size.
+//
+//   npm run build && npx vite preview --port 4173   (in one terminal)
+//   npm run e2e                                      (in another)
+//
+// Set CHROME=/path/to/chrome if Chrome isn't in a standard location, and
+// E2E_URL to test a different server. Screenshots of failures go to e2e-out/.
+import { spawn } from "node:child_process";
+import { existsSync, mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+
+const BASE = process.env.E2E_URL ?? "http://localhost:4173";
+const OUT = "e2e-out";
+const CHROME =
+  process.env.CHROME ??
+  [
+    "C:/Program Files/Google/Chrome/Application/chrome.exe",
+    "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "/usr/bin/google-chrome",
+    "/usr/bin/chromium",
+  ].find((p) => existsSync(p));
+if (!CHROME) throw new Error("Chrome not found — set CHROME=/path/to/chrome");
+mkdirSync(OUT, { recursive: true });
+
+const PORT = 9339;
+const chrome = spawn(CHROME, [
+  "--headless=new",
+  `--remote-debugging-port=${PORT}`,
+  "--no-proxy-server",
+  "--hide-scrollbars",
+  `--user-data-dir=${mkdtempSync(join(tmpdir(), "bh-e2e-"))}`,
+  "about:blank",
+]);
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+let ws;
+for (let i = 0; i < 60 && !ws; i++) {
+  await sleep(200);
+  try {
+    const list = await (await fetch(`http://127.0.0.1:${PORT}/json`)).json();
+    const url = list.find((t) => t.type === "page")?.webSocketDebuggerUrl;
+    if (url) ws = new WebSocket(url);
+  } catch {
+    // Chrome still starting
+  }
+}
+await new Promise((r) => ws.addEventListener("open", r));
+
+let id = 0;
+const pending = new Map();
+const errors = [];
+ws.addEventListener("message", (e) => {
+  const m = JSON.parse(e.data);
+  if (m.id && pending.has(m.id)) {
+    pending.get(m.id)(m);
+    pending.delete(m.id);
+  } else if (m.method === "Runtime.exceptionThrown") {
+    errors.push(m.params.exceptionDetails.exception?.description ?? m.params.exceptionDetails.text);
+  } else if (m.method === "Runtime.consoleAPICalled" && m.params.type === "error") {
+    errors.push("console.error: " + m.params.args.map((a) => a.value ?? a.description).join(" "));
+  }
+});
+const send = (method, params = {}) =>
+  new Promise((r) => {
+    const i = ++id;
+    pending.set(i, r);
+    ws.send(JSON.stringify({ id: i, method, params }));
+  });
+
+// Helpers injected into every page as window.__t.
+const HELPERS = `
+window.__t = {
+  qa: (s) => [...document.querySelectorAll(s)],
+  byText: (s, t) => [...document.querySelectorAll(s)].find((e) => e.textContent.replace(/\\s+/g, " ").trim().includes(t)),
+  exact: (s, t) => [...document.querySelectorAll(s)].find((e) => e.textContent.replace(/\\s+/g, " ").trim() === t),
+  type: (el, v) => {
+    const proto = el.tagName === "TEXTAREA" ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
+    Object.getOwnPropertyDescriptor(proto, "value").set.call(el, v);
+    el.dispatchEvent(new Event("input", { bubbles: true }));
+  },
+  focus: (el) => { el.focus(); el.dispatchEvent(new FocusEvent("focusin", { bubbles: true })); },
+  blur: (el) => { el.dispatchEvent(new FocusEvent("focusout", { bubbles: true })); el.blur(); },
+  wait: (fn, ms = 6000) => new Promise((res, rej) => {
+    const t0 = Date.now();
+    const iv = setInterval(() => {
+      let v; try { v = fn(); } catch {}
+      if (v) { clearInterval(iv); res(v); }
+      else if (Date.now() - t0 > ms) { clearInterval(iv); rej(new Error("timeout waiting: " + fn.toString().slice(0, 120))); }
+    }, 80);
+  }),
+  sleep: (ms) => new Promise((r) => setTimeout(r, ms)),
+  toast: () => [...document.querySelectorAll("[aria-live] div")].map((d) => d.textContent).join(" | "),
+  count: () => parseInt((([...document.querySelectorAll("main p")].find((p) => /\\bplaces?$/.test(p.textContent.trim())) || {}).textContent || "0").replace(/,/g, "")),
+};`;
+
+await send("Runtime.enable");
+await send("Page.enable");
+await send("Page.addScriptToEvaluateOnNewDocument", { source: HELPERS });
+await send("Emulation.setDeviceMetricsOverride", { width: 390, height: 844, deviceScaleFactor: 2, mobile: true });
+await send("Emulation.setTouchEmulationEnabled", { enabled: true });
+await send("Browser.grantPermissions", { permissions: ["geolocation"], origin: BASE }).catch(() => {});
+await send("Emulation.setGeolocationOverride", { latitude: 12.9716, longitude: 77.6412, accuracy: 50 });
+
+async function ev(js) {
+  const r = await send("Runtime.evaluate", { expression: `(async () => { const t = window.__t; ${js} })()`, awaitPromise: true, returnByValue: true });
+  if (r.result?.exceptionDetails) throw new Error(r.result.exceptionDetails.exception?.description ?? "eval error");
+  return r.result?.result?.value;
+}
+async function go(path, wait = 1800) {
+  await send("Page.navigate", { url: BASE + path });
+  await sleep(wait);
+}
+async function shot(name) {
+  const s = await send("Page.captureScreenshot", { format: "png" });
+  writeFileSync(join(OUT, `${name}.png`), Buffer.from(s.result.data, "base64"));
+}
+
+const results = [];
+async function test(name, fn) {
+  const before = errors.length;
+  try {
+    const detail = await fn();
+    const fresh = errors.slice(before);
+    if (fresh.length) throw new Error("page errors: " + fresh.join(" || ").slice(0, 400));
+    results.push({ name, ok: true });
+    console.log(`PASS  ${name}${detail !== undefined ? `  — ${JSON.stringify(detail)}` : ""}`);
+  } catch (e) {
+    results.push({ name, ok: false });
+    console.log(`FAIL  ${name}  — ${e.message.slice(0, 300)}`);
+    await shot(name.replace(/\W+/g, "-")).catch(() => {});
+  }
+}
+const expect = (cond, msg) => {
+  if (!cond) throw new Error(msg);
+};
+
+/** Fails if any visible image on the page is broken. */
+const NO_BROKEN_IMAGES = `
+  window.scrollTo(0, 0); await t.sleep(200);
+  for (let y = 0; y < Math.min(document.body.scrollHeight, 6000); y += 700) { window.scrollTo(0, y); await t.sleep(250); }
+  window.scrollTo(0, 0);
+  await t.sleep(1200);
+  const imgs = t.qa("img").filter((i) => i.complete && i.getAttribute("src"));
+  const broken = imgs.filter((i) => i.naturalWidth === 0).map((i) => i.getAttribute("src"));
+  return { checked: imgs.length, broken: broken.slice(0, 5), brokenCount: broken.length };`;
+
+const TOIT = "/place/osm%3An1923665125";
+
+// ---------------------------------------------------------------------------
+
+await go("/", 300);
+await ev(`sessionStorage.setItem("barhudking:splashSeen","1"); localStorage.setItem("barhudking:theme","dark"); return 1`);
+
+await test("splash shows then hides", async () => {
+  await ev(`sessionStorage.clear(); return 1`);
+  await go("/", 900);
+  const visible = await ev(`return !!document.getElementById("splash")`);
+  await sleep(5200);
+  const gone = await ev(`return !document.getElementById("splash")`);
+  expect(visible && gone, `visible=${visible} gone=${gone}`);
+  await ev(`sessionStorage.setItem("barhudking:splashSeen","1"); return 1`);
+});
+
+await test("Discover loads with a moment row, collections and places", async () => {
+  await go("/");
+  const r = await ev(`await t.wait(() => t.qa('main a[href^="/place/"]').length >= 20); return t.qa("main h2").map((h) => h.textContent)`);
+  expect(r.includes("Top picks") && r.includes("Collections"), JSON.stringify(r));
+  return r;
+});
+
+await test("no broken images on Discover", async () => {
+  const r = await ev(NO_BROKEN_IMAGES);
+  expect(r.brokenCount === 0 && r.checked > 10, JSON.stringify(r));
+  return r.checked + " images";
+});
+
+await test("collections include the new ones", async () => {
+  const r = await ev(`return t.qa('main a[href^="/collection/"]').map((a) => a.getAttribute("href").split("/").pop())`);
+  expect(r.includes("great-value") && r.includes("breakfast"), JSON.stringify(r));
+  return r.length + " collections";
+});
+
+await test("search tolerates typos", async () => {
+  const r = await ev(`
+    t.type(document.querySelector('input[type=search]'), "koramangla");
+    await t.sleep(900);
+    const first = t.qa('main a[href^="/place/"] p').map((p) => p.textContent).find((x) => x.includes("·"));
+    return { count: t.count(), first };`);
+  expect(r.first?.includes("Koramangala"), JSON.stringify(r));
+  return r.count;
+});
+
+await test("search understands 'beer' and handles no results", async () => {
+  const r = await ev(`
+    const input = document.querySelector('input[type=search]');
+    t.type(input, "beer"); await t.sleep(800);
+    const beer = t.count();
+    t.type(input, "zzqqxx"); await t.sleep(700);
+    const none = !!t.byText("main h2", "Nothing matches");
+    t.type(input, ""); await t.sleep(400);
+    return { beer, none };`);
+  expect(r.beer > 10 && r.none, JSON.stringify(r));
+  return r.beer;
+});
+
+await test("search suggestions and recent searches", async () => {
+  const r = await ev(`
+    const input = document.querySelector('input[type=search]');
+    t.focus(input);
+    await t.wait(() => t.byText("p", "Try"));
+    t.exact("button", "Rooftop").click(); await t.sleep(800);
+    const count = t.count();
+    t.blur(input); await t.sleep(300);
+    t.type(input, ""); await t.sleep(200);
+    t.focus(input); await t.sleep(300);
+    const recent = !!t.byText("p", "Recent searches");
+    t.blur(input); await t.sleep(200);
+    return { count, recent };`);
+  expect(r.count > 0 && r.recent, JSON.stringify(r));
+});
+
+await test("Tonight filter", async () => {
+  const r = await ev(`
+    t.exact("button", "Tonight").click();
+    await t.wait(() => t.byText("main p", "Open now and for at least"));
+    await t.sleep(900);
+    const n = t.count();
+    t.exact("button", "Tonight").click(); await t.sleep(300);
+    return n;`);
+  expect(r > 0, String(r));
+  return r;
+});
+
+await test("budget filter keeps places within budget", async () => {
+  const r = await ev(`
+    t.byText("button", "Filters").click();
+    await t.wait(() => t.byText("button", "Under ₹800"));
+    t.byText("button", "Under ₹800").click();
+    await t.sleep(300);
+    t.byText("[role=dialog] button", "Show ").click();
+    await t.sleep(900);
+    const mids = t.qa('main a[href^="/place/"] span').map((s) => s.textContent).filter((x) => x.includes("for two"))
+      .map((p) => { const n = p.match(/[\\d,]+/g).map((v) => +v.replace(/,/g, "")); return (n[0] + (n[1] ?? n[0])) / 2; });
+    t.byText("button", "Clear filters")?.click(); await t.sleep(300);
+    return { max: Math.max(...mids), n: mids.length };`);
+  expect(r.n > 0 && r.max <= 800, JSON.stringify(r));
+});
+
+await test("sort by most reviewed", async () => {
+  const r = await ev(`
+    t.byText("button", "Recommended").click();
+    await t.wait(() => t.exact("button", "Most reviewed"));
+    t.exact("button", "Most reviewed").click();
+    await t.sleep(900);
+    const counts = t.qa('main a[href^="/place/"] .tabular').map((s) => s.textContent).filter((x) => x.includes("·")).slice(0, 3);
+    t.byText("button", "Most reviewed").click();
+    await t.wait(() => t.exact("button", "Recommended"));
+    t.exact("button", "Recommended").click(); await t.sleep(400);
+    return counts;`);
+  expect(r.length >= 3, JSON.stringify(r));
+  return r;
+});
+
+await test("Super Suggest filters to the zone", async () => {
+  const r = await ev(`
+    t.exact("button", "Super Suggest").click();
+    await t.wait(() => t.byText("main p", "Within 10 km of"));
+    await t.sleep(2500);
+    const n = t.count();
+    t.exact("button", "Super Suggest").click(); await t.sleep(400);
+    return n;`);
+  expect(r > 50, String(r));
+  return r;
+});
+
+await test("Surprise me opens a place", async () => {
+  const r = await ev(`
+    t.byText("header button", "Surprise me").click();
+    const h = await t.wait(() => document.querySelector('[role=dialog] h3'), 4000);
+    const name = h.textContent;
+    t.byText("[role=dialog] button", "Let's go").click();
+    await t.sleep(800);
+    return { name, url: location.pathname };`);
+  expect(r.url.startsWith("/place/"), JSON.stringify(r));
+  return r.name;
+});
+
+await test("place page: facts, booking, similar places, no broken images", async () => {
+  await go(TOIT);
+  const r = await ev(`
+    await t.wait(() => t.byText("h1", "Toit"));
+    const h2 = t.qa("h2").map((h) => h.textContent);
+    ${NO_BROKEN_IMAGES.replace("return {", "const img = {")}
+    return { book: !!t.byText("a", "Book a table"), similar: h2.includes("You might also like"), around: h2.includes("Also around here"), img };`);
+  expect(r.book && r.similar && r.img.brokenCount === 0, JSON.stringify(r));
+});
+
+await test("log a visit", async () => {
+  const r = await ev(`
+    t.byText("button", "I've been here").click();
+    await t.wait(() => document.querySelector('#visit-cost'));
+    document.querySelectorAll('[role=radio]')[3].click();
+    t.type(document.querySelector('#visit-cost'), "1500");
+    await t.sleep(200);
+    t.byText("[role=dialog] button", "Save visit").click();
+    await t.wait(() => t.byText("li", "₹1,500 for two"));
+    return true;`);
+  expect(r, "visit not shown");
+});
+
+await test("notes autosave", async () => {
+  const r = await ev(`
+    const ta = t.qa("textarea").find((x) => x.placeholder.includes("Private notes"));
+    t.type(ta, "Ask for the terrace"); await t.sleep(1000);
+    return JSON.parse(localStorage.getItem("barhudking:user:v1")).notes["osm:n1923665125"]?.text;`);
+  expect(r === "Ask for the terrace", r);
+});
+
+await test("save to a new list and favourite", async () => {
+  const r = await ev(`
+    t.byText("button", "Save to list").click();
+    const input = await t.wait(() => document.querySelector('[role=dialog] input[placeholder^="e.g."]'));
+    t.type(input, "Weekend"); await t.sleep(100);
+    t.exact("[role=dialog] button", "Create").click(); await t.sleep(500);
+    document.querySelector('[aria-label=Close]')?.click(); await t.sleep(400);
+    document.querySelector('[aria-label="Save to favorites"]').click(); await t.sleep(300);
+    const d = JSON.parse(localStorage.getItem("barhudking:user:v1"));
+    return { list: Object.values(d.lists)[0]?.name, fav: !!d.favorites["osm:n1923665125"] };`);
+  expect(r.list === "Weekend" && r.fav, JSON.stringify(r));
+});
+
+await test("share card renders an image", async () => {
+  const r = await ev(`
+    let made = null;
+    const orig = URL.createObjectURL;
+    URL.createObjectURL = (b) => { made = { size: b.size, type: b.type }; return orig.call(URL, b); };
+    navigator.canShare = undefined;
+    HTMLAnchorElement.prototype.click = function () {};
+    t.byText("button", "Share card").click();
+    await t.wait(() => made, 10000);
+    return made;`);
+  expect(r.size > 10000 && r.type === "image/jpeg", JSON.stringify(r));
+});
+
+await test("hide a place and unhide it", async () => {
+  await ev(`
+    window.scrollTo(0, document.body.scrollHeight); await t.sleep(300);
+    t.byText("button", "Something wrong").click();
+    await t.wait(() => t.byText("label", "It's closed down"));
+    t.byText("label", "It's closed down").querySelector("input").click(); await t.sleep(100);
+    t.byText("[role=dialog] button", "Hide this place").click();
+    await t.wait(() => t.byText("span", "You've hidden this place"));
+    return 1;`);
+  await go("/");
+  const gone = await ev(`
+    t.type(document.querySelector('input[type=search]'), "toit"); await t.sleep(800);
+    const names = t.qa('main a[href^="/place/"] h3').map((h) => h.textContent);
+    t.type(document.querySelector('input[type=search]'), ""); await t.sleep(300);
+    return !names.includes("Toit");`);
+  await go("/me#hidden");
+  const unhid = await ev(`await t.wait(() => t.byText("h2", "Hidden places")); t.byText("button", "Unhide").click(); await t.sleep(300); return !t.byText("h2", "Hidden places");`);
+  expect(gone && unhid, JSON.stringify({ gone, unhid }));
+});
+
+await test("swipe left on a card saves it", async () => {
+  await go("/");
+  const r = await ev(`
+    await t.wait(() => t.qa(".swipe-track").length > 3);
+    const card = t.qa(".swipe-track")[2];
+    const target = card.lastElementChild;
+    const pid = decodeURIComponent(card.querySelector("a").getAttribute("href").split("/place/")[1]);
+    const rect = target.getBoundingClientRect(); const y = rect.top + rect.height / 2;
+    const fire = (type, x) => target.dispatchEvent(new PointerEvent(type, { bubbles: true, clientX: x, clientY: y, pointerId: 7, pointerType: "touch", isPrimary: true }));
+    fire("pointerdown", 300);
+    for (let x = 290; x >= 160; x -= 10) { fire("pointermove", x); await t.sleep(10); }
+    fire("pointerup", 160); await t.sleep(400);
+    const d = JSON.parse(localStorage.getItem("barhudking:user:v1"));
+    return { saved: !!d.favorites[pid] && !d.favorites[pid].deleted, path: location.pathname };`);
+  expect(r.saved && r.path === "/", JSON.stringify(r));
+});
+
+await test("For you and Recently viewed appear", async () => {
+  await go("/");
+  const r = await ev(`await t.wait(() => t.qa("main h2").length > 2); return t.qa("main h2").map((h) => h.textContent)`);
+  expect(r.includes("For you") && r.includes("Recently viewed"), JSON.stringify(r));
+});
+
+let planId = null;
+await test("create a plan and vote", async () => {
+  await go("/saved?tab=plans");
+  planId = await ev(`
+    t.byText("button", "New plan with friends").click();
+    await t.wait(() => t.qa('[role=dialog] li button').length >= 2);
+    t.type(document.querySelector('[role=dialog] input[placeholder="Friday dinner?"]'), "Friday drinks");
+    const btns = t.qa('[role=dialog] li button'); btns[0].click(); btns[1].click();
+    const nameInput = document.querySelector('[role=dialog] input[placeholder^="Your name"]');
+    if (nameInput) t.type(nameInput, "Nikhil");
+    await t.sleep(200);
+    t.byText("[role=dialog] button", "Create plan").click();
+    await t.wait(() => location.pathname.startsWith("/plans/"));
+    await t.wait(() => t.byText("button", "Vote for this"));
+    t.byText("button", "Vote for this").click(); await t.sleep(300);
+    return location.pathname.split("/").pop();`);
+  const sub = await ev(`return document.querySelector("header p")?.textContent`);
+  expect(planId && sub.includes("1 vote"), sub);
+});
+
+await test("friend's reply link is counted", async () => {
+  const plan = await ev(`return JSON.parse(localStorage.getItem("barhudking:user:v1")).plans["${planId}"]`);
+  await go(`/vote?id=${planId}&t=x&r=${encodeURIComponent(plan.placeIds[1])}&from=Meera`, 2500);
+  const r = await ev(`await t.wait(() => location.pathname.startsWith("/plans/")); await t.sleep(300); return { sub: document.querySelector("header p")?.textContent, meera: !!t.byText("p", "Meera") };`);
+  expect(r.meera && r.sub.includes("2 votes"), JSON.stringify(r));
+});
+
+await test("journal and lists tabs", async () => {
+  await go("/saved?tab=journal");
+  const j = await ev(`await t.wait(() => t.byText("li", "Toit")); return t.byText("li", "Toit").textContent.includes("₹1,500")`);
+  await go("/saved?tab=lists");
+  const l = await ev(`await t.wait(() => t.byText("a", "Weekend")); return true`);
+  expect(j && l, JSON.stringify({ j, l }));
+});
+
+await test("shared list can be saved", async () => {
+  await go(`/shared?n=Brew%20crawl&e=x&p=${encodeURIComponent("osm:n1923665125,osm:n2641818345")}&f=Asha`);
+  const r = await ev(`await t.wait(() => t.byText("button", "Save to my lists")); t.byText("button", "Save to my lists").click(); await t.wait(() => location.pathname.startsWith("/lists/")); return true`);
+  expect(r, "not saved");
+});
+
+await test("collection pages work, including Great value", async () => {
+  await go("/collection/great-value");
+  const r = await ev(`await t.wait(() => t.qa('a[href^="/place/"]').length > 3); return t.qa('a[href^="/place/"]').length`);
+  return r;
+});
+
+await test("area link opens Discover for that area", async () => {
+  await go(TOIT);
+  const r = await ev(`
+    await t.wait(() => t.byText("h1", "Toit"));
+    t.exact("a", "Indiranagar").click();
+    await t.wait(() => location.pathname === "/" && t.count() > 0);
+    await t.sleep(900);
+    const areas = t.qa('main a[href^="/place/"] p').map((p) => p.textContent).filter((x) => x.includes("·")).slice(0, 6);
+    const ok = areas.length > 0 && areas.every((a) => a.includes("Indiranagar"));
+    t.byText("button", "Clear filters")?.click();
+    return ok;`);
+  expect(r, "not filtered");
+});
+
+await test("map renders and opens a preview", async () => {
+  await go("/map", 3500);
+  const r = await ev(`
+    await t.wait(() => t.qa(".marker-cluster-custom, .place-pin").length > 3, 8000);
+    for (let i = 0; i < 6 && !document.querySelector(".place-pin"); i++) { t.qa(".marker-cluster-custom")[0]?.click(); await t.sleep(1200); }
+    document.querySelector(".place-pin")?.parentElement?.dispatchEvent(new MouseEvent("click", { bubbles: true }));
+    await t.sleep(600);
+    return !!document.querySelector('a[href^="/place/"]');`);
+  expect(r, "no preview");
+});
+
+await test("Me: theme, Super Suggest radius, export", async () => {
+  await go("/me");
+  const r = await ev(`
+    await t.wait(() => t.exact("button", "Light"));
+    t.exact("button", "Light").click(); await t.sleep(200);
+    const light = document.documentElement.classList.contains("light");
+    t.exact("button", "Dark").click(); await t.sleep(200);
+    const before = t.byText("p", "great places in your zone")?.textContent;
+    t.qa("button").filter((b) => b.textContent.trim() === "5 km").pop().click(); await t.sleep(600);
+    const after = t.byText("p", "great places in your zone")?.textContent;
+    t.byText("button", "Reset to defaults")?.click(); await t.sleep(200);
+    let exported = 0;
+    const orig = URL.createObjectURL;
+    URL.createObjectURL = (b) => { exported = b.size; return orig.call(URL, b); };
+    HTMLAnchorElement.prototype.click = function () {};
+    t.exact("button", "Export").click(); await t.sleep(300);
+    return { light, changed: before !== after, exported };`);
+  expect(r.light && r.changed && r.exported > 100, JSON.stringify(r));
+});
+
+await test("offline bar toggles", async () => {
+  const r = await ev(`
+    window.dispatchEvent(new Event("offline")); await t.sleep(200);
+    const shown = !!t.byText("[role=status]", "You're offline");
+    window.dispatchEvent(new Event("online")); await t.sleep(200);
+    return shown && !t.byText("[role=status]", "You're offline");`);
+  expect(r, "did not toggle");
+});
+
+await test("unknown route shows not-found", async () => {
+  await go("/nope");
+  expect(await ev(`return !!t.byText("h2", "Page not found")`), "no not-found");
+});
+
+const passed = results.filter((r) => r.ok).length;
+console.log(`\n${passed}/${results.length} passed`);
+ws.close();
+chrome.kill();
+process.exit(passed === results.length ? 0 : 1);

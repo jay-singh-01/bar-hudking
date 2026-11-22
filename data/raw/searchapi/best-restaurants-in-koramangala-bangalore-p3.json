@@ -3,70 +3,54 @@
  "ll": "@12.9352,77.6146,14z",
  "page": 3,
  "engine": "google_maps",
- "fetchedAt": "2026-10-04T18:40:11.671Z",
+ "fetchedAt": "2026-11-22T08:40:51.472Z",
  "results": [
   {
    "position": 1,
-   "place_id": "ChIJLypMilEUrjsRKVoVbaJeSn0",
-   "data_id": "0x3bae14518a4c2a2f:0x7d4a5ea26d155a29",
-   "title": "House of Commons",
-   "description": "Cool locale for cocktails & pub fare. Pub plates & creative cocktails are served at this happening hangout with colorful, modern decor.",
-   "address": "122/B, 1st Main Rd, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095",
+   "place_id": "ChIJ_UsyZscVrjsR7d70o-OAXFA",
+   "data_id": "0x3bae15c766324bfd:0x505c80e3a3f4deed",
+   "title": "THE HILLS CAFE & KITCHEN",
+   "address": "1st Floor, No 176, Main Road, opp. Passport Office, Rajendra Nagar, Koramangala, Bengaluru, Karnataka 560047",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "078990 59518",
-   "rating": 4.3,
-   "reviews": 14045,
-   "website": "https://houseofcommons.in/",
-   "domain": "houseofcommons.in",
+   "phone": "080887 31615",
+   "rating": 4.8,
+   "reviews": 150,
+   "website": "http://www.thehillscafekitchen.in/",
+   "domain": "thehillscafekitchen.in",
    "gps_coordinates": {
-    "latitude": 12.9348522,
-    "longitude": 77.6161168
+    "latitude": 12.9463417,
+    "longitude": 77.6186493
    },
-   "type": "Restaurant",
+   "type": "North Eastern Indian restaurant",
    "types": [
-    "Restaurant",
-    "Bar"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
+    "North Eastern Indian restaurant"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 1 am · Reopens 10:30 am",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "sunday": "10:30 am–1 am",
-    "monday": "10:30 am–1 am",
-    "tuesday": "10:30 am–1 am",
-    "wednesday": "10:30 am–1 am",
-    "thursday": "10:30 am–1 am",
-    "friday": "10:30 am–1 am",
-    "saturday": "10:30 am–1 am"
+    "sunday": "11:30 AM–11 PM",
+    "monday": "11:30 AM–11 PM",
+    "tuesday": "11:30 AM–11 PM",
+    "wednesday": "11:30 AM–11 PM",
+    "thursday": "11:30 AM–11 PM",
+    "friday": "11:30 AM–11 PM",
+    "saturday": "11:30 AM–11 PM"
    },
-   "reservation": {
-    "link": "https://houseofcommons.in/book-a-table/",
-    "source": "houseofcommons.in"
-   },
-   "extensions": [
+   "holiday_hours": [
     {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:30 AM–11 PM"
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tl9_ENxEQvvcg18UwlstuTj5d3wD8cY835-e2qpWcVoZLcKJOz15EC9XVvYk4gQACmB2-GcSWUW6lC30Vee9xhSCeThhT3DAthRWEqsvir3U-_BAs1VmGuKde82ER-gPmyMUI=w122-h92-k-no"
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/the-hills-cafe-kitchen-koramangala-bangalore-1366398/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLctDYe1ocliElf31oIEpfG53i43VmhP2PpajN2-xEi2u4ZWpKKVPYWPtsoX0Ktq8fLARVaGVstLe2aSLfyPhh5yk5J6baff_l8_gwRNDOh7NJU0b7XpgK-XsDedT4x9JHnJizd4mx9H-YQ=w122-h92-k-no"
   },
   {
    "position": 2,
@@ -80,8 +64,8 @@
    "timezone": "Asia/Calcutta",
    "phone": "074831 15386",
    "rating": 4.2,
-   "reviews": 4315,
-   "website": "http://www.saltrestaurants.in/",
+   "reviews": 4328,
+   "website": "https://saltrestaurants.in/reserve/?utm_source=gmb_kora&utm_medium=gmb_kora&utm_campaign=gmb_kora&utm_id=gmb_kora&utm_term=ad_reservation&utm_content=gmb",
    "domain": "saltrestaurants.in",
    "gps_coordinates": {
     "latitude": 12.9350104,
@@ -95,19 +79,27 @@
    "highlights": [
     "LGBTQ+ friendly"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "open_state": "Open",
+   "hours": "Open · Closes 10:30 PM",
    "open_hours": {
-    "monday": "12–10:30 pm",
-    "tuesday": "12–10:30 pm",
-    "wednesday": "12–10:30 pm",
-    "thursday": "12–10:30 pm",
-    "friday": "12–10:30 pm",
-    "saturday": "12–10:30 pm",
-    "sunday": "12–10:30 pm"
+    "sunday": "12–10:30 PM",
+    "monday": "12–10:30 PM",
+    "tuesday": "12–10:30 PM",
+    "wednesday": "12–10:30 PM",
+    "thursday": "12–10:30 PM",
+    "friday": "12–10:30 PM",
+    "saturday": "12–10:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–10:30 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/salt-indian-restaurant-hosur-road-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jkodfWWeWqbI10rSGtw3_c3pcuk2YSxRttiY_85tlmO2QpEyxECoH6Rjfc14Y2MUiGOst4PXOFJhEjR4qMP_KTYPSt1A4Oajq9JpgdABMTACjEjDc%3D",
+    "link": "https://www.district.in/dining/bangalore/salt-indian-restaurant-hosur-road-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYZEKdLLgCzixkTpRpCFcWWBKJI5v_K68NRqzdqjJIwXSyMwVgMv4dQElHQgVfFHnZA0hP0Ycg7J7kaKwBDs7M6EcDAewIa_kVGMkAX95ycHT6C8RXE%3D",
     "source": "district.in"
    },
    "extensions": [
@@ -133,7 +125,7 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QzxJoxhoK22JRLS8zbsZefjBFfOahw3uOE6z3NOFjkdEdzoT492rd3NYxaJBWONKNwYpORis8ilJNDVGZa-FdHm62zv6IteC6n5Dy6AfwbcpNs7Nz8D1RRFbmKDCBLV-ZjoOyTIg=w137-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcTF8CAl-yQs8bPhf5lad0tKJClLJTA462pFRk_S2MczrBoyyxC92MldICUQY42D7LzVJsen-gCp-nQwgX0MSiSOEoYo89nRpPZwLoI31yyRaIBwJB70j4PFVfFaM_PwrY1GQLj2g=w137-h92-k-no"
   },
   {
    "position": 3,
@@ -146,7 +138,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "097313 62277",
    "rating": 4.4,
-   "reviews": 2098,
+   "reviews": 2207,
    "website": "http://www.malgudimylari.com/",
    "domain": "malgudimylari.com",
    "gps_coordinates": {
@@ -160,20 +152,28 @@
    "highlights": [
     "LGBTQ+ friendly"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "open_state": "Open",
+   "hours": "Open · Closes 11:30 PM",
    "open_hours": {
-    "monday": "12–11:30 pm",
-    "tuesday": "12–11:30 pm",
-    "wednesday": "12–11:30 pm",
-    "thursday": "12–11:30 pm",
-    "friday": "12–11:30 pm",
-    "saturday": "8 am–11:30 pm",
-    "sunday": "8 am–11:30 pm"
+    "sunday": "8 AM–11:30 PM",
+    "monday": "12–11:30 PM",
+    "tuesday": "12–11:30 PM",
+    "wednesday": "12–11:30 PM",
+    "thursday": "12–11:30 PM",
+    "friday": "12–11:30 PM",
+    "saturday": "8 AM–11:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–11:30 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/malgudi-mylari-mane-koramangala-bangalore-757706/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.zomato.com/bangalore/malgudi-mylari-mane-1-koramangala-5th-block-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -194,45 +194,120 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RjWbFL-NLsvbkWk8c4HZFAsUbkv7j15IXojILIWcHh6SZIT2wFZnHvHr6Z9u5ndYoxRcOMtAPJvNyxBxonl6fBmLLksk-3b2pWnUUSSJluwKCvkG6Y1f1k6VLidCKVb1rlTaoK6w=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLco8rWrCTgLJoMjtjnldPOe34HXVN3hEu-UyagKOAaIufaDsbVbcAPbry7-dYK4BfcjfBFw1F9orc3UjMYRvzGfFBXALPxNZLYOaSq01j7DrA4AEh0nniMLWf4SZhaDYbnk56cMsQ=w122-h92-k-no"
   },
   {
    "position": 4,
-   "place_id": "ChIJMaroAEAVrjsRQ4VWTxrs02k",
-   "data_id": "0x3bae154000e8aa31:0x69d3ec1a4f568543",
-   "title": "Rooftop At Raw - All Day Drinkery",
-   "address": "No 36, 3rd Floor, 4th B, Main Road, 5th Block, Koramangala, Bengaluru, Karnataka 560095",
+   "place_id": "ChIJH-vpL9MVrjsRTmRCWnsxm6o",
+   "data_id": "0x3bae15d32fe9eb1f:0xaa9b317b5a42644e",
+   "title": "Sea Meen Restaurant",
+   "address": "Ground Floor, 410, 1st C Main Rd, 7th Block, Koramangala, Bengaluru, Karnataka 560095",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "rating": 4.4,
-   "reviews": 366,
+   "phone": "095381 97234",
+   "rating": 4.5,
+   "reviews": 723,
    "gps_coordinates": {
-    "latitude": 12.9336556,
-    "longitude": 77.6148892
+    "latitude": 12.9352471,
+    "longitude": 77.612916
    },
-   "type": "Pub",
+   "type": "Seafood restaurant",
    "types": [
-    "Pub",
-    "Bar",
-    "Gastropub"
+    "Seafood restaurant"
+   ],
+   "highlights": [
+    "Identifies as women-owned"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11:30 PM",
+   "open_hours": {
+    "sunday": "11:30 AM–11:30 PM",
+    "monday": "11:30 AM–11:30 PM",
+    "tuesday": "11:30 AM–11:30 PM",
+    "wednesday": "11:30 AM–11:30 PM",
+    "thursday": "11:30 AM–11:30 PM",
+    "friday": "11:30 AM–11:30 PM",
+    "saturday": "11:30 AM–11:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:30 AM–11:30 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/sea-meen-restaurant-koramangala-7th-block-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe4CEDxne8YTjB3269PRTseg-Ntf7W7ArwItu3BnvaYTVd_g4mp0jXcXLnQTKeCi8bEDgOEJH80sFlo5fLUFx7Z6_CosuaKd_0xbpeh1yq_s9lIFy_h08PHJVr7KYGCGgeGawdf=w144-h92-k-no"
+  },
+  {
+   "position": 5,
+   "place_id": "ChIJyc5DNJsVrjsRivQgkXqMkeM",
+   "data_id": "0x3bae159b3443cec9:0xe3918c7a9120f48a",
+   "title": "The Verandah Koramangala",
+   "address": "12th Main Rd, 3rd Block, Koramangala 3 Block, Koramangala, Bengaluru, Karnataka 560034",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "rating": 4.2,
+   "reviews": 289,
+   "website": "https://www.instagram.com/theverandahkoramangala/",
+   "domain": "instagram.com",
+   "gps_coordinates": {
+    "latitude": 12.9289214,
+    "longitude": 77.6274543
+   },
+   "type": "South Indian restaurant",
+   "types": [
+    "South Indian restaurant"
    ],
    "highlights": [
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 1 am · Reopens 12 pm",
+   "hours": "Open · Closes 11:30 PM",
    "open_hours": {
-    "sunday": "12 pm–1 am",
-    "monday": "12 pm–1 am",
-    "tuesday": "12 pm–1 am",
-    "wednesday": "12 pm–1 am",
-    "thursday": "12 pm–1 am",
-    "friday": "12 pm–1 am",
-    "saturday": "12 pm–1 am"
+    "sunday": "6:30 AM–11:30 PM",
+    "monday": "6:30 AM–11:30 PM",
+    "tuesday": "6:30 AM–11:30 PM",
+    "wednesday": "6:30 AM–11:30 PM",
+    "thursday": "6:30 AM–11:30 PM",
+    "friday": "6:30 AM–11:30 PM",
+    "saturday": "6:30 AM–11:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "6:30 AM–11:30 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/rooftop-at-raw-koramangala-5th-block-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jyITYzmvMmyVQiYZqDhVBGy9QiUsJDcR7fEXflSD8qNW4VtTuY4_rGhof0wlO3zQ1LTqQntrHfo0h548t0I1Y4AsrBgot7t6cxJ7VJ3fc1PAz9HGw%3D",
+    "link": "https://www.district.in/dining/bangalore/the-verandah-grand-mercure-koramangala-3rd-block-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYbXQxTG_vyXbPs4tHYthYZ4joTuZ4Bml7O59yJvrahheUGMWc_dHdN-ize5jNHeyyqp6k8_dJDbS3WKubSfIDG2iw6jzDV6f4EdtBHFRQnK15DX4W0%3D",
     "source": "district.in"
    },
    "extensions": [
@@ -262,143 +337,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S5IZuP0Z8QC49_d6_tkihsRYsWq3ywB4WbLKfnQG14Hf-iEjhXJaKNc37hNrW2i9aR4RZf-T9CBQKLnWrv74z42TbasWFuEUqg1JVkXzHq20JgcHXknB3tvMamFNTlcPgZKHUM=w138-h92-k-no"
-  },
-  {
-   "position": 5,
-   "place_id": "ChIJadtiqLwVrjsRmu4ZS22pD3E",
-   "data_id": "0x3bae15bca862db69:0x710fa96d4b19ee9a",
-   "title": "Babylonia - Global Food and Cocktails",
-   "address": "7th Block, 9, 20th Main Rd, KHB Colony, 7th Block, Koramangala, Bengaluru, Karnataka 560095",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "077959 09998",
-   "rating": 4.3,
-   "reviews": 1434,
-   "website": "http://www.instagram.com/babylonia_blr",
-   "domain": "instagram.com",
-   "gps_coordinates": {
-    "latitude": 12.936228,
-    "longitude": 77.6157097
-   },
-   "type": "Continental restaurant",
-   "types": [
-    "Continental restaurant",
-    "Bar",
-    "Cafe",
-    "Chicken restaurant",
-    "Cocktail bar",
-    "Food & Beverage Exporter",
-    "Food court",
-    "Non Vegetarian Restaurant",
-    "Vegetarian restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 1 am · Reopens 11 am",
-   "open_hours": {
-    "sunday": "11 am–1 am",
-    "monday": "11 am–1 am",
-    "tuesday": "11 am–1 am",
-    "wednesday": "11 am–1 am",
-    "thursday": "11 am–1 am",
-    "friday": "11 am–1 am",
-    "saturday": "11 am–1 am"
-   },
-   "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/babylonia-koramangala-7th-block-south-bengaluru-687593",
-    "source": "eazydiner.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TZxkwZi7Bn7pEjnww2D7udMT2GqCg7ZWWBUib-MKUpO056TGgQPVEQjk95QdVlY4L_xKWUuNvYpFiYbBiNrK5Tabn82JDuIAPnfCF0Jn-Cwi7kZKmg_F_XZ9erxuft9cbGidoS=w80-h106-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeJTmMYiV3rEJ_g-H2E6WeXhWugYujyuQfrqDKF5aeTK2x_gGxmJtF2iGLT9Q61u-twyZZedepe-ajiUjr-ELy798hJDSifQT7V1CJFIQleWRnQhsc6oJOc4qJ8gFg-ZteagWA=w137-h92-k-no"
   },
   {
    "position": 6,
-   "place_id": "ChIJyc5DNJsVrjsRivQgkXqMkeM",
-   "data_id": "0x3bae159b3443cec9:0xe3918c7a9120f48a",
-   "title": "The Verandah Koramangala",
-   "address": "12th Main Rd, 3rd Block, Koramangala 3 Block, Koramangala, Bengaluru, Karnataka 560034",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "rating": 4.2,
-   "reviews": 278,
-   "website": "https://www.instagram.com/theverandahkoramangala/",
-   "domain": "instagram.com",
-   "gps_coordinates": {
-    "latitude": 12.9289214,
-    "longitude": 77.6274543
-   },
-   "type": "South Indian restaurant",
-   "types": [
-    "South Indian restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 6:30 am",
-   "open_hours": {
-    "monday": "6:30 am–11:30 pm",
-    "tuesday": "6:30 am–11:30 pm",
-    "wednesday": "6:30 am–11:30 pm",
-    "thursday": "6:30 am–11:30 pm",
-    "friday": "6:30 am–11:30 pm",
-    "saturday": "6:30 am–11:30 pm",
-    "sunday": "6:30 am–11:30 pm"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/the-verandah-kormangala-indiranagar-bangalore-758864/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      },
-      {
-       "title": "Assistive hearing loop",
-       "value": "Does not have assistive hearing loop"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TrVL0XdQ0OCOReacbRWkxPuCCvUEpiNWr2Y3h6of07iJmGGGaw2qWeCvQEDiafK5WwXvdtXyHO2q8V7SDDatnfT5Z3YsbCHG6NpEMmZzEb0w1laCw_n5tzp5agD8uJGbUBct1gKQ=w137-h92-k-no"
-  },
-  {
-   "position": 7,
    "place_id": "ChIJsYwXKAAVrjsRnodnMF9K_RM",
    "data_id": "0x3bae150028178cb1:0x13fd4a5f3067879e",
    "title": "AL-DAAZ KORAMANGALA",
@@ -408,7 +350,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "088670 62111",
    "rating": 4.3,
-   "reviews": 2411,
+   "reviews": 2484,
    "website": "https://www.aldaaz.com/",
    "domain": "aldaaz.com",
    "gps_coordinates": {
@@ -429,16 +371,24 @@
     "Pizza restaurant"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 12:30 am · Reopens 12 pm",
+   "hours": "Open · Closes 12:30 AM",
    "open_hours": {
-    "sunday": "12 pm–12:30 am",
-    "monday": "12 pm–12:30 am",
-    "tuesday": "12 pm–12:30 am",
-    "wednesday": "12 pm–12:30 am",
-    "thursday": "12 pm–12:30 am",
-    "friday": "1:45 pm–12:30 am",
-    "saturday": "12 pm–12:30 am"
+    "sunday": "12 PM–12:30 AM",
+    "monday": "12 PM–12:30 AM",
+    "tuesday": "12 PM–12:30 AM",
+    "wednesday": "12 PM–12:30 AM",
+    "thursday": "12 PM–12:30 AM",
+    "friday": "1:45 PM–12:30 AM",
+    "saturday": "12 PM–12:30 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "1:45 PM–12:30 AM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -454,26 +404,26 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RDuhOuv8TMlNsKRsyR5PuEC4nrPO5659QmPNPXeIwnrNl0KV7nyuXsGmGpjjPaLf7IF5zybNJGlu7AaLCjSgi38Z_gW8lSoIIkralQA_Rbyze5klw1xFRi9gEf-oc3dpl-wg-0=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcdCdt4yYtHc14pkPdUFmGTY2oI-Bj-Cfs3Fp3cc4JqE1fwLPbplHtrCTLHy8wZUr5IGQ6kZ4rqynkt2c5GipRcIKp_3kKHnnrYX612y3U7ZFixbDXgQWLsMoobzYAvJr0Y826ToUX0o3CA=w163-h92-k-no"
   },
   {
-   "position": 8,
+   "position": 7,
    "place_id": "ChIJsaosImcVrjsRPP5rNvYTmLc",
    "data_id": "0x3bae1567222caab1:0xb79813f6366bfe3c",
    "title": "The Bier Library",
    "description": "Microbrewery with international bar food. Craft beers & international bar snacks served in an exposed-brick space with outdoor seating.",
-   "address": "14, Patel Narayana Reddy Layout, 80 Feet Rd, Venkappa Garden, 6th Block, Ejipura, Bengaluru, Karnataka 560095",
+   "address": "14, Patel Narayana Reddy Layout, 80 Feet Rd, Venkappa Garden, Venkata Reddy Layout, 6th Block, Ejipura, Bengaluru, Karnataka 560095",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "phone": "091081 80000",
    "rating": 4.4,
-   "reviews": 23500,
+   "reviews": 23734,
    "website": "https://thebierlibrary.in/",
    "domain": "thebierlibrary.in",
    "gps_coordinates": {
-    "latitude": 12.9392206,
-    "longitude": 77.6261115
+    "latitude": 12.9386432,
+    "longitude": 77.6261755
    },
    "type": "Brewpub",
    "types": [
@@ -481,19 +431,27 @@
     "Restaurant"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 1 am · Reopens 12 pm",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "12 pm–1 am",
-    "monday": "12 pm–1 am",
-    "tuesday": "12 pm–1 am",
-    "wednesday": "12 pm–1 am",
-    "thursday": "12 pm–1 am",
-    "friday": "12 pm–1 am",
-    "saturday": "12 pm–1 am"
+    "sunday": "12 PM–1 AM",
+    "monday": "12 PM–1 AM",
+    "tuesday": "12 PM–1 AM",
+    "wednesday": "12 PM–1 AM",
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/the-bier-library-koramangala-bangalore-101968/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.zomato.com/bangalore/the-bier-library-koramangala-6th-block-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -514,42 +472,54 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q7I7YY5GLnA6BM6euHcYQgyqBHUspwQV-tFthbxLaBU57BM58Vf-R0W8bmy11xSxF-SlGZZ9KAG4vh0YDYL-R57fzEXy9jopwu3RIzak1rT6oO2KmsJAJBp_YDDEoIkL5XUzp3=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcIl7Yk8uGp3pKR800_3xtRKI7u6yD0fpP7SpHqiZXHD0cTDBBEbhgoAvJXGExbSvugKoVCMLa8n0wuGUlj5H8pg9r_LDb6WShvuHPAZKEFIJqYA6oeOUoSl09_P-akB51OqL5GOw=w113-h92-k-no"
   },
   {
-   "position": 9,
-   "place_id": "ChIJY64WaE4UrjsRpms455Joj9Y",
-   "data_id": "0x3bae144e6816ae63:0xd68f6892e7386ba6",
-   "title": "Zingron",
-   "address": "No. 62, 2nd Floor, Solitaire Cascade, 1st A Main Rd, KHB Colony, 7th Block, Koramangala, Bengaluru, Karnataka 560095",
+   "position": 8,
+   "place_id": "ChIJMaroAEAVrjsRQ4VWTxrs02k",
+   "data_id": "0x3bae154000e8aa31:0x69d3ec1a4f568543",
+   "title": "Rooftop At Raw - All Day Drinkery",
+   "address": "No 36, 3rd Floor, 4th B, Main Road, 5th Block, Koramangala, Bengaluru, Karnataka 560095",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "080 4099 7506",
-   "rating": 4.3,
-   "reviews": 1155,
+   "rating": 4.4,
+   "reviews": 367,
    "gps_coordinates": {
-    "latitude": 12.9362675,
-    "longitude": 77.6151481
+    "latitude": 12.9336556,
+    "longitude": 77.6148892
    },
-   "type": "North Eastern Indian restaurant",
+   "type": "Pub",
    "types": [
-    "North Eastern Indian restaurant"
+    "Pub",
+    "Bar",
+    "Gastropub"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "monday": "12–10:30 pm",
-    "tuesday": "12–10:30 pm",
-    "wednesday": "12–10:30 pm",
-    "thursday": "12–10:30 pm",
-    "friday": "12–10:30 pm",
-    "saturday": "12–10:30 pm",
-    "sunday": "12–10:30 pm"
+    "sunday": "12 PM–1 AM",
+    "monday": "12 PM–1 AM",
+    "tuesday": "12 PM–1 AM",
+    "wednesday": "12 PM–1 AM",
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/zingron-koramangala-bangalore-61318/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.district.in/dining/bangalore/rooftop-at-raw-koramangala-5th-block-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYYYvvYKlsBDYSxgiTi1w6gWmio2AJ6gOt4nCIXk75un9iQZgWsQkh_LqFzzrMpbyaGClWSmPeoenWuQX-MR7-Crap_hP7446ZVaXTX9hpcJrnOJdlk%3D",
+    "source": "district.in"
    },
    "extensions": [
     {
@@ -557,23 +527,31 @@
      "items": [
       {
        "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
+       "value": "Has wheelchair-accessible car park"
       },
       {
        "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
+       "value": "Has wheelchair-accessible entrance"
       },
       {
        "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
+      },
+      {
+       "title": "Assistive hearing loop",
+       "value": "Does not have assistive hearing loop"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Thz--hAAQR8DwDii5Ogxv4MofF83qeklCMpunv7os4X6UxIZP-JL8h5rqZ-WnpE1Uoed2j81dIUOZKpFxZ4MgaG0S_W7LH836UWyyRiOsvmeLaz0DIsWDTtMhT6MSVbULUDMPPGA=w80-h106-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfxxCa9YQ_qkN7VAz51-37ca0P0sceTVwGetuQ-9AeegwgUYix1w0dHJ2SQj5cfBQ0K_B1NkowRHVfJ8shPd6ZSK43znbC6HLC5RaJIcaAOdf30kp_vU2h4j3FD0aqNr46u3rXq=w138-h92-k-no"
   },
   {
-   "position": 10,
+   "position": 9,
    "place_id": "ChIJw33g21EUrjsR6OlF39lULgU",
    "data_id": "0x3bae1451dbe07dc3:0x52e54d9df45e9e8",
    "title": "Bathinda Junction",
@@ -583,7 +561,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "098861 01619",
    "rating": 4,
-   "reviews": 4282,
+   "reviews": 4280,
    "gps_coordinates": {
     "latitude": 12.9347245,
     "longitude": 77.61624599999999
@@ -596,17 +574,25 @@
    "highlights": [
     "LGBTQ+ friendly"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11:30 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 11:45 PM",
    "open_hours": {
-    "monday": "11:30 am–11:45 pm",
-    "tuesday": "11:30 am–11:45 pm",
-    "wednesday": "11:30 am–11:45 pm",
-    "thursday": "11:30 am–11:45 pm",
-    "friday": "11:30 am–11:45 pm",
-    "saturday": "11:30 am–11:45 pm",
-    "sunday": "11:30 am–11:45 pm"
+    "sunday": "11:30 AM–11:45 PM",
+    "monday": "11:30 AM–11:45 PM",
+    "tuesday": "11:30 AM–11:45 PM",
+    "wednesday": "11:30 AM–11:45 PM",
+    "thursday": "11:30 AM–11:45 PM",
+    "friday": "11:30 AM–11:45 PM",
+    "saturday": "11:30 AM–11:45 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:30 AM–11:45 PM"
+    }
+   ],
    "reservation": {
     "link": "https://www.swiggy.com/restaurants/bathinda-junction-koramangala-bangalore-2611/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
     "source": "swiggy.com"
@@ -630,10 +616,297 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TqNLkiEsMW18idpB0xatyXVDBd11RjI2XETx313nJ0HdGMMv500MKkpD1pvOs6aV1vLjjuI5EspjsZ5WPmSJE4CxRXy3L69PlggM7NvXX8izQblT2j37iBT9R5GG78FE-M9yHkJg=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf025wLTyeVvWChN5L5a80gEd7Hc4I2dYgJ5QnWb-Lopc75s7XIZOclvWYLg6CWxgiAlJm_YKADRZC3A1nyqLcZlzcR1Rq-oEU54qS45lXNFg3BV7beBN8qTZVHIJE2Klhqmh83Pg=w122-h92-k-no"
+  },
+  {
+   "position": 10,
+   "place_id": "ChIJax-8obcVrjsRePwZioFVZfs",
+   "data_id": "0x3bae15b7a1bc1f6b:0xfb6555818a19fc78",
+   "title": "Zubaan - West Asian Kitchen",
+   "address": "465/C, 17th G Main Rd, 6th Block, Koramangala, Bengaluru, Karnataka 560095",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "077600 40004",
+   "rating": 4.2,
+   "reviews": 1089,
+   "gps_coordinates": {
+    "latitude": 12.940744,
+    "longitude": 77.6241592
+   },
+   "type": "Middle Eastern restaurant",
+   "types": [
+    "Middle Eastern restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
+   "open_hours": {
+    "sunday": "12 PM–12 AM",
+    "monday": "12 PM–12 AM",
+    "tuesday": "12 PM–12 AM",
+    "wednesday": "12 PM–12 AM",
+    "thursday": "12 PM–12 AM",
+    "friday": "12 PM–12 AM",
+    "saturday": "12 PM–12 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/cafe-zubaan-koramangala-6th-block-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc6pNZAUhk7hn2leQljuRkBnmjQSenNcWN37TvMI36Dci7WnsfsFoiMWRqpeuygQRi0d1rN3wXFlHvsrfBlJjAvy9J-lWnVX8kJgf0ghtmDnKDORvd63hrgXvuMo6gc9iuk1twfEg=w163-h92-k-no"
   },
   {
    "position": 11,
+   "place_id": "ChIJUb7JajoVrjsRL4OPpCZUzR8",
+   "data_id": "0x3bae153a6ac9be51:0x1fcd5426a48f832f",
+   "title": "Café Amudham Restaurant Koramangala",
+   "address": "146, Ground Floor, Shop No 2, next to William Penn Showroom, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "099458 43216",
+   "rating": 4.2,
+   "reviews": 3101,
+   "website": "https://cafeamudham.com/",
+   "domain": "cafeamudham.com",
+   "gps_coordinates": {
+    "latitude": 12.9337843,
+    "longitude": 77.6197176
+   },
+   "type": "South Indian restaurant",
+   "types": [
+    "South Indian restaurant",
+    "Breakfast restaurant",
+    "Cafe",
+    "Coffee shop",
+    "Fast food restaurant",
+    "Restaurant",
+    "Self service restaurant",
+    "Vegetarian restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 1:30 AM",
+   "open_hours": {
+    "sunday": "6:30 AM–1:30 AM",
+    "monday": "6:30 AM–1:30 AM",
+    "tuesday": "6:30 AM–1:30 AM",
+    "wednesday": "6:30 AM–1:30 AM",
+    "thursday": "6:30 AM–1:30 AM",
+    "friday": "6:30 AM–1:30 AM",
+    "saturday": "6:30 AM–1:30 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "6:30 AM–1:30 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/cafe-amudham-koramangala-bangalore-660675/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Assisted listening devices",
+       "value": "Offers assisted listening devices"
+      },
+      {
+       "title": "Assistive hearing loop",
+       "value": "Has assistive hearing loop"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "No wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf3m-ngCb3Ia4fXAigKgMy_klYkcYEAMIA7g0prJ3INdIPDiroAoHGLt_D6hKjMubHXjToMSPFknC3LwGf08mRL_KL3Yd90ErvZDO9U_OiXKuGB9AJ2v-5HwYgjREV3B0rTaTXQkND8-3e6=w136-h92-k-no"
+  },
+  {
+   "position": 12,
+   "place_id": "ChIJs7bHAKsVrjsRbjXCijmaoL8",
+   "data_id": "0x3bae15ab00c7b6b3:0xbfa09a398ac2356e",
+   "title": "Naati Cafe",
+   "address": "56, 1st A Main Rd, KHB Colony, 7th Block, Koramangala, Bengaluru, Karnataka 560095",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "096203 47272",
+   "rating": 4.2,
+   "reviews": 1399,
+   "gps_coordinates": {
+    "latitude": 12.9361912,
+    "longitude": 77.6154139
+   },
+   "type": "South Indian restaurant",
+   "types": [
+    "South Indian restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 4 PM · Reopens 7 PM",
+   "open_hours": {
+    "sunday": "7 AM–4 PM, 7–11 PM",
+    "monday": "Closed",
+    "tuesday": "12–4 PM, 7–11 PM",
+    "wednesday": "12–4 PM, 7–11 PM",
+    "thursday": "12–4 PM, 7–11 PM",
+    "friday": "12–4 PM, 7–11 PM",
+    "saturday": "12–4 PM, 7–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–4 PM, 7–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/naati-cafe-1-koramangala-7th-block-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLczatldJPMLNFfZabkstMSSuld6ZhDuBVRq2J-xEXu7iCCI8pkx0m9bIQOj38v3fWE-1H6tpSa_Ln1dSI6msetRGuJQ6CuPh2vxX9jVZZXAAayUr-46DjqHQmUxdiQvFPuMO1_i4A=w80-h106-k-no"
+  },
+  {
+   "position": 13,
+   "place_id": "ChIJLypMilEUrjsRKVoVbaJeSn0",
+   "data_id": "0x3bae14518a4c2a2f:0x7d4a5ea26d155a29",
+   "title": "House of Commons",
+   "description": "Cool locale for cocktails & pub fare. Pub plates & creative cocktails are served at this happening hangout with colorful, modern decor.",
+   "address": "122/B, 1st Main Rd, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "078990 59518",
+   "rating": 4.3,
+   "reviews": 14158,
+   "website": "https://houseofcommons.in/",
+   "domain": "houseofcommons.in",
+   "gps_coordinates": {
+    "latitude": 12.9348522,
+    "longitude": 77.6161168
+   },
+   "type": "Restaurant",
+   "types": [
+    "Restaurant",
+    "Bar"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
+   "open_hours": {
+    "sunday": "10:30 AM–1 AM",
+    "monday": "10:30 AM–1 AM",
+    "tuesday": "10:30 AM–1 AM",
+    "wednesday": "10:30 AM–1 AM",
+    "thursday": "10:30 AM–1 AM",
+    "friday": "10:30 AM–1 AM",
+    "saturday": "10:30 AM–1 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10:30 AM–1 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.eazydiner.com/bengaluru/house-of-commons-koramangala-south-bengaluru-619750",
+    "source": "eazydiner.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcu0rZ_EiyIc932C68UbwZLjjq6NVs6-AweaPbfA5VzsHoAAwvuMh4X0xw2M-1DRVO-oTtGY1R1t4GKODYvyhkBU7QZphnDXxXsOIePeHH0HrXgIJNBrg34s7vXWjPD3DaQYOs=w122-h92-k-no"
+  },
+  {
+   "position": 14,
    "place_id": "ChIJ2yYOJmcUrjsRoXXmqln_Zl4",
    "data_id": "0x3bae1467260e26db:0x5e66ff59aae675a1",
    "title": "Terrabites",
@@ -644,7 +917,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "080 4374 4044",
    "rating": 4.3,
-   "reviews": 3254,
+   "reviews": 3278,
    "gps_coordinates": {
     "latitude": 12.9340924,
     "longitude": 77.6259156
@@ -657,17 +930,25 @@
     "Pancake restaurant",
     "Cafe"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 8 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 10 PM",
    "open_hours": {
-    "monday": "8 am–10 pm",
-    "tuesday": "8 am–10 pm",
-    "wednesday": "8 am–10 pm",
-    "thursday": "8 am–10 pm",
-    "friday": "8 am–10 pm",
-    "saturday": "8 am–10 pm",
-    "sunday": "8 am–10 pm"
+    "sunday": "8 AM–10 PM",
+    "monday": "8 AM–10 PM",
+    "tuesday": "8 AM–10 PM",
+    "wednesday": "8 AM–10 PM",
+    "thursday": "8 AM–10 PM",
+    "friday": "8 AM–10 PM",
+    "saturday": "8 AM–10 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–10 PM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -687,121 +968,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QRCtgTeIIxR7iu5gNdkwc_nAsijhJ7b07fv8m5oZ720ynfGkt_b_XXosGyj9zAAFh7x4KjBEOJaASMjZVCKn62KpfDmRoCTuajKqpWAY-HhNqOYPPfEHySmI2oMlSxUv0ddgwT=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfCxiEQ5PJFF1oE5qdm3JVzPqb_qj-OUvLdxE-dEDQLrQ5qyKZn-INXWQ7NuZ_qXCpeyFnTqh2qHkvpdLA6j5M-ab7kFPkwOIW-Xj8Aj91XCbam_bvdzT7pnvfGpbk3JwpTc_3T=w122-h92-k-no"
   },
   {
-   "position": 12,
-   "place_id": "ChIJG2CGgF4UrjsR4h-8KWFXu6Q",
-   "data_id": "0x3bae145e8086601b:0xa4bb576129bc1fe2",
-   "title": "By The Blue",
-   "description": "Casual poolside cafe with relaxed vibe. North Indian eatery by a high-end hotel's pool, with an easygoing vibe, known for brunch.",
-   "address": "12th Main Rd, 3rd Block, Koramangala 3 Block, Koramangala, Bengaluru, Karnataka 560034",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080 4512 1638",
-   "rating": 4.3,
-   "reviews": 652,
-   "website": "https://all.accor.com/hotel/7155/index.en.shtml?dateIn%3E2022-06-23&nights%3E27&compositions%3E1&stayplus%3Efalse&snu%3Efalse#section-facilities",
-   "domain": "all.accor.com",
-   "gps_coordinates": {
-    "latitude": 12.929276,
-    "longitude": 77.6280575
-   },
-   "type": "North Indian restaurant",
-   "types": [
-    "North Indian restaurant"
-   ],
-   "reservation": {
-    "link": "https://www.zomato.com/bangalore/by-the-blue-koramangala-3rd-block-bangalore/book?utm_source=rwg&dineIn-st={availability_slot_start_seconds}&ctx_covers={resources_party_size}",
-    "source": "zomato.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SzJebtQJAFqky5ml9ZrBjs1ZuFz5FRLFJZaUE8mPmuw6OskERWnah6eV_wAsIQfsYd6a4nSoQ5YlP3hRzoA-3-qs0RpQkFPnNu8ArQ1jdj1HPCUmirCaJObC9ialM9ZjkXqYqg=w122-h92-k-no"
-  },
-  {
-   "position": 13,
-   "place_id": "ChIJH-vpL9MVrjsRTmRCWnsxm6o",
-   "data_id": "0x3bae15d32fe9eb1f:0xaa9b317b5a42644e",
-   "title": "Sea Meen Restaurant",
-   "address": "Ground Floor, 410, 1st C Main Rd, 7th Block, Koramangala, Bengaluru, Karnataka 560095",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "095381 97234",
-   "rating": 4.5,
-   "reviews": 714,
-   "gps_coordinates": {
-    "latitude": 12.9352471,
-    "longitude": 77.612916
-   },
-   "type": "Seafood restaurant",
-   "types": [
-    "Seafood restaurant"
-   ],
-   "highlights": [
-    "Identifies as women-owned"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11:30 am",
-   "open_hours": {
-    "monday": "11:30 am–11:30 pm",
-    "tuesday": "11:30 am–11:30 pm",
-    "wednesday": "11:30 am–11:30 pm",
-    "thursday": "11:30 am–11:30 pm",
-    "friday": "11:30 am–11:30 pm",
-    "saturday": "11:30 am–11:30 pm",
-    "sunday": "11:30 am–11:30 pm"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/sea-meen-restaurant-koramangala-indiranagar-bangalore-886400/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q8dkz3PLiwObSafuOuVXu0FSWCRgX6GT0abW4JLmDvC1dT44uHRwvKo7q7jaHqe1TDfWUBaNdY4nDwwsOAWiO3rBLDh3WAWG0JWOfBfBIb-PmsqrGr0F8kAferQFvpzbujGLw0=w144-h92-k-no"
-  },
-  {
-   "position": 14,
+   "position": 15,
    "place_id": "ChIJKbnbam4VrjsRbxQnvCFZmoA",
    "data_id": "0x3bae156e6adbb929:0x809a5921bc27146f",
    "title": "Bamey's Gastro Bar",
@@ -811,7 +981,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "096069 19108",
    "rating": 4.3,
-   "reviews": 1717,
+   "reviews": 1742,
    "website": "https://bameys.co/",
    "domain": "bameys.co",
    "gps_coordinates": {
@@ -826,19 +996,27 @@
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 12:30 am · Reopens 12:30 pm",
+   "hours": "Open · Closes 12:30 AM",
    "open_hours": {
-    "sunday": "12 pm–12:30 am",
-    "monday": "12:30 pm–12:30 am",
-    "tuesday": "12:30 pm–12:30 am",
-    "wednesday": "12:30 pm–12:30 am",
-    "thursday": "12:30 pm–12:30 am",
-    "friday": "12:30 pm–12:30 am",
-    "saturday": "12:30 pm–12:30 am"
+    "sunday": "12 PM–12:30 AM",
+    "monday": "12:30 PM–12:30 AM",
+    "tuesday": "12:30 PM–12:30 AM",
+    "wednesday": "12:30 PM–12:30 AM",
+    "thursday": "12:30 PM–12:30 AM",
+    "friday": "12:30 PM–12:30 AM",
+    "saturday": "12:30 PM–12:30 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12:30 PM–12:30 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/bameys-gastro-bar-koramangala-bangalore-1135317/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.zomato.com/bangalore/bameys-gastro-bar-1-koramangala-5th-block-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
@@ -859,239 +1037,10 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RhB99LSMv7cvCn7TtHoVJTMIF1ph4E3mCzkOaEHL7J_2LV5I97fjH6t4bKGf5F3cBYq74cTZ53lZZK8CE5Jhs5EbTbCRHJUG1j2OSozYKY7JO-__W2ya0dBka5H-lIIKYDg8rgrA=w122-h92-k-no"
-  },
-  {
-   "position": 15,
-   "place_id": "ChIJax-8obcVrjsRePwZioFVZfs",
-   "data_id": "0x3bae15b7a1bc1f6b:0xfb6555818a19fc78",
-   "title": "Zubaan - West Asian Kitchen",
-   "address": "465/C, 17th G Main Rd, 6th Block, Koramangala, Bengaluru, Karnataka 560095",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "077600 40004",
-   "rating": 4.2,
-   "reviews": 1074,
-   "gps_coordinates": {
-    "latitude": 12.940744,
-    "longitude": 77.6241592
-   },
-   "type": "Middle Eastern restaurant",
-   "types": [
-    "Middle Eastern restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm",
-   "open_hours": {
-    "monday": "12 pm–12 am",
-    "tuesday": "12 pm–12 am",
-    "wednesday": "12 pm–12 am",
-    "thursday": "12 pm–12 am",
-    "friday": "12 pm–12 am",
-    "saturday": "12 pm–12 am",
-    "sunday": "12 pm–12 am"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/cafe-zubaan-koramangala-6th-block-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_gNpo-mtJ8Bi4QnblAHjnonGNHy4BOdWOqDj1sU1wDw2aIc3-crlfjccV0PRLngJ48K9wAXFM2r5FcBF9pC50Zn0SX6QtbFq_uL4O_8mvYZSiE5mxo%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RFkA9zqspxt-67bG8FqqeSkMq3e3zMIURHb2Pqm6pcf0A_gspwTZe9G9Wo9ifEQNKMy0qEMRCO6GIzu32eMKO_VgdB6qybw_MkZiSX36Zh6c4xKzjP40RBC_hJ5dVyENdZbYK-9g=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeuT1xWchJYr-xNgp9r8Ge31qnlGfW17UyQkPUURZxkCLP5zZLlc88l_a8sjAID-wOdpKVzbZOpNoott21shMmD0GpHR4hbfZumJrt2kSgZg16wydQlq9Os52tf9amhP3Gy8heU=w122-h92-k-no"
   },
   {
    "position": 16,
-   "place_id": "ChIJs7bHAKsVrjsRbjXCijmaoL8",
-   "data_id": "0x3bae15ab00c7b6b3:0xbfa09a398ac2356e",
-   "title": "Naati Cafe",
-   "address": "56, 1st A Main Rd, KHB Colony, 7th Block, Koramangala, Bengaluru, Karnataka 560095",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "096203 47272",
-   "rating": 4.2,
-   "reviews": 1393,
-   "gps_coordinates": {
-    "latitude": 12.9361912,
-    "longitude": 77.6154139
-   },
-   "type": "South Indian restaurant",
-   "types": [
-    "South Indian restaurant"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm Tue",
-   "open_hours": {
-    "monday": "Closed",
-    "tuesday": "12–4 pm, 7–11 pm",
-    "wednesday": "12–4 pm, 7–11 pm",
-    "thursday": "12–4 pm, 7–11 pm",
-    "friday": "12–4 pm, 7–11 pm",
-    "saturday": "12–4 pm, 7–11 pm",
-    "sunday": "7 am–4 pm, 7–11 pm"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/naati-cafe-koramangala-bangalore-346841/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ROmiruL8tsxw2b54igWvRNNZUo32e-Rn0FmHFBpgn-FwU4_ytFB7BSx_fXguToaghpxg-toRKOixUXxMmOMUCGS4gZu0KELycNhG41_eiv3H9IFjFs70meI6z_FUgqmLlLR2k=w163-h92-k-no"
-  },
-  {
-   "position": 17,
-   "place_id": "ChIJm_AltE4VrjsRuIwjkiwOLPs",
-   "data_id": "0x3bae154eb425f09b:0xfb2c0e2c92238cb8",
-   "title": "Smoky Docky Koramangala",
-   "address": "130, 17th H Main Rd, KHB Colony, M.I.G, 5th Block, Koramangala, Bengaluru, Karnataka 560095",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "070227 12202",
-   "rating": 4.2,
-   "reviews": 1535,
-   "website": "https://www.smokydocky.com/",
-   "domain": "smokydocky.com",
-   "gps_coordinates": {
-    "latitude": 12.9347029,
-    "longitude": 77.6168307
-   },
-   "type": "Fast food restaurant",
-   "types": [
-    "Fast food restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 1:30 am · Reopens 3 pm",
-   "open_hours": {
-    "sunday": "3 pm–1:30 am",
-    "monday": "3 pm–1:30 am",
-    "tuesday": "3 pm–1:30 am",
-    "wednesday": "3 pm–1:30 am",
-    "thursday": "3 pm–1:30 am",
-    "friday": "3 pm–1:30 am",
-    "saturday": "3 pm–1:30 am"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/smoky-docky-1-koramangala-5th-block-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_g4QYMfeE2AvcQ3iL5TU3FyRhRFkxZ7CQDweZDWgu7ORfG4LLyQy9cC-TSxcdSmwecXMYLS5___FU4365mz8a94WauEt4h_IehY9P5JcH_nvEwmxeg%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SpWDRSQ6v0se0ecybTOo9zfjUjqzOm0Q9S56GhTBoDUa3oA3D487z9H9IZiUa5LLuzeNwuezvJ_jWe_qRHOKQATwEDkxZRR7biHv2O1Y9ky1XZpEIVk5_UIq7lGWvlINI5AV5TCw=w122-h92-k-no"
-  },
-  {
-   "position": 18,
-   "place_id": "ChIJz-bjrloUrjsRmbB4paCzrV8",
-   "data_id": "0x3bae145aaee3e6cf:0x5fadb3a0a578b099",
-   "title": "Cafe Medley",
-   "address": "473, 17th C Main Rd, KHB Colony, 5th Block, Koramangala, Bengaluru, Karnataka 560095",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080 4116 0865",
-   "rating": 4.3,
-   "reviews": 2552,
-   "gps_coordinates": {
-    "latitude": 12.9339554,
-    "longitude": 77.619632
-   },
-   "type": "Cafe",
-   "types": [
-    "Cafe",
-    "Bakery and Cake Shop",
-    "Breakfast restaurant",
-    "Continental restaurant",
-    "Hamburger restaurant",
-    "Italian restaurant",
-    "Pizza restaurant",
-    "Sandwich shop"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 10:30 am",
-   "open_hours": {
-    "monday": "10:30 am–10:30 pm",
-    "tuesday": "10:30 am–10:30 pm",
-    "wednesday": "10:30 am–10:30 pm",
-    "thursday": "10:30 am–10:30 pm",
-    "friday": "10:30 am–10:30 pm",
-    "saturday": "10:30 am–10:30 pm",
-    "sunday": "10:30 am–10:30 pm"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/cafe-medley-koramangala-bangalore-25288/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RIwDeTIQKSTqcCqdiZYXy0vWuTBhGJdOoTPYorWSiFcpuYrQVFrv9LdM-j-SD16cFgpZo2G33Q6jHUw9fuShrKxFAZV51kSE78raKXcQcTkfVagCCoIv8fNpyIBmPx0LQzXXzf=w122-h92-k-no"
-  },
-  {
-   "position": 19,
    "place_id": "ChIJ9Wl0S2AUrjsRNI2PQmBxT_Y",
    "data_id": "0x3bae14604b7469f5:0xf64f7160428f8d34",
    "title": "Bistro Claytopia",
@@ -1102,8 +1051,8 @@
    "timezone": "Asia/Calcutta",
    "phone": "095387 06203",
    "rating": 4.2,
-   "reviews": 8846,
-   "website": "http://www.bistroclaytopia.com/",
+   "reviews": 9111,
+   "website": "https://bistroclaytopia.com/",
    "domain": "bistroclaytopia.com",
    "gps_coordinates": {
     "latitude": 12.9255928,
@@ -1122,17 +1071,25 @@
    "highlights": [
     "LGBTQ+ friendly"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 am",
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "monday": "11 am–11 pm",
-    "tuesday": "11 am–11 pm",
-    "wednesday": "11 am–11 pm",
-    "thursday": "11 am–11 pm",
-    "friday": "11 am–11 pm",
-    "saturday": "11 am–11 pm",
-    "sunday": "11 am–11 pm"
+    "sunday": "11 AM–11 PM",
+    "monday": "11 AM–11 PM",
+    "tuesday": "11 AM–11 PM",
+    "wednesday": "11 AM–11 PM",
+    "thursday": "11 AM–11 PM",
+    "friday": "11 AM–11 PM",
+    "saturday": "11 AM–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–11 PM"
+    }
+   ],
    "reservation": {
     "link": "https://bistroclaytopia.com/",
     "source": "bistroclaytopia.com"
@@ -1156,10 +1113,142 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TU_1BSGKS55sD2wUPag-Ko0rV0jU1SbncirEHy2_8w3pzt3iuG-oU0laoU7PzWE0bVRfemXHERLAxhHV-PJYp1FbGoqq5GhlykyRCtXL3jB8MxqljVuFYDV_wE_0o6THTM9AeE=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdCWtRL0k_q5icN_2VmcfyEMyugkg7YvjDuGWiFDxfjvaSlXqNIttuxP51lSQNqWDtIJs6N_jDD12tFZWwxQB2go0TOZUyZ9QcwQwQsMr8vh2CtbA9EvIHUdU_DZnsDxlCui4K9=w122-h92-k-no"
   },
   {
-   "position": 20,
+   "position": 17,
+   "place_id": "ChIJ3wP-ImIUrjsRnZ7Rr7BisQI",
+   "data_id": "0x3bae146222fe03df:0x2b162b0afd19e9d",
+   "title": "Barbeque Nation - Koramangala",
+   "address": "86, 1st Cross Rd, 1st Block Koramangala, Koramangala, Bengaluru, Karnataka 560034",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "080 6405 8001",
+   "rating": 4.1,
+   "reviews": 15925,
+   "website": "https://www.barbequenation.com/restaurants/bangalore/kormangala?utm_source=GMB&utm_medium=kormangala&utm_campaign=GMB_kormangala",
+   "domain": "barbequenation.com",
+   "gps_coordinates": {
+    "latitude": 12.9255589,
+    "longitude": 77.6371116
+   },
+   "type": "Barbecue restaurant",
+   "types": [
+    "Barbecue restaurant",
+    "Buffet restaurant",
+    "Family restaurant",
+    "Indian restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 3:45 PM · Reopens 6:30 PM",
+   "open_hours": {
+    "sunday": "12–3:45 PM, 6:30–10:45 PM",
+    "monday": "12–3:45 PM, 6:30–10:45 PM",
+    "tuesday": "12–3:45 PM, 6:30–10:45 PM",
+    "wednesday": "12–3:45 PM, 6:30–10:45 PM",
+    "thursday": "12–3:45 PM, 6:30–10:45 PM",
+    "friday": "12–3:45 PM, 6:30–10:45 PM",
+    "saturday": "12–3:45 PM, 6:30–10:45 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–3:45 PM, 6:30–10:45 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.barbequenation.com/",
+    "source": "barbequenation.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQfVhwZsihgNzAdbgoYjTeyRHULwjdpG9nOzcbOqQ2lqxP7ZcCIrZIDAFlWZRovnWYGuf7JxL1FvyvnB5f7WGPVmpaEXImn8XZTKF7ksnxae2NzKU8T9oUREZDwx5BZrxGx7A=w184-h92-k-no"
+  },
+  {
+   "position": 18,
+   "place_id": "ChIJxeRYAXgVrjsReUiy9VCqZiw",
+   "data_id": "0x3bae15780158e4c5:0x2c66aa50f5b24879",
+   "title": "Bao To Me",
+   "address": "2nd floor, CNA Arcade, 37, 1st Main Rd, 1st Block Koramangala, Koramangala, Bengaluru, Karnataka 560034",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "070195 65453",
+   "rating": 4.6,
+   "reviews": 308,
+   "gps_coordinates": {
+    "latitude": 12.9289811,
+    "longitude": 77.6351677
+   },
+   "type": "Pan-Asian restaurant",
+   "types": [
+    "Pan-Asian restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 3:30 PM · Reopens 7 PM",
+   "open_hours": {
+    "sunday": "12:30–3:30 PM, 7–11 PM",
+    "monday": "Closed",
+    "tuesday": "12:30–3:30 PM, 7:30–11 PM",
+    "wednesday": "12:30–3:30 PM, 7:30–11 PM",
+    "thursday": "12:30–3:30 PM, 7:30–11 PM",
+    "friday": "12:30–3:30 PM, 7–11 PM",
+    "saturday": "12:30–3:30 PM, 7–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12:30–3:30 PM, 7–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://tinyurl.com/yltlctz6",
+    "source": "tinyurl.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcaaegl_BdUpRvgacLMty--V6PsJrTDaWvqORRy3cSIzoNOyIDr3UlSvxxi-iiR9yWeUG69fGcEUyFAqtMCVb1sQ4q4aqeq-plckjfHEIbuh35YWu4Zv82XtFMZftuazeGllIGPeMDyTQYg=w80-h106-k-no"
+  },
+  {
+   "position": 19,
    "place_id": "ChIJ9y_jaj0VrjsRyrE6NXuYsCY",
    "data_id": "0x3bae153d6ae32ff7:0x26b0987b353ab1ca",
    "title": "CHIN LUNG RESTO-BAR, KORAMANGALA",
@@ -1168,9 +1257,9 @@
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "099866 67328",
-   "rating": 4.2,
-   "reviews": 7322,
+   "phone": "091803 40624",
+   "rating": 4.3,
+   "reviews": 7471,
    "gps_coordinates": {
     "latitude": 12.9318575,
     "longitude": 77.6320392
@@ -1180,19 +1269,27 @@
     "Bar & grill"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 1 am · Reopens 11:30 am",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "11:30 am–1 am",
-    "monday": "11:30 am–1 am",
-    "tuesday": "11:30 am–1 am",
-    "wednesday": "11:30 am–1 am",
-    "thursday": "11:30 am–1 am",
-    "friday": "11:30 am–1 am",
-    "saturday": "11:30 am–1 am"
+    "sunday": "11:30 AM–1 AM",
+    "monday": "11:30 AM–1 AM",
+    "tuesday": "11:30 AM–1 AM",
+    "wednesday": "11:30 AM–1 AM",
+    "thursday": "11:30 AM–1 AM",
+    "friday": "11:30 AM–1 AM",
+    "saturday": "11:30 AM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11:30 AM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/chin-lung-restobar-koramangala-indiranagar-bangalore-673946/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.district.in/dining/bangalore/chin-lung-resto-bar-koramangla-koramangala-4th-block-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYahisl7qilUub3b-HxsvBqr3ke3J0RfUS2NrAB72YNH1-4wlBW-HUkkOukGiJr92wsdbpapVMjczjIO1z82F7OIGzNgFG8M0cO77kj8eij_dYkMacg%3D",
+    "source": "district.in"
    },
    "extensions": [
     {
@@ -1209,7 +1306,67 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T9ynfdDcqmyRp3cSDiUJZhbVHYPvmxhXE7yYYOLH35969_6r4FU1F0EozCcERESZ2FXLZyHLHOhV5-xrkWre9L1A93T4wyIrd5HHlUcLxxNuEf4n1H4vTfJnXGE-8YZRc9BVCW=w137-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcHSbw-YkfYwoo0VUK1hfFQ_12N0ret1vSoj3pb5nBrRy1a1i7oSfhFdvFyuSSK0EEIcB20HuK_pDR69ijAUGhK1iumFeWM0ZaLNZ0SCa009EQ_BS1-KCPMdxRZDYv7FWRG8Yf6=w137-h92-k-no"
+  },
+  {
+   "position": 20,
+   "place_id": "ChIJB2CO8E0UrjsRTjGXYRgXb4o",
+   "data_id": "0x3bae144df08e6007:0x8a6f17186197314e",
+   "title": "Tibetan Mother's Kitchen (Koramangala)",
+   "address": "404, 1st C Main Rd, 7th Block, Koramangala, Bengaluru, Karnataka 560095",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "085530 85570",
+   "rating": 4.1,
+   "reviews": 2794,
+   "gps_coordinates": {
+    "latitude": 12.9349288,
+    "longitude": 77.6127367
+   },
+   "type": "Tibetan restaurant",
+   "types": [
+    "Tibetan restaurant"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "12:45–11 PM",
+    "monday": "12:45–11 PM",
+    "tuesday": "12:45–11 PM",
+    "wednesday": "12:45–11 PM",
+    "thursday": "12:45–11 PM",
+    "friday": "12:45–11 PM",
+    "saturday": "12:45–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12:45–11 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfve4slftB6j1CenSnbfWlYP895rDWjIKI8w_nABu2sgESQKHlqnFkbkN-t9o0H4sUCeHTD27M9aECcz-VmnhgLBmySlQZUwEP0sVTw0zIN68GmamudDQJH0DGTNKdEOsuEw4A_MQ=w163-h92-k-no"
   }
  ]
 }

@@ -3,48 +3,133 @@
  "ll": "@12.9718,77.5985,14z",
  "page": 2,
  "engine": "google_maps",
- "fetchedAt": "2026-10-04T18:41:43.018Z",
+ "fetchedAt": "2026-11-22T08:38:51.829Z",
  "results": [
   {
    "position": 1,
-   "place_id": "ChIJbQI8Z3cWrjsRINCtdIXs7GM",
-   "data_id": "0x3bae1677673c026d:0x63ecec8574add020",
-   "title": "Cafe Noir",
-   "description": "Stylish French-style cafe with a patio. This modern cafe with a patio offers changing French menus & coffee from breakfast to dinner.",
-   "address": "Unit No 206, The Collection, UB City, 24, Vittal Mallya Rd, KG Halli, D' Souza Layout, Ashok Nagar, Bengaluru, Karnataka 560001, India",
-   "city": "Bengaluru, Karnataka, India",
+   "place_id": "ChIJ3f5vgnsWrjsRhDkIjzW274o",
+   "data_id": "0x3bae167b826ffedd:0x8aefb6358f083984",
+   "title": "Hard Rock Cafe Bengaluru",
+   "description": "Music-themed chain with an American menu. Rock ’n’ roll-themed chain with a high-energy vibe serving burgers & American classics.",
+   "address": "40, St Mark's Rd, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "080 4098 2050",
-   "rating": 4.2,
-   "reviews": 3347,
-   "website": "https://cafenoir.in/",
-   "domain": "cafenoir.in",
+   "phone": "080 4124 2222",
+   "rating": 4.4,
+   "reviews": 17171,
+   "website": "https://cafe.hardrock.com/bengaluru/",
+   "domain": "cafe.hardrock.com",
    "gps_coordinates": {
-    "latitude": 12.9717869,
-    "longitude": 77.5960995
+    "latitude": 12.9761788,
+    "longitude": 77.6015427
    },
    "type": "Cafe",
    "types": [
     "Cafe",
     "Bar",
-    "Breakfast restaurant",
-    "French restaurant",
-    "Dessert restaurant"
+    "American restaurant",
+    "Event venue",
+    "Night club",
+    "Pub",
+    "Restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 10:30 AM",
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "monday": "10:30 AM–10:45 PM",
-    "tuesday": "10:30 AM–10:45 PM",
-    "wednesday": "10:30 AM–10:45 PM",
-    "thursday": "10:30 AM–10:45 PM",
-    "friday": "10:30 AM–10:45 PM",
-    "saturday": "9:30 AM–10:45 PM",
-    "sunday": "9:30 AM–10:45 PM"
+    "sunday": "12 PM–1 AM",
+    "monday": "12 PM–1 AM",
+    "tuesday": "12 PM–1 AM",
+    "wednesday": "12 PM–1 AM",
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/cafe-noir-vittal-mallya-road-central-bangalore-bangalore-53605/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "link": "https://www.zomato.com/bangalore/hard-rock-cafe-st-marks-road/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcSxUXxRG6aF-KkQlmG4SF5DoCa47q3MFu0_FLjV8pbgbs4quSY3PQIizUzyrG8AkL8AF6AwX6PzurV_TC7geBUAC-3RJVBQZQ9lF9wTLWg8fxmrpqgPkSU4kYJUf8Lq7Rb57xI=w147-h92-k-no"
+  },
+  {
+   "position": 2,
+   "place_id": "ChIJHbtbfCEXrjsRenm8WX0l4EQ",
+   "data_id": "0x3bae17217c5bbb1d:0x44e0257d59bc797a",
+   "title": "Starbucks - Vittal Mallya Road",
+   "description": "Iconic coffeehouse chain. Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, lunch & pastries.",
+   "address": "Ground & 1st Floor, Building No, 38/1, Vittal Mallya Rd, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "1860 266 0010",
+   "rating": 4.5,
+   "reviews": 2632,
+   "website": "https://stores.starbucks.in/store-pages/starbucks-bangalore-14/",
+   "domain": "stores.starbucks.in",
+   "gps_coordinates": {
+    "latitude": 12.9711567,
+    "longitude": 77.5981575
+   },
+   "type": "Coffee shop",
+   "types": [
+    "Coffee shop",
+    "Cafe",
+    "Coffee store",
+    "Restaurant",
+    "Snack bar",
+    "Vegetarian cafe and deli"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11:45 PM",
+   "open_hours": {
+    "sunday": "7 AM–11:45 PM",
+    "monday": "7 AM–11:45 PM",
+    "tuesday": "7 AM–11:45 PM",
+    "wednesday": "7 AM–11:45 PM",
+    "thursday": "7 AM–11:45 PM",
+    "friday": "7 AM–11:45 PM",
+    "saturday": "7 AM–11:45 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "7 AM–11:45 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/starbucks-coffee-ashok-nagar-central-bangalore-bangalore-124178/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
     "source": "swiggy.com"
    },
    "extensions": [
@@ -52,116 +137,176 @@
      "title": "Accessibility",
      "items": [
       {
-       "title": "Wheelchair accessible parking lot",
-       "value": "Has wheelchair accessible parking lot"
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
       },
       {
-       "title": "Wheelchair accessible seating",
-       "value": "Has wheelchair accessible seating"
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
       },
       {
-       "title": "Wheelchair accessible entrance",
-       "value": "No wheelchair accessible entrance"
+       "title": "Wheelchair-accessible toilet",
+       "value": "No wheelchair-accessible toilet"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOaSyrhsGCNFibODqzY9raI9WRjfk6WhpAIvehOeEFrsGRFOiB6wyDNIiHxdrTeTSc5jqWd3Z04bg6WkxlZXqg5rqiwEkIN93ioHvxjaLwMTWFHsXx0r-AEBJKTQ0XqYbOp_mXE6A=w163-h92-k-no"
-  },
-  {
-   "position": 2,
-   "place_id": "ChIJlTXDxWwXrjsR_vKVTDpQZQM",
-   "data_id": "0x3bae176cc5c33595:0x365503a4c95f2fe",
-   "title": "Reva's Bistro",
-   "address": "XJF4+7X8 Brigade Gardens, G 35, Church St, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001, India",
-   "city": "Bengaluru, Karnataka, India",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "rating": 4.7,
-   "reviews": 52,
-   "is_unclaimed_listing": true,
-   "gps_coordinates": {
-    "latitude": 12.974644,
-    "longitude": 77.6055228
-   },
-   "type": "Coffee shop",
-   "types": [
-    "Coffee shop"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 AM",
-   "open_hours": {
-    "monday": "11 AM–9 PM",
-    "tuesday": "11 AM–9 PM",
-    "wednesday": "11 AM–9 PM",
-    "thursday": "11 AM–9 PM",
-    "friday": "11 AM–9 PM",
-    "saturday": "11 AM–9 PM",
-    "sunday": "11 AM–9 PM"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNAfrB-BPuglDsAb01KFmkXh6178XMfRX2FDvbjQvSDyNjfJcEzbj0-DJiBDdgqcpuQzuZPmP-GrLtC9vuzpvIJh-no3-Sk1bmLNUA3iRNC6o1U7EuvY4GAg0nWwvwgNi4k7aI=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcCF-sUQimMA98cp8fmKCI3Te16-0AYgFMjyEi73OHw4ezMJ7zCS6HkjDQDb76Z0B-lX-Yu4WcJlojGwdi_LanMY7X7a2-5BQxVQ5lhbtO3GVDkb91uSSJPEwqt9TncsddKndTAcQ=w144-h92-k-no"
   },
   {
    "position": 3,
-   "place_id": "ChIJp1pyWbwXrjsRQT4hpBk3i8w",
-   "data_id": "0x3bae17bc59725aa7:0xcc8b3719a4213e41",
-   "title": "Zed The Baker @ Museum Road",
-   "description": "Sleek venue making handmade desserts. Polished bakery preparing hand-decorated desserts, including macaroons & brownies.",
-   "address": "1 1, Museum Rd, Haridevpur, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001, India",
-   "city": "Bengaluru, Karnataka, India",
+   "place_id": "ChIJI_uzjBcXrjsRYJ-spWNxLYA",
+   "data_id": "0x3bae17178cb3fb23:0x802d7163a5ac9f60",
+   "title": "Amintiri - Cafe | Patisserie | Gifting",
+   "description": "Sleek bakery making cakes & snacks. Stylish bakery & cafe creating handmade cakes & desserts, plus pasta plates & salads.",
+   "address": "9/3, Museum Rd, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "087929 82591",
-   "rating": 4.2,
-   "reviews": 1296,
-   "website": "http://www.zedthebaker.com/",
-   "domain": "zedthebaker.com",
+   "phone": "073385 09580",
+   "rating": 4.4,
+   "reviews": 7377,
+   "website": "https://www.amintiri.in/",
+   "domain": "amintiri.in",
    "gps_coordinates": {
-    "latitude": 12.9758539,
-    "longitude": 77.6026301
+    "latitude": 12.9737371,
+    "longitude": 77.6032546
    },
    "type": "Cafe",
    "types": [
-    "Cafe"
+    "Cafe",
+    "American restaurant",
+    "Bakery and Cake Shop",
+    "Breakfast restaurant",
+    "Chocolate cafe",
+    "Coffee shop",
+    "Dessert shop",
+    "Fast food restaurant",
+    "Italian restaurant",
+    "Patisserie"
    ],
    "highlights": [
     "LGBTQ+ friendly"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 9 AM",
+   "open_state": "Open",
+   "hours": "Open · Closes 11:30 PM",
    "open_hours": {
-    "monday": "9 AM–11 PM",
-    "tuesday": "9 AM–11 PM",
-    "wednesday": "9 AM–11 PM",
-    "thursday": "9 AM–11 PM",
-    "friday": "9 AM–11 PM",
-    "saturday": "9 AM–12 AM",
-    "sunday": "9 AM–12 AM"
+    "sunday": "8:30 AM–11:30 PM",
+    "monday": "8:30 AM–11:30 PM",
+    "tuesday": "8:30 AM–11:30 PM",
+    "wednesday": "8:30 AM–11:30 PM",
+    "thursday": "8:30 AM–11:30 PM",
+    "friday": "8:30 AM–11:30 PM",
+    "saturday": "8:30 AM–11:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8:30 AM–11:30 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf-RIJdBE4PwNW2uz9ib_xLixcaiZBlGvSWKBjwf4s_71jPKqeHyqY6hrj0pRXu7gn6ZMmkl9kzB0RB4FYNwlXHusfrBK7U1rVZxeCmvbzY1JaaFcFBrc7FFCobx1bKm-yosEfd=w155-h92-k-no"
+  },
+  {
+   "position": 4,
+   "place_id": "ChIJHR1AZocWrjsRoTaqyTLJvCw",
+   "data_id": "0x3bae168766401d1d:0x2cbcc932c9aa36a1",
+   "title": "Cafe Azzure",
+   "description": "Casual cafe with a large terrace. Raised above street level, this terrace cafe prepares a range of Indian & international dishes.",
+   "address": "52, Mahatma Gandhi Rd, Haridevpur, Shanthala Nagar, Shivaji Nagar, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "098445 11839",
+   "rating": 4.1,
+   "reviews": 8673,
+   "website": "https://www.cafeazzure.com/",
+   "domain": "cafeazzure.com",
+   "gps_coordinates": {
+    "latitude": 12.975012,
+    "longitude": 77.6076558
+   },
+   "type": "Cafe",
+   "types": [
+    "Cafe",
+    "Coffee shop",
+    "Restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
+   "open_hours": {
+    "sunday": "12 PM–12 AM",
+    "monday": "12–11:30 PM",
+    "tuesday": "12–11:30 PM",
+    "wednesday": "12–11:30 PM",
+    "thursday": "12–11:30 PM",
+    "friday": "12 PM–12 AM",
+    "saturday": "12 PM–12 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–12 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/zed-the-baker-church-street-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_htG9tI8ZOK9nf4D_bWvTBnHL9Oak6vXDPSivHjsztowy-bysopSED_zMdw8h3KuthkQ0bKAcMoq4DCxI1kY9NIlpNgz2kDFfom4ztaCoWiCY5OWKk%3D",
-    "source": "district.in"
+    "link": "https://www.zomato.com/bangalore/cafe-azzure-mg-road/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
       {
-       "title": "Wheelchair accessible entrance",
-       "value": "Has wheelchair accessible entrance"
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNIDdGqcD4qOjCqUxG0oUqvOsYhA8THiIhqBucDTbSYIy1bTMaX4fZ1q34ErS_M48-PPdSd4b0UK9EujJPvz2M22Z1rCpi89soiuLshKB3MlHFu0zYFP_hELk42DQuIlzzB4tw=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfhvHyekLU7V-qAgz_jWLy1UpiFwlBU61464qa3QI9rOmQdLkcU8MIAE6-iz-y-WtrlfMVlapCTyt9Hz7Ey-9Vt_fZ3mX1UJNyc44PPGZh4ODwDSz-YhOCBC-Rt7ycmszR3UIM=w122-h92-k-no"
   },
   {
-   "position": 4,
+   "position": 5,
    "place_id": "ChIJKQrznNIXrjsRWbVslMag98A",
    "data_id": "0x3bae17d29cf30a29:0xc0f7a0c6946cb559",
    "title": "Café Memoire",
-   "address": "Food District, Ground Floor, 1 Sobha Mall, St. Mark's Road, Church St, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001, India",
-   "city": "Bengaluru, Karnataka, India",
+   "address": "Food District, Ground Floor, 1 Sobha Mall, St. Mark's Road, Church St, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "phone": "096063 19495",
@@ -190,36 +335,44 @@
     "LGBTQ+ friendly",
     "Identifies as women-owned"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 10 AM",
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
+    "sunday": "10 AM–11 PM",
     "monday": "10 AM–11 PM",
     "tuesday": "10 AM–11 PM",
     "wednesday": "10 AM–11 PM",
     "thursday": "10 AM–11 PM",
     "friday": "10 AM–11 PM",
-    "saturday": "10 AM–11 PM",
-    "sunday": "10 AM–11 PM"
+    "saturday": "10 AM–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10 AM–11 PM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
       {
-       "title": "Wheelchair accessible entrance",
-       "value": "Has wheelchair accessible entrance"
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
       },
       {
-       "title": "Wheelchair accessible parking lot",
-       "value": "Has wheelchair accessible parking lot"
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
       },
       {
-       "title": "Wheelchair accessible restroom",
-       "value": "Has wheelchair accessible restroom"
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
       },
       {
-       "title": "Wheelchair accessible seating",
-       "value": "Has wheelchair accessible seating"
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
       },
       {
        "title": "Assistive hearing loop",
@@ -228,21 +381,338 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOIklNua_FXjhUuQvDXuFaXyidIB_lGnuxydckIZ7Jy9s0vqULVJu2PT658fjdmjOY1kJWaFK1jpq25U4KnIsHhUjUXy68D1JOnkntMokNZ4nUnQS87EBrEUpB4MMEZV-IkIVoMkVCVlC_B=w80-h106-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfM84dyTktZVHo432ky-vAKTmiEUfOyLh5gOArmPuyjn4sAHK_HBajiSU2OU_abdq3gtwLAF_BgjK5ZrQ9vGw9nefr04KXOaq0SUILyrBEGbdQUv_mlf-IDRnPy0xNnqp180uHXITE-ZFVU=w80-h106-k-no"
   },
   {
-   "position": 5,
+   "position": 6,
+   "place_id": "ChIJp1pyWbwXrjsRQT4hpBk3i8w",
+   "data_id": "0x3bae17bc59725aa7:0xcc8b3719a4213e41",
+   "title": "Zed The Baker @ Museum Road",
+   "description": "Sleek venue making handmade desserts. Polished bakery preparing hand-decorated desserts, including macaroons & brownies.",
+   "address": "1 1, Museum Rd, Haridevpur, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "087929 82591",
+   "rating": 4.2,
+   "reviews": 1313,
+   "website": "http://www.zedthebaker.com/",
+   "domain": "zedthebaker.com",
+   "gps_coordinates": {
+    "latitude": 12.9758539,
+    "longitude": 77.6026301
+   },
+   "type": "Cafe",
+   "types": [
+    "Cafe"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
+   "open_hours": {
+    "sunday": "9 AM–12 AM",
+    "monday": "9 AM–11 PM",
+    "tuesday": "9 AM–11 PM",
+    "wednesday": "9 AM–11 PM",
+    "thursday": "9 AM–11 PM",
+    "friday": "9 AM–11 PM",
+    "saturday": "9 AM–12 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/zed-the-baker-church-street-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLewCb3HYKlWNbreoCFvff81saL5Zr6kp5zHMO_gfUy4jGoKVeCnFY-l-wDJjJlFzfIpWop-PlghxuKwRTt1cR9RjyGrXW48AiIDwwIg936-J6bdvxuUUcE_8sjSz-peWY3np4c=w122-h92-k-no"
+  },
+  {
+   "position": 7,
+   "place_id": "ChIJ4ymiSl8XrjsRMHanTvAO4wY",
+   "data_id": "0x3bae175f4aa229e3:0x6e30ef04ea77630",
+   "title": "Zed The Baker @ Bowring Club",
+   "address": "Lavelle Road, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "063664 35742",
+   "rating": 4.2,
+   "reviews": 49,
+   "website": "http://zedthebaker.com/",
+   "domain": "zedthebaker.com",
+   "gps_coordinates": {
+    "latitude": 12.9742662,
+    "longitude": 77.60020159999999
+   },
+   "type": "Cafe",
+   "types": [
+    "Cafe",
+    "Restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "9 AM–11 PM",
+    "monday": "9 AM–11 PM",
+    "tuesday": "9 AM–11 PM",
+    "wednesday": "9 AM–11 PM",
+    "thursday": "9 AM–11 PM",
+    "friday": "9 AM–11 PM",
+    "saturday": "9 AM–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–11 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLelSjvt3zOmgA7ql1H_HZxXWwhy7V-d5HveySpypdhH7ebAJfVXt792Qr_2rx_szfAOXidPcfukDum9RCv7dT0U8-tCxwQU9wEBmxoLOovRslYogwcdfeozxMoxs5HZRTnRukT7K9P7_ZRr=w80-h142-k-no"
+  },
+  {
+   "position": 8,
+   "place_id": "ChIJlTXDxWwXrjsR_vKVTDpQZQM",
+   "data_id": "0x3bae176cc5c33595:0x365503a4c95f2fe",
+   "title": "Reva's Bistro",
+   "address": "XJF4+7X8 Brigade Gardens, G 35, Church St, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "rating": 4.7,
+   "reviews": 55,
+   "is_unclaimed_listing": true,
+   "gps_coordinates": {
+    "latitude": 12.974644,
+    "longitude": 77.6055228
+   },
+   "type": "Coffee shop",
+   "types": [
+    "Coffee shop"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 9 PM",
+   "open_hours": {
+    "sunday": "11 AM–9 PM",
+    "monday": "11 AM–9 PM",
+    "tuesday": "11 AM–9 PM",
+    "wednesday": "11 AM–9 PM",
+    "thursday": "11 AM–9 PM",
+    "friday": "11 AM–9 PM",
+    "saturday": "11 AM–9 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–9 PM"
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfIKYUJE36_lL115KIN7SlQwgKD28L3j4wyagC4M1n7FmRB-DYicw-0Vy8Hd-pqF8VtxhVP8NfVJAQG-W4FDipDvOefwW66NlamD_VzTjCfM6zN8vJz7iBbrdI2g8geXjU37ro=w122-h92-k-no"
+  },
+  {
+   "position": 9,
+   "place_id": "ChIJ-VrecmkWrjsRtN8D7e0Ddcc",
+   "data_id": "0x3bae166972de5af9:0xc77503eded03dfb4",
+   "title": "Cafe Coffee Day - The Square",
+   "address": "23/2 Coffee Day Square, Vittal Mallya Rd, near Cubbon Park, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "1800 102 5093",
+   "rating": 4.2,
+   "reviews": 5424,
+   "website": "https://www.cafecoffeeday.com/",
+   "domain": "cafecoffeeday.com",
+   "gps_coordinates": {
+    "latitude": 12.9717197,
+    "longitude": 77.5943527
+   },
+   "type": "Cafe",
+   "types": [
+    "Cafe",
+    "Coffee shop",
+    "Espresso bar",
+    "Indian restaurant",
+    "Takeout restaurant",
+    "Pastry shop",
+    "Restaurant",
+    "Sandwich shop"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 2 AM",
+   "open_hours": {
+    "sunday": "8 AM–2 AM",
+    "monday": "8 AM–2 AM",
+    "tuesday": "8 AM–2 AM",
+    "wednesday": "8 AM–2 AM",
+    "thursday": "8 AM–2 AM",
+    "friday": "8 AM–2 AM",
+    "saturday": "8 AM–2 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–2 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/cafe-coffee-day-ashok-nagar-koramangala-bangalore-1320473/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfNAkuDx4yBbLBH4ugVRe96VLSAYYpyOKf_--PD6xvjnh6hURQkAdUX6qc051H7kL2gAmyR_V_EpPENCC8cfZQjtREJTtlBDz_RKU6heMoOVtvc9Cf1QcPcschdoD8dyX5fN-9Hnw=w122-h92-k-no"
+  },
+  {
+   "position": 10,
+   "place_id": "ChIJa96pe3wWrjsR0GMgr64hzXw",
+   "data_id": "0x3bae167c7ba9de6b:0x7ccd21aeaf2063d0",
+   "title": "Church Street SOCIAL",
+   "description": "Hip global cafe, meeting place & bar. Spacious, stylish cafe, bar & work space serving international bites, beverages & cocktails.",
+   "address": "Cobalt, Church St, Haridevpur, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "092280 35641",
+   "rating": 4.2,
+   "reviews": 16746,
+   "website": "https://socialoffline.in/restaurant/church-street-social/",
+   "domain": "socialoffline.in",
+   "gps_coordinates": {
+    "latitude": 12.9756453,
+    "longitude": 77.60267999999999
+   },
+   "type": "Bar",
+   "types": [
+    "Bar",
+    "Pizza restaurant",
+    "Pub"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 12:30 AM",
+   "open_hours": {
+    "sunday": "10 AM–12:30 AM",
+    "monday": "10 AM–12:30 AM",
+    "tuesday": "10 AM–12:30 AM",
+    "wednesday": "10 AM–12:30 AM",
+    "thursday": "10 AM–12:30 AM",
+    "friday": "10 AM–12:30 AM",
+    "saturday": "10 AM–12:30 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10 AM–12:30 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://widget.reservego.co/reserveOutlets/64c4881afeb22296eea2fd23?source=6",
+    "source": "reservego.co"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Assistive hearing loop",
+       "value": "Does not have assistive hearing loop"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "No wheelchair-accessible toilet"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfo5qUILxUuYVEE9A7dckHFkGk9i0wGUPEIqJYMSjOy3Ex8EzmCHJZuomJG86fZKC_uanFfswOi0LEzRX0S1dLXdGc6wiAHJCeFgA75syt5JBxpS9XG-Aa_ng6ecbP853gysmqNCUsm2Rm3=w137-h92-k-no"
+  },
+  {
+   "position": 11,
    "place_id": "ChIJzSqX8X0WrjsRYVpTaWcshJg",
    "data_id": "0x3bae167df1972acd:0x98842c6769535a61",
    "title": "Starbucks - Chruch Street",
    "description": "Iconic coffeehouse chain. Welcoming coffeehouse with handcrafted coffee, espresso & tea, plus breakfast, lunch & pastries.",
-   "address": "55 & 51 Ground Prestige Rr Building MG Road, Church St, near Anjappar Chettinad Restaurant, Bengaluru, Karnataka 560001, India",
-   "city": "Bengaluru, Karnataka, India",
+   "address": "55 & 51 Ground Prestige Rr Building MG Road, Church St, near Anjappar Chettinad Restaurant, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "phone": "1860 266 0010",
    "rating": 4.3,
-   "reviews": 6647,
+   "reviews": 6668,
    "website": "https://stores.starbucks.in/store-pages/starbucks-bangalore/",
    "domain": "stores.starbucks.in",
    "gps_coordinates": {
@@ -258,47 +728,102 @@
     "Snack bar",
     "Vegetarian cafe and deli"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 9 AM",
+   "open_state": "Open",
+   "hours": "Open · Closes 11:59 PM",
    "open_hours": {
+    "sunday": "9 AM–11:59 PM",
     "monday": "9 AM–11:59 PM",
     "tuesday": "9 AM–11:59 PM",
     "wednesday": "9 AM–11:59 PM",
     "thursday": "9 AM–11:59 PM",
     "friday": "9 AM–11:59 PM",
-    "saturday": "9 AM–11:59 PM",
-    "sunday": "9 AM–11:59 PM"
+    "saturday": "9 AM–11:59 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–11:59 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/starbucks-coffee-church-street-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYZIWujWlFntaKeYUbi5y83mre42GxXRVX9bSD6HeF5e8MVz5lJwOuiVqb4Pb0XSxJRt_yGAGo1NpyyNeGv27IDheGP05Q%3D%3D",
+    "source": "district.in"
    },
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
       {
-       "title": "Wheelchair accessible entrance",
-       "value": "No wheelchair accessible entrance"
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
       },
       {
-       "title": "Wheelchair accessible seating",
-       "value": "No wheelchair accessible seating"
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNM2KT5Va8fhWwq9d0HlzeZ1m2nnMVbyq_XGJIq-sR1APsUFvarhnAB0q-TOdFsOoiCJwf_LTVw9NhJomqcjW2NnhRuECTuLyNqb-uMQd5A7nbGcRTSfOjEVnWqq5pY5HnWEhg=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeITOZFgZ4VB2QGDhxEm2DV26F6KsD7HK73AXTcHUzi2GeBLz4ACok5g5d7GzV8DSgwc0WS5o6kEXhKgi2ROBqRsMnY0KlBujxCLnehkuiZUZTBpP2XDwNua1u3GDuI6XoLA57j=w157-h92-k-no"
   },
   {
-   "position": 6,
+   "position": 12,
+   "place_id": "ChIJN4J2-7wXrjsRRo8loTxOjbw",
+   "data_id": "0x3bae17bcfb768237:0xbc8d4e3ca1258f46",
+   "title": "Attys Express Cafe - Church Street",
+   "address": "36, Church St, off MG Road, next to Hotel Empire International, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "097419 60102",
+   "rating": 4.4,
+   "reviews": 501,
+   "gps_coordinates": {
+    "latitude": 12.9753981,
+    "longitude": 77.6029021
+   },
+   "type": "Bakery and Cake Shop",
+   "types": [
+    "Bakery and Cake Shop",
+    "Confectionery store",
+    "Dessert shop"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 12:30 AM",
+   "open_hours": {
+    "sunday": "9 AM–12:30 AM",
+    "monday": "9 AM–12:30 AM",
+    "tuesday": "9 AM–12:30 AM",
+    "wednesday": "9 AM–12:30 AM",
+    "thursday": "9 AM–12:30 AM",
+    "friday": "9 AM–12:30 AM",
+    "saturday": "9 AM–12:30 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–12:30 AM"
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeLY0gFYGd4xF5gRJRYGLHG58ZLKHwfUekuWN1gQAFL0XXelye3k5rAbo_zNfQXDqv4eH8dxSmk2iCvaS4jVBdtl0ez-EbFL4okala9HRPDbs-D6sxYnX8XByfat0zcj7dGCoqg=w122-h92-k-no"
+  },
+  {
+   "position": 13,
    "place_id": "ChIJ290JVbcVrjsRK4IVxNG5ur8",
    "data_id": "0x3bae15b75509dddb:0xbfbab9d1c415822b",
    "title": "T'ART Cafe",
    "description": "Artisanal sweet treats & baked goods. Casual specialist showcasing bespoke cakes, cookies, macarons & tarts, plus savoury baked goods.",
-   "address": "Unit 104, Ground floor, Forum Rex Walk, Brigade Rd, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001, India",
-   "city": "Bengaluru, Karnataka, India",
+   "address": "Unit 104, Ground floor, Forum Rex Walk, Brigade Rd, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "phone": "089040 75050",
    "rating": 4.5,
-   "reviews": 616,
+   "reviews": 625,
    "website": "https://www.tart.co.in/",
    "domain": "tart.co.in",
    "gps_coordinates": {
@@ -313,7 +838,7 @@
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 1 AM · Reopens 9 AM",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
     "sunday": "9 AM–1 AM",
     "monday": "9 AM–1 AM",
@@ -323,107 +848,42 @@
     "friday": "9 AM–1 AM",
     "saturday": "9 AM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/tart-brigade-road-indiranagar-bangalore-640676/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
+    "link": "https://www.zomato.com/bangalore/tart-cafe-2-brigade-road-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
       {
-       "title": "Wheelchair accessible restroom",
-       "value": "Has wheelchair accessible restroom"
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmPlnoBa2Gn5d7sQmZ39HKa6QV132BYAHIch06nPjRJ5SDbvcsfs2Yxj32evLsHdLiCS1GpEeXnUGOggABy9G-OB41tbU8Bs-s68evN3RZzGMVs9zb2u92Kc93oCSapgfNbSk7AvCg=w163-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd3G7kWkCz6o3WVfmBhxskX10TEfmmozqi0tT09oMipOaRg_zvOALeLMvbyjaG6pzM6Oh-3nlN3Jl6BEi9w-wdBJmMH4pYFpp72izVBUQWXI_J8G6T7xmaJUpOGn1lSJPyxKd966w=w163-h92-k-no"
   },
   {
-   "position": 7,
-   "place_id": "ChIJMYFexnkWrjsRMszkT3qrDa0",
-   "data_id": "0x3bae1679c65e8131:0xad0dab7a4fe4cc32",
-   "title": "The Biere Club | Lavelle Road",
-   "description": "Menu highlighted by Mangalorean cuisine. Multi-cuisine fare with focus on fish, prawn & chicken from coastal Karnataka in an easygoing space.",
-   "address": "20/2, Vittal Mallya Rd, D' Souza Layout, Ashok Nagar, Bengaluru, Karnataka 560001, India",
-   "city": "Bengaluru, Karnataka, India",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "099867 69776",
-   "rating": 4.2,
-   "reviews": 16762,
-   "gps_coordinates": {
-    "latitude": 12.9708863,
-    "longitude": 77.59758389999999
-   },
-   "type": "Restaurant",
-   "types": [
-    "Restaurant",
-    "Bar",
-    "Brewpub",
-    "Liquidator",
-    "Pub",
-    "Winery"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 PM",
-   "open_hours": {
-    "monday": "12 PM–12 AM",
-    "tuesday": "12 PM–12 AM",
-    "wednesday": "12 PM–12 AM",
-    "thursday": "12 PM–12 AM",
-    "friday": "12 PM–1 AM",
-    "saturday": "9:30 AM–1 AM",
-    "sunday": "9:30 AM–12 AM"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/the-biere-club-vittal-mallya-road-central-bangalore-bangalore-283670/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair accessible restroom",
-       "value": "Has wheelchair accessible restroom"
-      },
-      {
-       "title": "Assistive hearing loop",
-       "value": "Does not have assistive hearing loop"
-      },
-      {
-       "title": "Wheelchair accessible entrance",
-       "value": "No wheelchair accessible entrance"
-      },
-      {
-       "title": "Wheelchair accessible parking lot",
-       "value": "No wheelchair accessible parking lot"
-      },
-      {
-       "title": "Wheelchair accessible seating",
-       "value": "No wheelchair accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOgRNcFIwI76-g9sBQj27XL6YVZTCbKkNeDg1FLSvd41lbiugjW-9j_yQZFOSKwVeVnRc5oEyhDxLFasC4LcwkyeWpy_rsIg89QM4YIh-9c0DfrkLCfHa5r2uJyA15hMjB4bInL=w122-h92-k-no"
-  },
-  {
-   "position": 8,
+   "position": 14,
    "place_id": "ChIJg7dEawCrrzsRE467KiE91kc",
    "data_id": "0x3bafab006b44b783:0x47d63d212abb8e13",
    "title": "Cafelore",
-   "address": "XJG3+4Q2, Church St, Haridevpur, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001, India",
-   "city": "Bengaluru, Karnataka, India",
+   "address": "XJG3+4Q2, Church St, Haridevpur, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "rating": 4.6,
-   "reviews": 20,
+   "rating": 4.5,
+   "reviews": 22,
    "is_unclaimed_listing": true,
    "gps_coordinates": {
     "latitude": 12.9752724,
@@ -433,143 +893,39 @@
    "types": [
     "Coffee shop"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 8 AM",
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
    "open_hours": {
+    "sunday": "8 AM–12 AM",
     "monday": "8 AM–12 AM",
     "tuesday": "8 AM–12 AM",
     "wednesday": "8 AM–12 AM",
     "thursday": "8 AM–12 AM",
     "friday": "8 AM–12 AM",
-    "saturday": "8 AM–1 AM",
-    "sunday": "8 AM–12 AM"
+    "saturday": "8 AM–1 AM"
    },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOzRAuH-AtywVGHzgDV0c0ZJU0-r4MBAXhVfI3Btdp_nzLHdXInST0da6tLhchBVhT-mgoy_Q9uicXOkYdFua7QlIkTWQlu3SYOMMrmx_wHZdKTytIeEBEEeAxmKtSjWLpXvV3GnG8sx_E=w80-h177-k-no"
-  },
-  {
-   "position": 9,
-   "place_id": "ChIJb5mgV00XrjsRZU9Gn79LH8w",
-   "data_id": "0x3bae174d57a0996f:0xcc1f4bbf9f464f65",
-   "title": "Levista Gourmet Studio",
-   "address": "Metro Station, Church Street, Mahatma Gandhi Rd, Bengaluru, Karnataka 560001, India",
-   "city": "Bengaluru, Karnataka, India",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "093804 68091",
-   "rating": 4.6,
-   "reviews": 2013,
-   "website": "http://levista.in/",
-   "domain": "levista.in",
-   "gps_coordinates": {
-    "latitude": 12.9746592,
-    "longitude": 77.6066242
-   },
-   "type": "Cafe",
-   "types": [
-    "Cafe"
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–12 AM"
+    }
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 8 AM",
-   "open_hours": {
-    "monday": "8 AM–11 PM",
-    "tuesday": "8 AM–11 PM",
-    "wednesday": "8 AM–11 PM",
-    "thursday": "8 AM–11 PM",
-    "friday": "8 AM–11 PM",
-    "saturday": "8 AM–11 PM",
-    "sunday": "8 AM–11 PM"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/levista-gourmet-studio-mg-road-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_iJh06WVu71eG-BE3Xyk8lOCPonS7ACqeN80hSSncRSYbux7Cdem_DEKHsRkrjNp-6q2kY4wdAt9y4sjieztgoxSl-2bWTjNgNsUSKSzYdl7dSShYg%3D",
-    "source": "district.in"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmP4Pahldc5Z10pxdboCAXQ614aQJla7Kx_3liHWIm2UippanLKAO5BDxHdRsT1uln-msEeAYLKP8yE8Hpnx6z8AyUyXzOTDshiptGEN3Ej8ae8oNaVllnq5BfJV-nJuWl80_tZtdcRqTQs=w80-h106-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfTf7UORH7BGSxnRCrTQX5PxGfVHDH1NCJEGZ9vJhvh-a5ThHaDBxc2viexefQO23iIZIyQVhfiCsWjnk_MZ6MYJjBR10UdXt6xSVkdPOqZ9DXQR2R45_UkwFMb3KslIYvqpRiVpDDRZWE=w80-h177-k-no"
   },
   {
-   "position": 10,
-   "place_id": "ChIJk15MFjQXrjsRGfZT8dYJmrk",
-   "data_id": "0x3bae1734164c5e93:0xb99a09d6f153f619",
-   "title": "That Grocery Cafe By Foodstories, Bangalore",
-   "address": "Prestige Sterling Square, Lavelle Road, next to Airline Hotel, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001, India",
-   "city": "Bengaluru, Karnataka, India",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "rating": 4.4,
-   "reviews": 7,
-   "website": "https://www.foodstories.shop/",
-   "domain": "foodstories.shop",
-   "gps_coordinates": {
-    "latitude": 12.9711746,
-    "longitude": 77.5978712
-   },
-   "type": "Cafe",
-   "types": [
-    "Cafe"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 10 AM",
-   "open_hours": {
-    "monday": "10 AM–10 PM",
-    "tuesday": "10 AM–10 PM",
-    "wednesday": "10 AM–10 PM",
-    "thursday": "10 AM–10 PM",
-    "friday": "10 AM–10 PM",
-    "saturday": "10 AM–10 PM",
-    "sunday": "10 AM–10 PM"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/the-foodstories-bakery-lavelle-road-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_hrJNm35YV5Xza8b8jSb4nqKAXEeMvO7KuGv3ygBtmdyDY83ggW_ngrE4ORx4OoW74zELIWbPOct2PTtEMQibYiRb-iVUVMEzkFB2QnfWfbUYgg7Ds%3D",
-    "source": "district.in"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0cb3e8L5R1vJZAcA_G03Ap5bvTrn-XS27UlRsIjuIWmyOGCVsZK3cNlQpNJfFF8_J_hZGIKo0GwswIyJpOub1VSdDF-TGRWRjq5VreyvNQIurn5lujObskbBAqw7OzfuQEwGT9fNKR3CBkMHSNEXFRT9SQFwjAih2R2yEBaeeyY4PIxFiEF09z=w122-h92-k-no"
-  },
-  {
-   "position": 11,
-   "place_id": "ChIJN4J2-7wXrjsRRo8loTxOjbw",
-   "data_id": "0x3bae17bcfb768237:0xbc8d4e3ca1258f46",
-   "title": "Attys Express Cafe - Church Street",
-   "address": "36, Church St, off MG Road, next to Hotel Empire International, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001, India",
-   "city": "Bengaluru, Karnataka, India",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "097419 60102",
-   "rating": 4.4,
-   "reviews": 498,
-   "gps_coordinates": {
-    "latitude": 12.9753981,
-    "longitude": 77.6029021
-   },
-   "type": "Bakery",
-   "types": [
-    "Bakery",
-    "Confectionery store",
-    "Dessert shop"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 12:30 AM · Reopens 9 AM",
-   "open_hours": {
-    "sunday": "9 AM–12:30 AM",
-    "monday": "9 AM–12:30 AM",
-    "tuesday": "9 AM–12:30 AM",
-    "wednesday": "9 AM–12:30 AM",
-    "thursday": "9 AM–12:30 AM",
-    "friday": "9 AM–12:30 AM",
-    "saturday": "9 AM–12:30 AM"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOJXWGo_OpdlvwOiDLf42MPcY7w-IygJA-FNhFGQHBmjaaaCnKYyJ4KMWfnerpUN8Da49dfT-sPdLqGWBiqrkQC_yXeMgpJrLAaRqoY4u1dpHQCYv-3d2YpO3Q5fI0EBQ0ZkJQF=w122-h92-k-no"
-  },
-  {
-   "position": 12,
+   "position": 15,
    "place_id": "ChIJfcMuXlIXrjsRwN4EmaaXYZE",
    "data_id": "0x3bae17525e2ec37d:0x916197a69904dec0",
    "title": "tribal brew daily | Church Street",
-   "address": "16/4, Church St, Haridevpur, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001, India",
-   "city": "Bengaluru, Karnataka, India",
+   "address": "16/4, Church St, Haridevpur, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "phone": "084313 72424",
    "rating": 4.7,
-   "reviews": 277,
+   "reviews": 352,
    "website": "https://www.tribalbrew.coffee/",
    "domain": "tribalbrew.coffee",
    "gps_coordinates": {
@@ -579,7 +935,7 @@
    "type": "Coffee shop",
    "types": [
     "Coffee shop",
-    "Bakery",
+    "Bakery and Cake Shop",
     "Breakfast restaurant",
     "Espresso bar",
     "Health food restaurant",
@@ -590,341 +946,157 @@
     "LGBTQ+ friendly",
     "Identifies as women-owned"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 7 AM",
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
+    "sunday": "7 AM–11 PM",
     "monday": "7 AM–11 PM",
     "tuesday": "7 AM–11 PM",
     "wednesday": "7 AM–11 PM",
     "thursday": "7 AM–11 PM",
     "friday": "7 AM–11 PM",
-    "saturday": "7 AM–11 PM",
-    "sunday": "7 AM–11 PM"
+    "saturday": "7 AM–11 PM"
    },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOCSn8_Wbr6bl6vWxOWfW91cggl4pdeARS2Wfk7T8IzwM0iWoSdcJP16jhKILtvxsvywfXA_ucJ-OQ7aLhPwbKTGnMwoppJNZJGFtWDFugPoizA6wOiQLX5NZ-2bKTln1v6hWoxGs215hY=w122-h92-k-no"
-  },
-  {
-   "position": 13,
-   "place_id": "ChIJOT7dpH8XrjsRmhbquGl7xz0",
-   "data_id": "0x3bae177fa4dd3e39:0x3dc77b69b8ea169a",
-   "title": "Just BLR",
-   "description": "Vibrant bar for live music & global eats. International dishes, veggie fare & beer offered in a buzzing bar with live music & karaoke nights.",
-   "address": "Deena Complex, Brigade Rd, opp. MC Donald, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560025, India",
-   "city": "Bengaluru, Karnataka, India",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "094296 90754",
-   "rating": 4.7,
-   "reviews": 26956,
-   "website": "http://www.justblr.com/",
-   "domain": "justblr.com",
-   "gps_coordinates": {
-    "latitude": 12.9732755,
-    "longitude": 77.6073169
-   },
-   "type": "Gastropub",
-   "types": [
-    "Gastropub",
-    "Bistro",
-    "Cocktail bar",
-    "Live music venue",
-    "Lounge bar",
-    "Restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 1 AM · Reopens 11 AM",
-   "open_hours": {
-    "sunday": "11 AM–1 AM",
-    "monday": "11 AM–1 AM",
-    "tuesday": "11 AM–1 AM",
-    "wednesday": "11 AM–1 AM",
-    "thursday": "11 AM–1 AM",
-    "friday": "11 AM–1 AM",
-    "saturday": "11 AM–1 AM"
-   },
-   "reservation": {
-    "link": "https://www.zomato.com/bangalore/just-blr-1-brigade-road-bangalore/book?utm_source=rwg&dineIn-st={availability_slot_start_seconds}&ctx_covers={resources_party_size}",
-    "source": "zomato.com"
-   },
-   "extensions": [
+   "holiday_hours": [
     {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair accessible restroom",
-       "value": "Has wheelchair accessible restroom"
-      },
-      {
-       "title": "Wheelchair accessible entrance",
-       "value": "No wheelchair accessible entrance"
-      },
-      {
-       "title": "Wheelchair accessible seating",
-       "value": "No wheelchair accessible seating"
-      }
-     ]
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "7 AM–11 PM"
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMNdEhelYlfN7qUnklP0yXFQb7Mr_LAQ0GhptmauK0nbGfasXxegfqIuo6bX6JvTbzVD11RYK1KE_XNKNvuci-P4HFhPOI3W8-VIXV7e26Q-rBJqs1SSWjeXYoBYOmVLVLUH_0syA=w122-h92-k-no"
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/tribal-brew-daily-ashok-nagar-koramangala-bangalore-1479036/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-ZbJ7PlcfQtc3N-4a3F3e1sinRr7yuyjcmBXznlFe6E9NjOdvAZb_IifloJVg_SU0quOoXfZ-kq6fKv6RcN0-IE4-ZD7gN5W3kcA8Oy_uy2KLcTQlv245iULWVAxOw5xKrWdQ4TuMDYJj=w122-h92-k-no"
   },
   {
-   "position": 14,
-   "place_id": "ChIJ5fK67DkXrjsRaq8z7Iy0z4E",
-   "data_id": "0x3bae1739ecbaf2e5:0x81cfb48cec33af6a",
-   "title": "Theobroma Bakery and Cake Shop - Vittal Mallya Road, Bengaluru",
-   "address": "Ground Floor, 36, Vittal Mallya Rd, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001, India",
-   "city": "Bengaluru, Karnataka, India",
+   "position": 16,
+   "place_id": "ChIJbQI8Z3cWrjsRINCtdIXs7GM",
+   "data_id": "0x3bae1677673c026d:0x63ecec8574add020",
+   "title": "Cafe Noir",
+   "description": "Stylish French-style cafe with a patio. This modern cafe with a patio offers changing French menus & coffee from breakfast to dinner.",
+   "address": "Unit No 206, The Collection, UB City, 24, Vittal Mallya Rd, KG Halli, D' Souza Layout, Ashok Nagar, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "081828 81881",
-   "rating": 4.5,
-   "reviews": 1077,
-   "website": "https://order.theobroma.in/order/theobroma-vittal-mallya-road-bengaluru",
-   "domain": "order.theobroma.in",
+   "phone": "080 4098 2050",
+   "rating": 4.2,
+   "reviews": 3350,
+   "website": "https://cafenoir.in/",
+   "domain": "cafenoir.in",
    "gps_coordinates": {
-    "latitude": 12.9712669,
-    "longitude": 77.5976353
+    "latitude": 12.9717869,
+    "longitude": 77.5960995
    },
    "type": "Cafe",
    "types": [
     "Cafe",
-    "Bakery",
-    "Pastry shop",
-    "Patisserie"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 8 AM",
-   "open_hours": {
-    "monday": "8 AM–12 AM",
-    "tuesday": "8 AM–12 AM",
-    "wednesday": "8 AM–12 AM",
-    "thursday": "8 AM–12 AM",
-    "friday": "8 AM–12 AM",
-    "saturday": "8 AM–12 AM",
-    "sunday": "8 AM–12 AM"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/theobroma-lavelle-road-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_henTBo9Vu_4jRieuUMx-vPgXnaocxoF3CE4uCv8aaC_x0fOiaoi0a2w4xvBUgnhM2AbWI04alQM65nO-1byGZCAG7oJ2BMPvSJGH0GDi6LbNWIB4I%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair accessible parking lot",
-       "value": "No wheelchair accessible parking lot"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmN3joLDoFgoW0KLTOpwl3AUs4D13tse5Gi2ztJ7kcoHEWWLug_mS9PCYEkovqNB98j4FYqoCiabixNvJyxJiFU-8Bc5aw353q2pb9lyrdos8bdm91bDG6xjGo0TX1H_xLdrFUM=w122-h92-k-no"
-  },
-  {
-   "position": 15,
-   "place_id": "ChIJIRJ0mvYVrjsR0NdUV-4a4Zo",
-   "data_id": "0x3bae15f69a741221:0x9ae11aee5754d7d0",
-   "title": "Kazé Bar & Kitchen",
-   "description": "Refined Pan Asian restaurant. Sophisticated & opulent Pan Asian restaurant in the heart of town, with luxe surrounds.",
-   "address": "21st Floor, SKAV, 909, Lavelle Road, near to Itc Gardenia, Ashok Nagar, Bengaluru, Karnataka 560025, India",
-   "city": "Bengaluru, Karnataka, India",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080 4302 0299",
-   "rating": 4.4,
-   "reviews": 3521,
-   "website": "https://www.kaze.co.in/",
-   "domain": "kaze.co.in",
-   "gps_coordinates": {
-    "latitude": 12.9654907,
-    "longitude": 77.5964235
-   },
-   "type": "Pan-Asian restaurant",
-   "types": [
-    "Pan-Asian restaurant",
-    "Bar"
+    "Bar",
+    "Breakfast restaurant",
+    "French restaurant",
+    "Dessert restaurant"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 1 AM · Reopens 12:30 PM",
+   "hours": "Open · Closes 10:45 PM",
    "open_hours": {
-    "sunday": "12:30 PM–1 AM",
-    "monday": "12:30 PM–1 AM",
-    "tuesday": "12:30 PM–1 AM",
-    "wednesday": "12:30 PM–1 AM",
-    "thursday": "12:30 PM–1 AM",
-    "friday": "12:30 PM–1 AM",
-    "saturday": "12:30 PM–1 AM"
+    "sunday": "9:30 AM–10:45 PM",
+    "monday": "10:30 AM–10:45 PM",
+    "tuesday": "10:30 AM–10:45 PM",
+    "wednesday": "10:30 AM–10:45 PM",
+    "thursday": "10:30 AM–10:45 PM",
+    "friday": "10:30 AM–10:45 PM",
+    "saturday": "9:30 AM–10:45 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10:30 AM–10:45 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/kaz%C3%A9-1-lavelle-road-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_iuA_LX3wsRM-8yDEjCd4FwXhVt0P9vFjZjW3pa2E69gE5jfOEBXV4BnH94PruxgxcjLteO-hoe7DZZzk1lMze5L-KCQkjIIcjeffZxIJKHyHUta0I%3D",
-    "source": "district.in"
+    "link": "https://www.eazydiner.com/bengaluru/cafe-noir-ub-city-334512",
+    "source": "eazydiner.com"
    },
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
       {
-       "title": "Wheelchair accessible entrance",
-       "value": "Has wheelchair accessible entrance"
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
       },
       {
-       "title": "Wheelchair accessible parking lot",
-       "value": "Has wheelchair accessible parking lot"
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
       },
       {
-       "title": "Wheelchair accessible restroom",
-       "value": "Has wheelchair accessible restroom"
-      },
-      {
-       "title": "Wheelchair accessible seating",
-       "value": "Has wheelchair accessible seating"
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOzmmLj_SNhcGucr4NrPUXpPCBuGG8PYhq1vo_WrKvOu86lC67RUhaIulrb3B8RqGo8zpDRRHG7DkdGkvbHazZNtNL174NoQvBrle3iloa7fbSL4aj-7CagQalujiELujb9jq55=w122-h92-k-no"
-  },
-  {
-   "position": 16,
-   "place_id": "ChIJxyneStYXrjsRCmRz_jTitz8",
-   "data_id": "0x3bae17d64ade29c7:0x3fb7e234fe73640a",
-   "title": "Corner House",
-   "description": "Popular ice cream shop with sundaes. Bustling joint doling out ice cream sundaes with hot fudge, fruit & other toppings, plus milkshakes.",
-   "address": "4, Madras Bank Road, Lavelle Road, Bengaluru, Karnataka 560001, India",
-   "city": "Bengaluru, Karnataka, India",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "098459 30618",
-   "rating": 4.4,
-   "reviews": 2483,
-   "website": "https://www.cornerhouseicecreams.com/",
-   "domain": "cornerhouseicecreams.com",
-   "gps_coordinates": {
-    "latitude": 12.9730353,
-    "longitude": 77.60011349999999
-   },
-   "type": "Ice cream shop",
-   "types": [
-    "Ice cream shop"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 AM",
-   "open_hours": {
-    "monday": "11 AM–11 PM",
-    "tuesday": "11 AM–11 PM",
-    "wednesday": "11 AM–11 PM",
-    "thursday": "11 AM–11 PM",
-    "friday": "11 AM–11 PM",
-    "saturday": "11 AM–11 PM",
-    "sunday": "11 AM–11 PM"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/corner-house-ice-creams-lavelle-road-indiranagar-bangalore-859426/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair accessible entrance",
-       "value": "Has wheelchair accessible entrance"
-      },
-      {
-       "title": "Wheelchair accessible parking lot",
-       "value": "No wheelchair accessible parking lot"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMj1ITSNN8csibZFxsctlVNcuDJkxOlbfD4yhJMIB3IChg5PCHL1F4CYxAOGy2iB890wFd4rhHTru3q9i4Rpm6FFhxC7esYvwTMnJRDRnRP9Bx0U3jQAcImCiK799ItnpVw9tyN=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcBO7AOKJbMkuuFIujsyDI-ipUKYrBEk0MuTBG6k-LD2-6jO8gwnkgqadL-pvdC90fEaUAyKyRoL4IzDHrhCMRO1iT9Qy25I7Qyo7hqpsEGMENzjConIHFLRDhqHvwfhULhDwt7=w122-h92-k-no"
   },
   {
    "position": 17,
-   "place_id": "ChIJr48Mtn0WrjsRYtvLjk2jvsw",
-   "data_id": "0x3bae167db60c8faf:0xccbea34d8ecbdb62",
-   "title": "Brik Oven - Woodfired Pizzas (Church Street)",
-   "address": "18, Church St, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001, India",
-   "city": "Bengaluru, Karnataka, India",
+   "place_id": "ChIJ5Qs28_sXrjsR-DaEJP7V2Xw",
+   "data_id": "0x3bae17fbf3360be5:0x7cd9d5fe248436f8",
+   "title": "The Filter Coffee - Church Street",
+   "address": "Ground Floor, 1, Sobha Mall, Church St, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "091481 00119",
-   "rating": 4.4,
-   "reviews": 7937,
-   "website": "https://www.brikoven.com/",
-   "domain": "brikoven.com",
+   "phone": "081978 17037",
+   "rating": 4.1,
+   "reviews": 223,
+   "website": "https://www.thefiltercoffee.in/",
+   "domain": "thefiltercoffee.in",
    "gps_coordinates": {
-    "latitude": 12.974691,
-    "longitude": 77.6054207
+    "latitude": 12.9754246,
+    "longitude": 77.6019269
    },
-   "type": "Pizza restaurant",
+   "type": "Restaurant",
    "types": [
-    "Pizza restaurant",
-    "Breakfast restaurant",
-    "Brunch restaurant",
-    "Coffee shop",
-    "Dessert restaurant",
-    "Restaurant",
-    "Sandwich shop"
+    "Restaurant"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 11 AM",
+   "open_state": "Open",
+   "hours": "Open · Closes 10:30 PM",
    "open_hours": {
-    "monday": "11 AM–11 PM",
-    "tuesday": "11 AM–11 PM",
-    "wednesday": "11 AM–11 PM",
-    "thursday": "11 AM–11 PM",
-    "friday": "11 AM–11 PM",
-    "saturday": "11 AM–11 PM",
-    "sunday": "11 AM–11 PM"
+    "sunday": "7 AM–10:30 PM",
+    "monday": "7 AM–10:30 PM",
+    "tuesday": "7 AM–10:30 PM",
+    "wednesday": "7 AM–10:30 PM",
+    "thursday": "7 AM–10:30 PM",
+    "friday": "7 AM–10:30 PM",
+    "saturday": "7 AM–10:30 PM"
    },
-   "reservation": {
-    "link": "https://www.zomato.com/bangalore/brik-oven-woodfired-pizzas-church-street-bangalore/book?utm_source=rwg&dineIn-st={availability_slot_start_seconds}&ctx_covers={resources_party_size}",
-    "source": "zomato.com"
-   },
-   "extensions": [
+   "holiday_hours": [
     {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair accessible seating",
-       "value": "Has wheelchair accessible seating"
-      },
-      {
-       "title": "Wheelchair accessible entrance",
-       "value": "No wheelchair accessible entrance"
-      },
-      {
-       "title": "Wheelchair accessible parking lot",
-       "value": "No wheelchair accessible parking lot"
-      },
-      {
-       "title": "Wheelchair accessible restroom",
-       "value": "No wheelchair accessible restroom"
-      }
-     ]
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "7 AM–10:30 PM"
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOKrbvqV88dqyjVG3i7oe64gnCFQWtx77vsqDX-INx-V7vvFV0Ynbr7X2meZrt38HpFHzs7-GWJ7IzAz8LSp4qNEZIlZ23q4wtFMUo8DqmaWvDR2ZtPjXUAT0trRpbdKCmdu1uGdA=w137-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcmFhw0f-t75ao0SuE7RxojWXqikywRvA5Yty-c1_OI-iDQm2xm5FE_Zzk_prJeqbDF3UCtCfOiWLFy0w6Y81obYtKXaQess9bc1Vqvt6fBuECrNXEObCYl6hYW2MAYthZi6Ewvl_e6RuA=w138-h92-k-no"
   },
   {
    "position": 18,
    "place_id": "ChIJMzNzf6EXrjsR2Trj0qvKKvM",
    "data_id": "0x3bae17a17f733333:0xf32acaabd2e33ad9",
    "title": "Temple of the Senses",
-   "address": "Ground Floor, Unit 2 - Premises of \"The Museum, Sobha Mall, Church St, opposite RCB Cafe, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001, India",
-   "city": "Bengaluru, Karnataka, India",
+   "address": "Ground Floor, Unit 2 - Premises of \"The Museum, Sobha Mall, Church St, opposite RCB Cafe, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "phone": "081045 65885",
    "rating": 4.2,
-   "reviews": 146,
+   "reviews": 151,
    "gps_coordinates": {
     "latitude": 12.9750655,
     "longitude": 77.6028683
@@ -938,130 +1110,171 @@
    "highlights": [
     "LGBTQ+ friendly"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 7:30 AM",
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
+    "sunday": "7:30 AM–11 PM",
     "monday": "7:30 AM–10:30 PM",
     "tuesday": "7:30 AM–10:30 PM",
     "wednesday": "7:30 AM–10:30 PM",
     "thursday": "7:30 AM–10:30 PM",
     "friday": "7:30 AM–10:30 PM",
-    "saturday": "7:30 AM–10:30 PM",
-    "sunday": "7:30 AM–11 PM"
+    "saturday": "7:30 AM–10:30 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "7:30 AM–10:30 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/temple-of-the-senses-2-church-street-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_gFTP5ys69XfGZEGlI9AhEvXwG7AlfM7ozlDEcCyPdsLd_b9sqUzfv32gJbVLV7FGcv2YGNBHtNUpylccLyvra7IjUmUYQ1PnfWHqKkQuO6i66FJvU%3D",
+    "link": "https://www.district.in/dining/bangalore/temple-of-the-senses-2-church-street-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYYyo6olvyMdq3pF9v_EZgeP8p_xrW2iHq2npiSvTk2drj60a_haSh7RFnN0QlirxIPMe5Pdxz1rgVvYeO2aX0qaGmPMKyGJdBtbD-PUP-5S8ciAZGQ%3D",
     "source": "district.in"
    },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmPNdDGIkE9wyS48LPbGdiMpktc_Fgdl9yd4bq8yckGP78YpZ2ZAIs-QjRKmTwQpzo_toi9Hz7fxxNc9UsS2BKP3QDMXKaCBCHEMp8nhjQUIxUCDZy1Gf0efOEmsirTpwNXDmuTs=w138-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcgCGfCqkczGu1Ds8BQt0o7c1fVuUhTIAHtg4MYn5LriyE3KpLg4zuvz0twfImBZH4SGrSU_ELmwVVoSmbORJG85o1d_zqaZHb-Osr-TPVZnSgFwDiVkjSIDdR6C7wJAEhfSbbB=w138-h92-k-no"
   },
   {
    "position": 19,
-   "place_id": "ChIJj4UxP94XrjsR0eIrQY2wyIg",
-   "data_id": "0x3bae17de3f31858f:0x88c8b08d412be2d1",
-   "title": "Third Wave Coffee",
-   "address": "UB City, Vittal Mallya Rd, KG Halli, D' Souza Layout, Sampangi Rama Nagara, Bengaluru, Karnataka 560001, India",
-   "city": "Bengaluru, Karnataka, India",
+   "place_id": "ChIJo0tJmV8VrjsR0vWuyvPK9DM",
+   "data_id": "0x3bae155f99494ba3:0x33f4caf3caaef5d2",
+   "title": "The Bangalore Cafe",
+   "address": "4, Kengal Hanumanthaiah Rd, Bheemanna Garden, Shanti Nagar, Bengaluru, Karnataka 560027",
+   "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "091087 78643",
-   "rating": 4.4,
-   "reviews": 456,
-   "website": "https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-ub-city-bengaluru/",
-   "domain": "thirdwavecoffeeroasters.com",
+   "phone": "095359 64043",
+   "rating": 4.3,
+   "reviews": 12646,
+   "website": "https://wyxsite.wixstudio.com/thebangalorecafe",
+   "domain": "wyxsite.wixstudio.com",
    "gps_coordinates": {
-    "latitude": 12.9716,
-    "longitude": 77.5959941
+    "latitude": 12.9615596,
+    "longitude": 77.59469659999999
    },
    "type": "Cafe",
    "types": [
     "Cafe",
-    "Coffee roastery",
-    "Coffee shop",
-    "Coffee store"
+    "Banquet hall",
+    "Vegetarian restaurant",
+    "Dessert restaurant",
+    "Family restaurant",
+    "Fine dining restaurant",
+    "Indian restaurant",
+    "Pizza restaurant"
    ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 8 AM",
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "monday": "8 AM–10 PM",
-    "tuesday": "8 AM–10 PM",
-    "wednesday": "8 AM–10 PM",
-    "thursday": "8 AM–10 PM",
-    "friday": "8 AM–10 PM",
-    "saturday": "8 AM–10 PM",
-    "sunday": "8 AM–10 PM"
+    "sunday": "12 PM–1 AM",
+    "monday": "12 PM–1 AM",
+    "tuesday": "12 PM–1 AM",
+    "wednesday": "12 PM–1 AM",
+    "thursday": "12 PM–1 AM",
+    "friday": "12 PM–1 AM",
+    "saturday": "12 PM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12 PM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/third-wave-coffee-lavelle-road-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jnRMn1n5GcaId3OCRE_oMkyhRZvIiAn39nSsUJASXpk74kV36e25zNRM_ZgZAsnBy0mocr0LnHVhn0MAvD2t07wpOf5WX0IjQ55UJE52eXRrti4kA%3D",
-    "source": "district.in"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNoMQqFlyTykU9DqW3zhOjLH9mzXuy77C6hZC3DbLgWYoxEVh7a_zRFLeeIASc3Wzp9IWUtWkMRSSWlebgYVqMn0ntTZ1aosg47M_cJ-q498xOrq3rV_L3yMNGLbdz1K-fgfDRg=w122-h92-k-no"
-  },
-  {
-   "position": 20,
-   "place_id": "ChIJTWDVw3kWrjsRNHolmSx5oH0",
-   "data_id": "0x3bae1679c3d5604d:0x7da0792c99257a34",
-   "title": "Sunnys Restaurant",
-   "description": "Contemporary European & Italian outlet. Stylish restaurant with large windows serving a variety of European & Italian specialties.",
-   "address": "50, Lavelle Road, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001, India",
-   "city": "Bengaluru, Karnataka, India",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080 4132 9391",
-   "rating": 4.1,
-   "reviews": 2423,
-   "is_unclaimed_listing": true,
-   "website": "https://www.facebook.com/sunnysbangalore/",
-   "domain": "facebook.com",
-   "gps_coordinates": {
-    "latitude": 12.9718487,
-    "longitude": 77.5985968
-   },
-   "type": "Italian restaurant",
-   "types": [
-    "Italian restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 PM",
-   "open_hours": {
-    "monday": "12–3:15 PM, 5:30–10:30 PM",
-    "tuesday": "12–10:30 PM",
-    "wednesday": "12–10:30 PM",
-    "thursday": "12–10:30 PM",
-    "friday": "12–10:30 PM",
-    "saturday": "12–10:30 PM",
-    "sunday": "12–10:30 PM"
+    "link": "https://www.zomato.com/bangalore/the-bangalore-cafe-1-shanti-nagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
    },
    "extensions": [
     {
      "title": "Accessibility",
      "items": [
       {
-       "title": "Wheelchair accessible entrance",
-       "value": "Has wheelchair accessible entrance"
+       "title": "Wheelchair-accessible car park",
+       "value": "Has wheelchair-accessible car park"
       },
       {
-       "title": "Wheelchair accessible restroom",
-       "value": "Has wheelchair accessible restroom"
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
       },
       {
-       "title": "Wheelchair accessible seating",
-       "value": "Has wheelchair accessible seating"
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
       },
       {
-       "title": "Wheelchair accessible parking lot",
-       "value": "No wheelchair accessible parking lot"
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMr7AJf4meMWRerEF1MboQVU2draYAsUAo0ibOUeTlKEYd5_tpYGRhWZIK_CdClwK2WuersnH32aH-BXlAdMDo4cnGl1G4xcRP9QbLq6FbHzWzygibjsoouEQobB3SQGctSi9le=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd20bormOhp5_en_Z3sKhLxYG_Ct4qOF4HoOqH_RyBcLuGZentzD9RpjnLIpEzSNL5zcmvI-ZU1MfV2iQM0JnDha_qTdTFXFw5Q0V7giBs5lFcHIrzaV3XYuQpF3GtQ-fzY8_Y=w122-h92-k-no"
+  },
+  {
+   "position": 20,
+   "place_id": "ChIJ5fK67DkXrjsRaq8z7Iy0z4E",
+   "data_id": "0x3bae1739ecbaf2e5:0x81cfb48cec33af6a",
+   "title": "Theobroma Bakery and Cake Shop - Vittal Mallya Road, Bengaluru",
+   "address": "Ground Floor, 36, Vittal Mallya Rd, Shanthala Nagar, Ashok Nagar, Bengaluru, Karnataka 560001",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "081828 81881",
+   "rating": 4.6,
+   "reviews": 1138,
+   "website": "https://order.theobroma.in/order/theobroma-vittal-mallya-road-bengaluru",
+   "domain": "order.theobroma.in",
+   "gps_coordinates": {
+    "latitude": 12.9712669,
+    "longitude": 77.5976353
+   },
+   "type": "Cafe",
+   "types": [
+    "Cafe",
+    "Bakery and Cake Shop",
+    "Pastry shop",
+    "Patisserie"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
+   "open_hours": {
+    "sunday": "8 AM–12 AM",
+    "monday": "8 AM–12 AM",
+    "tuesday": "8 AM–12 AM",
+    "wednesday": "8 AM–12 AM",
+    "thursday": "8 AM–12 AM",
+    "friday": "8 AM–12 AM",
+    "saturday": "8 AM–12 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–12 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/theobroma-lavelle-road-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYY9SFYAlHym2NpQc_3zA6YpjcZ-cpCtk5M56cabHA9RS3T9VCAVSf6-Y7jthP085dt3hmqvfbqVJjTD98AxKcywICbny7q21gdnvmZJTWvzVrIyn-8%3D",
+    "source": "district.in"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcTmwyhZSQw0ziMYYTLM-T9IA918FFa4obuHbV0PDj8ghaMAkuReqpQ2-XvmGXF1WaJi9sA5gYgIWymk0bz8OSUJeF5v09nGJd73Y7YkP1Iv6Cct76MJSLasbcFBuA8xBIJ8xw=w122-h92-k-no"
   }
  ]
 }

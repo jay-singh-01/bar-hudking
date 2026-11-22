@@ -14,7 +14,8 @@ import { haversineKm } from "../../src/lib/geo";
 import { BANGALORE_BBOX } from "../../src/lib/areas";
 import { nameSimilarity, nearestArea, normalizeCuisine } from "../lib/normalize";
 import { priceForTwoFromRange, priceForTwoFromText, priceLevelFromSymbols } from "../lib/price";
-import { CACHE_DIRS, LOCAL_IMAGES_DIR, type CachedQuery } from "../lib/searchapi";
+import { refineType, tidyName } from "../lib/clean";
+import { CACHE_DIRS, LOCAL_IMAGES_DIR, PHOTOS_DIR, type CachedQuery } from "../lib/searchapi";
 
 type Tags = Record<string, string>;
 interface OsmElement {
@@ -103,7 +104,7 @@ function fromOsm(el: OsmElement): Place | null {
 // SearchApi (Google Maps)
 // ---------------------------------------------------------------------------
 
-const NON_CUISINE = /^(family|fine dining|vegetarian|vegan|buffet|takeout|delivery|bar & grill|modern|traditional|casual|bistro|eatery|diner|lounge|pub|bar|cafe|restaurant)$/i;
+const NON_CUISINE = /^(family|fine dining|vegetarian|non vegetarian|vegan|buffet|takeout|delivery|bar & grill|modern|traditional|casual|bistro|eatery|diner|lounge|pub|bar|cafe|restaurant|lunch|dinner|meal takeaway|small plates)$/i;
 
 function googleType(types: string[]): PlaceType {
   const s = types.join(" | ").toLowerCase();
@@ -163,7 +164,15 @@ export function cleanName(name: string): string {
   let n = name.split(/\s+\|\s+/)[0];
   n = n.replace(/\s*[-–,]?\s+(?:in|at)\s+[^,]+,?\s*(?:bangalore|bengaluru)\s*$/i, "");
   n = n.replace(/\s*[-–,]\s*(?:bangalore|bengaluru)\s*$/i, "");
+  n = n.replace(/\s*\(?\b(pvt\.?\s*ltd\.?|private limited|llp)\)?\.?\s*$/i, "");
   return n.trim() || name;
+}
+
+/** OSM sometimes holds a clipped name ("Maison du"); prefer Google's fuller one when it extends it. */
+function betterName(base: string, google: string): string {
+  const b = base.trim().toLowerCase();
+  const g = google.trim().toLowerCase();
+  return g.length > b.length && g.startsWith(b) && google.length <= 48 ? google : base;
 }
 
 /** Collects every string inside `extensions` / `service_options` etc. — the shape varies by listing. */
@@ -276,6 +285,7 @@ function enrich(base: Place, g: Place): Place {
   const upgradeType = base.type === "restaurant" && g.type !== "restaurant" && g.type !== "cafe";
   return {
     ...base,
+    name: betterName(base.name, g.name),
     type: upgradeType ? g.type : base.type,
     address: g.address ?? base.address,
     cuisine: union(base.cuisine, g.cuisine),
@@ -287,7 +297,7 @@ function enrich(base: Place, g: Place): Place {
     ratingCount: g.ratingCount,
     priceForTwo: g.priceForTwo ?? base.priceForTwo,
     priceLevel: g.priceLevel ?? base.priceLevel,
-    photo: g.photo ?? base.photo,
+    photo: g.photo,
     googleId: g.googleId,
     bookingUrl: g.bookingUrl,
     status: g.status,
@@ -337,6 +347,41 @@ function stripEmpty(p: Place): Place {
   return out as unknown as Place;
 }
 
+// ---------------------------------------------------------------------------
+// Clean-up passes on the merged catalogue
+// ---------------------------------------------------------------------------
+
+function tidy(p: Place): Place {
+  return { ...p, name: tidyName(p.name), type: refineType(p) };
+}
+
+function richness(p: Place): number {
+  return (p.ratingCount ?? 0) + (p.photo ? 500 : 0) + (p.hours ? 50 : 0) + (p.priceForTwo ? 50 : 0) + Object.keys(p).length;
+}
+
+/**
+ * The same venue sometimes appears twice (an OSM node Google didn't match,
+ * or two Google listings for one spot). Merge pairs with near-identical names
+ * within 120 m, keeping the richer record and filling its gaps.
+ */
+function dedupe(all: Place[]): { kept: Place[]; merged: number } {
+  const order = [...all].sort((a, b) => richness(b) - richness(a));
+  const grid = new Grid();
+  const keptById = new Map<string, Place>();
+  let merged = 0;
+  for (const p of order) {
+    const twin = grid.near(p.lat, p.lng).find((k) => haversineKm(k, p) <= 0.12 && nameSimilarity(k.name, p.name) >= 0.85);
+    if (twin) {
+      keptById.set(twin.id, fillGaps(keptById.get(twin.id)!, p));
+      merged++;
+      continue;
+    }
+    keptById.set(p.id, p);
+    grid.add(p);
+  }
+  return { kept: [...keptById.values()], merged };
+}
+
 function main() {
   const places = new Map<string, Place>();
   const grid = new Grid();
@@ -376,20 +421,29 @@ function main() {
     }
   }
 
-  // Places only google_local found have no photo URL — use the thumbnail it
-  // returned inline (saved by fetch-searchapi), served from /photos/.
-  rmSync("public/photos", { recursive: true, force: true });
-  let localPhotos = 0;
-  if (existsSync(LOCAL_IMAGES_DIR)) {
-    const files = new Map(readdirSync(LOCAL_IMAGES_DIR).map((f) => [f.replace(/\.\w+$/, ""), f]));
-    for (const g of google.values()) {
-      if (g.photo) continue;
-      const file = (g.googleId && files.get(g.googleId)) || files.get(g.id.slice(2));
-      if (!file) continue;
-      mkdirSync("public/photos", { recursive: true });
-      copyFileSync(`${LOCAL_IMAGES_DIR}/${file}`, `public/photos/${file}`);
-      g.photo = `/photos/${file}`;
-      localPhotos++;
+  // Photos are always self-hosted: Google's photo links expire within weeks.
+  // Preference: the downloaded 560px photo (npm run data:photos), else the
+  // small thumbnail google_local returned inline, else no photo at all.
+  // Thumbnails are re-copied each build; downloaded photos are never touched.
+  mkdirSync("public/photos", { recursive: true });
+  for (const f of readdirSync("public/photos")) if (f !== "g") rmSync(`public/photos/${f}`, { force: true });
+  const hosted = new Set(existsSync(PHOTOS_DIR) ? readdirSync(PHOTOS_DIR).map((f) => f.replace(/\.webp$/, "")) : []);
+  const thumbs = new Map(existsSync(LOCAL_IMAGES_DIR) ? readdirSync(LOCAL_IMAGES_DIR).map((f) => [f.replace(/\.\w+$/, ""), f]) : []);
+  const photoStats = { hosted: 0, thumb: 0, none: 0 };
+  for (const g of google.values()) {
+    const ids = [g.googleId, g.id.slice(2)].filter((x): x is string => !!x);
+    const hostedId = ids.find((id) => hosted.has(id));
+    const thumb = ids.map((id) => thumbs.get(id)).find(Boolean);
+    if (hostedId) {
+      g.photo = `/photos/g/${hostedId}.webp`;
+      photoStats.hosted++;
+    } else if (thumb) {
+      copyFileSync(`${LOCAL_IMAGES_DIR}/${thumb}`, `public/photos/${thumb}`);
+      g.photo = `/photos/${thumb}`;
+      photoStats.thumb++;
+    } else {
+      g.photo = undefined;
+      photoStats.none++;
     }
   }
 
@@ -407,7 +461,8 @@ function main() {
     }
   }
 
-  const list = [...places.values()].map(stripEmpty).sort((a, b) => a.id.localeCompare(b.id));
+  const { kept, merged } = dedupe([...places.values()].map(tidy));
+  const list = kept.map(stripEmpty).sort((a, b) => a.id.localeCompare(b.id));
   const out: PlacesFile = {
     generatedAt: new Date().toISOString(),
     attribution: [
@@ -424,7 +479,8 @@ function main() {
   const kb = Math.round(Buffer.byteLength(JSON.stringify(out)) / 1024);
   console.log(`OSM places:            ${osmCount}`);
   console.log(`Google results:        ${google.size} from ${files} cached queries (${matched} matched to OSM, ${added} new)`);
-  console.log(`Photos from google_local thumbnails: ${localPhotos}`);
+  console.log(`Photos:                ${photoStats.hosted} self-hosted, ${photoStats.thumb} small thumbnails, ${photoStats.none} none`);
+  console.log(`Duplicates merged:     ${merged}`);
   console.log(`Total places:          ${list.length}`);
   console.log(`  with Google rating:  ${rated}`);
   console.log(`  with price for two:  ${priced}`);

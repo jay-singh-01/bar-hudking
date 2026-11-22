@@ -2,53 +2,10 @@
  "q": "cafes in Indiranagar Bangalore",
  "ll": "@12.9716,77.6412,14z",
  "engine": "google_maps",
- "fetchedAt": "2026-10-04T16:43:24.624Z",
+ "fetchedAt": "2026-11-22T08:37:29.410Z",
  "results": [
   {
    "position": 1,
-   "place_id": "ChIJww_JxmYXrjsRZZYQJuGoUMo",
-   "data_id": "0x3bae1766c6c90fc3:0xca50a8e126109665",
-   "title": "The Kind Roastery and Brew Room Indiranagar",
-   "address": "2985, 12th Main Rd, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560008",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "090350 45328",
-   "rating": 4.4,
-   "reviews": 1386,
-   "website": "https://thekindindia.com/",
-   "domain": "thekindindia.com",
-   "gps_coordinates": {
-    "latitude": 12.9701071,
-    "longitude": 77.6447307
-   },
-   "type": "Restaurant",
-   "types": [
-    "Restaurant",
-    "Coffee shop"
-   ],
-   "highlights": [
-    "Identifies as women-owned"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 1 am",
-   "open_hours": {
-    "sunday": "8 am–1 am",
-    "monday": "8 am–1 am",
-    "tuesday": "8 am–1 am",
-    "wednesday": "8 am–1 am",
-    "thursday": "8 am–1 am",
-    "friday": "8 am–1 am",
-    "saturday": "8 am–1 am"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/the-kind-roastery-brew-room-indiranagar-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_hlV_vrMW_TJ8U-yYa3WLeD2oDSMXpOT5PKppXwyeMu6U5UlNIRW6Nptnoy91EDCz0n4SNR-Cf3w6LgoYCvf9OKw5-Tp8GR-cUxufPS9ln9Uvy0T3w%3D",
-    "source": "district.in"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLebXeZ4zccXYcymW_b5GJ7SK7XOhER9VqenMzxHzwdQU3pZdEDz4Ph3Mnnu667dE88jKFx9oGLsNI92VnI7irByoh8F47_YiVszmfovU8CIdMikpDRNPQLjpEepsDhBCnAHYyhY6SzNysnC=w80-h106-k-no"
-  },
-  {
-   "position": 2,
    "place_id": "ChIJLyuGuqAWrjsRUuzoP3abqxs",
    "data_id": "0x3bae16a0ba862b2f:0x1bab9b763fe8ec52",
    "title": "Casa Fresco, Indiranagar: All-Day Dining & Café",
@@ -58,7 +15,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "080 2525 0005",
    "rating": 4.2,
-   "reviews": 5273,
+   "reviews": 5334,
    "website": "http://www.casafresco.in/",
    "domain": "casafresco.in",
    "gps_coordinates": {
@@ -82,18 +39,26 @@
     "Identifies as women-owned"
    ],
    "open_state": "Open",
-   "hours": "Closes soon · 11 pm · Opens 12 pm Mon",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "sunday": "9 am–11 pm",
-    "monday": "12–11 pm",
-    "tuesday": "10 am–11 pm",
-    "wednesday": "10 am–11 pm",
-    "thursday": "10 am–11 pm",
-    "friday": "10 am–11 pm",
-    "saturday": "9 am–11 pm"
+    "sunday": "9 AM–11 PM",
+    "monday": "12–11 PM",
+    "tuesday": "10 AM–11 PM",
+    "wednesday": "10 AM–11 PM",
+    "thursday": "10 AM–11 PM",
+    "friday": "10 AM–11 PM",
+    "saturday": "9 AM–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10 AM–11 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/casa-fresco-1-indiranagar-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_h6G8IszR1agl-AFJ0ipoX9dCdZ3pMTdyljN_vam7NRjk8nbPHGUbm-9XFZ5TiuJSNxH-9JTlChUjla2nd9UtbHhkq8zg%3D%3D",
+    "link": "https://www.district.in/dining/bangalore/casa-fresco-1-indiranagar-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYae9w97g0s-W7PWI90mnko6s0ndSwSS5TDSJ21pjKyev4ocHAYxKPvJOFAiBRfYTd46byurbPbtmNTyALLI_e1hGX2wjQ%3D%3D",
     "source": "district.in"
    },
    "extensions": [
@@ -119,44 +84,103 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmO-dCe296eYwB_WkOg5NjbkyQh1G3D6y1OPkI-D60SLLLNJadr5LvqmYzXBTBwEa92NvM2Gvan-8JsUfkYEUFgm41453_8VM_JIYhGfw0SNRSs0OX3wbGVEKF-tQctY0SlvyeOL7FklRxrm=w92-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeexZnlAc0dEs3z0h1ZCNQ16TP9TettBb4TffKrClKu7ES5m3nnMz3fX7TpeG8_NysD-pGJO50mvufmlRkPSfjN6j3QhIBp1G6uuVz66ygpOCfNSrwZ6WxiQJAgG0CnqsycKS2cSvzDlkFC=w92-h92-k-no"
   },
   {
-   "position": 3,
-   "place_id": "ChIJ37SqAqoWrjsR0104e_dU3fY",
-   "data_id": "0x3bae16aa02aab4df:0xf6dd54f77b385dd3",
-   "title": "Lazy Suzy",
-   "address": "36, 80 Feet Rd, Hal, HAL 3rd Stage, Indiranagar, Bengaluru, Karnataka 560075",
+   "position": 2,
+   "place_id": "ChIJww_JxmYXrjsRZZYQJuGoUMo",
+   "data_id": "0x3bae1766c6c90fc3:0xca50a8e126109665",
+   "title": "The Kind Roastery and Brew Room Indiranagar",
+   "address": "2985, 12th Main Rd, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560008",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "phone": "080730 32246",
-   "rating": 4.2,
-   "reviews": 4576,
+   "phone": "090350 45328",
+   "rating": 4.3,
+   "reviews": 1459,
+   "website": "https://thekindindia.com/",
+   "domain": "thekindindia.com",
    "gps_coordinates": {
-    "latitude": 12.9708747,
-    "longitude": 77.6475882
+    "latitude": 12.9701071,
+    "longitude": 77.6447307
    },
-   "type": "European restaurant",
+   "type": "Restaurant",
    "types": [
-    "European restaurant",
-    "Coffee shop",
-    "Patisserie"
+    "Restaurant",
+    "Coffee shop"
+   ],
+   "highlights": [
+    "Identifies as women-owned"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 11:30 pm",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "11 am–11:30 pm",
-    "monday": "Closed",
-    "tuesday": "12–10:30 pm",
-    "wednesday": "12–10:30 pm",
-    "thursday": "12–10:30 pm",
-    "friday": "12–10:30 pm",
-    "saturday": "11 am–11:30 pm"
+    "sunday": "8 AM–1 AM",
+    "monday": "8 AM–1 AM",
+    "tuesday": "8 AM–1 AM",
+    "wednesday": "8 AM–1 AM",
+    "thursday": "8 AM–1 AM",
+    "friday": "8 AM–1 AM",
+    "saturday": "8 AM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.eazydiner.com/bengaluru/lazy-suzy-indiranagar-east-bengaluru-604575",
-    "source": "eazydiner.com"
+    "link": "https://www.district.in/dining/bangalore/the-kind-roastery-brew-room-indiranagar-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYZ3dDFM7KFoIyLQhdP0ULjP5-kGGTpmS_CBznAguKE1Vwzd31H9h7JKAdHpewYMapNf46uFd4nw7AGm7WMlqiJeE7_0T0BM6ss1bDRTZUcLud7BoDM%3D",
+    "source": "district.in"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe4YcB5vPLI-4gTTDNXC7IlTDd5Tvxaiu3GUAfLvBjxZeclaIJCWWdvVU7A55JH1W6c11XDK5VwL-4WkPC3OSo71Eeo3nJQ2bK27D_qEUzJ7CIEV1lrz37fUY4YkEeyJGM6BsCGkh1RBNE=w80-h142-k-no"
+  },
+  {
+   "position": 3,
+   "place_id": "ChIJnWK3VyUVrjsRiJbq_dP2Lpk",
+   "data_id": "0x3bae152557b7629d:0x992ef6d3fdea9688",
+   "title": "Anaia Cafe",
+   "address": "656, 100 Feet Rd, opposite Narayana Nethralaya, beside Sing Spirits, Stage 1, Indiranagar, Bengaluru, Karnataka 560038",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "rating": 4.4,
+   "reviews": 856,
+   "gps_coordinates": {
+    "latitude": 12.9770164,
+    "longitude": 77.6406552
+   },
+   "type": "Cafe",
+   "types": [
+    "Cafe"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11:30 PM",
+   "open_hours": {
+    "sunday": "9 AM–11:30 PM",
+    "monday": "9 AM–11:30 PM",
+    "tuesday": "9 AM–11:30 PM",
+    "wednesday": "9 AM–11:30 PM",
+    "thursday": "9 AM–11:30 PM",
+    "friday": "9 AM–11:30 PM",
+    "saturday": "9 AM–11:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–11:30 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/anaia-indiranagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYaxxbnnBEcCcANGUgrz_exzXa5yJ9i0yO1R_jweYlaRvbhPbZdRcu5rRx9Xswg--x3xtyqVZzokmiO4bHPriw8uezyAuvEbjnpY-x7iSPPFuiTakMo%3D",
+    "source": "district.in"
    },
    "extensions": [
     {
@@ -171,16 +195,85 @@
        "value": "Has wheelchair-accessible seating"
       },
       {
+       "title": "Assistive hearing loop",
+       "value": "Does not have assistive hearing loop"
+      },
+      {
        "title": "Wheelchair-accessible car park",
        "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "No wheelchair-accessible toilet"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMvVKOSSyDzUodjS6dCpJ_8_HLL3voPd-mKnT5OV6s7iP7NvFU-Sla900t-21u_qW7mC8Hx_HHpj5yBWewAbSlKhiKaaqxFkVj5SYWleAiXOTgde0KazFHftWMmGRtYAMBaGTzg=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcIwtZci4VnyL0irBaUL1N7HNDuCbBIgDiTfmh_jMvnsE0VT7zUSkp1ne8KR96mo-OZ62MDb1eHbeA0vu96v6v8R11aW_umB_wDoRsYJdg_aMoc_YB5gxd8WKODQLc3k1HEiSD-=w80-h103-k-no"
   },
   {
    "position": 4,
+   "place_id": "ChIJV54y6swXrjsRhHo7UCh61mo",
+   "data_id": "0x3bae17ccea329e57:0x6ad67a28503b7a84",
+   "title": "Paper & Pie",
+   "address": "Metro Pillar Number 55, 842/A, 100 Feet Rd, Indira Nagar 1st Stage, H Colony, Indiranagar, Bengaluru, Karnataka 560038",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "090357 00876",
+   "rating": 4.2,
+   "reviews": 2196,
+   "website": "https://www.paperandpie.in/contact/",
+   "domain": "paperandpie.in",
+   "gps_coordinates": {
+    "latitude": 12.9810313,
+    "longitude": 77.6409712
+   },
+   "type": "Coffee shop",
+   "types": [
+    "Coffee shop"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "8 AM–11 PM",
+    "monday": "8 AM–11 PM",
+    "tuesday": "8 AM–11 PM",
+    "wednesday": "8 AM–11 PM",
+    "thursday": "8 AM–11 PM",
+    "friday": "8 AM–11 PM",
+    "saturday": "8 AM–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/paper-and-pie-indiranagar-bangalore-839186/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcuu7iNhrfKHOqpOoXDx2bY-ikr2pj0XWikFrK_xcz6BP6AWcyCuVFgGWEQ4KwnCZMllBvZgol2nyxTmCGYgCf1et6EFebh-S5D3BOjB1celCCBcMRQpKuMKzGyqc-QFWF38Og3Fw=w122-h92-k-no"
+  },
+  {
+   "position": 5,
    "place_id": "ChIJE_BzHGIXrjsR9tTS_Y54QGs",
    "data_id": "0x3bae17621c73f013:0x6b40788efdd2d4f6",
    "title": "tribal brew daily | Indiranagar",
@@ -190,7 +283,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "084313 72424",
    "rating": 4.8,
-   "reviews": 694,
+   "reviews": 729,
    "website": "http://www.tribalbrew.coffee/",
    "domain": "tribalbrew.coffee",
    "gps_coordinates": {
@@ -213,16 +306,24 @@
     "Identifies as women-owned"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 12 am",
+   "hours": "Open · Closes 12 AM",
    "open_hours": {
-    "sunday": "7 am–12 am",
-    "monday": "7 am–12 am",
-    "tuesday": "7 am–12 am",
-    "wednesday": "7 am–12 am",
-    "thursday": "7 am–12 am",
-    "friday": "7 am–12 am",
-    "saturday": "7 am–12 am"
+    "sunday": "7 AM–12 AM",
+    "monday": "7 AM–12 AM",
+    "tuesday": "7 AM–12 AM",
+    "wednesday": "7 AM–12 AM",
+    "thursday": "7 AM–12 AM",
+    "friday": "7 AM–12 AM",
+    "saturday": "7 AM–12 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "7 AM–12 AM"
+    }
+   ],
    "extensions": [
     {
      "title": "Accessibility",
@@ -242,44 +343,264 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMRfAbxglIWoKd3xGfe7GkkyIv0uMwjjeIHveAF_kBIBJEEUa6oQyp1Wjnoxf5T_AvUDfG9OvTGX1iQajXf_lghsCfezpOxpIZy-UFEWlgYTYH_grNTQGWQaRtNP7eG2T-cLNHdEiaYZ90g=w80-h106-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeXkguYdsiPzVGH-ZXRPWAl7NeZvWYKFmm0U3nqPqqPk5tOfL6LbR7IqIsh4JK-swhwotZcUfTeXYrbjsBGtc8HEa5H8Yn6ShoummM1Shny0zHuIJDCD8KIPQL6_86R03bq98cIE8gzJ6EC=w80-h106-k-no"
   },
   {
-   "position": 5,
-   "place_id": "ChIJnWK3VyUVrjsRiJbq_dP2Lpk",
-   "data_id": "0x3bae152557b7629d:0x992ef6d3fdea9688",
-   "title": "Sling Spirits Anaia Cafe",
-   "address": "655 10th A Main Road, 100 Feet Rd, Indiranagar, Bengaluru, Karnataka 560038",
+   "position": 6,
+   "place_id": "ChIJ3Tg2nYwXrjsR6IFy6nWA1KI",
+   "data_id": "0x3bae178c9d3638dd:0xa2d48075ea7281e8",
+   "title": "Cafe Noir Indiranagar",
+   "address": "1st Floor, 3275, 12th Main Rd, HAL 2nd Stage, Appareddipalya, Indiranagar, Bengaluru, Karnataka 560008",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
-   "rating": 4.5,
-   "reviews": 1022,
+   "rating": 4,
+   "reviews": 1746,
+   "website": "https://superyou.bio/cafenoir",
+   "domain": "superyou.bio",
    "gps_coordinates": {
-    "latitude": 12.977187,
-    "longitude": 77.640659
+    "latitude": 12.9700076,
+    "longitude": 77.6362704
    },
-   "type": "Italian restaurant",
+   "type": "Cafe",
    "types": [
-    "Italian restaurant",
-    "Store"
+    "Cafe",
+    "French restaurant"
    ],
    "highlights": [
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 11:30 pm",
+   "hours": "Open · Closes 11 PM",
    "open_hours": {
-    "sunday": "9 am–11:30 pm",
-    "monday": "9 am–11:30 pm",
-    "tuesday": "9 am–11:30 pm",
-    "wednesday": "9 am–11:30 pm",
-    "thursday": "9 am–11:30 pm",
-    "friday": "9 am–11:30 pm",
-    "saturday": "9 am–11:30 pm"
+    "sunday": "8:30 AM–11 PM",
+    "monday": "8:30 AM–11 PM",
+    "tuesday": "8:30 AM–11 PM",
+    "wednesday": "8:30 AM–11 PM",
+    "thursday": "8:30 AM–11 PM",
+    "friday": "8:30 AM–11 PM",
+    "saturday": "8:30 AM–11 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8:30 AM–11 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/anaia-indiranagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_h_d_JhCHzZ2M4GeDsLkR664chpNjKteN17xAx6bctMm6EZNnzrI87hZnsjzT9NO1lQaCU6rq0FOcGWcUsUUfd1jtOF3GWZneeIIOjti_hNFF0lmA4%3D",
+    "link": "https://www.zomato.com/bangalore/cafe-noir-1-indiranagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdjWHbEhCB8zOc2NkTKm0x7ZhBiyA1FDJ1LKrphmD4INvunmiXwBCEvyHOpihNqaqNMxHmwplscZa0CZJlEPTYiSZ0NILoOakW2k34M4UamOYNzHe1SNDChx9oz0pZUKNOQhdum=w122-h92-k-no"
+  },
+  {
+   "position": 7,
+   "place_id": "ChIJ37SqAqoWrjsR0104e_dU3fY",
+   "data_id": "0x3bae16aa02aab4df:0xf6dd54f77b385dd3",
+   "title": "Lazy Suzy",
+   "address": "36, 80 Feet Rd, Hal, HAL 3rd Stage, Indiranagar, Bengaluru, Karnataka 560075",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "080730 32246",
+   "rating": 4.2,
+   "reviews": 4589,
+   "gps_coordinates": {
+    "latitude": 12.9708747,
+    "longitude": 77.6475882
+   },
+   "type": "European restaurant",
+   "types": [
+    "European restaurant",
+    "Coffee shop",
+    "Patisserie"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11:30 PM",
+   "open_hours": {
+    "sunday": "11 AM–11:30 PM",
+    "monday": "Closed",
+    "tuesday": "12–10:30 PM",
+    "wednesday": "12–10:30 PM",
+    "thursday": "12–10:30 PM",
+    "friday": "12–10:30 PM",
+    "saturday": "11 AM–11:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "12–10:30 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/lazy-suzy-indiranagar-bangalore-23322/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfoEsW2VWz19q8f-BnuyRB39kOsx2gwpH4sYWhNKvyhxf3sV1dj33fmA-6WiX4V_H8nX5q9_EfkacLTQn8s2nEWMTKT--pxNl38583760RtemY8hpKdpdphq8kX04Y_Xbj8eLmw=w122-h92-k-no"
+  },
+  {
+   "position": 8,
+   "place_id": "ChIJU603NOcXrjsRFveo4o4Ts-4",
+   "data_id": "0x3bae17e73437ad53:0xeeb3138ee2a8f716",
+   "title": "TrueBrew Cafe & Restaurant",
+   "address": "3163, Paramahansa Yogananda Road, Double Road, 12th A Main Rd, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560008",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "089711 54014",
+   "rating": 4.6,
+   "reviews": 1097,
+   "website": "https://instagram.com/true.brew.cafe",
+   "domain": "instagram.com",
+   "gps_coordinates": {
+    "latitude": 12.9693031,
+    "longitude": 77.6358501
+   },
+   "type": "Cafe",
+   "types": [
+    "Cafe",
+    "Breakfast restaurant",
+    "Coffee shop",
+    "Coffee store",
+    "Italian restaurant",
+    "Restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10 PM",
+   "open_hours": {
+    "sunday": "8 AM–10 PM",
+    "monday": "8 AM–10 PM",
+    "tuesday": "8 AM–10 PM",
+    "wednesday": "8 AM–10 PM",
+    "thursday": "8 AM–10 PM",
+    "friday": "8 AM–10 PM",
+    "saturday": "8 AM–10 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–10 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/true-brew-cafe-restaurant-1-indiranagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYaG3xnaMQx8-U8Oae3gDL-ba0ie8UiKMCcxSQPbrBDx5sJ2bSbIczGnb0BmQM3WOOSBkdpQQPvjo9UPsKlsJowDaSfypYGHPoOifQ0PAz8VzGYvh1c%3D",
+    "source": "district.in"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLctofHGFKc7PuOTPz9mqOZaVc5ubyIt0rDmCMPqIAUg2OzZkJkjb3_DvNxu36kJgeWFIxx80bWCm3ZvzdRrbU061ixKP25U0QUf5CXJPfGIs54kuW0shg_WWpFRYiul8FLeTGLlDRv_Xi5U=w80-h106-k-no"
+  },
+  {
+   "position": 9,
+   "place_id": "ChIJxbH9KaoXrjsRxrnm21z2dMQ",
+   "data_id": "0x3bae17aa29fdb1c5:0xc474f65cdbe6b9c6",
+   "title": "Copper + Cloves Indiranagar",
+   "address": "549A, 9th A Main Rd, Hoysala Nagar, Indiranagar, Bengaluru, Karnataka 560038",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "089042 93030",
+   "rating": 4.3,
+   "reviews": 950,
+   "website": "http://www.copperandcloves.com/our-cafe/",
+   "domain": "copperandcloves.com",
+   "gps_coordinates": {
+    "latitude": 12.9777487,
+    "longitude": 77.6372497
+   },
+   "type": "Cafe",
+   "types": [
+    "Cafe"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly",
+    "Identifies as women-owned"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10 PM",
+   "open_hours": {
+    "sunday": "9:30 AM–10 PM",
+    "monday": "12–10 PM",
+    "tuesday": "9:30 AM–10 PM",
+    "wednesday": "9:30 AM–10 PM",
+    "thursday": "9:30 AM–10 PM",
+    "friday": "9:30 AM–10 PM",
+    "saturday": "9:30 AM–10 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9:30 AM–10 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/copper-cloves-indiranagar-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYYagjUFt0vJpdmJRlFD9q-mXpnVdy-elQhJt0NbaXwZTdnuz94pRUnGAhL-_STYpaagTyI_vZ8QVDCBsL6fU9611_88f9tHCigEVJ3dpsYvcukjkLE%3D",
     "source": "district.in"
    },
    "extensions": [
@@ -295,34 +616,26 @@
        "value": "Has wheelchair-accessible seating"
       },
       {
-       "title": "Assistive hearing loop",
-       "value": "Does not have assistive hearing loop"
-      },
-      {
        "title": "Wheelchair-accessible car park",
        "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "No wheelchair-accessible toilet"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmM0UjuTzCzIT7fKXikpAUyqzpQIYdlnJ8CHYEyFLm2p40FpmzbjZxE7aydk0jN9EDnSLt1g3oAMOyFAfJKv0LCI5M17lwTG6Cw4uImCO6NSh_wRDUju0Qfh3cFyhmuEFZpaRlBM=w80-h106-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf4-m8zFFcPlY7oLXZvQFyPNdPMlFi0aiIhrm9XluDNpIXsyuij37e_-IMzurx8Sq_27FUS9PbYz7951eQvlzVM7KiwgJJvLsjfJ9pWTfAbM1FJpovO1EYX4ZWZU2IUA_c0h8iQ=w163-h92-k-no"
   },
   {
-   "position": 6,
+   "position": 10,
    "place_id": "ChIJz4XxU64WrjsR-SX874KhQ2Y",
    "data_id": "0x3bae16ae53f185cf:0x6643a182effc25f9",
-   "title": "Third Wave Coffee",
+   "title": "Third Wave Coffee - CMH Indira Nagar",
    "address": "729, Chinmaya Mission Hospital Rd, Indira Nagar 1st Stage, Stage 1, Indiranagar, Bengaluru, Karnataka 560038",
    "city": "Bengaluru, Karnataka",
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "phone": "073376 86222",
    "rating": 4.4,
-   "reviews": 4007,
+   "reviews": 4012,
    "website": "https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-cmh-road-indiranagar-bengaluru/",
    "domain": "thirdwavecoffeeroasters.com",
    "gps_coordinates": {
@@ -340,18 +653,26 @@
     "LGBTQ+ friendly"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 1 am",
+   "hours": "Open · Closes 1 AM",
    "open_hours": {
-    "sunday": "8 am–1 am",
-    "monday": "8 am–1 am",
-    "tuesday": "8 am–1 am",
-    "wednesday": "8 am–1 am",
-    "thursday": "8 am–1 am",
-    "friday": "8 am–1 am",
-    "saturday": "8 am–1 am"
+    "sunday": "8 AM–1 AM",
+    "monday": "8 AM–1 AM",
+    "tuesday": "8 AM–1 AM",
+    "wednesday": "8 AM–1 AM",
+    "thursday": "8 AM–1 AM",
+    "friday": "8 AM–1 AM",
+    "saturday": "8 AM–1 AM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–1 AM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/third-wave-coffee-1-indiranagar-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_ghxtA4S9Abu4AmfV1uVxnZC9ukMYKaIhpVrVu23UVn7cmM08F4wwqOWZIBOEr5kgaQtB1Po_zUDDOpDSNRCLl47b8UMz472R_6lBrp3suK1oc2fuU%3D",
+    "link": "https://www.district.in/dining/bangalore/third-wave-coffee-1-indiranagar-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYYxjIpIC-j2SZXYccaGCVCtjHdBSUFlFnqjZxM7EunHHEdMW1E7RJ1A-XgsWuhIbztpbbo3Fo0k4ANeBHSyxom0GPjRFlhAXoEVujpxF4q5nhYoENU%3D",
     "source": "district.in"
    },
    "extensions": [
@@ -361,14 +682,131 @@
       {
        "title": "Wheelchair-accessible seating",
        "value": "Has wheelchair-accessible seating"
+      },
+      {
+       "title": "Wheelchair-accessible toilet",
+       "value": "Has wheelchair-accessible toilet"
       }
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOnc2CEvHQZb7Qn7xwvBPVg2wcc62PiW9WeA43xDuzzBAlXu_dlsPCQnZbCZWZ4fV_dr9LT62p5z-Q-ds2T7dLe1C5JlwtkGfC9PWBSG6rzKu7mH3tkP05xubEe-ZmnWXH09kBx=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdHVjhIhHN_r85mXzF603q_ww-137gUEdjU1QtAYSOgRtTsf1wsFD16ymZm2ALMa3828kcvjyVXAQkblfeYQGeQtdqXn5QjmahxIflbk2NBXRYIUi--7ZSsuB2rKo4aK6DgCUgd=w122-h92-k-no"
   },
   {
-   "position": 7,
+   "position": 11,
+   "place_id": "ChIJEdVNhKQWrjsRIJkyIYIKY9s",
+   "data_id": "0x3bae16a4844dd511:0xdb630a8221329920",
+   "title": "Matteo Coffea",
+   "description": "Casual spot for fast food & coffee. Salads, sandwiches, pasta & other fast food served in a casual cafe ambiance.",
+   "address": "Melmat Building, 508, Chinmaya Mission Hospital Rd, beside Puma Building, Defence Colony, Indiranagar, Bengaluru, Karnataka 560038",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "080 2521 1612",
+   "rating": 4.3,
+   "reviews": 3915,
+   "gps_coordinates": {
+    "latitude": 12.9781936,
+    "longitude": 77.6438287
+   },
+   "type": "Coffee shop",
+   "types": [
+    "Coffee shop",
+    "Cafe"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "9 AM–11 PM",
+    "monday": "9 AM–11 PM",
+    "tuesday": "9 AM–11 PM",
+    "wednesday": "9 AM–11 PM",
+    "thursday": "9 AM–11 PM",
+    "friday": "9 AM–11 PM",
+    "saturday": "9 AM–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–11 PM"
+    }
+   ],
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd6-pE4MilYMxsd1IsG-H7V4xZeyp8EymWuC1NVz16luL6tQJK_HVBE3Xkqb-kC2dq_HY8zHmEasdkTCm6bsNbEz80cqrCdtRCt_SZc8ukxnZwFEim2ttlprZBQEosWF6vw2nZIxA=w122-h92-k-no"
+  },
+  {
+   "position": 12,
+   "place_id": "ChIJ2Q8MPwAVrjsRqafHFXf2DUU",
+   "data_id": "0x3bae15003f0c0fd9:0x450df67715c7a7a9",
+   "title": "Kura-Specialty coffee, all-day dining.",
+   "address": "Park Inn Craig Park Layout, 26, Paramahansa Yogananda Rd, Stage 3, Indiranagar, Bengaluru, Karnataka 560008",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "093647 93105",
+   "rating": 4.3,
+   "reviews": 205,
+   "website": "https://www.kuracafe.in/",
+   "domain": "kuracafe.in",
+   "gps_coordinates": {
+    "latitude": 12.9689862,
+    "longitude": 77.6361636
+   },
+   "type": "Coffee shop",
+   "types": [
+    "Coffee shop",
+    "Cafe",
+    "European restaurant",
+    "Family restaurant",
+    "Patisserie"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 11 PM",
+   "open_hours": {
+    "sunday": "9 AM–11 PM",
+    "monday": "10 AM–11 PM",
+    "tuesday": "10 AM–11 PM",
+    "wednesday": "10 AM–11 PM",
+    "thursday": "10 AM–11 PM",
+    "friday": "10 AM–11 PM",
+    "saturday": "9 AM–11 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10 AM–11 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/kura-indiranagar-bangalore/book?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLevqFYTpjaYe6fU5YTFlWMb1uE_xPl6zzSGHaFTKDoeATUHqUS2QiQklVkuIVHlcczWQjbKnT4v3xrRxxQGyU3Pl2s9kLCfolf9yPXUvRHoKNsdlACqg-jHkBVElohSVQbpVb_klRGTR9Gs=w137-h92-k-no"
+  },
+  {
+   "position": 13,
    "place_id": "ChIJYyvzFKUWrjsRQxHn48rD5T8",
    "data_id": "0x3bae16a514f32b63:0x3fe5c3cae3e71143",
    "title": "Glens Bakehouse",
@@ -378,7 +816,7 @@
    "country_code": "IN",
    "timezone": "Asia/Calcutta",
    "rating": 4.3,
-   "reviews": 14452,
+   "reviews": 14494,
    "gps_coordinates": {
     "latitude": 12.9791429,
     "longitude": 77.6406209
@@ -390,730 +828,32 @@
     "Coffee shop"
    ],
    "open_state": "Open",
-   "hours": "Open · Closes 12:30 am",
+   "hours": "Open · Closes 12:30 AM",
    "open_hours": {
-    "sunday": "9 am–12:30 am",
-    "monday": "9 am–12:30 am",
-    "tuesday": "9 am–12:30 am",
-    "wednesday": "9 am–12:30 am",
-    "thursday": "9 am–12:30 am",
-    "friday": "9 am–12:30 am",
-    "saturday": "9 am–12:30 am"
+    "sunday": "9 AM–12:30 AM",
+    "monday": "9 AM–12:30 AM",
+    "tuesday": "9 AM–12:30 AM",
+    "wednesday": "9 AM–12:30 AM",
+    "thursday": "9 AM–12:30 AM",
+    "friday": "9 AM–12:30 AM",
+    "saturday": "9 AM–12:30 AM"
    },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/glens-bake-house-indiranagar-bangalore-685476/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmP4oHK9caDc8OZBHg4TRERCVSJ2TvtXLqJ2noGXm3DxejEuqo1YACDfhzFJ4AR6HQu1oaroDp6YufnS8lvYruG0SejnWFB1L4MyympISvajROneFq7nsOdldStVuJhoID2u2gbcKQ=w122-h92-k-no"
-  },
-  {
-   "position": 8,
-   "place_id": "ChIJV54y6swXrjsRhHo7UCh61mo",
-   "data_id": "0x3bae17ccea329e57:0x6ad67a28503b7a84",
-   "title": "Paper & Pie",
-   "address": "Metro Pillar Number 55, 842/A, 100 Feet Rd, Indira Nagar 1st Stage, H Colony, Indiranagar, Bengaluru, Karnataka 560038",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "090357 00876",
-   "rating": 4.2,
-   "reviews": 2127,
-   "website": "https://www.paperandpie.in/contact/",
-   "domain": "paperandpie.in",
-   "gps_coordinates": {
-    "latitude": 12.9810313,
-    "longitude": 77.6409712
-   },
-   "type": "Coffee shop",
-   "types": [
-    "Coffee shop"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 11 pm · Opens 8 am Mon",
-   "open_hours": {
-    "sunday": "8 am–11 pm",
-    "monday": "8 am–11 pm",
-    "tuesday": "8 am–11 pm",
-    "wednesday": "8 am–11 pm",
-    "thursday": "8 am–11 pm",
-    "friday": "8 am–11 pm",
-    "saturday": "8 am–11 pm"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/paper-and-pie-indiranagar-bangalore-839186/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
+   "holiday_hours": [
     {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      }
-     ]
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–12:30 AM"
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNUzF4fEmsEo45SzfSCjJUlz1uNPC_8y3DcsxEq2aMMGWTmAFhF4q5LSL7fwd3RQpDXNKBh4d-RaqbiV__-FklfNxbKwpenwwImqnbNCqyr8W7r7DPhGEJRktOju11HGOgyHo3yyQ=w122-h92-k-no"
-  },
-  {
-   "position": 9,
-   "place_id": "ChIJ3Tg2nYwXrjsR6IFy6nWA1KI",
-   "data_id": "0x3bae178c9d3638dd:0xa2d48075ea7281e8",
-   "title": "Cafe Noir Indiranagar",
-   "address": "1st Floor, 3275, 12th Main Rd, HAL 2nd Stage, Appareddipalya, Indiranagar, Bengaluru, Karnataka 560008",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "rating": 4,
-   "reviews": 1722,
-   "website": "https://superyou.bio/cafenoir",
-   "domain": "superyou.bio",
-   "gps_coordinates": {
-    "latitude": 12.9700076,
-    "longitude": 77.6362704
-   },
-   "type": "Cafe",
-   "types": [
-    "Cafe",
-    "French restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 11 pm · Opens 8:30 am Mon",
-   "open_hours": {
-    "sunday": "8:30 am–11 pm",
-    "monday": "8:30 am–11 pm",
-    "tuesday": "8:30 am–11 pm",
-    "wednesday": "8:30 am–11 pm",
-    "thursday": "8:30 am–11 pm",
-    "friday": "8:30 am–11 pm",
-    "saturday": "8:30 am–11 pm"
-   },
    "reservation": {
-    "link": "https://www.swiggy.com/restaurants/cafe-noir-indiranagar-bangalore-637420/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmPL50fxnFMH7rZJtSbwo43i9HtqP5D95Iab3f_yImJTcgEcxzpEiVlR3lXsGN6jeLncHrX_39CfURY7ZEmZR18hdbUSgdqPS8s059w-JsX6T3giZ7NfMlTxJRrB7feZpkrxN2bs=w122-h92-k-no"
-  },
-  {
-   "position": 10,
-   "place_id": "ChIJEdVNhKQWrjsRIJkyIYIKY9s",
-   "data_id": "0x3bae16a4844dd511:0xdb630a8221329920",
-   "title": "Matteo Coffea",
-   "description": "Casual spot for fast food & coffee. Salads, sandwiches, pasta & other fast food served in a casual cafe ambiance.",
-   "address": "Melmat Building, 508, Chinmaya Mission Hospital Rd, beside Puma Building, Defence Colony, Indiranagar, Bengaluru, Karnataka 560038",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080 2521 1612",
-   "rating": 4.3,
-   "reviews": 3905,
-   "gps_coordinates": {
-    "latitude": 12.9781936,
-    "longitude": 77.6438287
-   },
-   "type": "Coffee shop",
-   "types": [
-    "Coffee shop",
-    "Cafe"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 11 pm · Opens 9 am Mon",
-   "open_hours": {
-    "sunday": "9 am–11 pm",
-    "monday": "9 am–11 pm",
-    "tuesday": "9 am–11 pm",
-    "wednesday": "9 am–11 pm",
-    "thursday": "9 am–11 pm",
-    "friday": "9 am–11 pm",
-    "saturday": "9 am–11 pm"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNNUWgXakd5YG3CpO3KlpFNF9heLSJO7Rk9iXZWTycxv_sycDIDmtWVxRigzoY3WGhGoOpRsG_5nqvj9xWXSFmOm_wodG_FTDdk02_cN2zLGSr8hrK375AmbwcUZEPjNULjrxtohg=w80-h106-k-no"
-  },
-  {
-   "position": 11,
-   "place_id": "ChIJE0KZuXIXrjsRUvgHPMkiRTM",
-   "data_id": "0x3bae1772b9994213:0x334522c93c07f852",
-   "title": "Conçu Indiranagar",
-   "address": "1089/A, 12th Main Rd, Doopanahalli, Indiranagar, Bengaluru, Karnataka 560008",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "074837 66077",
-   "rating": 4.2,
-   "reviews": 1644,
-   "website": "http://www.concu.in/",
-   "domain": "concu.in",
-   "gps_coordinates": {
-    "latitude": 12.9698563,
-    "longitude": 77.6378177
-   },
-   "type": "Cafe",
-   "types": [
-    "Cafe",
-    "Patisserie"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 12 am",
-   "open_hours": {
-    "sunday": "8 am–12 am",
-    "monday": "11 am–12 am",
-    "tuesday": "11 am–12 am",
-    "wednesday": "11 am–12 am",
-    "thursday": "11 am–12 am",
-    "friday": "11 am–12 am",
-    "saturday": "8 am–12 am"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/concu-indiranagar-bangalore-1432021/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNrWyHWSCdpnPcr9G1H8Wt4w8sj1gz2-r9GHbjHt9dMFevgdxzHq6PV8r5R-8d5Hi1J-zFdZH-NM7rbpmCJb9VYKAubW9Sdbpp8-yuLJvU8qy2roBYqhhpTtJGy3-SMZ5Dacwc=w80-h100-k-no"
-  },
-  {
-   "position": 12,
-   "place_id": "ChIJ4VinJNMVrjsRGsdRLScN-Po",
-   "data_id": "0x3bae15d324a758e1:0xfaf80d272d51c71a",
-   "title": "HumbleBean Coffee & Pâtisserie",
-   "address": "3165, 60 Feet, 12th Cross Rd, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560008",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "091641 00039",
-   "rating": 4.4,
-   "reviews": 890,
-   "website": "https://humblebean.com/",
-   "domain": "humblebean.com",
-   "gps_coordinates": {
-    "latitude": 12.9692006,
-    "longitude": 77.6358218
-   },
-   "type": "Coffee shop",
-   "types": [
-    "Coffee shop",
-    "Bakery and Cake Shop",
-    "Cafe",
-    "Patisserie"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly",
-    "Identifies as women-owned"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 11 pm · Opens 8 am Mon",
-   "open_hours": {
-    "sunday": "8 am–11 pm",
-    "monday": "8 am–10 pm",
-    "tuesday": "8 am–10 pm",
-    "wednesday": "8 am–10 pm",
-    "thursday": "8 am–10 pm",
-    "friday": "8 am–11 pm",
-    "saturday": "8 am–11 pm"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/humblebean-coffee-indiranagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_hOV65lgnWZUeawfEASSrbPGm8bO8NuT4VdIEgJ9pyLlIf6G3CodH3h2tZn-csMD9w1OZzF4TrHwRx-5QJXhXLrYxzEtTG9hoPHxhrHjf7FjgumATI%3D",
+    "link": "https://www.district.in/dining/bangalore/glens-bakehouse-indiranagar-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYaXXlu4B_YyShxUVW9TeGeYxj1pnHmKpf7IjjSVLP1Lf83QZb_ZQo03VDttGPBcnMQ_08l4Js9LdfuBaSXhKnipt-3avQ%3D%3D",
     "source": "district.in"
    },
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNB4T2eQZRLyzdWAndm0LEHp0mUKT51Wk-awjKLmZ8spxtInSbO0_3tgz_IYgeB77AMUHA5IeVFjTCStLPLw2WWqm3zQ8cVPAWql4a3vfGHVPaXOmZ1mK9x5V-k0Qg5EcJFs9n6=w80-h104-k-no"
-  },
-  {
-   "position": 13,
-   "place_id": "ChIJu3MeVd0XrjsRej9BlCg4hv4",
-   "data_id": "0x3bae17dd551e73bb:0xfe86382894413f7a",
-   "title": "ARAKU Coffee",
-   "address": "968, 12th Main Rd, HAL 2nd Stage, Doopanahalli, Indiranagar, Bengaluru, Karnataka 560008",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "079939 89888",
-   "rating": 4.1,
-   "reviews": 2714,
-   "website": "http://www.arakucoffee.in/",
-   "domain": "arakucoffee.in",
-   "gps_coordinates": {
-    "latitude": 12.9699465,
-    "longitude": 77.6391732
-   },
-   "type": "Coffee shop",
-   "types": [
-    "Coffee shop",
-    "Cafe"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 10:45 pm · Opens 8 am Mon",
-   "open_hours": {
-    "sunday": "8 am–10:45 pm",
-    "monday": "8 am–10:45 pm",
-    "tuesday": "8 am–10:45 pm",
-    "wednesday": "8 am–10:45 pm",
-    "thursday": "8 am–10:45 pm",
-    "friday": "8 am–10:45 pm",
-    "saturday": "8 am–10:45 pm"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/araku-coffee-1-indiranagar-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_j-oFs_eZiwDEr-GhSvwtCbfmU085lVFn0e7rjf2gQu4Y2nAtYj18JsUPHGqtUtQaTt20YgcV_IETjim-PzIGBdQ2Nt0IJwZxuinJUITxmsFBoED4o%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmM2rfj240Un4RHOHfTRKPkqr-zRSQqI3gIpOpYsC37Qr3gm8_KyW3zmH2uRaDIspwKCZvDHJehdKoCfaJYjCi0ZD7vTuD4Wm00-OHSEG-fzs3v5Jfb3IzwsrhodbbTmAappIwQQ=w122-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdLELJg2KJwXMgG9yTy-cdwInYNXisygKGWXkr6b8IqxdlvNH7zKVBtqw273yj8UXrCOxCjZok7xaE30jMji7OGTWUYZfuanSRFdNOAivW7hqsJErDhp4JUV4d6mL0HuvJ9gxnAtQ=w122-h92-k-no"
   },
   {
    "position": 14,
-   "place_id": "ChIJWZeYTlQXrjsR5ShfRzL5YIc",
-   "data_id": "0x3bae17544e989759:0x8760f932475f28e5",
-   "title": "Sable Cafe Indiranagar",
-   "address": "Lakshmi Narayan Niwas, 2726, 80 Feet Rd, next to Swapna Book House, HAL 3rd Stage, Indiranagar, Bengaluru, Karnataka 560038",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "098452 67554",
-   "rating": 3.8,
-   "reviews": 222,
-   "gps_coordinates": {
-    "latitude": 12.979215,
-    "longitude": 77.6468573
-   },
-   "type": "Cafe",
-   "types": [
-    "Cafe",
-    "Continental restaurant",
-    "Coffee shop",
-    "Dessert shop",
-    "European restaurant",
-    "Restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly",
-    "Identifies as women-owned"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 1 am",
-   "open_hours": {
-    "sunday": "8 am–1 am",
-    "monday": "8 am–1 am",
-    "tuesday": "8 am–1 am",
-    "wednesday": "8 am–1 am",
-    "thursday": "8 am–1 am",
-    "friday": "8 am–1 am",
-    "saturday": "8 am–1 am"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/sable-cafe-indiranagar-bangalore-1248583/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "Has wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "No wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOQ5GQnci5ll25N-CGzwsj5TnXPNcWnNUxekFB-NvSzrhR4eVP665BhAT5l26-O9Z6fEv4dJvLxTKWF69LTfUwRO903GKdIukXJY0FKbtqIXLBq2y7V-ztCOBw3qaDNCh_jsiZUBsuZBuyo=w122-h92-k-no"
-  },
-  {
-   "position": 15,
-   "place_id": "ChIJmaECDuIXrjsRBV-N3LEeVY8",
-   "data_id": "0x3bae17e20e02a199:0x8f551eb1dc8d5f05",
-   "title": "Third Wave Coffee",
-   "address": "12th Main Rd, HAL 2nd Stage, Appareddipalya, Indiranagar, Bengaluru, Karnataka 560008",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "076193 73964",
-   "rating": 4.4,
-   "reviews": 2597,
-   "website": "https://stores.thirdwavecoffeeroasters.com/store-pages/third-wave-coffee-12th-main-indiranagar-bengaluru/",
-   "domain": "thirdwavecoffeeroasters.com",
-   "gps_coordinates": {
-    "latitude": 12.9702038,
-    "longitude": 77.6386734
-   },
-   "type": "Cafe",
-   "types": [
-    "Cafe",
-    "Coffee roastery",
-    "Coffee shop",
-    "Coffee store"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 1 am",
-   "open_hours": {
-    "sunday": "8 am–1 am",
-    "monday": "8 am–1 am",
-    "tuesday": "8 am–1 am",
-    "wednesday": "8 am–1 am",
-    "thursday": "8 am–1 am",
-    "friday": "8 am–1 am",
-    "saturday": "8 am–1 am"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/third-wave-coffee-indiranagar-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_jm27u_64CfJGftgFiw-RePGwRb6Po3Kzy5BKS0HHsTo0eN0MmPhMvAcS4Jj8N_-zU6U-0hkF4teiiaLvyNOLF464EshMpW0nGcYMBu4mqczXVfXJ0%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOmE5E2fY_y4iPBY3g2MGKP-YxIfZcBADHJcxKOkE2OUZ1EF4ITtWT9E-ZeQUZ-AOF_ULHVKHPBxHE5GgiWXo43p6G1juh8QpbTIRZQsG30oHS2rgDa5fqcqFmeHvqUlC95MzwY=w122-h92-k-no"
-  },
-  {
-   "position": 16,
-   "place_id": "ChIJNYfsr5sXrjsRVPc6oYNRIJ0",
-   "data_id": "0x3bae179bafec8735:0x9d205183a13af754",
-   "title": "The Filter Coffee - Indiranagar",
-   "address": "3050, 80 Feet Rd, 8th cross, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560008",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "088671 47779",
-   "rating": 4.3,
-   "reviews": 4899,
-   "website": "https://widget.reservego.co/reserveBrands/680896323401a29aadff2461?fbclid=PAQ0xDSwMxuzBleHRuA2FlbQIxMQABp_4YMR2GXaqmQafIgL5TC2wT4bzr7-TQ6tYPZGmw_EWNqXtw2Shy1rPdLXFU_aem_oHMaho5JcZ-TUbIieT841Q",
-   "domain": "widget.reservego.co",
-   "gps_coordinates": {
-    "latitude": 12.9715109,
-    "longitude": 77.6470827
-   },
-   "type": "Vegetarian restaurant",
-   "types": [
-    "Vegetarian restaurant"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly"
-   ],
-   "open_state": "Open",
-   "hours": "Closes soon · 10:30 pm · Opens 7 am Mon",
-   "open_hours": {
-    "sunday": "7 am–10:30 pm",
-    "monday": "7 am–10:30 pm",
-    "tuesday": "7 am–10:30 pm",
-    "wednesday": "7 am–10:30 pm",
-    "thursday": "7 am–10:30 pm",
-    "friday": "7 am–10:30 pm",
-    "saturday": "7 am–10:30 pm"
-   },
-   "reservation": {
-    "link": "https://www.district.in/dining/bangalore/the-filter-coffee-indiranagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_iRvDgyVXjtsYlfhLrWYyJpFCKkUH4qs8Q9nB7kmGN3704VMmc-rqIxGAC09oWEpewsgOtlkjaa0I-10nUf8yBpGou5_WlSlDxrMJwb2nrOfuho--Q%3D",
-    "source": "district.in"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmP_ttLFO7hirCzv5JzHyOelF0H7n2f9LgJmygrySl0RRpRg7fYRuYZn_aGuC-xIbV4zp8L9HWSjbhKvcvZqLK01MwaFEIpMfQH7-W2t1nynftSpwLKOLLvSLdieUx6FHrKm-KY=w163-h92-k-no"
-  },
-  {
-   "position": 17,
-   "place_id": "ChIJxbH9KaoXrjsRxrnm21z2dMQ",
-   "data_id": "0x3bae17aa29fdb1c5:0xc474f65cdbe6b9c6",
-   "title": "Copper + Cloves Indiranagar",
-   "address": "549A, 9th A Main Rd, Hoysala Nagar, Indiranagar, Bengaluru, Karnataka 560038",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "089042 93030",
-   "rating": 4.3,
-   "reviews": 910,
-   "website": "http://www.copperandcloves.com/our-cafe/",
-   "domain": "copperandcloves.com",
-   "gps_coordinates": {
-    "latitude": 12.9777487,
-    "longitude": 77.6372497
-   },
-   "type": "Cafe",
-   "types": [
-    "Cafe"
-   ],
-   "highlights": [
-    "LGBTQ+ friendly",
-    "Identifies as women-owned"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 12 pm Mon",
-   "open_hours": {
-    "sunday": "9:30 am–8:30 pm",
-    "monday": "12–8 pm",
-    "tuesday": "9:30 am–8 pm",
-    "wednesday": "9:30 am–8 pm",
-    "thursday": "9:30 am–8 pm",
-    "friday": "9:30 am–8:30 pm",
-    "saturday": "9:30 am–8:30 pm"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/copper-cloves-indiranagar-bangalore-890424/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmMZ3VHSLoyweQCAMyWN32gCgsltmQtbCgHK2hdLUi6zkOKsUuTd6hQgeiCE7BfkU10mBdjDy8I6DpyvImbBkLi24LyNj4wXBA5gZCZDTgCj0f52clZhs_W6rRNSSgtf-W4IUiB5=w163-h92-k-no"
-  },
-  {
-   "position": 18,
-   "place_id": "ChIJ-3cMy7oWrjsRu8up6eYKXaI",
-   "data_id": "0x3bae16bacb0c77fb:0xa25d0ae6e9a9cbbb",
-   "title": "Truffles - Indiranagar",
-   "description": "Snacks & desserts in bright interiors. A wide variety of American snacks & desserts in a bright space with contemporary art on walls.",
-   "address": "Ground Floor, K. P Square, 307, 100 Feet Rd, Binnamangala, Stage 1, Indiranagar, Bengaluru, Karnataka 560038",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "096110 24000",
-   "rating": 4.4,
-   "reviews": 21019,
-   "website": "https://truffles.co.in/",
-   "domain": "truffles.co.in",
-   "gps_coordinates": {
-    "latitude": 12.9807271,
-    "longitude": 77.6405213
-   },
-   "type": "Cafe",
-   "types": [
-    "Cafe",
-    "American restaurant",
-    "Continental restaurant",
-    "Hamburger restaurant",
-    "Italian restaurant",
-    "Thai restaurant"
-   ],
-   "open_state": "Open",
-   "hours": "Open · Closes 1 am",
-   "open_hours": {
-    "sunday": "11:30 am–1 am",
-    "monday": "11:30 am–1 am",
-    "tuesday": "11:30 am–1 am",
-    "wednesday": "11:30 am–1 am",
-    "thursday": "11:30 am–1 am",
-    "friday": "11:30 am–1 am",
-    "saturday": "11:30 am–1 am"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "Has wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "Has wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "Has wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmP-iDl86ulV6CfquQjy67x07YCBLHrruSSAS5h5Se2rxlbn_QbVB1nSmX5orqvR4DigOvzIcfTyVAqnOGJLwFa4ejx3p4FJs9yAE9LnIGuuCE9E4rYmOoRFrcBTRSv_2073wZCQ-g=w122-h92-k-no"
-  },
-  {
-   "position": 19,
-   "place_id": "ChIJGQGs7yMVrjsRqqRDoWoc3Pk",
-   "data_id": "0x3bae1523efac0119:0xf9dc1c6aa143a4aa",
-   "title": "Nanav Cafe",
-   "description": "Cafe in support of attached arts centre. Relaxed balcony cafe serving global cuisine within a varied centre for traditional arts.",
-   "address": "2286, 14th A Main Rd, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560008",
-   "city": "Bengaluru, Karnataka",
-   "country_code": "IN",
-   "timezone": "Asia/Calcutta",
-   "phone": "080 4216 1994",
-   "rating": 4.2,
-   "reviews": 1856,
-   "website": "https://www.nanavcafe.com/",
-   "domain": "nanavcafe.com",
-   "gps_coordinates": {
-    "latitude": 12.9672191,
-    "longitude": 77.6422187
-   },
-   "type": "Cafe",
-   "types": [
-    "Cafe",
-    "Restaurant"
-   ],
-   "highlights": [
-    "Identifies as women-owned"
-   ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 8:30 am Mon",
-   "open_hours": {
-    "sunday": "8:30 am–9:30 pm",
-    "monday": "8:30 am–9:30 pm",
-    "tuesday": "8:30 am–9:30 pm",
-    "wednesday": "8:30 am–9:30 pm",
-    "thursday": "8:30 am–9:30 pm",
-    "friday": "8:30 am–9:30 pm",
-    "saturday": "8:30 am–9:30 pm"
-   },
-   "reservation": {
-    "link": "https://www.swiggy.com/restaurants/nanav-stores-and-cafe-indiranagar-bangalore-215442/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
-    "source": "swiggy.com"
-   },
-   "extensions": [
-    {
-     "title": "Accessibility",
-     "items": [
-      {
-       "title": "Wheelchair-accessible car park",
-       "value": "No wheelchair-accessible car park"
-      },
-      {
-       "title": "Wheelchair-accessible entrance",
-       "value": "No wheelchair-accessible entrance"
-      },
-      {
-       "title": "Wheelchair-accessible seating",
-       "value": "No wheelchair-accessible seating"
-      },
-      {
-       "title": "Wheelchair-accessible toilet",
-       "value": "No wheelchair-accessible toilet"
-      }
-     ]
-    }
-   ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmOBEe_aIE72vyxyQKkwUnBLn1YNqoJTaEvwtjA8ZAe9GT-3Wef54OMyV12Lw9-EErwlFZ7grtidbpSPdArHUGT0N3JN5RYdwNujja_bHGmO9PH3nJFs64f7sSRkx3hbLNZ_aThb=w92-h92-k-no"
-  },
-  {
-   "position": 20,
    "place_id": "ChIJo8r2pIsVrjsRqPYNnD0U8d4",
    "data_id": "0x3bae158ba4f6caa3:0xdef1143d9c0df6a8",
    "title": "The Hole In The Wall",
@@ -1123,7 +863,7 @@
    "timezone": "Asia/Calcutta",
    "phone": "098450 23915",
    "rating": 4,
-   "reviews": 1590,
+   "reviews": 1641,
    "website": "http://www.theholeinthewallcafe.org/",
    "domain": "theholeinthewallcafe.org",
    "gps_coordinates": {
@@ -1146,19 +886,27 @@
    "highlights": [
     "LGBTQ+ friendly"
    ],
-   "open_state": "Closed",
-   "hours": "Closed · Opens 8 am Tue",
+   "open_state": "Open",
+   "hours": "Open · Closes 8:45 PM",
    "open_hours": {
-    "sunday": "8 am–8:45 pm",
+    "sunday": "8 AM–8:45 PM",
     "monday": "Closed",
-    "tuesday": "8 am–8:45 pm",
-    "wednesday": "8 am–8:45 pm",
-    "thursday": "8 am–8:45 pm",
-    "friday": "8 am–8:45 pm",
-    "saturday": "8 am–8:45 pm"
+    "tuesday": "8 AM–8:45 PM",
+    "wednesday": "8 AM–8:45 PM",
+    "thursday": "8 AM–8:45 PM",
+    "friday": "8 AM–8:45 PM",
+    "saturday": "8 AM–8:45 PM"
    },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–8:45 PM"
+    }
+   ],
    "reservation": {
-    "link": "https://www.district.in/dining/bangalore/the-hole-in-the-wall-cafe-2-indiranagar-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=AE37R_j9PYiI_ThvDS_0HmJU2S15XgJ6_l4fs-AsuTMz47zKa4NSfVCp-cnVG4C146k3TbUa_Cfp5Ya-xq8LlL2zIifkUN6Nhou8Sfn-JgwIGTghWYIls_o%3D",
+    "link": "https://www.district.in/dining/bangalore/the-hole-in-the-wall-cafe-2-indiranagar-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYYEda_YK32Mh_VW1t0k6Volq-tdz7D4G5-PGjcAzgpb9vBHqD8sZV2WydijyhpEeKIQBVTatU7R5DPFkpjXoahEqRwtWzm1_02gtOgP0_0-gVlgbBY%3D",
     "source": "district.in"
    },
    "extensions": [
@@ -1180,7 +928,348 @@
      ]
     }
    ],
-   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/ACvplmNvtiBMotYicjOIIG0BRuAzRwCXb4n2lPI6X7sNlN8L09GULVYYVnfX6-TeGwdBPLsnB32xtb3HY6X8QwnoJeIpwDhONct7dXw7DMS27dAS_gVqcv34Cr39V5gWoXTMcMfMllaXqnDOhtc=w124-h92-k-no"
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfusW-QzGpQeX16MWK0UOiZXLFS8CWYOBd6UeIMrQvrmdfCbkBQd4k4VEpwZymTrPtovsK8PKzb0yAsDDL4MHEd3t6h3DIjMVEx3It9p4wmFOEfpSYPLN6ilXwFOlcMI1CDJcb9wxVRpWMt=w122-h92-k-no"
+  },
+  {
+   "position": 15,
+   "place_id": "ChIJJVxHHQAXrjsRnydro6h-Rew",
+   "data_id": "0x3bae17001d475c25:0xec457ea8a36b279f",
+   "title": "Kink Speciality Coffee",
+   "address": "14, 5th Main Rd, Indira Nagar II Stage, Hoysala Nagar, Indiranagar, Bengaluru, Karnataka 560038",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "099801 43932",
+   "rating": 4.4,
+   "reviews": 182,
+   "website": "https://kinkcoffee.in/",
+   "domain": "kinkcoffee.in",
+   "gps_coordinates": {
+    "latitude": 12.9799508,
+    "longitude": 77.63809909999999
+   },
+   "type": "Coffee shop",
+   "types": [
+    "Coffee shop"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10 PM",
+   "open_hours": {
+    "sunday": "8 AM–10 PM",
+    "monday": "8 AM–10 PM",
+    "tuesday": "8 AM–10 PM",
+    "wednesday": "8 AM–10 PM",
+    "thursday": "8 AM–10 PM",
+    "friday": "8 AM–10 PM",
+    "saturday": "8 AM–10 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–10 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/kink-coffee-indiranagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYYQEwBdoxb5YaACPdUunnT3AmqZmpRbFg1w6v42xSgzMLXgl5tBkBe4vN5mw26W5SNtjPwe3B5sbhWCfOcuqJvmNlypf0YtUn6msdyiEwS_AfRl6cw%3D",
+    "source": "district.in"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdFuchi6Vg3V7xx6oSNvbIc-CrCd5VyneffeXe7IzeB5duOE7yg1XnMRgDJnnCo8APQsDn1tOQ-Zox0ZASkjKC3qvwNMFJjf_fyWASl7T66WbPtW7FmI1SrO7-SH3d0De1td1Qc=w80-h106-k-no"
+  },
+  {
+   "position": 16,
+   "place_id": "ChIJ_ULNqisXrjsReF339zKH1Gk",
+   "data_id": "0x3bae172baacd42fd:0x69d48732f7f75d78",
+   "title": "The Coffee Theatre - Indiranagar, Bangalore",
+   "address": "3rd floor, Bayt Towers, 12th Main Rd, Hal, Sodepur, Appareddipalya, Indiranagar, Bengaluru, Karnataka 560008",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "081700 66084",
+   "rating": 4.6,
+   "reviews": 140,
+   "gps_coordinates": {
+    "latitude": 12.9702495,
+    "longitude": 77.63938019999999
+   },
+   "type": "Restaurant",
+   "types": [
+    "Restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 4 PM",
+   "open_hours": {
+    "sunday": "9 AM–4 PM",
+    "monday": "9 AM–9 PM",
+    "tuesday": "9 AM–9 PM",
+    "wednesday": "9 AM–9 PM",
+    "thursday": "9 AM–9 PM",
+    "friday": "9 AM–4 PM",
+    "saturday": "9 AM–4 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "9 AM–4 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/the-coffee-theatre-indiranagar-koramangala-bangalore-1136272/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe_6UyjAg71pgZk2cD0dJA318dWDlu0bQZmnwKoAEJHjSfhIqrf9xNLZH7Mr-62jI2DkNUh1Kbs-Tv5KzAJnoSPH5VnGAuXK3J1g-wExCoY_5CeLqpmsOLp-hwZWKtSgX_eu2JCN6fzdp_Q=w122-h92-k-no"
+  },
+  {
+   "position": 17,
+   "place_id": "ChIJu3MeVd0XrjsRej9BlCg4hv4",
+   "data_id": "0x3bae17dd551e73bb:0xfe86382894413f7a",
+   "title": "ARAKU Coffee",
+   "address": "968, 12th Main Rd, HAL 2nd Stage, Doopanahalli, Indiranagar, Bengaluru, Karnataka 560008",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "079939 89888",
+   "rating": 4,
+   "reviews": 2780,
+   "website": "http://www.arakucoffee.in/",
+   "domain": "arakucoffee.in",
+   "gps_coordinates": {
+    "latitude": 12.9699465,
+    "longitude": 77.6391732
+   },
+   "type": "Coffee shop",
+   "types": [
+    "Coffee shop",
+    "Cafe"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10:45 PM",
+   "open_hours": {
+    "sunday": "8 AM–10:45 PM",
+    "monday": "8 AM–10:45 PM",
+    "tuesday": "8 AM–10:45 PM",
+    "wednesday": "8 AM–10:45 PM",
+    "thursday": "8 AM–10:45 PM",
+    "friday": "8 AM–10:45 PM",
+    "saturday": "8 AM–10:45 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "8 AM–10:45 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.zomato.com/bangalore/araku-coffee-1-indiranagar-bangalore?utm_source=rwg",
+    "source": "zomato.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "No wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdel5zVmQnoQoMfjCjrlEcCin-FAnV0gT7jOMJwGH-4pe7sxSq9glPbWTb2HORd4s1yXVbjZO2sQdx6J2RsQnscRJXMXkQFYliDDVtGfdc4MMOZTX47usaMRb_vDFy_jVZSDrFE=w122-h92-k-no"
+  },
+  {
+   "position": 18,
+   "place_id": "ChIJNYfsr5sXrjsRVPc6oYNRIJ0",
+   "data_id": "0x3bae179bafec8735:0x9d205183a13af754",
+   "title": "The Filter Coffee - Indiranagar",
+   "address": "3050, 80 Feet Rd, 8th cross, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560008",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "088671 47779",
+   "rating": 4.3,
+   "reviews": 5023,
+   "website": "https://widget.reservego.co/reserveBrands/680896323401a29aadff2461?fbclid=PAQ0xDSwMxuzBleHRuA2FlbQIxMQABp_4YMR2GXaqmQafIgL5TC2wT4bzr7-TQ6tYPZGmw_EWNqXtw2Shy1rPdLXFU_aem_oHMaho5JcZ-TUbIieT841Q",
+   "domain": "widget.reservego.co",
+   "gps_coordinates": {
+    "latitude": 12.9715109,
+    "longitude": 77.6470827
+   },
+   "type": "Vegetarian restaurant",
+   "types": [
+    "Vegetarian restaurant"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 10:30 PM",
+   "open_hours": {
+    "sunday": "7 AM–10:30 PM",
+    "monday": "7 AM–10:30 PM",
+    "tuesday": "7 AM–10:30 PM",
+    "wednesday": "7 AM–10:30 PM",
+    "thursday": "7 AM–10:30 PM",
+    "friday": "7 AM–10:30 PM",
+    "saturday": "7 AM–10:30 PM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "7 AM–10:30 PM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/the-filter-coffee-indiranagar-bangalore?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYaC4NpKM6Im1dAeQZButv9cns7xMNVpcyrsPIMrbszACGGT9cL74N94o_qdvW4JsQX_w-yF5EATncuTUUvtkW8ne_fzUV0Iez_Yx2rfmka2DyjhKbs%3D",
+    "source": "district.in"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible car park",
+       "value": "No wheelchair-accessible car park"
+      },
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "No wheelchair-accessible entrance"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeIjvFQYcjkouXP3Rniverxo6uFE0ADw3MYW75xFBL9CmkIcHM5WV7xkx8BPzY3sz67gYt9J9mqupmzosFtO6XMG4lxT4oOm38o-1bHhzxcbsSR79sN0z9634VDDl0gTDuvS80=w163-h92-k-no"
+  },
+  {
+   "position": 19,
+   "place_id": "ChIJSXuDagAXrjsRuk_ci4KtQMY",
+   "data_id": "0x3bae17006a837b49:0xc640ad828bdc4fba",
+   "title": "The Faith Cafe Indiranagar",
+   "address": "Ground Floor, 1085, 12th Main Rd, HAL 2nd Stage, Doopanahalli, Indiranagar, Bengaluru, Karnataka 560008",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "rating": 4.7,
+   "reviews": 57,
+   "gps_coordinates": {
+    "latitude": 12.9698308,
+    "longitude": 77.6383736
+   },
+   "type": "Cafe",
+   "types": [
+    "Cafe",
+    "Coffee shop"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 1 AM",
+   "open_hours": {
+    "sunday": "8 AM–1 AM",
+    "monday": "10 AM–12 AM",
+    "tuesday": "10 AM–12 AM",
+    "wednesday": "10 AM–12 AM",
+    "thursday": "10 AM–12 AM",
+    "friday": "10 AM–12 AM",
+    "saturday": "8 AM–1 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "10 AM–12 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.district.in/dining/bangalore/the-faith-cafe-indiranagar-bangalore/book?utm_source=rwg&dineIn-st=%7Bavailability_slot_start_seconds%7D&ctx_covers=%7Bresources_party_size%7D&rwg_token=ALcMQYYrlOkDSgM4raPFwfqTce8y6JRSnpq-qm43uBXhUdiiq3oMPjCiqJwxUVzyDTGtb5-2NX83TZQq8rNAcs7JOMSp7PA-Hbbzu8Ywrvf57w7JEsVDd_c%3D",
+    "source": "district.in"
+   },
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeBTZgz86KPXbF5mLoChZV9gFS2ksU493hsDukLf_K_rR1359llPh0-hOpjfLMlNLCnZ8W06mMS082_FXHWm8HYnaymgfl4fH4rFYhUFye5NUUv7n355aJDAWYNHRU_in3mBsQXkPOVdZNP=w80-h106-k-no"
+  },
+  {
+   "position": 20,
+   "place_id": "ChIJE0KZuXIXrjsRUvgHPMkiRTM",
+   "data_id": "0x3bae1772b9994213:0x334522c93c07f852",
+   "title": "Conçu Indiranagar",
+   "address": "1089/A, 12th Main Rd, Doopanahalli, Indiranagar, Bengaluru, Karnataka 560008",
+   "city": "Bengaluru, Karnataka",
+   "country_code": "IN",
+   "timezone": "Asia/Calcutta",
+   "phone": "074837 66077",
+   "rating": 4.2,
+   "reviews": 1674,
+   "website": "http://www.concu.in/",
+   "domain": "concu.in",
+   "gps_coordinates": {
+    "latitude": 12.9698563,
+    "longitude": 77.6378177
+   },
+   "type": "Cafe",
+   "types": [
+    "Cafe",
+    "Patisserie"
+   ],
+   "highlights": [
+    "LGBTQ+ friendly"
+   ],
+   "open_state": "Open",
+   "hours": "Open · Closes 12 AM",
+   "open_hours": {
+    "sunday": "8 AM–12 AM",
+    "monday": "11 AM–12 AM",
+    "tuesday": "11 AM–12 AM",
+    "wednesday": "11 AM–12 AM",
+    "thursday": "11 AM–12 AM",
+    "friday": "11 AM–12 AM",
+    "saturday": "8 AM–12 AM"
+   },
+   "holiday_hours": [
+    {
+     "date": "2026-11-27",
+     "day": "Friday",
+     "holiday_name": "Kanakadasa Jayanthi",
+     "hours": "11 AM–12 AM"
+    }
+   ],
+   "reservation": {
+    "link": "https://www.swiggy.com/restaurants/concu-indiranagar-bangalore-1432021/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve",
+    "source": "swiggy.com"
+   },
+   "extensions": [
+    {
+     "title": "Accessibility",
+     "items": [
+      {
+       "title": "Wheelchair-accessible entrance",
+       "value": "Has wheelchair-accessible entrance"
+      },
+      {
+       "title": "Wheelchair-accessible seating",
+       "value": "Has wheelchair-accessible seating"
+      }
+     ]
+    }
+   ],
+   "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeDAwG-1Ghi2DSqWwEbtjO4gsfV4NvsHBSitFhvF8RHfDNkYrKuaGVCQQq16s3SpafkvrPvYX9Z63UG5nXtONbxdT1Co1D2xZnFKJFNz3d0uGk-0uhjefViSGxY-Pxot59kD1A=w80-h100-k-no"
   }
  ]
 }
