@@ -36,6 +36,7 @@ import { formatMinutes, minutesUntilClose } from "../lib/hours";
 import { PLACE_TYPES, type Place } from "../lib/types";
 import { describeAnchors } from "../lib/superSuggest";
 import { buildTaste, closestSeed, suggestForYou, tasteScore } from "../lib/taste";
+import { surprisePool, useSurprisePrefs } from "../lib/surprise";
 import { clearRecentSearches, rememberSearch, SEARCH_IDEAS, useRecentPlaces, useRecentSearches } from "../lib/recent";
 
 function greeting(now: Date) {
@@ -133,7 +134,13 @@ export default function Discover() {
     };
   }, [index, query, filters, ctx, rctx, effectiveSort, showLimited]);
 
+  const surprisePrefs = useSurprisePrefs();
   const usable = useMemo(() => (index ? index.places.filter((p) => isComplete(p) && !ctx.hiddenIds.has(p.id)) : []), [index, ctx.hiddenIds]);
+
+  const surpriseCandidates = useMemo(
+    () => (index ? sortPlaces(surprisePool(index.places, surprisePrefs, rctx), "recommended", rctx, "") : []),
+    [index, surprisePrefs, rctx],
+  );
 
   // The first row fits the moment: breakfast, lunch, the evening or late night.
   const moment = useMemo(() => momentRow(ctx.now), [ctx.now]);
@@ -504,17 +511,9 @@ export default function Discover() {
 
       {sheet === "surprise" && index && (
         <SurpriseSheet
-          candidates={
-            browsing
-              ? sortPlaces(
-                  usable.filter((p) => !p.hours || matchesFilters(p, { ...EMPTY_FILTERS, openNow: true }, ctx)),
-                  "recommended",
-                  rctx,
-                  "",
-                )
-              : results.filter(isComplete)
-          }
+          candidates={browsing ? surpriseCandidates : results.filter(isComplete)}
           coords={ctx.coords}
+          tunable={browsing}
           onClose={() => setSheet(null)}
         />
       )}

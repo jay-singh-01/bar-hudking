@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import BottomSheet from "./BottomSheet";
 import Icon from "./Icon";
+import SurprisePrefsEditor from "./SurprisePrefsEditor";
 import PlacePhoto from "./PlacePhoto";
 import { RatingPill } from "./Rating";
 import { OpenBadge } from "./PlaceCard";
@@ -16,6 +17,8 @@ interface SurpriseSheetProps {
   coords: Coords | null;
   onClose: () => void;
   title?: string;
+  /** Show the "Tune" panel for Surprise me preferences (main Discover dice). */
+  tunable?: boolean;
 }
 
 function weightedPick(pool: Place[], exclude?: string): Place | null {
@@ -31,7 +34,8 @@ function weightedPick(pool: Place[], exclude?: string): Place | null {
   return options[options.length - 1];
 }
 
-export default function SurpriseSheet({ candidates, coords, onClose, title = "Tonight, try…" }: SurpriseSheetProps) {
+export default function SurpriseSheet({ candidates, coords, onClose, title = "Tonight, try…", tunable }: SurpriseSheetProps) {
+  const [tuning, setTuning] = useState(false);
   const navigate = useNavigate();
   const [pick, setPick] = useState<Place | null>(null);
   const [spinning, setSpinning] = useState(true);
@@ -67,6 +71,25 @@ export default function SurpriseSheet({ candidates, coords, onClose, title = "To
     return () => timers.current.forEach(clearTimeout);
   }, [spin]);
 
+  if (tunable && (tuning || !candidates.length)) {
+    return (
+      <BottomSheet title="Surprise me with…" onClose={onClose}>
+        {!candidates.length && <p className="mb-4 text-sm text-brand-2">Nothing fits these settings — widen them a little.</p>}
+        <SurprisePrefsEditor poolSize={candidates.length} />
+        <button
+          className="btn-primary mt-4 w-full"
+          disabled={!candidates.length}
+          onClick={() => {
+            setTuning(false);
+            spin();
+          }}
+        >
+          <Icon name="dice" className="h-4 w-4" /> Spin
+        </button>
+      </BottomSheet>
+    );
+  }
+
   if (!candidates.length) {
     return (
       <BottomSheet title="Surprise me" onClose={onClose}>
@@ -77,6 +100,11 @@ export default function SurpriseSheet({ candidates, coords, onClose, title = "To
 
   return (
     <BottomSheet title={title} onClose={onClose}>
+      {tunable && (
+        <button onClick={() => setTuning(true)} className="-mt-1 mb-3 inline-flex items-center gap-1.5 text-[13px] text-muted underline-offset-4 hover:underline">
+          <Icon name="sliders" className="h-3.5 w-3.5" /> Tune what it picks from
+        </button>
+      )}
       {spinning || !pick ? (
         <div className="flex h-[340px] flex-col items-center justify-center gap-4">
           <Icon name="dice" className="h-10 w-10 animate-spin text-brand [animation-duration:0.7s]" strokeWidth={1.5} />

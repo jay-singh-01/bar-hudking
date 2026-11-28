@@ -201,6 +201,11 @@ export interface Filters {
   nearMySpots: boolean;
   hideVisited: boolean;
   superSuggest: boolean;
+  /** Bars, pubs, breweries, clubs, or places listed with cocktails/craft beer. */
+  alcohol: boolean;
+  pureVeg: boolean;
+  /** Still serving after 12:30 am tonight. */
+  openLate: boolean;
 }
 
 export const EMPTY_FILTERS: Filters = {
@@ -217,7 +222,26 @@ export const EMPTY_FILTERS: Filters = {
   nearMySpots: false,
   hideVisited: false,
   superSuggest: false,
+  alcohol: false,
+  pureVeg: false,
+  openLate: false,
 };
+
+const DRINK_TYPES = new Set(["bar", "pub", "brewery", "nightclub"]);
+
+export function servesAlcohol(p: Place): boolean {
+  return DRINK_TYPES.has(p.type) || (p.features ?? []).some((f) => f === "Cocktails" || f === "Craft beer");
+}
+
+export function isPureVeg(p: Place): boolean {
+  return (p.features ?? []).includes("Pure veg");
+}
+
+/** Today's (Mon=0) schedule runs past 12:30 am. */
+export function opensLate(p: Place, now: Date): boolean {
+  const day = (now.getDay() + 6) % 7;
+  return p.hours?.[day]?.some(([, close]) => close >= 24 * 60 + 30) ?? false;
+}
 
 /**
  * "Complete" places — a Google rating and a real photo. These are what the
@@ -242,7 +266,10 @@ export function activeFilterCount(f: Filters): number {
     (f.maxDistanceKm !== null ? 1 : 0) +
     (f.nearMySpots ? 1 : 0) +
     (f.hideVisited ? 1 : 0) +
-    (f.superSuggest ? 1 : 0)
+    (f.superSuggest ? 1 : 0) +
+    (f.alcohol ? 1 : 0) +
+    (f.pureVeg ? 1 : 0) +
+    (f.openLate ? 1 : 0)
   );
 }
 
@@ -429,6 +456,9 @@ export function matchesFilters(p: Place, f: Filters, ctx: FilterContext): boolea
   if (f.nearMySpots && ctx.spots.length && !ctx.spots.some((s) => haversineKm(s, p) <= s.radiusKm)) return false;
   if (f.hideVisited && ctx.visitedIds.has(p.id)) return false;
   if (f.superSuggest && !inSuperSuggest(p, ctx.anchors)) return false;
+  if (f.alcohol && !servesAlcohol(p)) return false;
+  if (f.pureVeg && !isPureVeg(p)) return false;
+  if (f.openLate && !opensLate(p, ctx.now)) return false;
   return true;
 }
 

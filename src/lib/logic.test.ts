@@ -15,6 +15,7 @@ import {
   type FilterContext,
 } from "./discover";
 import { buildTaste, suggestForYou } from "./taste";
+import { DEFAULT_SURPRISE, surprisePool } from "./surprise";
 import { parseSharedList, parseVoteLink } from "./share";
 import { priceForTwoFromRange, priceForTwoFromText, priceLevelFromSymbols } from "../../scripts/lib/price";
 import { nameSimilarity } from "../../scripts/lib/normalize";
@@ -205,5 +206,24 @@ describe("data clean-up", () => {
     expect(refineType(place({ type: "restaurant", name: "Republic of Noodles" }))).toBe("restaurant");
     expect(refineType(place({ type: "restaurant", name: "Barbeque Nation" }))).toBe("restaurant");
     expect(refineType(place({ type: "restaurant", name: "Skyline Bar & Kitchen" }))).toBe("bar");
+  });
+});
+
+describe("surprise me and new filters", () => {
+  it("picks only from chosen categories and rating", () => {
+    const rest = place({ id: "r", type: "restaurant", rating: 4.5, ratingCount: 900, photo: "x.webp" });
+    const meh = place({ id: "m", type: "restaurant", rating: 4.0, ratingCount: 900, photo: "x.webp" });
+    const cafe = place({ id: "c", type: "cafe", rating: 4.7, ratingCount: 900, photo: "x.webp" });
+    const restobar = place({ id: "rb", name: "Skyline Bar & Kitchen", type: "bar", rating: 4.4, ratingCount: 900, photo: "x.webp" });
+    const pool = surprisePool([rest, meh, cafe, restobar], { ...DEFAULT_SURPRISE, openNow: false }, ctx()).map((p) => p.id);
+    expect(pool).toEqual(["r", "rb"]);
+  });
+
+  it("filters alcohol, pure veg and open late", () => {
+    const late: TimeRange[][] = Array.from({ length: 7 }, () => [[1080, 1530]]);
+    expect(matchesFilters(place({ type: "pub" }), { ...EMPTY_FILTERS, alcohol: true }, ctx())).toBe(true);
+    expect(matchesFilters(place({ type: "cafe" }), { ...EMPTY_FILTERS, alcohol: true }, ctx())).toBe(false);
+    expect(matchesFilters(place({ features: ["Pure veg"] }), { ...EMPTY_FILTERS, pureVeg: true }, ctx())).toBe(true);
+    expect(matchesFilters(place({ hours: late }), { ...EMPTY_FILTERS, openLate: true }, ctx())).toBe(true);
   });
 });

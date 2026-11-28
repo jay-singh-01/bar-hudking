@@ -141,6 +141,12 @@ export default function FilterSheet({ filters, onChange, onClose, index, resultC
         <Switch label="Hide places I've been" checked={filters.hideVisited} onChange={(v) => set({ hideVisited: v })} />
       </Section>
 
+      <Section title="Good to know">
+        <Switch label="Serves alcohol" sub="Bars, pubs, breweries and places with a drinks list" checked={filters.alcohol} onChange={(v) => set({ alcohol: v, pureVeg: v ? false : filters.pureVeg })} />
+        <Switch label="Pure vegetarian" checked={filters.pureVeg} onChange={(v) => set({ pureVeg: v, alcohol: v ? false : filters.alcohol })} />
+        <Switch label="Open late" sub="Still serving after 12:30 am tonight" checked={filters.openLate} onChange={(v) => set({ openLate: v })} />
+      </Section>
+
       <Section
         title="Budget for two"
         hint={filters.maxBudget === null ? "Any" : <span className="tabular font-semibold text-ink">Up to {formatINR(budget)}</span>}
