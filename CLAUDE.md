@@ -1,0 +1,61 @@
+# BarHudking — notes for Claude
+
+Bangalore bar/restaurant discovery PWA. React 19 + Vite + TypeScript +
+Tailwind v4, deployed as a static site from `main` (Vercel/Netlify). Zero
+budget: everything must stay on free tiers.
+
+## Architecture
+
+- **Places are static data**: `public/data/places.json` (~6k places, ~2k
+  "complete" = Google rating + photo), built by the pipeline in
+  `scripts/data/`. The app never calls a places API at runtime.
+- **User data is local-first**: `src/lib/store.ts` (favorites, visits, notes,
+  lists, spots, hidden, plans, superSuggest anchors) in localStorage, every
+  record has `updatedAt` + soft delete, merged last-write-wins. Optional
+  Supabase sync in `src/lib/sync.ts` is unused (no project configured).
+- Key libs: `discover.ts` (filters, search with typo tolerance + synonyms,
+  scoring: `qualityScore` Bayesian, `recommendScore` with `momentBoost`
+  time-of-day + taste boost, `diversify`, collections), `taste.ts` (For you),
+  `hours.ts` (open now, `minutesUntilClose`), `superSuggest.ts` (places within
+  range of ALL anchors: Bosch Adugodi, Bhoomika Layout RR Nagar, HSR),
+  `theme.ts` (light/dark, applied pre-paint by an inline script in index.html).
+- Pages: Discover, Map (Leaflet + supercluster, lazy), PlaceDetail, Saved
+  (favorites/lists/plans/journal), Me, Collection, PlanPage + VotePage
+  (link-based group voting, no backend), SharedList.
+
+## Design language (keep it)
+
+Editorial "bar menu": warm ink/paper themes, one brass accent (`--brand`),
+Fraunces for headings (`font-display`), Geist for UI, hairline borders,
+photo-led cards, typographic ratings ("★ 4.6 · 2.3K"). **No** neon gradients,
+emoji in UI chrome, glowing pills or extra-bold type. Selected chips invert
+(`chip-on`). Tokens live in `src/index.css` (`:root/.dark` and `.light`).
+Animations are gentle and disabled under prefers-reduced-motion.
+
+## Data pipeline (scripts/README.md has the detail)
+
+`npm run data:osm` (free) → `data:enrich` (SearchApi, 1 credit/search, every
+response cached in `data/raw/`, never re-spent) → `data:photos` (downloads
+photos to `public/photos/g/*.webp`; Google photo links EXPIRE in weeks, so
+never ship Google URLs) → `data:build`. `data:credits` shows key balance.
+`--refresh-photos N` re-runs the N searches covering most photo-less places.
+
+## Checks before pushing
+
+`npm run typecheck && npm run lint && npm test && npm run build`, then
+`npx vite preview --port 4173` + `npm run e2e` (30 browser checks incl. no
+broken images). CI (.github/workflows/ci.yml) runs lint/typecheck/test/build.
+
+## Gotchas on this machine (Windows, Git Bash)
+
+- Working tree is CRLF (core.autocrlf). String-matching edit scripts must
+  normalise `\r\n` first; prefer the Edit tool for small edits.
+- Writing code through shell heredocs / JS template strings has corrupted
+  regexes before (`\b` became a backspace, `\s` lost its backslash). After
+  scripted edits, grep for `\x08` and check regexes.
+- HTTP goes through a proxy (127.0.0.1:3128); `scripts/lib/env.ts` wires
+  undici for Node fetch. Use `--noproxy '*'` for curl to localhost.
+- No Python, no `gh` CLI. Headless Chrome is at
+  `C:/Program Files/Google/Chrome/Application/chrome.exe` (used by e2e).
+- Git author for this repo: jay-singh-01 <rjaysingh490@gmail.com> (set in
+  repo config). Commits end with the Co-Authored-By line from the harness.
