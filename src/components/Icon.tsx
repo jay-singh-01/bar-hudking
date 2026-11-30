@@ -34,6 +34,7 @@ const PATHS = {
   edit: '<path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/>',
   locate:
     '<circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><line x1="12" x2="12" y1="1" y2="5"/><line x1="12" x2="12" y1="19" y2="23"/><line x1="1" x2="5" y1="12" y2="12"/><line x1="19" x2="23" y1="12" y2="12"/>',
+  glass: '<path d="M8 22h8"/><path d="M12 11v11"/><path d="m19 3-7 8-7-8Z"/><path d="M7.5 6h9"/>',
   calendar: '<rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/>',
   wallet:
     '<path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/>',

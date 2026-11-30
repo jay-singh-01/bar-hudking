@@ -34,10 +34,16 @@ export default defineConfig({
       workbox: {
         globPatterns: ["**/*.{js,css,html,svg,png,ico}"],
         // Place thumbnails are cached as they are viewed, not pre-downloaded.
-        globIgnores: ["photos/**"],
+        // The Firebase chunk is only fetched when accounts are configured and used.
+        globIgnores: ["photos/**", "assets/social-*.js"],
         navigateFallback: "/index.html",
         navigateFallbackDenylist: [/^\/data\//],
         runtimeCaching: [
+          {
+            urlPattern: ({ url }) => /\/assets\/social-[\w-]+\.js$/.test(url.pathname),
+            handler: "CacheFirst",
+            options: { cacheName: "social-chunk", expiration: { maxEntries: 2 } },
+          },
           {
             // The place catalogue: serve the cached copy instantly, refresh in the background.
             urlPattern: ({ url }) => url.pathname === "/data/places.json",

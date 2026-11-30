@@ -488,6 +488,16 @@ await test("offline bar toggles", async () => {
   expect(r, "did not toggle");
 });
 
+await test("Parties tab works without Firebase", async () => {
+  await go("/parties");
+  const r = await ev(`
+    await t.wait(() => t.byText("h2", "Parties are almost here"));
+    const nav = t.qa("nav a").map((a) => a.textContent.trim());
+    const active = !!t.qa("nav a").find((a) => a.textContent.trim() === "Parties" && a.className.includes("text-ink"));
+    return { nav: nav.length, active };`);
+  expect(r.nav === 5 && r.active, JSON.stringify(r));
+});
+
 await test("unknown route shows not-found", async () => {
   await go("/nope");
   expect(await ev(`return !!t.byText("h2", "Page not found")`), "no not-found");

@@ -23,6 +23,7 @@ import { useFilterContext } from "../lib/useFilterContext";
 import { sizedPhoto } from "../lib/photo";
 import { loadCommunityStats, type CommunityStat } from "../lib/sync";
 import { toast } from "../lib/toast";
+import { firebaseEnabled } from "../lib/firebase";
 import { rememberPlace } from "../lib/recent";
 
 function Action({ icon, label, href, onClick }: { icon: IconName; label: string; href?: string; onClick?: () => void }) {
@@ -460,6 +461,11 @@ export default function PlaceDetail() {
               <Icon name="external" className="h-4 w-4" /> Google Maps
             </a>
           </div>
+          {firebaseEnabled && (
+            <Link to={`/parties?place=${encodeURIComponent(place.id)}`} className="btn-primary mt-2 w-full py-2.5 text-[13px]">
+              <Icon name="glass" className="h-4 w-4" /> Plan a night out here
+            </Link>
+          )}
         </Block>
 
         {nearby.length > 0 && (

@@ -6,8 +6,8 @@ a map, personal lists and a visit journal.
 
 **v2 works with no backend at all.** The place catalogue ships with the app
 (`public/data/places.json`) and each person's favorites, visits, notes and
-lists live on their own device. Supabase is now *optional* — it only adds
-email sign-in, cross-device sync and community stats. If it disappears again,
+lists live on their own device. Firebase is *optional* — it only adds
+Google sign-in, friends, parties and cross-device sync. If it disappears again,
 nothing breaks.
 
 ## What changed in v2 (and why)
@@ -23,8 +23,8 @@ v2:
   free OpenStreetMap data plus optional cached Google enrichment.
 - User data is local-first (`src/lib/store.ts`), with record-level
   last-write-wins merging so devices can sync in any order.
-- Sync is a single optional table (`supabase/schema.sql`). The app never
-  needs it to start.
+- Accounts are optional (Firebase since v2.1, see below). The app never
+  needs them to start.
 
 ## Features
 
@@ -46,6 +46,10 @@ v2:
   viewed** row, and tap a place's area to explore that neighbourhood.
 - **Light and dark** themes (follows the phone by default), and an offline
   notice when the connection drops.
+- **Parties** (with Firebase): friends by @handle or invite link, plan a
+  night at a place, a 2-week calendar strip, live RSVPs, .ics export.
+- **Surprise me** picks from the categories, rating, budget and distance you
+  choose; filters for alcohol, pure veg and open late.
 - Installable, works offline.
 
 ## Setup
@@ -76,23 +80,29 @@ credits you spent are never lost).
 See `scripts/README.md` for the SearchApi budget plan (it's tuned for 100
 credits) and other free/cheap data options.
 
-## Optional: accounts & sync (new Supabase project)
+## Optional: accounts, friends & parties (Firebase, free Spark plan)
 
-1. Create a free project at supabase.com.
-2. SQL editor → run `supabase/schema.sql`.
-3. Authentication → Sign In / Providers → make sure **Email** is enabled.
-   Optional: in Authentication → Emails → *Magic Link* template, add
-   `{{ .Token }}` so emails include a 6-digit code (handy when the app is
-   installed to the home screen and the link would open in a browser instead).
-4. Authentication → URL Configuration → set the Site URL to your deployed URL
-   and add it to the redirect allow list.
-5. Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` (Project Settings →
-   API) in `.env.local` and your hosting provider.
+Without this the app works fully on one device; the Parties tab just says it
+isn’t switched on. With it, people sign in with Google, pick an @handle, add
+friends (by handle or an invite link `/add/<handle>`), plan parties at a place
+with a date and time, invite friends (or show it to all of them), RSVP live,
+add it to their calendar (.ics), and their saved data syncs across devices.
 
-Each user signs in with their email on the Me tab. Data already on the device
-is merged into their account. The `community_stats()` function exposes only
-aggregates (visit counts, average rating and spend per place). It never
-exposes who went where.
+1. console.firebase.google.com → Add project (Analytics not needed).
+2. Build → Authentication → Get started → Sign-in method → enable **Google**.
+   Settings → Authorized domains → add your deployed domain.
+3. Build → Firestore Database → Create database (production mode, region
+   `asia-south1`). Rules tab → paste `firestore.rules` → Publish.
+4. Project settings → General → Your apps → Web app (</>) → copy the config
+   into `.env.local` and your host’s env vars as `VITE_FIREBASE_API_KEY`,
+   `VITE_FIREBASE_AUTH_DOMAIN`, `VITE_FIREBASE_PROJECT_ID`,
+   `VITE_FIREBASE_APP_ID` (and optionally `VITE_FIREBASE_MESSAGING_SENDER_ID`,
+   `VITE_FIREBASE_STORAGE_BUCKET`). Redeploy.
+
+The web config isn’t secret; `firestore.rules` is what protects the data
+(profiles are visible to signed-in users; parties only to their audience;
+synced data only to its owner). Spark limits (50k reads / 20k writes a day)
+are far above what a friend group uses. No Cloud Functions or Storage needed.
 
 ## Optional: map style
 

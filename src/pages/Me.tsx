@@ -25,7 +25,9 @@ import { badges, computeStats } from "../lib/stats";
 import { formatINR, TYPE_META } from "../lib/discover";
 import { AREAS } from "../lib/areas";
 import { requestLocation, useLocation } from "../lib/location";
-import { sendSignInCode, signOut, syncNow, useSyncState, verifySignInCode } from "../lib/sync";
+import { signIn, signOut, syncNow, useSyncState } from "../lib/sync";
+import { useSocial } from "../lib/socialState";
+import Avatar, { GoogleButton } from "../components/Avatar";
 import { promptInstall, useCanInstall, isStandalone } from "../lib/install";
 import { toast } from "../lib/toast";
 import { PLACE_TYPES } from "../lib/types";
@@ -459,27 +461,26 @@ function Spots() {
 
 function Account() {
   const sync = useSyncState();
-  const [email, setEmail] = useState("");
-  const [code, setCode] = useState("");
-  const [step, setStep] = useState<"email" | "code">("email");
+  const status = useSocial((s) => s.status);
+  const me = useSocial((s) => s.me);
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState<string | null>(null);
 
-  if (sync.phase === "disabled") {
+  if (status === "disabled") {
     return (
       <Section id="account" title="Your data" sub="Everything is saved privately on this device and works offline.">
         <div className="rounded-xl border border-line/70 bg-surface p-4 text-sm text-muted">
           <p>
-            Accounts & cross-device sync aren't switched on for this copy of BarHudking. Use <strong className="text-ink">Backup</strong> below to move
-            your data to another phone.
+            Accounts, friends & parties aren't switched on for this copy of BarHudking yet. Use <strong className="text-ink">Backup</strong> below to move
+            your data to another device.
           </p>
         </div>
       </Section>
     );
   }
 
-  if (sync.email) {
-    const status =
+  if (status === "signed-in") {
+    const label =
       sync.phase === "syncing"
         ? "Syncing…"
         : sync.phase === "offline"
@@ -488,23 +489,27 @@ function Account() {
             ? `Sync problem: ${sync.error}`
             : sync.lastSyncedAt
               ? `Synced ${timeAgo(sync.lastSyncedAt)}`
-              : "Connected";
+              : "Signed in";
     return (
       <Section id="account" title="Account" sub="Your favorites, visits, notes and lists sync across every device you sign in on.">
         <div className="rounded-xl border border-line/70 bg-surface p-4">
           <div className="flex items-center gap-3">
-            <span className={`flex h-10 w-10 items-center justify-center rounded-full ${sync.phase === "error" ? "bg-rose-500/15 text-rose-400" : "bg-ok/15 text-ok"}`}>
-              <Icon name="cloud" />
-            </span>
+            <Avatar profile={me} size={40} />
             <div className="min-w-0 flex-1">
-              <p className="truncate font-semibold">{sync.email}</p>
-              <p className={`text-xs ${sync.phase === "error" ? "text-rose-400" : "text-muted"}`}>{status}</p>
+              <p className="truncate font-semibold">
+                {me?.name ?? sync.email}
+                {me?.handle && <span className="ml-1.5 font-normal text-muted">@{me.handle}</span>}
+              </p>
+              <p className={`truncate text-xs ${sync.phase === "error" ? "text-rose-400" : "text-muted"}`}>{label}</p>
             </div>
             <button onClick={() => syncNow()} className="rounded-full p-2 text-muted active:bg-surface-2" aria-label="Sync now">
               <Icon name="refresh" className={`h-5 w-5 ${sync.phase === "syncing" ? "animate-spin" : ""}`} />
             </button>
           </div>
-          <div className="mt-4 grid grid-cols-2 gap-2">
+          <Link to="/parties?tab=friends" className="btn-ghost mt-4 w-full py-2.5 text-xs">
+            <Icon name="users" className="h-4 w-4" /> Friends & handle
+          </Link>
+          <div className="mt-2 grid grid-cols-2 gap-2">
             <button className="btn-ghost py-2.5 text-xs" onClick={() => signOut(false).then(() => toast("Signed out"))}>
               <Icon name="logout" className="h-4 w-4" /> Sign out
             </button>
@@ -524,71 +529,28 @@ function Account() {
     );
   }
 
-  async function submit() {
-    setErr(null);
-    setBusy(true);
-    try {
-      if (step === "email") {
-        await sendSignInCode(email.trim());
-        setStep("code");
-      } else {
-        await verifySignInCode(email.trim(), code.trim());
-        toast("Signed in — syncing your data");
-      }
-    } catch (e) {
-      setErr((e as Error).message);
-    } finally {
-      setBusy(false);
-    }
-  }
-
   return (
-    <Section id="account" title="Sync across devices" sub="Sign in with your email to keep your favorites, visits and lists on all your devices. No password needed.">
-      <form
-        className="rounded-xl border border-line/70 bg-surface p-4"
-        onSubmit={(e) => {
-          e.preventDefault();
-          submit();
-        }}
-      >
-        {step === "email" ? (
-          <input
-            type="email"
-            required
-            value={email}
-            onChange={(e) => setEmail(e.target.value)}
-            placeholder="you@example.com"
-            autoComplete="email"
-            className="input"
-          />
-        ) : (
-          <>
-            <p className="mb-2 text-sm text-muted">
-              We emailed <strong className="text-ink">{email}</strong>. Tap the link in the email, or enter the code from it:
-            </p>
-            <input
-              inputMode="numeric"
-              autoComplete="one-time-code"
-              value={code}
-              onChange={(e) => setCode(e.target.value.replace(/\D/g, "").slice(0, 8))}
-              placeholder="123456"
-              className="input text-center text-2xl tracking-[0.4em]"
-            />
-          </>
-        )}
+    <Section id="account" title="Sign in" sub="Find your friends, plan nights out together and keep your data on all your devices.">
+      <div className="rounded-xl border border-line/70 bg-surface p-4">
+        <GoogleButton
+          busy={busy || status === "loading"}
+          onClick={async () => {
+            setErr(null);
+            setBusy(true);
+            try {
+              await signIn();
+            } catch (e) {
+              setErr((e as Error).message);
+            } finally {
+              setBusy(false);
+            }
+          }}
+        />
         {err && <p className="mt-2 text-xs text-rose-400">{err}</p>}
-        <button type="submit" className="btn-primary mt-3 w-full" disabled={busy || (step === "code" && code.length < 6)}>
-          {busy ? "Please wait…" : step === "email" ? "Email me a sign-in link" : "Verify & sign in"}
-        </button>
-        {step === "code" && (
-          <button type="button" className="mt-2 w-full text-center text-xs text-muted" onClick={() => setStep("email")}>
-            Use a different email
-          </button>
-        )}
         <p className="mt-3 text-[11px] leading-relaxed text-faint">
           Anything you've already saved on this device is merged into your account when you sign in — nothing is lost.
         </p>
-      </form>
+      </div>
     </Section>
   );
 }

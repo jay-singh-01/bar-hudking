@@ -16,6 +16,11 @@ import VotePage from "./pages/VotePage";
 
 // Leaflet is the heaviest dependency; only load it when the map is opened.
 const MapPage = lazy(() => import("./pages/MapPage"));
+// Social pages pull in Firebase on demand.
+const Parties = lazy(() => import("./pages/Parties"));
+const PartyDetail = lazy(() => import("./pages/PartyDetail"));
+const AddFriend = lazy(() => import("./pages/AddFriend"));
+const pageFallback = <div className="skeleton mx-4 mt-20 h-64 rounded-2xl" />;
 
 export default function App() {
   const location = useLocation();
@@ -42,6 +47,9 @@ export default function App() {
         <Route path="/me" element={<Me />} />
         <Route path="/plans/:id" element={<PlanPage />} />
         <Route path="/vote" element={<VotePage />} />
+        <Route path="/parties" element={<Suspense fallback={pageFallback}><Parties /></Suspense>} />
+        <Route path="/party/:id" element={<Suspense fallback={pageFallback}><PartyDetail /></Suspense>} />
+        <Route path="/add/:handle" element={<Suspense fallback={pageFallback}><AddFriend /></Suspense>} />
         <Route path="*" element={<EmptyState icon="compass" title="Page not found" message="That link doesn't go anywhere." />} />
       </Routes>
       </div>

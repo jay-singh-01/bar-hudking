@@ -12,7 +12,13 @@ budget: everything must stay on free tiers.
 - **User data is local-first**: `src/lib/store.ts` (favorites, visits, notes,
   lists, spots, hidden, plans, superSuggest anchors) in localStorage, every
   record has `updatedAt` + soft delete, merged last-write-wins. Optional
-  Supabase sync in `src/lib/sync.ts` is unused (no project configured).
+  sync via Firebase (`src/lib/sync.ts` facade).
+- **Social (Firebase, dormant until `VITE_FIREBASE_*` is set)**: `firebase.ts`
+  (config, `firebaseEnabled`), `socialState.ts` (store + hooks, no SDK
+  import), `social.ts` (lazy: Google auth, @handles, friendships, parties,
+  sync to `users/{uid}/private/data`), `partyUtils.ts` (pure, tested).
+  Rules in `firestore.rules` — keep them in step with social.ts writes.
+  Pages: Parties (+Friends tab), PartyDetail, AddFriend (`/add/:handle`).
 - Key libs: `discover.ts` (filters, search with typo tolerance + synonyms,
   scoring: `qualityScore` Bayesian, `recommendScore` with `momentBoost`
   time-of-day + taste boost, `diversify`, collections), `taste.ts` (For you),
