@@ -488,10 +488,11 @@ await test("offline bar toggles", async () => {
   expect(r, "did not toggle");
 });
 
-await test("Parties tab works without Firebase", async () => {
-  await go("/parties");
+// Without VITE_FIREBASE_* it explains it's off; with it, Firebase must boot to the sign-in screen.
+await test("Parties tab (Firebase off or signed out)", async () => {
+  await go("/parties", 3000);
   const r = await ev(`
-    await t.wait(() => t.byText("h2", "Parties are almost here"));
+    await t.wait(() => t.byText("h2", "Parties are almost here") || t.byText("h2", "Plan nights out with your crew"), 10000);
     const nav = t.qa("nav a").map((a) => a.textContent.trim());
     const active = !!t.qa("nav a").find((a) => a.textContent.trim() === "Parties" && a.className.includes("text-ink"));
     return { nav: nav.length, active };`);
