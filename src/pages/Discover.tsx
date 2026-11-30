@@ -37,6 +37,9 @@ import { PLACE_TYPES, type Place } from "../lib/types";
 import { describeAnchors } from "../lib/superSuggest";
 import { buildTaste, closestSeed, suggestForYou, tasteScore } from "../lib/taste";
 import { surprisePool, useSurprisePrefs } from "../lib/surprise";
+import { useSocial } from "../lib/socialState";
+import { friendScore, type FriendSignal } from "../lib/partyUtils";
+import TonightWithFriends from "../components/TonightWithFriends";
 import { clearRecentSearches, rememberSearch, SEARCH_IDEAS, useRecentPlaces, useRecentSearches } from "../lib/recent";
 
 function greeting(now: Date) {
@@ -119,7 +122,16 @@ export default function Discover() {
 
   const taste = useMemo(() => (index ? buildTaste(userData, index.byId) : null), [index, userData]);
   /** Filter context plus a gentle nudge toward this person's taste for "Recommended". */
-  const rctx = useMemo(() => (taste ? { ...ctx, tasteBoost: (p: Place) => tasteScore(p, taste) * 0.15 } : ctx), [ctx, taste]);
+  // Taste and friends both nudge "Recommended": places your friends love rise a little.
+  const friendIndex = useSocial((s) => s.friendIndex);
+  const rctx = useMemo(() => {
+    if (!taste && !friendIndex.size) return ctx;
+    const friendBoost = (p: Place) => {
+      const s = friendIndex.get(p.id);
+      return s ? Math.min(0.12, friendScore(s) * 0.02) : 0;
+    };
+    return { ...ctx, tasteBoost: (p: Place) => (taste ? tasteScore(p, taste) * 0.15 : 0) + friendBoost(p) };
+  }, [ctx, taste, friendIndex]);
 
   // Everything matching, split into complete places (rating + photo) and the
   // rest, which only appear on request.
@@ -153,6 +165,15 @@ export default function Discover() {
     () => (taste && browsing ? suggestForYou(usable, taste, (p) => !ctx.hiddenIds.has(p.id)) : []),
     [taste, usable, ctx.hiddenIds, browsing],
   );
+
+  const friendsGo = useMemo(() => {
+    if (!index || !browsing || !friendIndex.size) return [];
+    return [...friendIndex]
+      .map(([id, s]) => ({ p: index.byId.get(id), s }))
+      .filter((x): x is { p: Place; s: FriendSignal } => !!x.p && !x.p.status && !ctx.hiddenIds.has(x.p.id))
+      .sort((a, b) => friendScore(b.s) - friendScore(a.s))
+      .slice(0, 12);
+  }, [index, browsing, friendIndex, ctx.hiddenIds]);
 
   const recent = useMemo(
     () => (index && browsing ? recentIds.map((id) => index.byId.get(id)).filter((p): p is NonNullable<typeof p> => !!p && !ctx.hiddenIds.has(p.id)) : []),
@@ -335,6 +356,8 @@ export default function Discover() {
               </button>
             )}
 
+            <TonightWithFriends />
+
             {tonight.length > 0 && (
               <Section
                 title={moment.title}
@@ -371,6 +394,24 @@ export default function Discover() {
                     const seed = closestSeed(p, taste);
                     return <PlaceTile key={p.id} place={p} coords={ctx.coords} caption={seed ? `Like ${seed.name}` : p.area ?? undefined} />;
                   })}
+                </Row>
+              </Section>
+            )}
+
+            {friendsGo.length > 0 && (
+              <Section
+                title="Where your friends go"
+                link={
+                  <Link to="/friends/places" className="text-[13px] text-muted underline-offset-4 hover:underline">
+                    See all
+                  </Link>
+                }
+              >
+                <Row>
+                  {/* The tile's own friend hint names who has been. */}
+                  {friendsGo.map(({ p }) => (
+                    <PlaceTile key={p.id} place={p} coords={ctx.coords} />
+                  ))}
                 </Row>
               </Section>
             )}

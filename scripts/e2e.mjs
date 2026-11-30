@@ -499,6 +499,21 @@ await test("Parties tab (Firebase off or signed out)", async () => {
   expect(r.nav === 5 && r.active, JSON.stringify(r));
 });
 
+await test("social links open cleanly when signed out", async () => {
+  const seen = {};
+  for (const [path, texts] of [
+    ["/friends/places", ["Add friends first"]],
+    ["/party/abc123", ["You've been invited", "Parties aren't set up"]],
+    ["/add/someone", ["@someone wants to plan nights out with you", "Friends aren't set up"]],
+  ]) {
+    await go(path, 2500);
+    seen[path] = await ev(`
+      await t.wait(() => ${JSON.stringify(texts)}.some((x) => t.byText("h2", x)), 10000).catch(() => null);
+      return ${JSON.stringify(texts)}.some((x) => !!t.byText("h2", x));`);
+  }
+  expect(Object.values(seen).every(Boolean), JSON.stringify(seen));
+});
+
 await test("unknown route shows not-found", async () => {
   await go("/nope");
   expect(await ev(`return !!t.byText("h2", "Page not found")`), "no not-found");

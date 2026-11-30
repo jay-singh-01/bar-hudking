@@ -21,6 +21,9 @@ export interface Party {
   /** Shown to all the host's friends, not just invitees. */
   openToFriends: boolean;
   createdAt: number;
+  /** Latest chat message, for unread dots and alerts. */
+  lastCommentAt: number | null;
+  lastCommentBy: string | null;
 }
 
 export interface Profile {
@@ -143,4 +146,90 @@ export function initials(name: string): string {
       .map((w) => w[0]!.toUpperCase())
       .join("") || "?"
   );
+}
+
+// ---------------------------------------------------------------------------
+// Friends' activity: what each person shares with their friends (shared/{uid})
+// ---------------------------------------------------------------------------
+
+export interface VisitSummary {
+  n: number;
+  /** YYYY-MM-DD of the latest visit. */
+  last: string;
+  /** Latest rating given, 1–5. */
+  rating: number | null;
+}
+
+export interface Tip {
+  text: string;
+  at: number;
+}
+
+export interface SharedActivity {
+  uid: string;
+  favorites: string[];
+  visits: Record<string, VisitSummary>;
+  tips: Record<string, Tip>;
+}
+
+export interface FriendSignal {
+  saved: string[];
+  been: ({ uid: string } & VisitSummary)[];
+  tips: ({ uid: string } & Tip)[];
+}
+
+/** Collapse a person's own favorites and visits into what friends get to see. */
+export function summariseActivity(
+  favorites: { placeId: string }[],
+  visits: { placeId: string; date: string; rating: number | null }[],
+): Pick<SharedActivity, "favorites" | "visits"> {
+  const out: Record<string, VisitSummary> = {};
+  for (const v of [...visits].sort((a, b) => a.date.localeCompare(b.date))) {
+    const cur = out[v.placeId];
+    out[v.placeId] = { n: (cur?.n ?? 0) + 1, last: v.date, rating: v.rating ?? cur?.rating ?? null };
+  }
+  return { favorites: [...new Set(favorites.map((f) => f.placeId))].sort(), visits: out };
+}
+
+/** placeId → which friends saved it, have been, and left tips. */
+export function buildFriendIndex(acts: SharedActivity[]): Map<string, FriendSignal> {
+  const idx = new Map<string, FriendSignal>();
+  const get = (id: string) => {
+    let s = idx.get(id);
+    if (!s) idx.set(id, (s = { saved: [], been: [], tips: [] }));
+    return s;
+  };
+  for (const a of acts) {
+    for (const id of a.favorites) get(id).saved.push(a.uid);
+    for (const [id, v] of Object.entries(a.visits)) get(id).been.push({ uid: a.uid, ...v });
+    for (const [id, t] of Object.entries(a.tips)) if (t?.text) get(id).tips.push({ uid: a.uid, ...t });
+  }
+  for (const s of idx.values()) {
+    s.been.sort((x, y) => y.last.localeCompare(x.last));
+    s.tips.sort((x, y) => y.at - x.at);
+  }
+  return idx;
+}
+
+/** How strongly friends vouch for a place, for sorting "Where your friends go". */
+export function friendScore(s: FriendSignal): number {
+  const people = new Set([...s.saved, ...s.been.map((b) => b.uid), ...s.tips.map((t) => t.uid)]).size;
+  const loved = s.been.filter((b) => (b.rating ?? 0) >= 4).length;
+  return people * 2 + loved * 1.5 + s.saved.length + s.tips.length * 0.5;
+}
+
+/** "Asha has been", "Asha and Ravi saved this", "Asha + 3 friends". */
+export function friendLine(s: FriendSignal, nameOf: (uid: string) => string): string | null {
+  // Name the people who have been; fall back to who saved it, then who left a tip.
+  const been = [...new Set(s.been.map((b) => b.uid))];
+  const people = been.length ? been : [...new Set(s.saved)];
+  if (!people.length) return s.tips.length ? `${nameOf(s.tips[0].uid).split(" ")[0]} left a tip` : null;
+  const first = nameOf(people[0]).split(" ")[0];
+  const who = people.length === 1 ? first : people.length === 2 ? `${first} and ${nameOf(people[1]).split(" ")[0]}` : `${first} + ${people.length - 1} friends`;
+  const verb = been.length ? (people.length === 1 ? "has been" : "have been") : "saved this";
+  return `${who} ${verb}`;
+}
+
+export function isToday(ms: number, now = Date.now()): boolean {
+  return dayKey(ms) === dayKey(now);
 }

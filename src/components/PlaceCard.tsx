@@ -9,6 +9,7 @@ import { toast } from "../lib/toast";
 import PlacePhoto from "./PlacePhoto";
 import FavoriteButton from "./FavoriteButton";
 import { RatingPill } from "./Rating";
+import FriendHint from "./FriendHint";
 
 function useVisitCount(placeId: string) {
   return useUserData((d) => {
@@ -164,9 +165,10 @@ function PlaceCard({ place, coords, action, index = 0 }: PlaceCardProps) {
               {distance ? ` · ${distance}` : ""}
             </p>
 
-            <div className="flex items-center gap-3">
+            <div className="flex min-w-0 items-center gap-3">
               <OpenBadge place={place} />
-              {visits > 0 && <span className="text-xs text-muted">✓ Been {visits > 1 ? `${visits}×` : "here"}</span>}
+              {visits > 0 && <span className="shrink-0 text-xs text-muted">✓ Been {visits > 1 ? `${visits}×` : "here"}</span>}
+              <FriendHint placeId={place.id} />
             </div>
           </div>
         </Link>
@@ -206,6 +208,7 @@ export function PlaceTile({ place, coords, caption }: { place: Place; coords?: C
           {caption ?? [place.area, coords ? formatDistance(haversineKm(coords, place)) : null, price ? price.replace(" for two", "") : null].filter(Boolean).join(" · ")}
         </span>
       </div>
+      <FriendHint placeId={place.id} className="mt-1" />
     </Link>
   );
 }

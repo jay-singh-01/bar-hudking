@@ -15,12 +15,15 @@ import {
   addDoc,
   collection,
   deleteDoc,
+  deleteField,
   doc,
   documentId,
   getDoc,
   getDocs,
   getFirestore,
+  limit,
   onSnapshot,
+  orderBy,
   query,
   runTransaction,
   serverTimestamp,
@@ -32,9 +35,20 @@ import {
   type Unsubscribe,
 } from "firebase/firestore";
 import { firebaseConfig } from "./firebase";
-import { HANDLE_RE, normaliseHandle, pairId, type Party, type Profile, type Rsvp } from "./partyUtils";
-import { getSocial, setSocial, setSyncPhase } from "./socialState";
-import { clearUserData, coerceUserData, getUserData, mergeUserData, onLocalChange, replaceUserData, setProfileName } from "./store";
+import {
+  buildFriendIndex,
+  HANDLE_RE,
+  normaliseHandle,
+  pairId,
+  summariseActivity,
+  type Party,
+  type Profile,
+  type Rsvp,
+  type SharedActivity,
+  type Tip,
+} from "./partyUtils";
+import { getShareActivity, getSocial, notify, setSocial, setSyncPhase } from "./socialState";
+import { clearUserData, coerceUserData, getUserData, live, mergeUserData, onLocalChange, replaceUserData, setProfileName } from "./store";
 
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
@@ -64,6 +78,8 @@ function toParty(id: string, d: DocumentData): Party {
     rsvps: d.rsvps ?? {},
     openToFriends: !!d.openToFriends,
     createdAt: d.createdAt?.toMillis?.() ?? Date.now(),
+    lastCommentAt: d.lastCommentAt?.toMillis?.() ?? null,
+    lastCommentBy: d.lastCommentBy ?? null,
   };
 }
 
@@ -93,19 +109,32 @@ export function start() {
     stopListeners();
     if (!user) {
       uid = null;
-      setSocial({ status: "signed-out", email: null, me: null, friends: [], incoming: [], outgoing: [], parties: [], partiesLoaded: false });
+      lastPublished = "";
+      setSocial({
+        status: "signed-out",
+        email: null,
+        me: null,
+        friends: [],
+        incoming: [],
+        outgoing: [],
+        parties: [],
+        partiesLoaded: false,
+        friendActs: {},
+        friendIndex: new Map(),
+        myTips: {},
+      });
       setSyncPhase({ phase: "signed-out" });
       return;
     }
     uid = user.uid;
     setSocial({ status: "signed-in", email: user.email });
     listen(user.uid, user.displayName, user.photoURL);
-    void syncNow();
+    void syncNow().then(() => publishActivity());
   });
   onLocalChange(() => {
     if (!uid) return;
     clearTimeout(pushTimer);
-    pushTimer = setTimeout(() => void syncNow(), 1500);
+    pushTimer = setTimeout(() => void syncNow().then(() => publishActivity()), 1500);
   });
   window.addEventListener("online", () => void syncNow());
   document.addEventListener("visibilitychange", () => {
@@ -142,6 +171,8 @@ export async function signOut(clearDevice: boolean) {
 function stopListeners() {
   unsubs.forEach((u) => u());
   unsubs = [];
+  friendUnsubs.forEach((u) => u());
+  friendUnsubs.clear();
 }
 
 function listen(myUid: string, displayName: string | null, photo: string | null) {
@@ -164,7 +195,22 @@ function listen(myUid: string, displayName: string | null, photo: string | null)
   );
 
   unsubs.push(
+    onSnapshot(doc(db, "shared", myUid), (snap) => setSocial({ myTips: (snap.data()?.tips as Record<string, Tip>) ?? {} }), () => {}),
+  );
+
+  let firstFriends = true;
+  unsubs.push(
     onSnapshot(query(collection(db, "friendships"), where("users", "array-contains", myUid)), async (snap) => {
+      if (!firstFriends) {
+        for (const ch of snap.docChanges()) {
+          const r = ch.doc.data();
+          if (ch.type === "added" && r.status === "pending" && r.requester !== myUid) {
+            const p = (await getProfiles([r.requester])).get(r.requester);
+            notify("Friend request", `${p?.name ?? "Someone"} wants to be friends`, "/parties?tab=friends");
+          }
+        }
+      }
+      firstFriends = false;
       const rows = snap.docs.map((d) => d.data());
       const other = (r: DocumentData) => (r.users as string[]).find((u) => u !== myUid)!;
       const profiles = await getProfiles(rows.map(other));
@@ -179,6 +225,7 @@ function listen(myUid: string, displayName: string | null, photo: string | null)
         incoming: pick((r) => r.status === "pending" && r.requester !== myUid),
         outgoing: pick((r) => r.status === "pending" && r.requester === myUid),
       });
+      followFriends(rows.filter((r) => r.status === "accepted").map(other));
     }),
   );
 
@@ -187,6 +234,15 @@ function listen(myUid: string, displayName: string | null, photo: string | null)
       query(collection(db, "parties"), where("audience", "array-contains", myUid)),
       (snap) => {
         const parties = snap.docs.map((d) => toParty(d.id, d.data())).sort((a, b) => a.startsAt - b.startsAt);
+        const before = new Map(getSocial().parties.map((p) => [p.id, p]));
+        if (getSocial().partiesLoaded) {
+          for (const p of parties) {
+            const old = before.get(p.id);
+            if (!old && p.hostUid !== myUid && p.startsAt > Date.now()) notify(p.hostName || "New party", `${p.title} · ${p.placeName}`, `/party/${p.id}`);
+            else if (old && p.lastCommentAt && p.lastCommentAt !== old.lastCommentAt && p.lastCommentBy !== myUid)
+              notify(p.title, "New message in the party chat", `/party/${p.id}`);
+          }
+        }
         setSocial({ parties, partiesLoaded: true });
       },
       () => setSocial({ partiesLoaded: true }),
@@ -333,6 +389,9 @@ export async function setRsvp(partyId: string, rsvp: Rsvp) {
 }
 
 export async function deleteParty(partyId: string) {
+  // Clear the chat first; once the party is gone nobody could read or delete it.
+  const comments = await getDocs(collection(db, "parties", partyId, "comments")).catch(() => null);
+  await Promise.all((comments?.docs ?? []).map((c) => deleteDoc(c.ref).catch(() => {})));
   await deleteDoc(doc(db, "parties", partyId));
 }
 
@@ -389,4 +448,142 @@ export function syncNow(): Promise<void> {
     running = null;
   });
   return running;
+}
+
+// ---------------------------------------------------------------------------
+// Friends' activity: shared/{uid} holds what a person shows their friends —
+// saved places, a visit summary (count, last date, rating) and tips. Private
+// notes and spend never leave the device. Rules: only friends can read it.
+// ---------------------------------------------------------------------------
+
+const friendUnsubs = new Map<string, Unsubscribe>();
+let lastPublished = "";
+
+function toActivity(id: string, d: DocumentData | undefined): SharedActivity {
+  return { uid: id, favorites: d?.favorites ?? [], visits: d?.visits ?? {}, tips: d?.tips ?? {} };
+}
+
+function rebuildFriendIndex(acts: Record<string, SharedActivity>) {
+  setSocial({ friendActs: acts, friendIndex: buildFriendIndex(Object.values(acts)) });
+}
+
+/** Keep a live listener on each friend's shared activity (a handful of reads per session). */
+function followFriends(uids: string[]) {
+  const want = new Set(uids);
+  let acts = { ...getSocial().friendActs };
+  for (const [u, unsub] of friendUnsubs) {
+    if (want.has(u)) continue;
+    unsub();
+    friendUnsubs.delete(u);
+    delete acts[u];
+  }
+  rebuildFriendIndex(acts);
+  for (const u of want) {
+    if (friendUnsubs.has(u)) continue;
+    friendUnsubs.set(
+      u,
+      onSnapshot(
+        doc(db, "shared", u),
+        (snap) => {
+          acts = { ...getSocial().friendActs, [u]: toActivity(u, snap.data()) };
+          rebuildFriendIndex(acts);
+        },
+        () => {},
+      ),
+    );
+  }
+}
+
+/** Publish my saves + visit summary if they changed (or `force`, e.g. after toggling sharing). */
+export async function publishActivity(force = false) {
+  const my = uid;
+  if (!my) return;
+  const d = getUserData();
+  const summary = getShareActivity() ? summariseActivity(live(d.favorites), live(d.visits)) : { favorites: [], visits: {} };
+  const json = JSON.stringify(summary);
+  if (!force && json === lastPublished) return;
+  try {
+    await setDoc(doc(db, "shared", my), { ...summary, updatedAt: serverTimestamp() }, { mergeFields: ["favorites", "visits", "updatedAt"] });
+    lastPublished = json;
+  } catch (e) {
+    console.warn("publish", e);
+  }
+}
+
+/** Leave (or clear, with empty text) a tip about a place for my friends. */
+export async function setTip(placeId: string, text: string) {
+  const clean = text.trim().slice(0, 280);
+  await setDoc(
+    doc(db, "shared", me()),
+    { tips: { [placeId]: clean ? { text: clean, at: Date.now() } : deleteField() }, updatedAt: serverTimestamp() },
+    { merge: true },
+  );
+}
+
+// ---------------------------------------------------------------------------
+// Party chat: parties/{id}/comments
+// ---------------------------------------------------------------------------
+
+export interface Comment {
+  id: string;
+  uid: string;
+  name: string;
+  photo: string | null;
+  text: string;
+  at: number;
+}
+
+export function listenComments(partyId: string, cb: (c: Comment[]) => void): () => void {
+  return onSnapshot(
+    query(collection(db, "parties", partyId, "comments"), orderBy("createdAt", "asc"), limit(200)),
+    (snap) =>
+      cb(
+        snap.docs.map((d) => {
+          const c = d.data({ serverTimestamps: "estimate" });
+          return { id: d.id, uid: c.uid, name: c.name ?? "Someone", photo: c.photo ?? null, text: c.text ?? "", at: c.createdAt?.toMillis?.() ?? Date.now() };
+        }),
+      ),
+    () => cb([]),
+  );
+}
+
+export async function addComment(partyId: string, text: string) {
+  const my = me();
+  const clean = text.trim().slice(0, 500);
+  if (!clean) return;
+  const profile = getSocial().me;
+  await addDoc(collection(db, "parties", partyId, "comments"), {
+    uid: my,
+    name: profile?.name ?? "Someone",
+    photo: profile?.photo ?? null,
+    text: clean,
+    createdAt: serverTimestamp(),
+  });
+  await updateDoc(doc(db, "parties", partyId), { lastCommentAt: serverTimestamp(), lastCommentBy: my }).catch(() => {});
+}
+
+export async function deleteComment(partyId: string, commentId: string) {
+  await deleteDoc(doc(db, "parties", partyId, "comments", commentId));
+}
+
+/** Host edits: place, time, details and guest list. Anyone who already replied stays in. */
+export async function updateParty(partyId: string, p: NewParty) {
+  const my = me();
+  const s = getSocial();
+  const existing = s.parties.find((x) => x.id === partyId);
+  const invitees = [...new Set(p.invitees)].filter((u) => u !== my);
+  const audience = [
+    ...new Set([my, ...invitees, ...Object.keys(existing?.rsvps ?? {}), ...(p.openToFriends ? s.friends.map((f) => f.uid) : [])]),
+  ].slice(0, 200);
+  await updateDoc(doc(db, "parties", partyId), {
+    title: p.title.trim().slice(0, 80),
+    placeId: p.placeId,
+    placeName: p.placeName,
+    area: p.area,
+    startsAt: Timestamp.fromMillis(p.startsAt),
+    note: p.note.trim().slice(0, 500),
+    invitees,
+    audience,
+    openToFriends: p.openToFriends,
+  });
 }

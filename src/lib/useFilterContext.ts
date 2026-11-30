@@ -3,6 +3,7 @@ import type { FilterContext } from "./discover";
 import { useLocation } from "./location";
 import { live, useUserData } from "./store";
 import { useAnchors } from "./superSuggest";
+import { useSocial } from "./socialState";
 
 /** Re-renders every minute so "open now" stays honest while the app is left open. */
 export function useNow(intervalMs = 60_000) {
@@ -21,11 +22,13 @@ export function useFilterContext(): FilterContext {
   const hiddenRec = useUserData((d) => d.hidden);
   const now = useNow();
   const anchors = useAnchors();
+  const friendIndex = useSocial((s) => s.friendIndex);
+  const friendPlaceIds = useMemo(() => new Set(friendIndex.keys()), [friendIndex]);
   const spots = useMemo(() => live(spotsRec), [spotsRec]);
   const visitedIds = useMemo(() => new Set(live(visitsRec).map((v) => v.placeId)), [visitsRec]);
   const hiddenIds = useMemo(() => new Set(live(hiddenRec).map((h) => h.placeId)), [hiddenRec]);
   return useMemo(
-    () => ({ coords, spots, anchors, visitedIds, hiddenIds, now }),
-    [coords, spots, anchors, visitedIds, hiddenIds, now],
+    () => ({ coords, spots, anchors, visitedIds, hiddenIds, now, friendPlaceIds }),
+    [coords, spots, anchors, visitedIds, hiddenIds, now, friendPlaceIds],
   );
 }

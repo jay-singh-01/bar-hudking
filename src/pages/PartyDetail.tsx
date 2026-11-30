@@ -6,6 +6,8 @@ import Icon from "../components/Icon";
 import Avatar, { GoogleButton } from "../components/Avatar";
 import PlacePhoto from "../components/PlacePhoto";
 import { RsvpButtons } from "./Parties";
+import PartyChat from "../components/PartyChat";
+import CreatePartySheet from "../components/CreatePartySheet";
 import { firebaseEnabled } from "../lib/firebase";
 import { social, useSocial } from "../lib/socialState";
 import { dayKey, formatDayLabel, formatTime, guestList, toICS, type Party, type Profile, type Rsvp } from "../lib/partyUtils";
@@ -31,6 +33,7 @@ export default function PartyDetail() {
   const [fetched, setFetched] = useState<Party | null | undefined>(undefined);
   const party = live ?? fetched ?? null;
   const [guests, setGuests] = useState<Map<string, Profile>>(new Map());
+  const [editing, setEditing] = useState(false);
   const { index } = usePlaces();
   const place = party ? index?.byId.get(party.placeId) : undefined;
 
@@ -83,6 +86,8 @@ export default function PartyDetail() {
   const isHost = party.hostUid === uid;
   const url = `${window.location.origin}/party/${party.id}`;
   const past = party.startsAt < Date.now() - 3 * 60 * 60 * 1000;
+  const when = `${formatDayLabel(dayKey(party.startsAt))}, ${formatTime(party.startsAt)}`;
+  const whatsapp = `https://wa.me/?text=${encodeURIComponent(`${party.title} — ${when} at ${party.placeName}${party.area ? `, ${party.area}` : ""}. RSVP on BarHudking: ${url}`)}`;
 
   function downloadIcs() {
     const blob = new Blob([toICS(party!, url)], { type: "text/calendar" });
@@ -154,6 +159,9 @@ export default function PartyDetail() {
               <Icon name="pin" className="h-4 w-4" /> The place
             </Link>
           )}
+          <a href={whatsapp} target="_blank" rel="noreferrer" className="btn-ghost col-span-2 py-2.5 text-[13px]">
+            <Icon name="share" className="h-4 w-4" /> Send to the WhatsApp group
+          </a>
         </div>
 
         {GROUPS.map(({ key, label }) => {
@@ -183,9 +191,16 @@ export default function PartyDetail() {
           );
         })}
 
+        {uid && <PartyChat partyId={party.id} uid={uid} hostUid={party.hostUid} />}
+
+        {isHost && !past && (
+          <button className="btn-ghost mt-8 w-full" onClick={() => setEditing(true)}>
+            <Icon name="edit" className="h-4 w-4" /> Edit time, place or guests
+          </button>
+        )}
         {isHost && (
           <button
-            className="btn-ghost mt-8 w-full text-rose-400"
+            className="btn-ghost mt-2 w-full text-rose-400"
             onClick={() => {
               if (!window.confirm("Cancel this party for everyone?")) return;
               social()
@@ -200,6 +215,7 @@ export default function PartyDetail() {
             <Icon name="trash" className="h-4 w-4" /> Cancel party
           </button>
         )}
+        {editing && <CreatePartySheet party={party} onClose={() => setEditing(false)} />}
       </div>
     </div>
   );

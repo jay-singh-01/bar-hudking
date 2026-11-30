@@ -24,6 +24,8 @@ import { sizedPhoto } from "../lib/photo";
 import { loadCommunityStats, type CommunityStat } from "../lib/sync";
 import { toast } from "../lib/toast";
 import { firebaseEnabled } from "../lib/firebase";
+import { useSocial } from "../lib/socialState";
+import FriendsOnPlace from "../components/FriendsOnPlace";
 import { rememberPlace } from "../lib/recent";
 
 function Action({ icon, label, href, onClick }: { icon: IconName; label: string; href?: string; onClick?: () => void }) {
@@ -179,6 +181,7 @@ export default function PlaceDetail() {
   const [community, setCommunity] = useState<CommunityStat | null>(null);
   const [showAllHours, setShowAllHours] = useState(false);
   const [sharing, setSharing] = useState(false);
+  const socialReady = useSocial((s) => s.status === "signed-in" && !!s.me?.handle);
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -445,6 +448,12 @@ export default function PlaceDetail() {
                 ) : null,
               )}
             </ul>
+          </Block>
+        )}
+
+        {socialReady && (
+          <Block title="Friends">
+            <FriendsOnPlace placeId={place.id} />
           </Block>
         )}
 

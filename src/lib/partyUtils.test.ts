@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { buildFriendIndex, friendLine, friendScore, summariseActivity } from "./partyUtils";
 import { dayKey, groupByDay, guestList, HANDLE_RE, needsReply, nextDays, normaliseHandle, pairId, rsvpCounts, suggestHandle, toICS, type Party } from "./partyUtils";
 
 const at = (y: number, m: number, d: number, h = 20) => new Date(y, m - 1, d, h).getTime();
@@ -19,6 +20,8 @@ function party(over: Partial<Party> = {}): Party {
     rsvps: { h: "going" },
     openToFriends: false,
     createdAt: 0,
+    lastCommentAt: null,
+    lastCommentBy: null,
     ...over,
   };
 }
@@ -58,5 +61,35 @@ describe("party helpers", () => {
     expect(ics).toContain("Table\\; 4");
     expect(ics).toMatch(/DTSTART:\d{8}T\d{6}Z/);
     expect(ics.split("\r\n")[0]).toBe("BEGIN:VCALENDAR");
+  });
+});
+
+describe("friends' activity", () => {
+  it("summarises visits and indexes friends by place", () => {
+    const mine = summariseActivity(
+      [{ placeId: "toit" }, { placeId: "toit" }],
+      [
+        { placeId: "toit", date: "2026-03-01", rating: 4 },
+        { placeId: "toit", date: "2026-05-01", rating: null },
+        { placeId: "cta", date: "2026-04-01", rating: 5 },
+      ],
+    );
+    expect(mine.favorites).toEqual(["toit"]);
+    expect(mine.visits.toit).toEqual({ n: 2, last: "2026-05-01", rating: 4 });
+
+    const idx = buildFriendIndex([
+      { uid: "asha", ...mine, tips: { toit: { text: "Get the Tintin toit", at: 2 } } },
+      { uid: "ravi", favorites: ["toit"], visits: {}, tips: {} },
+      { uid: "meera", favorites: [], visits: { cta: { n: 1, last: "2026-01-01", rating: 3 } }, tips: {} },
+    ]);
+    const toit = idx.get("toit")!;
+    expect(toit.saved).toEqual(["asha", "ravi"]);
+    expect(toit.tips[0].text).toContain("Tintin");
+    expect(idx.get("cta")!.been.map((b) => b.uid)).toEqual(["asha", "meera"]);
+    expect(friendScore(toit)).toBeGreaterThan(friendScore(idx.get("cta")!) - 1);
+
+    const names: Record<string, string> = { asha: "Asha Rao", ravi: "Ravi K", meera: "Meera" };
+    expect(friendLine(toit, (u) => names[u])).toBe("Asha has been");
+    expect(friendLine({ saved: ["ravi"], been: [], tips: [] }, (u) => names[u])).toBe("Ravi saved this");
   });
 });

@@ -1,7 +1,7 @@
 import { NavLink, useLocation } from "react-router-dom";
 import Icon, { type IconName } from "./Icon";
 import { live, useUserData } from "../lib/store";
-import { useSocial } from "../lib/socialState";
+import { hasUnread, useSocial } from "../lib/socialState";
 import { needsReply } from "../lib/partyUtils";
 
 const links: { to: string; label: string; icon: IconName; end?: boolean }[] = [
@@ -14,7 +14,7 @@ const links: { to: string; label: string; icon: IconName; end?: boolean }[] = [
 
 function activeIndex(pathname: string) {
   if (pathname.startsWith("/map")) return 1;
-  if (pathname.startsWith("/parties") || pathname.startsWith("/party") || pathname.startsWith("/add/")) return 2;
+  if (pathname.startsWith("/parties") || pathname.startsWith("/party") || pathname.startsWith("/add/") || pathname.startsWith("/friend")) return 2;
   if (pathname.startsWith("/saved") || pathname.startsWith("/lists") || pathname.startsWith("/plans")) return 3;
   if (pathname.startsWith("/me")) return 4;
   if (pathname === "/" || pathname.startsWith("/collection")) return 0;
@@ -24,7 +24,7 @@ function activeIndex(pathname: string) {
 export default function NavBar() {
   const favCount = useUserData((d) => live(d.favorites).length);
   const active = activeIndex(useLocation().pathname);
-  const invites = useSocial((s) => s.incoming.length + s.parties.filter((p) => s.me && needsReply(p, s.me.uid)).length);
+  const invites = useSocial((s) => s.incoming.length + s.parties.filter((p) => s.me && (needsReply(p, s.me.uid) || hasUnread(p, s.me.uid))).length);
 
   return (
     <nav className="glass fixed inset-x-0 bottom-0 z-40 border-t border-line" style={{ paddingBottom: "env(safe-area-inset-bottom)" }}>

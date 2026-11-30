@@ -18,7 +18,11 @@ budget: everything must stay on free tiers.
   import), `social.ts` (lazy: Google auth, @handles, friendships, parties,
   sync to `users/{uid}/private/data`), `partyUtils.ts` (pure, tested).
   Rules in `firestore.rules` — keep them in step with social.ts writes.
-  Pages: Parties (+Friends tab), PartyDetail, AddFriend (`/add/:handle`).
+  Pages: Parties (+Friends tab), PartyDetail (chat, edit), AddFriend
+  (`/add/:handle`), FriendsPlaces (`/friends/places`, `/friend/:uid`).
+  Friends' activity lives in `shared/{uid}` (favorites, visit summary, tips),
+  readable only by accepted friends; `useFriends.ts` + `FriendHint` read it.
+  After changing firestore.rules the owner must re-publish them in the console.
 - Key libs: `discover.ts` (filters, search with typo tolerance + synonyms,
   scoring: `qualityScore` Bayesian, `recommendScore` with `momentBoost`
   time-of-day + taste boost, `diversify`, collections), `taste.ts` (For you),

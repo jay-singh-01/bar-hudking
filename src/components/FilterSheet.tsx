@@ -6,6 +6,7 @@ import { PLACE_TYPES } from "../lib/types";
 import type { PlacesIndex } from "../lib/places";
 import { requestLocation, useLocation } from "../lib/location";
 import { live, useUserData } from "../lib/store";
+import { useSocial } from "../lib/socialState";
 
 interface FilterSheetProps {
   filters: Filters;
@@ -65,6 +66,7 @@ export default function FilterSheet({ filters, onChange, onClose, index, resultC
   const geo = useLocation();
   const visits = useUserData((d) => d.visits);
   const set = (patch: Partial<Filters>) => onChange({ ...filters, ...patch });
+  const friendCount = useSocial((s) => s.friendIndex.size);
 
   // What this person actually spends, from their own journal.
   const usualSpend = useMemo(() => {
@@ -139,6 +141,9 @@ export default function FilterSheet({ filters, onChange, onClose, index, resultC
           onChange={(v) => set({ nearMySpots: v })}
         />
         <Switch label="Hide places I've been" checked={filters.hideVisited} onChange={(v) => set({ hideVisited: v })} />
+        {friendCount > 0 && (
+          <Switch label="Friends' places" sub={`Where your friends have been, saved or left tips · ${friendCount}`} checked={filters.friends} onChange={(v) => set({ friends: v })} />
+        )}
       </Section>
 
       <Section title="Good to know">

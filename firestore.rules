@@ -8,11 +8,21 @@ rules_version = '2';
 // handles/{handle}            {uid} — makes @handles unique
 // friendships/{a_b}           {users:[a,b] sorted, requester, status:'pending'|'accepted', createdAt, updatedAt}
 // parties/{id}                {hostUid, hostName, title, placeId, placeName, area, startsAt, note,
-//                              invitees, audience, openToFriends, rsvps:{uid:'going'|'maybe'|'no'}, createdAt}
+//                              invitees, audience, openToFriends, rsvps:{uid:'going'|'maybe'|'no'}, createdAt,
+//                              lastCommentAt, lastCommentBy}
+// parties/{id}/comments/{c}   chat {uid, name, photo, text, createdAt}
+// shared/{uid}                what a person shows friends {favorites:[placeId], visits:{placeId:{n,last,rating}},
+//                              tips:{placeId:{text,at}}, updatedAt}
 service cloud.firestore {
   match /databases/{database}/documents {
     function signedIn() { return request.auth != null; }
     function isMe(uid) { return signedIn() && request.auth.uid == uid; }
+    function areFriends(uid) {
+      let me = request.auth.uid;
+      let id = me < uid ? me + '_' + uid : uid + '_' + me;
+      let path = /databases/$(database)/documents/friendships/$(id);
+      return exists(path) && get(path).data.status == 'accepted';
+    }
 
     match /users/{uid} {
       allow read: if signedIn();
@@ -74,8 +84,33 @@ service cloud.firestore {
           && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['rsvps'])
           && request.resource.data.rsvps.diff(resource.data.rsvps).affectedKeys().hasOnly([request.auth.uid])
           && request.resource.data.rsvps[request.auth.uid] in ['going', 'maybe', 'no'])
+        // ...or mark that they just posted in the chat.
+        || (request.auth.uid in resource.data.audience
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['lastCommentAt', 'lastCommentBy'])
+          && request.resource.data.lastCommentBy == request.auth.uid)
       );
       allow delete: if signedIn() && request.auth.uid == resource.data.hostUid;
+
+      match /comments/{commentId} {
+        function party() { return get(/databases/$(database)/documents/parties/$(id)).data; }
+        allow read: if signedIn() && request.auth.uid in party().audience;
+        allow create: if signedIn()
+          && request.auth.uid in party().audience
+          && request.resource.data.uid == request.auth.uid
+          && request.resource.data.text is string
+          && request.resource.data.text.size() > 0
+          && request.resource.data.text.size() <= 500;
+        allow delete: if signedIn() && (resource.data.uid == request.auth.uid || party().hostUid == request.auth.uid);
+        allow update: if false;
+      }
+    }
+
+    match /shared/{uid} {
+      allow read: if isMe(uid) || (signedIn() && areFriends(uid));
+      allow create, update: if isMe(uid)
+        && (!('favorites' in request.resource.data)
+            || (request.resource.data.favorites is list && request.resource.data.favorites.size() <= 2000));
+      allow delete: if isMe(uid);
     }
   }
 }

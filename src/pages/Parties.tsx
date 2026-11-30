@@ -6,7 +6,9 @@ import Icon from "../components/Icon";
 import Avatar, { AvatarStack, GoogleButton } from "../components/Avatar";
 import CreatePartySheet from "../components/CreatePartySheet";
 import { firebaseEnabled } from "../lib/firebase";
-import { social, useSocial } from "../lib/socialState";
+import { hasUnread, setShareActivity, social, useShareActivity, useSocial } from "../lib/socialState";
+import { usePlaces } from "../lib/places";
+import PlacePhoto from "../components/PlacePhoto";
 import {
   dayKey,
   formatDayLabel,
@@ -242,7 +244,10 @@ function PartiesTab({ onCreate }: { onCreate: (day: string | null) => void }) {
       </section>
 
       {shown.length === 0 ? (
-        <div className="mt-8 text-center">
+        <div className="mt-10 text-center">
+          <span className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full border border-brand/40 text-brand">
+            <Icon name="glass" className="h-7 w-7" />
+          </span>
           <p className="font-display text-xl font-semibold">{day ? `Nothing on ${formatDayLabel(day)}` : "No plans yet"}</p>
           <p className="mt-1 text-sm text-muted">{day ? "Be the one who gets everyone out." : "Pick a place, pick a night, invite your friends."}</p>
           <button className="btn-primary mt-4" onClick={() => onCreate(day)}>
@@ -275,14 +280,22 @@ function PartyCard({ party: p, uid }: { party: Party; uid: string }) {
       .map(([u]) => byUid.get(u) ?? { uid: u, name: u === p.hostUid ? p.hostName : "Guest", photo: null });
   }, [p, friends, me]);
   const mine = p.hostUid === uid ? "Hosting" : p.rsvps[uid] ? RSVP_LABEL[p.rsvps[uid]] : "Invited";
+  const { index } = usePlaces();
+  const place = index?.byId.get(p.placeId);
+  const unread = useSocial(() => hasUnread(p, uid));
   return (
-    <Link to={`/party/${p.id}`} className="card flex items-center gap-4 p-4 transition active:scale-[0.99]">
-      <div className="w-14 shrink-0 text-center">
-        <p className="font-display tabular text-lg leading-none font-semibold">{formatTime(p.startsAt).replace(/\s?[ap]m$/i, "")}</p>
-        <p className="mt-1 text-[10px] tracking-wide text-muted uppercase">{formatTime(p.startsAt).slice(-2)}</p>
+    <Link to={`/party/${p.id}`} className="lift card flex items-center gap-3.5 p-2.5 pr-4 transition active:scale-[0.99]">
+      <div className="relative h-[76px] w-[76px] shrink-0 overflow-hidden rounded-xl bg-surface-2">
+        {place && <PlacePhoto place={place} className="h-full w-full" />}
+        <span className="tabular absolute inset-x-0 bottom-0 bg-black/65 py-0.5 text-center text-[11px] font-semibold text-white backdrop-blur-sm">
+          {formatTime(p.startsAt)}
+        </span>
       </div>
-      <div className="min-w-0 flex-1 border-l border-line pl-4">
-        <p className="truncate font-semibold">{p.title}</p>
+      <div className="min-w-0 flex-1">
+        <p className="flex items-center gap-1.5 font-semibold">
+          {unread && <span className="h-2 w-2 shrink-0 rounded-full bg-brand-2" aria-label="New messages" />}
+          <span className="truncate">{p.title}</span>
+        </p>
         <p className="truncate text-xs text-muted">{[p.placeName, p.area].filter(Boolean).join(" · ")}</p>
         <div className="mt-2 flex items-center justify-between gap-2">
           <AvatarStack people={people} size={22} />
@@ -303,7 +316,7 @@ export function RsvpButtons({ party, uid, compact }: { party: Party; uid: string
           role="radio"
           aria-checked={current === r}
           onClick={() => run(async () => (await social()).setRsvp(party.id, r))}
-          className={`rounded-full border py-2 text-[13px] font-medium transition ${current === r ? "border-ink bg-ink text-bg" : "border-line"}`}
+          className={`rounded-full border py-2 text-[13px] font-medium transition ${current === r ? "rsvp-pop border-ink bg-ink text-bg" : "border-line"}`}
         >
           {RSVP_LABEL[r]}
         </button>
@@ -393,12 +406,23 @@ function FriendsTab({ me }: { me: Profile }) {
         </PeopleSection>
       )}
 
+      {friends.length > 0 && (
+        <Link to="/friends/places" className="card mt-4 flex items-center gap-3 p-4">
+          <Icon name="pin" className="h-5 w-5 text-brand" />
+          <span className="min-w-0 flex-1">
+            <span className="block font-semibold">Friends' places</span>
+            <span className="block text-xs text-muted">Where they've been, what they saved, their tips</span>
+          </span>
+          <Icon name="chevronRight" className="h-4 w-4 text-faint" />
+        </Link>
+      )}
+
       <PeopleSection title={`Friends${friends.length ? ` · ${friends.length}` : ""}`}>
         {friends.length === 0 ? (
           <p className="py-3 text-sm text-muted">No friends yet. Share your invite link or add someone by their handle.</p>
         ) : (
           friends.map((p) => (
-            <Person key={p.uid} p={p}>
+            <Person key={p.uid} p={p} to={`/friend/${p.uid}`}>
               <button
                 className="rounded-full p-2 text-faint active:bg-surface-2"
                 aria-label={`Remove ${p.name}`}
@@ -410,6 +434,8 @@ function FriendsTab({ me }: { me: Profile }) {
           ))
         )}
       </PeopleSection>
+
+      <Privacy />
 
       {outgoing.length > 0 && (
         <PeopleSection title="Sent requests">
@@ -457,15 +483,62 @@ function PeopleSection({ title, children }: { title: string; children: React.Rea
   );
 }
 
-function Person({ p, children }: { p: Profile; children: React.ReactNode }) {
-  return (
-    <li className="flex items-center gap-3 py-3">
+function Person({ p, children, to }: { p: Profile; children: React.ReactNode; to?: string }) {
+  const body = (
+    <>
       <Avatar profile={p} size={38} />
       <div className="min-w-0 flex-1">
         <p className="truncate text-[15px]">{p.name}</p>
         {p.handle && <p className="text-xs text-muted">@{p.handle}</p>}
       </div>
+    </>
+  );
+  return (
+    <li className="flex items-center gap-3 py-3">
+      {to ? (
+        <Link to={to} className="flex min-w-0 flex-1 items-center gap-3">
+          {body}
+        </Link>
+      ) : (
+        body
+      )}
       <div className="flex items-center gap-2">{children}</div>
     </li>
+  );
+}
+
+function Privacy() {
+  const share = useShareActivity();
+  const [perm, setPerm] = useState(() => (typeof Notification === "undefined" ? "unsupported" : Notification.permission));
+  return (
+    <section className="mt-6">
+      <h2 className="eyebrow mb-1">Sharing & alerts</h2>
+      <label className="flex items-start justify-between gap-4 py-3">
+        <span>
+          <span className="block text-[15px]">Show my places to friends</span>
+          <span className="block text-xs text-muted">Places you've saved and been to, with your rating. Notes and spend stay private.</span>
+        </span>
+        <input type="checkbox" className="mt-1 h-5 w-5 accent-[var(--brand)]" checked={share} onChange={(e) => setShareActivity(e.target.checked)} />
+      </label>
+      {perm !== "unsupported" && (
+        <div className="flex items-start justify-between gap-4 py-3">
+          <span>
+            <span className="block text-[15px]">Alerts on this device</span>
+            <span className="block text-xs text-muted">
+              {perm === "granted"
+                ? "On — invites, chat and friend requests while BarHudking is open in the background."
+                : perm === "denied"
+                  ? "Blocked in your browser settings."
+                  : "Get a heads-up for invites, chat and friend requests while the app is open."}
+            </span>
+          </span>
+          {perm === "default" && (
+            <button className="btn-ghost shrink-0 px-3 py-1.5 text-xs" onClick={() => Notification.requestPermission().then(setPerm)}>
+              Turn on
+            </button>
+          )}
+        </div>
+      )}
+    </section>
   );
 }

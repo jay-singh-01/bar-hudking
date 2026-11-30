@@ -6,7 +6,7 @@ import Avatar from "./Avatar";
 import PlacePhoto from "./PlacePhoto";
 import { usePlaces } from "../lib/places";
 import { isComplete, qualityScore, searchScore, TYPE_META } from "../lib/discover";
-import { formatDayLabel, nextDays } from "../lib/partyUtils";
+import { dayKey, formatDayLabel, nextDays, type Party } from "../lib/partyUtils";
 import { social, useSocial } from "../lib/socialState";
 import { toast } from "../lib/toast";
 import type { Place } from "../lib/types";
@@ -16,20 +16,30 @@ function shortDay(day: string) {
   return { wd: d.toLocaleDateString("en-IN", { weekday: "short" }), n: d.getDate() };
 }
 
-export default function CreatePartySheet({ onClose, placeId, day }: { onClose: () => void; placeId?: string | null; day?: string | null }) {
+function hhmm(ms: number) {
+  const d = new Date(ms);
+  return `${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
+}
+
+/** Create a party, or edit one (host only) when `party` is passed. */
+export default function CreatePartySheet({ onClose, placeId, day, party }: { onClose: () => void; placeId?: string | null; day?: string | null; party?: Party }) {
   const navigate = useNavigate();
   const { index } = usePlaces();
   const friends = useSocial((s) => s.friends);
   const days = useMemo(() => nextDays(21), []);
 
-  const [place, setPlace] = useState<Place | null>(() => (placeId && index?.byId.get(placeId)) || null);
+  const initialPlace = party?.placeId ?? placeId;
+  const [place, setPlace] = useState<Place | null>(() => (initialPlace && index?.byId.get(initialPlace)) || null);
   const [q, setQ] = useState("");
-  const [title, setTitle] = useState("");
-  const [date, setDate] = useState(day && days.includes(day) ? day : days[0]);
-  const [time, setTime] = useState("20:00");
-  const [note, setNote] = useState("");
-  const [invitees, setInvitees] = useState<string[]>([]);
-  const [openToFriends, setOpenToFriends] = useState(false);
+  const [title, setTitle] = useState(party?.title ?? "");
+  const [date, setDate] = useState(() => {
+    const want = party ? dayKey(party.startsAt) : day;
+    return want && days.includes(want) ? want : days[0];
+  });
+  const [time, setTime] = useState(party ? hhmm(party.startsAt) : "20:00");
+  const [note, setNote] = useState(party?.note ?? "");
+  const [invitees, setInvitees] = useState<string[]>(party?.invitees ?? []);
+  const [openToFriends, setOpenToFriends] = useState(party?.openToFriends ?? false);
   const [busy, setBusy] = useState(false);
 
   const results = useMemo(() => {
@@ -53,7 +63,7 @@ export default function CreatePartySheet({ onClose, placeId, day }: { onClose: (
     setBusy(true);
     try {
       const m = await social();
-      const id = await m.createParty({
+      const input = {
         title: title.trim() || `Night out at ${place.name}`,
         placeId: place.id,
         placeName: place.name,
@@ -62,7 +72,14 @@ export default function CreatePartySheet({ onClose, placeId, day }: { onClose: (
         note,
         invitees,
         openToFriends,
-      });
+      };
+      if (party) {
+        await m.updateParty(party.id, input);
+        toast("Party updated — everyone sees the change");
+        onClose();
+        return;
+      }
+      const id = await m.createParty(input);
       toast(invitees.length || openToFriends ? "Party created — your friends can see it now" : "Party created");
       onClose();
       navigate(`/party/${id}`);
@@ -74,12 +91,12 @@ export default function CreatePartySheet({ onClose, placeId, day }: { onClose: (
 
   return (
     <BottomSheet
-      title="Plan a night out"
+      title={party ? "Edit party" : "Plan a night out"}
       tall
       onClose={onClose}
       footer={
         <button className="btn-primary w-full" disabled={!canCreate} onClick={create}>
-          {busy ? "Creating…" : inPast ? "Pick a time in the future" : !place ? "Choose a place first" : `Create · ${formatDayLabel(date)}, ${time}`}
+          {busy ? "Saving…" : inPast ? "Pick a time in the future" : !place ? "Choose a place first" : `${party ? "Save" : "Create"} · ${formatDayLabel(date)}, ${time}`}
         </button>
       }
     >

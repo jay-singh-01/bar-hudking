@@ -47,7 +47,14 @@ v2:
 - **Light and dark** themes (follows the phone by default), and an offline
   notice when the connection drops.
 - **Parties** (with Firebase): friends by @handle or invite link, plan a
-  night at a place, a 2-week calendar strip, live RSVPs, .ics export.
+  night at a place, a 2-week calendar strip, live RSVPs, party chat, host
+  edits, .ics export and a WhatsApp share. "Tonight with friends" on Discover.
+- **Friends' places**: where friends have been (with their rating), what they
+  saved and their tips ("order the ghee roast", "service is slow on
+  weekends") — on place pages, cards, a Discover row, a filter, a page and
+  each friend's profile. Opt-out toggle; notes and spend never leave the device.
+- **Alerts**: in-app toasts and a dot on the Parties tab for invites, chat and
+  friend requests, plus browser notifications while the app is open.
 - **Surprise me** picks from the categories, rating, budget and distance you
   choose; filters for alcohol, pure veg and open late.
 - Installable, works offline.

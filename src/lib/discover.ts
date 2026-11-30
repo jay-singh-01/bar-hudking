@@ -206,6 +206,8 @@ export interface Filters {
   pureVeg: boolean;
   /** Still serving after 12:30 am tonight. */
   openLate: boolean;
+  /** Places friends have been to, saved or left a tip on. */
+  friends: boolean;
 }
 
 export const EMPTY_FILTERS: Filters = {
@@ -225,6 +227,7 @@ export const EMPTY_FILTERS: Filters = {
   alcohol: false,
   pureVeg: false,
   openLate: false,
+  friends: false,
 };
 
 const DRINK_TYPES = new Set(["bar", "pub", "brewery", "nightclub"]);
@@ -269,7 +272,8 @@ export function activeFilterCount(f: Filters): number {
     (f.superSuggest ? 1 : 0) +
     (f.alcohol ? 1 : 0) +
     (f.pureVeg ? 1 : 0) +
-    (f.openLate ? 1 : 0)
+    (f.openLate ? 1 : 0) +
+    (f.friends ? 1 : 0)
   );
 }
 
@@ -435,6 +439,8 @@ export interface FilterContext {
   now: Date;
   /** Optional personal-taste nudge for "Recommended" (see taste.ts). */
   tasteBoost?: (p: Place) => number;
+  /** Places with friend activity (signed-in users with friends only). */
+  friendPlaceIds?: Set<string>;
 }
 
 export const TONIGHT_MIN_MINUTES = 120;
@@ -459,6 +465,7 @@ export function matchesFilters(p: Place, f: Filters, ctx: FilterContext): boolea
   if (f.alcohol && !servesAlcohol(p)) return false;
   if (f.pureVeg && !isPureVeg(p)) return false;
   if (f.openLate && !opensLate(p, ctx.now)) return false;
+  if (f.friends && !ctx.friendPlaceIds?.has(p.id)) return false;
   return true;
 }
 
