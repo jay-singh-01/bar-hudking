@@ -27,6 +27,8 @@ import { AREAS } from "../lib/areas";
 import { requestLocation, useLocation } from "../lib/location";
 import { signIn, signOut, syncNow, useSyncState } from "../lib/sync";
 import { useSocial } from "../lib/socialState";
+import { useIsAdmin } from "../lib/admin";
+import PushCard from "../components/PushCard";
 import Avatar, { GoogleButton } from "../components/Avatar";
 import { promptInstall, useCanInstall, isStandalone } from "../lib/install";
 import { toast } from "../lib/toast";
@@ -463,6 +465,7 @@ function Account() {
   const sync = useSyncState();
   const status = useSocial((s) => s.status);
   const me = useSocial((s) => s.me);
+  const isAdmin = useIsAdmin();
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState<string | null>(null);
 
@@ -509,6 +512,14 @@ function Account() {
           <Link to="/parties?tab=friends" className="btn-ghost mt-4 w-full py-2.5 text-xs">
             <Icon name="users" className="h-4 w-4" /> Friends & handle
           </Link>
+          {isAdmin && (
+            <Link to="/admin" className="btn-primary mt-2 w-full py-2.5 text-xs">
+              <Icon name="sliders" className="h-4 w-4" /> Admin — people & plans
+            </Link>
+          )}
+          <div className="mt-3">
+            <PushCard />
+          </div>
           <div className="mt-2 grid grid-cols-2 gap-2">
             <button className="btn-ghost py-2.5 text-xs" onClick={() => signOut(false).then(() => toast("Signed out"))}>
               <Icon name="logout" className="h-4 w-4" /> Sign out

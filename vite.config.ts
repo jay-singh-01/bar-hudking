@@ -37,7 +37,9 @@ export default defineConfig({
         // The Firebase chunk is only fetched when accounts are configured and used.
         globIgnores: ["photos/**", "assets/social-*.js"],
         navigateFallback: "/index.html",
-        navigateFallbackDenylist: [/^\/data\//],
+        // Web Push handlers (notifications while the app is closed).
+        importScripts: ["push-sw.js"],
+        navigateFallbackDenylist: [/^\/data\//, /^\/api\//],
         runtimeCaching: [
           {
             urlPattern: ({ url }) => /\/assets\/social-[\w-]+\.js$/.test(url.pathname),

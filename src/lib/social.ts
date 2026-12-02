@@ -35,6 +35,7 @@ import {
   type Unsubscribe,
 } from "firebase/firestore";
 import { firebaseConfig } from "./firebase";
+import { refreshPush } from "./push";
 import {
   buildFriendIndex,
   HANDLE_RE,
@@ -47,7 +48,7 @@ import {
   type SharedActivity,
   type Tip,
 } from "./partyUtils";
-import { getShareActivity, getSocial, notify, setSocial, setSyncPhase } from "./socialState";
+import { getShareActivity, getSocial, notify, setSocial, setSyncPhase, type ChatThread } from "./socialState";
 import { clearUserData, coerceUserData, getUserData, live, mergeUserData, onLocalChange, replaceUserData, setProfileName } from "./store";
 
 const app = initializeApp(firebaseConfig);
@@ -91,7 +92,8 @@ function me(): string {
 /** Firebase error codes → something a person can read. */
 export function friendlyError(e: unknown): string {
   const code = (e as { code?: string })?.code ?? "";
-  if (code.includes("permission-denied")) return "You don't have access to that.";
+  if (code.includes("permission-denied"))
+    return "Firebase blocked this. If you own the app, publish the latest firestore.rules (Firebase console → Firestore → Rules).";
   if (code.includes("unavailable") || code.includes("network")) return "You're offline — try again in a moment.";
   if (code.includes("unauthorized-domain")) return "This site isn't allowed to sign in yet (add it under Firebase Auth → Authorized domains).";
   return (e as Error)?.message || "Something went wrong";
@@ -122,14 +124,17 @@ export function start() {
         friendActs: {},
         friendIndex: new Map(),
         myTips: {},
+        chats: [],
       });
       setSyncPhase({ phase: "signed-out" });
       return;
     }
     uid = user.uid;
     setSocial({ status: "signed-in", email: user.email });
+    void recordAccount(user.uid, user.email, user.displayName, user.photoURL, user.metadata.creationTime);
     listen(user.uid, user.displayName, user.photoURL);
     void syncNow().then(() => publishActivity());
+    void refreshPush();
   });
   onLocalChange(() => {
     if (!uid) return;
@@ -176,6 +181,7 @@ function stopListeners() {
 }
 
 function listen(myUid: string, displayName: string | null, photo: string | null) {
+  listenChats(myUid);
   let creating = false;
   unsubs.push(
     onSnapshot(doc(db, "users", myUid), (snap) => {
@@ -319,6 +325,7 @@ export async function addFriend(otherUid: string): Promise<FriendResult> {
     if (d.status === "accepted") return "already-friends";
     if (d.requester === my) return "already-sent";
     await updateDoc(ref, { status: "accepted", updatedAt: serverTimestamp() });
+    ping({ kind: "friend-accept", otherUid });
     return "accepted";
   }
   await setDoc(ref, {
@@ -328,6 +335,7 @@ export async function addFriend(otherUid: string): Promise<FriendResult> {
     createdAt: serverTimestamp(),
     updatedAt: serverTimestamp(),
   });
+  ping({ kind: "friend-request", otherUid });
   return "sent";
 }
 
@@ -339,6 +347,7 @@ export async function addFriendByHandle(raw: string): Promise<{ profile: Profile
 
 export async function acceptFriend(otherUid: string) {
   await updateDoc(doc(db, "friendships", pairId(me(), otherUid)), { status: "accepted", updatedAt: serverTimestamp() });
+  ping({ kind: "friend-accept", otherUid });
 }
 
 /** Unfriend, decline a request or cancel one I sent. */
@@ -381,15 +390,18 @@ export async function createParty(p: NewParty): Promise<string> {
     rsvps: { [my]: "going" },
     createdAt: serverTimestamp(),
   });
+  if (audience.length > 1) ping({ kind: "party-new", partyId: ref.id });
   return ref.id;
 }
 
 export async function setRsvp(partyId: string, rsvp: Rsvp) {
   await updateDoc(doc(db, "parties", partyId), { [`rsvps.${me()}`]: rsvp });
+  ping({ kind: "rsvp", partyId });
 }
 
 export async function deleteParty(partyId: string) {
   // Clear the chat first; once the party is gone nobody could read or delete it.
+  await ping({ kind: "party-cancel", partyId });
   const comments = await getDocs(collection(db, "parties", partyId, "comments")).catch(() => null);
   await Promise.all((comments?.docs ?? []).map((c) => deleteDoc(c.ref).catch(() => {})));
   await deleteDoc(doc(db, "parties", partyId));
@@ -552,7 +564,7 @@ export async function addComment(partyId: string, text: string) {
   const clean = text.trim().slice(0, 500);
   if (!clean) return;
   const profile = getSocial().me;
-  await addDoc(collection(db, "parties", partyId, "comments"), {
+  const ref = await addDoc(collection(db, "parties", partyId, "comments"), {
     uid: my,
     name: profile?.name ?? "Someone",
     photo: profile?.photo ?? null,
@@ -560,6 +572,7 @@ export async function addComment(partyId: string, text: string) {
     createdAt: serverTimestamp(),
   });
   await updateDoc(doc(db, "parties", partyId), { lastCommentAt: serverTimestamp(), lastCommentBy: my }).catch(() => {});
+  ping({ kind: "party-chat", partyId, commentId: ref.id });
 }
 
 export async function deleteComment(partyId: string, commentId: string) {
@@ -586,4 +599,198 @@ export async function updateParty(partyId: string, p: NewParty) {
     audience,
     openToFriends: p.openToFriends,
   });
+  ping({ kind: "party-update", partyId });
+}
+
+// ---------------------------------------------------------------------------
+// Push: ask the server (/api/notify) to tell the right people. Fire-and-forget;
+// the server re-checks everything, so a failure here never blocks the action.
+// ---------------------------------------------------------------------------
+
+type PingBody =
+  | { kind: "party-new" | "party-update" | "party-cancel" | "rsvp"; partyId: string }
+  | { kind: "party-chat"; partyId: string; commentId: string }
+  | { kind: "friend-request" | "friend-accept"; otherUid: string }
+  | { kind: "dm"; otherUid: string; messageId: string };
+
+export async function ping(body: PingBody): Promise<void> {
+  try {
+    const token = await auth.currentUser?.getIdToken();
+    if (!token) return;
+    const ctl = new AbortController();
+    const timer = setTimeout(() => ctl.abort(), 8000);
+    await fetch("/api/notify", {
+      method: "POST",
+      headers: { "content-type": "application/json", authorization: `Bearer ${token}` },
+      body: JSON.stringify(body),
+      signal: ctl.signal,
+    }).finally(() => clearTimeout(timer));
+  } catch {
+    // Offline or push not configured on the host: in-app alerts still work.
+  }
+}
+
+async function subId(endpoint: string) {
+  const bytes = new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(endpoint)));
+  return [...bytes.slice(0, 16)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+/** Remember this device's push subscription so the server can reach it. */
+export async function savePushSub(sub: PushSubscriptionJSON) {
+  if (!sub.endpoint) return;
+  await setDoc(doc(db, "users", me(), "push", await subId(sub.endpoint)), {
+    sub,
+    ua: navigator.userAgent.slice(0, 200),
+    at: serverTimestamp(),
+  });
+  await setDoc(doc(db, "accounts", me()), { pushOn: true }, { merge: true }).catch(() => {});
+}
+
+export async function removePushSub(endpoint: string) {
+  if (!uid) return;
+  await deleteDoc(doc(db, "users", uid, "push", await subId(endpoint))).catch(() => {});
+}
+
+// ---------------------------------------------------------------------------
+// Admin directory: accounts/{uid} — written by each person on sign-in, readable
+// only by them and the app owner (see isAdmin() in firestore.rules).
+// ---------------------------------------------------------------------------
+
+let accountRecorded = false;
+
+async function recordAccount(myUid: string, email: string | null, name: string | null, photo: string | null, created?: string) {
+  if (accountRecorded) return;
+  accountRecorded = true;
+  const standalone = window.matchMedia?.("(display-mode: standalone)").matches || (navigator as { standalone?: boolean }).standalone === true;
+  const ua = navigator.userAgent;
+  const platform = /android/i.test(ua) ? "Android" : /iphone|ipad|ipod/i.test(ua) ? "iOS" : /mac/i.test(ua) ? "Mac" : /windows/i.test(ua) ? "Windows" : "Other";
+  await setDoc(
+    doc(db, "accounts", myUid),
+    {
+      email: email ?? null,
+      name: (name || "").slice(0, 40),
+      photo: photo ?? null,
+      createdAt: created ? Timestamp.fromDate(new Date(created)) : serverTimestamp(),
+      lastSeenAt: serverTimestamp(),
+      installed: standalone,
+      platform,
+    },
+    { merge: true },
+  ).catch((e) => console.warn("account", e));
+}
+
+export interface AdminAccount {
+  uid: string;
+  email: string | null;
+  name: string;
+  photo: string | null;
+  createdAt: number | null;
+  lastSeenAt: number | null;
+  installed: boolean;
+  pushOn: boolean;
+  platform: string;
+}
+
+export interface AdminData {
+  accounts: AdminAccount[];
+  profiles: Map<string, Profile>;
+  parties: Party[];
+  friendships: { users: string[]; status: string }[];
+}
+
+export async function loadAdminData(): Promise<AdminData> {
+  const [acc, users, parties, friends] = await Promise.all([
+    getDocs(collection(db, "accounts")),
+    getDocs(collection(db, "users")),
+    getDocs(collection(db, "parties")),
+    getDocs(collection(db, "friendships")),
+  ]);
+  const ms = (v: unknown) => (v as { toMillis?: () => number } | undefined)?.toMillis?.() ?? null;
+  return {
+    accounts: acc.docs.map((d) => {
+      const x = d.data();
+      return {
+        uid: d.id,
+        email: x.email ?? null,
+        name: x.name ?? "",
+        photo: x.photo ?? null,
+        createdAt: ms(x.createdAt),
+        lastSeenAt: ms(x.lastSeenAt),
+        installed: !!x.installed,
+        pushOn: !!x.pushOn,
+        platform: x.platform ?? "",
+      };
+    }),
+    profiles: new Map(users.docs.map((d) => [d.id, toProfile(d.id, d.data())])),
+    parties: parties.docs.map((d) => toParty(d.id, d.data())).sort((a, b) => b.startsAt - a.startsAt),
+    friendships: friends.docs.map((d) => ({ users: d.get("users") ?? [], status: d.get("status") ?? "" })),
+  };
+}
+
+// ---------------------------------------------------------------------------
+// Friend chat: chats/{a_b} {users, lastAt, lastBy, lastText} + messages.
+// ---------------------------------------------------------------------------
+
+function listenChats(myUid: string) {
+  let first = true;
+  unsubs.push(
+    onSnapshot(
+      query(collection(db, "chats"), where("users", "array-contains", myUid)),
+      (snap) => {
+        const chats: ChatThread[] = snap.docs
+          .map((d) => {
+            const x = d.data();
+            return {
+              id: d.id,
+              other: (x.users as string[]).find((u) => u !== myUid) ?? "",
+              lastAt: x.lastAt?.toMillis?.() ?? 0,
+              lastBy: x.lastBy ?? null,
+              lastText: x.lastText ?? "",
+            };
+          })
+          .sort((a, b) => b.lastAt - a.lastAt);
+        if (!first) {
+          for (const ch of snap.docChanges()) {
+            const x = ch.doc.data();
+            if (ch.type !== "removed" && x.lastBy && x.lastBy !== myUid && !location.pathname.startsWith(`/chat/${x.lastBy}`)) {
+              const who = getSocial().friends.find((f) => f.uid === x.lastBy)?.name ?? "A friend";
+              notify(who, x.lastText ?? "New message", `/chat/${x.lastBy}`);
+            }
+          }
+        }
+        first = false;
+        setSocial({ chats });
+      },
+      () => {},
+    ),
+  );
+}
+
+export function listenDM(otherUid: string, cb: (c: Comment[]) => void): () => void {
+  return onSnapshot(
+    query(collection(db, "chats", pairId(me(), otherUid), "messages"), orderBy("createdAt", "asc"), limit(300)),
+    (snap) =>
+      cb(
+        snap.docs.map((d) => {
+          const c = d.data({ serverTimestamps: "estimate" });
+          const p = c.uid === uid ? getSocial().me : getSocial().friends.find((f) => f.uid === c.uid);
+          return { id: d.id, uid: c.uid, name: p?.name ?? "Friend", photo: p?.photo ?? null, text: c.text ?? "", at: c.createdAt?.toMillis?.() ?? Date.now() };
+        }),
+      ),
+    () => cb([]),
+  );
+}
+
+export async function sendDM(otherUid: string, text: string) {
+  const my = me();
+  const clean = text.trim().slice(0, 1000);
+  if (!clean) return;
+  const id = pairId(my, otherUid);
+  await setDoc(doc(db, "chats", id), { users: [my, otherUid].sort(), lastAt: serverTimestamp(), lastBy: my, lastText: clean.slice(0, 120) }, { merge: true });
+  const ref = await addDoc(collection(db, "chats", id, "messages"), { uid: my, text: clean, createdAt: serverTimestamp() });
+  ping({ kind: "dm", otherUid, messageId: ref.id });
+}
+
+export async function deleteDM(otherUid: string, messageId: string) {
+  await deleteDoc(doc(db, "chats", pairId(me(), otherUid), "messages", messageId));
 }

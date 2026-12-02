@@ -139,7 +139,7 @@ export default function PartyDetail() {
           </div>
         </div>
 
-        {!past && uid && (
+        {!past && uid && party.audience.includes(uid) && (
           <section className="mt-5">
             <h2 className="eyebrow mb-2">Are you in?</h2>
             <RsvpButtons party={party} uid={uid} />
@@ -191,7 +191,7 @@ export default function PartyDetail() {
           );
         })}
 
-        {uid && <PartyChat partyId={party.id} uid={uid} hostUid={party.hostUid} />}
+        {uid && party.audience.includes(uid) && <PartyChat partyId={party.id} uid={uid} hostUid={party.hostUid} />}
 
         {isHost && !past && (
           <button className="btn-ghost mt-8 w-full" onClick={() => setEditing(true)}>

@@ -6,7 +6,8 @@ import Icon from "../components/Icon";
 import Avatar, { AvatarStack, GoogleButton } from "../components/Avatar";
 import CreatePartySheet from "../components/CreatePartySheet";
 import { firebaseEnabled } from "../lib/firebase";
-import { hasUnread, setShareActivity, social, useShareActivity, useSocial } from "../lib/socialState";
+import PushCard from "../components/PushCard";
+import { hasUnread, hasUnreadChat, setShareActivity, social, useShareActivity, useSocial } from "../lib/socialState";
 import { usePlaces } from "../lib/places";
 import PlacePhoto from "../components/PlacePhoto";
 import {
@@ -197,6 +198,7 @@ function PartiesTab({ onCreate }: { onCreate: (day: string | null) => void }) {
 
   return (
     <div className="px-4">
+      <PushCard nudge />
       {invites.length > 0 && (
         <section className="mt-5">
           <h2 className="eyebrow mb-2">Waiting for your reply</h2>
@@ -391,6 +393,8 @@ function FriendsTab({ me }: { me: Profile }) {
         </button>
       </form>
 
+      <Messages />
+
       {incoming.length > 0 && (
         <PeopleSection title="Friend requests">
           {incoming.map((p) => (
@@ -423,6 +427,9 @@ function FriendsTab({ me }: { me: Profile }) {
         ) : (
           friends.map((p) => (
             <Person key={p.uid} p={p} to={`/friend/${p.uid}`}>
+              <Link to={`/chat/${p.uid}`} className="rounded-full p-2 text-muted active:bg-surface-2" aria-label={`Message ${p.name}`}>
+                <Icon name="note" className="h-[18px] w-[18px]" />
+              </Link>
               <button
                 className="rounded-full p-2 text-faint active:bg-surface-2"
                 aria-label={`Remove ${p.name}`}
@@ -509,7 +516,6 @@ function Person({ p, children, to }: { p: Profile; children: React.ReactNode; to
 
 function Privacy() {
   const share = useShareActivity();
-  const [perm, setPerm] = useState(() => (typeof Notification === "undefined" ? "unsupported" : Notification.permission));
   return (
     <section className="mt-6">
       <h2 className="eyebrow mb-1">Sharing & alerts</h2>
@@ -520,25 +526,44 @@ function Privacy() {
         </span>
         <input type="checkbox" className="mt-1 h-5 w-5 accent-[var(--brand)]" checked={share} onChange={(e) => setShareActivity(e.target.checked)} />
       </label>
-      {perm !== "unsupported" && (
-        <div className="flex items-start justify-between gap-4 py-3">
-          <span>
-            <span className="block text-[15px]">Alerts on this device</span>
-            <span className="block text-xs text-muted">
-              {perm === "granted"
-                ? "On — invites, chat and friend requests while BarHudking is open in the background."
-                : perm === "denied"
-                  ? "Blocked in your browser settings."
-                  : "Get a heads-up for invites, chat and friend requests while the app is open."}
-            </span>
-          </span>
-          {perm === "default" && (
-            <button className="btn-ghost shrink-0 px-3 py-1.5 text-xs" onClick={() => Notification.requestPermission().then(setPerm)}>
-              Turn on
-            </button>
-          )}
-        </div>
-      )}
+      <div className="mt-2">
+        <PushCard />
+      </div>
     </section>
+  );
+}
+
+function Messages() {
+  const chats = useSocial((s) => s.chats);
+  const friends = useSocial((s) => s.friends);
+  const uid = useSocial((s) => s.me?.uid);
+  const rows = chats.map((c) => ({ c, f: friends.find((x) => x.uid === c.other) })).filter((r) => r.f);
+  if (!rows.length) return null;
+  return (
+    <PeopleSection title="Messages">
+      {rows.slice(0, 8).map(({ c, f }) => {
+        const unread = hasUnreadChat(c, uid);
+        return (
+          <li key={c.id}>
+            <Link to={`/chat/${f!.uid}`} className="flex items-center gap-3 py-3">
+              <Avatar profile={f!} size={40} />
+              <span className="min-w-0 flex-1">
+                <span className="flex items-center justify-between gap-2">
+                  <span className={`truncate text-[15px] ${unread ? "font-semibold" : ""}`}>{f!.name}</span>
+                  <span className="shrink-0 text-[11px] text-faint">{c.lastAt ? formatTime(c.lastAt) : ""}</span>
+                </span>
+                <span className={`flex items-center gap-1.5 text-xs ${unread ? "text-ink" : "text-muted"}`}>
+                  {unread && <span className="h-2 w-2 shrink-0 rounded-full bg-brand-2" />}
+                  <span className="truncate">
+                    {c.lastBy === uid ? "You: " : ""}
+                    {c.lastText}
+                  </span>
+                </span>
+              </span>
+            </Link>
+          </li>
+        );
+      })}
+    </PeopleSection>
   );
 }

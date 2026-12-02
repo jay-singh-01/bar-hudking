@@ -505,6 +505,7 @@ await test("social links open cleanly when signed out", async () => {
     ["/friends/places", ["Add friends first"]],
     ["/party/abc123", ["You've been invited", "Parties aren't set up"]],
     ["/add/someone", ["@someone wants to plan nights out with you", "Friends aren't set up"]],
+    ["/chat/someone", ["Friends only"]],
   ]) {
     await go(path, 2500);
     seen[path] = await ev(`
@@ -512,6 +513,12 @@ await test("social links open cleanly when signed out", async () => {
       return ${JSON.stringify(texts)}.some((x) => !!t.byText("h2", x));`);
   }
   expect(Object.values(seen).every(Boolean), JSON.stringify(seen));
+});
+
+await test("admin page is closed to everyone else", async () => {
+  await go("/admin", 3000);
+  const path = await ev(`await t.sleep(500); return location.pathname`);
+  expect(path === "/me", path);
 });
 
 await test("unknown route shows not-found", async () => {

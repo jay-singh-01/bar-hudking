@@ -111,6 +111,31 @@ The web config isn’t secret; `firestore.rules` is what protects the data
 synced data only to its owner). Spark limits (50k reads / 20k writes a day)
 are far above what a friend group uses. No Cloud Functions or Storage needed.
 
+## Optional: push notifications (free, works with the app closed)
+
+Installed apps (Android "Install"/"Create shortcut", desktop, and iPhone after
+"Add to Home Screen" on iOS 16.4+) get notifications for invites, plan changes,
+cancellations, RSVPs to your party, party chat, friend chat and friend
+requests. Standard Web Push, sent by `/api/notify` — a serverless function on
+Vercel (`api/notify.ts`) or Netlify (`netlify/functions/notify.mts`), both
+free tiers. The server verifies the caller and works out recipients itself
+(`server/notify.ts`).
+
+Set these in the host’s environment variables (they are in `.env.local`
+after setup; never commit them) and redeploy:
+
+- `VITE_VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT` — generate
+  with `npx web-push generate-vapid-keys` (subject: `mailto:you@example.com`).
+- `FIREBASE_SERVICE_ACCOUNT` — Firebase console → Project settings → Service
+  accounts → Generate new private key; paste the whole JSON as one line.
+
+## Admin
+
+The owner (`ADMIN_EMAIL` in `src/lib/admin.ts`, and `isAdmin()` in
+`firestore.rules` — change both together) gets Me → Admin: everyone who has
+signed in (email, joined, last active, installed, notifications, friends,
+plans) and every plan.
+
 ## Optional: map style
 
 The default map uses keyless OpenStreetMap tiles, darkened in CSS. For a

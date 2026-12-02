@@ -150,9 +150,14 @@ export function FriendProfile() {
             </p>
           </div>
         </div>
-        <Link to="/parties" className="btn-primary mt-3 w-full">
-          <Icon name="glass" className="h-4 w-4" /> Plan a night out
-        </Link>
+        <div className="mt-3 grid grid-cols-2 gap-2">
+          <Link to={`/chat/${friend.uid}`} className="btn-ghost">
+            <Icon name="note" className="h-4 w-4" /> Message
+          </Link>
+          <Link to="/parties" className="btn-primary">
+            <Icon name="glass" className="h-4 w-4" /> Plan a night
+          </Link>
+        </div>
         <KindChips kind={kind} onChange={setKind} />
         {list.length === 0 ? (
           <p className="py-10 text-center text-sm text-muted">

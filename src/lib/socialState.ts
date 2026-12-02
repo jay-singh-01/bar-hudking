@@ -8,6 +8,15 @@ import type { FriendSignal, Party, Profile, SharedActivity, Tip } from "./partyU
 export type AuthStatus = "disabled" | "loading" | "signed-out" | "signed-in";
 export type SyncPhase = "disabled" | "signed-out" | "syncing" | "synced" | "offline" | "error";
 
+export interface ChatThread {
+  /** pairId of the two people. */
+  id: string;
+  other: string;
+  lastAt: number;
+  lastBy: string | null;
+  lastText: string;
+}
+
 export interface SocialState {
   status: AuthStatus;
   email: string | null;
@@ -28,6 +37,8 @@ export interface SocialState {
   myTips: Record<string, Tip>;
   /** Bumped when a chat is marked read, so unread dots re-render. */
   seenVersion: number;
+  /** One-to-one chats with friends, newest first. */
+  chats: ChatThread[];
   sync: { phase: SyncPhase; lastSyncedAt: number | null; error: string | null };
 }
 
@@ -44,6 +55,7 @@ let state: SocialState = {
   friendIndex: new Map(),
   myTips: {},
   seenVersion: 0,
+  chats: [],
   sync: { phase: firebaseEnabled ? "signed-out" : "disabled", lastSyncedAt: null, error: null },
 };
 const listeners = new Set<() => void>();
@@ -138,17 +150,29 @@ export function hasUnread(p: Party, uid: string | undefined): boolean {
   return !!p.lastCommentAt && p.lastCommentBy !== uid && p.lastCommentAt > (seen[p.id] ?? 0);
 }
 
+/** A friend chat whose latest message is from them and newer than when I last looked. */
+export function hasUnreadChat(c: ChatThread, uid: string | undefined): boolean {
+  return !!c.lastBy && c.lastBy !== uid && c.lastAt > (seen[`dm:${c.id}`] ?? 0);
+}
+
+/** Mark a party chat (party id) or friend chat (`dm:<pairId>`) as read. */
 export function markSeen(partyId: string) {
   seen = { ...seen, [partyId]: Date.now() };
   writeJSON(SEEN_KEY, seen);
   setSocial({ seenVersion: state.seenVersion + 1 });
 }
 
+let pushActive = false;
+export function setPushActive(on: boolean) {
+  pushActive = on;
+}
+
 /** In-app toast plus a system notification when the app is in the background and alerts are on. */
 export function notify(title: string, body: string, url: string) {
   toast(`${title} — ${body}`);
   try {
-    if (typeof Notification !== "undefined" && Notification.permission === "granted" && document.visibilityState === "hidden") {
+    // With Web Push on, the service worker shows the system notification instead.
+    if (!pushActive && typeof Notification !== "undefined" && Notification.permission === "granted" && document.visibilityState === "hidden") {
       const n = new Notification(title, { body, icon: "/pwa-192x192.png", tag: url });
       n.onclick = () => {
         window.focus();

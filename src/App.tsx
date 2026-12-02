@@ -21,6 +21,8 @@ const Parties = lazy(() => import("./pages/Parties"));
 const PartyDetail = lazy(() => import("./pages/PartyDetail"));
 const AddFriend = lazy(() => import("./pages/AddFriend"));
 const FriendsPlaces = lazy(() => import("./pages/FriendsPlaces"));
+const FriendChat = lazy(() => import("./pages/FriendChat"));
+const Admin = lazy(() => import("./pages/Admin"));
 const FriendProfile = lazy(() => import("./pages/FriendsPlaces").then((m) => ({ default: m.FriendProfile })));
 const pageFallback = <div className="skeleton mx-4 mt-20 h-64 rounded-2xl" />;
 
@@ -53,6 +55,8 @@ export default function App() {
         <Route path="/party/:id" element={<Suspense fallback={pageFallback}><PartyDetail /></Suspense>} />
         <Route path="/friends/places" element={<Suspense fallback={pageFallback}><FriendsPlaces /></Suspense>} />
         <Route path="/friend/:uid" element={<Suspense fallback={pageFallback}><FriendProfile /></Suspense>} />
+        <Route path="/chat/:uid" element={<Suspense fallback={pageFallback}><FriendChat /></Suspense>} />
+        <Route path="/admin" element={<Suspense fallback={pageFallback}><Admin /></Suspense>} />
         <Route path="/add/:handle" element={<Suspense fallback={pageFallback}><AddFriend /></Suspense>} />
         <Route path="*" element={<EmptyState icon="compass" title="Page not found" message="That link doesn't go anywhere." />} />
       </Routes>
