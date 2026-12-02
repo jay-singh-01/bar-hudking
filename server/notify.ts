@@ -145,9 +145,53 @@ async function deliver(store: Firestore, to: string[], push: Push) {
   return sent;
 }
 
+/**
+ * GET /api/notify — is push configured? Reports each setting as ok/missing
+ * and tries a real Firestore read, without ever echoing a secret.
+ */
+async function health() {
+  const out: Record<string, string> = {};
+  const raw = process.env.FIREBASE_SERVICE_ACCOUNT;
+  let parsed: { project_id?: string; private_key?: string; client_email?: string } | null = null;
+  try {
+    parsed = raw ? JSON.parse(raw) : null;
+    out.serviceAccount = !raw
+      ? "missing"
+      : !parsed?.private_key || !parsed.client_email
+        ? "incomplete — paste the whole downloaded JSON file"
+        : `ok (project ${parsed.project_id})`;
+  } catch {
+    out.serviceAccount = "not valid JSON — paste the whole downloaded file, from { to }";
+  }
+  const pub = process.env.VITE_VAPID_PUBLIC_KEY;
+  const priv = process.env.VAPID_PRIVATE_KEY;
+  out.vapidPublicKey = pub ? "ok" : "missing";
+  out.vapidPrivateKey = priv ? "ok" : "missing";
+  out.vapidSubject = process.env.VAPID_SUBJECT ? "ok" : "missing (optional)";
+  if (pub && priv) {
+    try {
+      webpush.setVapidDetails(process.env.VAPID_SUBJECT || "mailto:admin@example.com", pub, priv);
+      out.vapidKeys = "ok";
+    } catch (e) {
+      out.vapidKeys = `invalid: ${(e as Error).message}`;
+    }
+  }
+  if (out.serviceAccount.startsWith("ok")) {
+    try {
+      await db().collection("accounts").limit(1).get();
+      out.firestore = "ok — server can read your database";
+    } catch (e) {
+      out.firestore = `failed: ${(e as Error).message.slice(0, 160)}`;
+    }
+  }
+  const ready = Object.entries(out).every(([k, v]) => k === "vapidSubject" || v.startsWith("ok"));
+  return { ready, ...out };
+}
+
 /** Web-standard handler shared by the Vercel and Netlify functions. */
 export async function handleNotify(req: Request): Promise<Response> {
   const json = (status: number, data: unknown) => new Response(JSON.stringify(data), { status, headers: { "content-type": "application/json" } });
+  if (req.method === "GET") return json(200, await health());
   if (req.method !== "POST") return json(405, { error: "POST only" });
   try {
     const token = (req.headers.get("authorization") ?? "").replace(/^Bearer\s+/i, "");
