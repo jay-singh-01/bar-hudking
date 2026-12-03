@@ -28,10 +28,11 @@ budget: everything must stay on free tiers.
   reads `accounts/{uid}` (written on sign-in), all parties and friendships.
 - **Push**: `push.ts` subscribes via the PWA service worker (`public/push-sw.js`
   is importScripts-ed by workbox) and stores subs in `users/{uid}/push`.
-  `social.ts ping()` POSTs `/api/notify` → `server/notify.ts` (firebase-admin
-  verifies the ID token and picks recipients, web-push sends). Server code is
-  typechecked by `tsconfig.server.json`; Node can run it directly (no TS
-  parameter properties, `import * as webpush`).
+  `social.ts ping()` POSTs `/api/notify` → `server/notify.ts` (jose verifies the
+  ID token, Firestore REST with a service-account token picks recipients,
+  web-push 3 sends). NO firebase-admin: its jwks-rsa → jose require() crashes on
+  Vercel. Keep server deps CommonJS-compatible (jose 5, web-push 3). Server code
+  is typechecked by `tsconfig.server.json`; live check: GET `/api/notify`.
 - Key libs: `discover.ts` (filters, search with typo tolerance + synonyms,
   scoring: `qualityScore` Bayesian, `recommendScore` with `momentBoost`
   time-of-day + taste boost, `diversify`, collections), `taste.ts` (For you),
