@@ -873,11 +873,19 @@ function listenGroups(myUid: string) {
       query(collection(db, "groups"), where("members", "array-contains", myUid)),
       (snap) => {
         const groups = snap.docs.map((d) => toGroup(d.id, d.data())).sort((a, b) => b.lastAt - a.lastAt);
+        // Alert only on a new message (lastAt moved), not on renames or member changes.
+        const before = new Map(getSocial().groups.map((g) => [g.id, g.lastAt]));
         if (!first) {
           for (const ch of snap.docChanges()) {
             const g = toGroup(ch.doc.id, ch.doc.data());
-            if (ch.type === "added" && g.createdBy !== myUid && !g.lastBy) notify(g.name, "You were added to the group", `/group/${g.id}`);
-            else if (ch.type === "modified" && g.lastBy && g.lastBy !== myUid && !location.pathname.startsWith(`/group/${g.id}`)) {
+            if (ch.type === "added" && g.createdBy !== myUid) notify(g.name, "You were added to the group", `/group/${g.id}`);
+            else if (
+              ch.type === "modified" &&
+              g.lastBy &&
+              g.lastBy !== myUid &&
+              g.lastAt > (before.get(g.id) ?? 0) &&
+              !location.pathname.startsWith(`/group/${g.id}`)
+            ) {
               const who = getSocial().friends.find((f) => f.uid === g.lastBy)?.name.split(" ")[0] ?? "Someone";
               notify(g.name, `${who}: ${g.lastText}`, `/group/${g.id}`);
             }
