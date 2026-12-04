@@ -794,3 +794,38 @@ export async function sendDM(otherUid: string, text: string) {
 export async function deleteDM(otherUid: string, messageId: string) {
   await deleteDoc(doc(db, "chats", pairId(me(), otherUid), "messages", messageId));
 }
+
+// ---------------------------------------------------------------------------
+// People directory for the friend search box. Profiles are public to signed-in
+// users (see firestore.rules), so load them once and match as you type. At
+// 100-200 users that's a few hundred reads per search session; past a few
+// thousand users, switch to prefix queries on a lowercased name/handle.
+// ---------------------------------------------------------------------------
+
+export interface DirectoryEntry extends Profile {
+  createdAt: number;
+}
+
+let directory: { at: number; people: DirectoryEntry[] } | null = null;
+let directoryLoading: Promise<DirectoryEntry[]> | null = null;
+
+export function loadDirectory(force = false): Promise<DirectoryEntry[]> {
+  if (!force && directory && Date.now() - directory.at < 5 * 60 * 1000) return Promise.resolve(directory.people);
+  directoryLoading ??= getDocs(query(collection(db, "users"), limit(1000)))
+    .then((snap) => {
+      const people = snap.docs
+        .map((d) => {
+          const p = toProfile(d.id, d.data());
+          profileCache.set(d.id, p);
+          return { ...p, createdAt: d.get("createdAt")?.toMillis?.() ?? 0 };
+        })
+        // Only people who finished setup (picked a handle) can be found.
+        .filter((p) => p.handle);
+      directory = { at: Date.now(), people };
+      return people;
+    })
+    .finally(() => {
+      directoryLoading = null;
+    });
+  return directoryLoading;
+}

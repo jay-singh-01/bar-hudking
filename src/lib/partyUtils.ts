@@ -233,3 +233,45 @@ export function friendLine(s: FriendSignal, nameOf: (uid: string) => string): st
 export function isToday(ms: number, now = Date.now()): boolean {
   return dayKey(ms) === dayKey(now);
 }
+
+// ---------------------------------------------------------------------------
+// People search (Friends tab): match as you type on name or @handle
+// ---------------------------------------------------------------------------
+
+function fold(s: string): string {
+  return s.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
+}
+
+/**
+ * Rank people for a search box: @handle prefix first, then a name word
+ * starting with the text, then the text anywhere. Every typed word must match.
+ * A leading "@" searches handles only.
+ */
+export function searchPeople<T extends Pick<Profile, "uid" | "name" | "handle">>(people: T[], query: string, excludeUid?: string, limit = 12): T[] {
+  const words = fold(query.replace(/^@/, "")).split(/\s+/).filter(Boolean);
+  if (!words.length) return [];
+  const handleOnly = query.trim().startsWith("@");
+  const scored: { p: T; score: number }[] = [];
+  for (const p of people) {
+    if (p.uid === excludeUid) continue;
+    const handle = fold(p.handle ?? "");
+    const name = fold(p.name);
+    const nameWords = name.split(/\s+/);
+    let score = 0;
+    let ok = true;
+    for (const w of words) {
+      if (handle.startsWith(w)) score += 4;
+      else if (!handleOnly && nameWords.some((n) => n.startsWith(w))) score += 3;
+      else if (handle.includes(w) || (!handleOnly && name.includes(w))) score += 1;
+      else {
+        ok = false;
+        break;
+      }
+    }
+    if (ok) scored.push({ p, score: score + (handle === words.join("") ? 5 : 0) });
+  }
+  return scored
+    .sort((a, b) => b.score - a.score || a.p.name.localeCompare(b.p.name))
+    .slice(0, limit)
+    .map((x) => x.p);
+}

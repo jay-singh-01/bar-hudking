@@ -7,6 +7,7 @@ import Avatar, { AvatarStack, GoogleButton } from "../components/Avatar";
 import CreatePartySheet from "../components/CreatePartySheet";
 import { firebaseEnabled } from "../lib/firebase";
 import PushCard from "../components/PushCard";
+import PeopleSearch from "../components/PeopleSearch";
 import { hasUnread, hasUnreadChat, setShareActivity, social, useShareActivity, useSocial } from "../lib/socialState";
 import { usePlaces } from "../lib/places";
 import PlacePhoto from "../components/PlacePhoto";
@@ -331,8 +332,6 @@ function FriendsTab({ me }: { me: Profile }) {
   const friends = useSocial((s) => s.friends);
   const incoming = useSocial((s) => s.incoming);
   const outgoing = useSocial((s) => s.outgoing);
-  const [handle, setHandle] = useState("");
-  const [busy, setBusy] = useState(false);
   const [editing, setEditing] = useState(false);
   const invite = `${window.location.origin}/add/${me.handle}`;
 
@@ -354,44 +353,7 @@ function FriendsTab({ me }: { me: Profile }) {
         {editing && <HandleSetupInline current={me.handle!} onDone={() => setEditing(false)} />}
       </section>
 
-      <form
-        className="mt-4 flex gap-2"
-        onSubmit={(e) => {
-          e.preventDefault();
-          if (!handle.trim()) return;
-          setBusy(true);
-          run(async () => {
-            const { profile, result } = await (await social()).addFriendByHandle(handle);
-            toast(
-              result === "sent"
-                ? `Request sent to ${profile.name}`
-                : result === "accepted"
-                  ? `You and ${profile.name} are friends now`
-                  : result === "already-friends"
-                    ? `You're already friends with ${profile.name}`
-                    : `Already asked ${profile.name}`,
-            );
-            setHandle("");
-          }).finally(() => setBusy(false));
-        }}
-      >
-        <div className="relative flex-1">
-          <span className="absolute top-1/2 left-3 -translate-y-1/2 text-muted">@</span>
-          <input
-            value={handle}
-            onChange={(e) => setHandle(e.target.value)}
-            placeholder="friend's handle"
-            className="input pl-8"
-            autoCapitalize="off"
-            autoCorrect="off"
-            spellCheck={false}
-            aria-label="Friend's handle"
-          />
-        </div>
-        <button className="btn-ghost px-4" disabled={busy || !handle.trim()}>
-          Add
-        </button>
-      </form>
+      <PeopleSearch me={me} />
 
       <Messages />
 

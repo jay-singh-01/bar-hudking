@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildFriendIndex, friendLine, friendScore, summariseActivity } from "./partyUtils";
+import { buildFriendIndex, friendLine, friendScore, searchPeople, summariseActivity } from "./partyUtils";
 import { dayKey, groupByDay, guestList, HANDLE_RE, needsReply, nextDays, normaliseHandle, pairId, rsvpCounts, suggestHandle, toICS, type Party } from "./partyUtils";
 
 const at = (y: number, m: number, d: number, h = 20) => new Date(y, m - 1, d, h).getTime();
@@ -91,5 +91,33 @@ describe("friends' activity", () => {
     const names: Record<string, string> = { asha: "Asha Rao", ravi: "Ravi K", meera: "Meera" };
     expect(friendLine(toit, (u) => names[u])).toBe("Asha has been");
     expect(friendLine({ saved: ["ravi"], been: [], tips: [] }, (u) => names[u])).toBe("Ravi saved this");
+  });
+});
+
+describe("people search", () => {
+  const people = [
+    { uid: "1", name: "Aditya Kaligotla", handle: "aditya" },
+    { uid: "2", name: "Sanjay K. S.", handle: "sanjay" },
+    { uid: "3", name: "Jay Raj", handle: "jay_raj_01" },
+    { uid: "4", name: "Ádi Shankar", handle: "shanks" },
+    { uid: "5", name: "Kavya", handle: "kavya_k" },
+  ];
+  const ids = (q: string, me?: string) => searchPeople(people, q, me).map((p) => p.uid);
+
+  it("matches as you type on handle, name words and anywhere", () => {
+    expect(ids("")).toEqual([]);
+    expect(ids("adi")[0]).toBe("1"); // @aditya beats a name match
+    expect(ids("adi")).toContain("4"); // accents folded: Ádi
+    expect(ids("@jay")).toEqual(["3", "2"]); // handles only: @jay_raj_01, then @sanjay
+    expect(ids("@kali")).toEqual([]); // "@" ignores names
+    expect(ids("jay")).toEqual(["3", "2"]);
+    expect(ids("kali")).toEqual(["1"]); // surname
+    expect(ids("aditya kal")).toEqual(["1"]); // every word must match
+    expect(ids("zzz")).toEqual([]);
+  });
+
+  it("skips me and ranks an exact handle first", () => {
+    expect(ids("jay", "3")).toEqual(["2"]);
+    expect(ids("kavya_k")[0]).toBe("5");
   });
 });
