@@ -515,6 +515,49 @@ await test("social links open cleanly when signed out", async () => {
   expect(Object.values(seen).every(Boolean), JSON.stringify(seen));
 });
 
+await test("bill splitter: roles, fixed share, who paid, saved", async () => {
+  await go("/split", 2500);
+  const r = await ev(`
+    await t.wait(() => t.byText("h2", "Who was there"));
+    const names = () => t.qa('input[aria-label="Name"]');
+    t.type(names()[0], "Asha");
+    for (const n of ["Ravi", "Meera"]) {
+      t.type(t.qa('input[placeholder="Add someone by name"]')[0], n);
+      await t.sleep(50);
+      t.exact("button", "Add").click();
+      await t.wait(() => names().some((i) => i.value === n));
+    }
+    const card = (n) => names().find((i) => i.value === n).closest(".card");
+    const role = (n, label) => [...card(n).querySelectorAll("button")].find((b) => b.textContent.trim() === label).click();
+    role("Asha", "Veg"); role("Asha", "Drinks"); role("Ravi", "Non-veg"); role("Ravi", "Drinks"); role("Meera", "Veg");
+    await t.sleep(100);
+    t.type(t.qa('input[aria-label="Veg food amount"]')[0], "1200");
+    t.type(t.qa('input[aria-label="Non-veg food amount"]')[0], "900");
+    t.type(t.qa('input[aria-label="Drinks amount"]')[0], "2000");
+    await t.sleep(200);
+    const shares = () => t.qa("p.font-display.tabular.text-xl").map((p) => p.textContent.trim());
+    const byRole = shares();
+    [...card("Asha").querySelectorAll("button")].find((b) => b.textContent.trim() === "Fixed ₹").click();
+    await t.sleep(100);
+    t.type(t.qa('input[aria-label="Asha pays exactly"]')[0], "2000");
+    await t.sleep(200);
+    const withFixed = shares();
+    t.exact("button", "Ravi paid it all").click();
+    await t.sleep(200);
+    const settle = t.qa("label").map((l) => l.textContent.replace(/\\s+/g, " ").trim()).filter((s) => s.includes(" pays "));
+    await t.sleep(500);
+    return { byRole, withFixed, settle, url: location.pathname };`);
+  expect(JSON.stringify(r.byRole) === JSON.stringify(["₹1,600", "₹1,900", "₹600"]), "by role " + JSON.stringify(r.byRole));
+  expect(JSON.stringify(r.withFixed) === JSON.stringify(["₹2,000", "₹1,596", "₹504"]), "fixed " + JSON.stringify(r.withFixed));
+  expect(r.settle.some((s) => s.startsWith("Asha pays Ravi") && s.endsWith("₹2,000")) && r.settle.some((s) => s.startsWith("Meera pays Ravi") && s.endsWith("₹504")), "settle " + JSON.stringify(r.settle));
+  expect(/^\/split\/me\/\w+$/.test(r.url), r.url);
+  // Saved on the device: reload and it's all still there.
+  await go(r.url, 2500);
+  const after = await ev(`await t.wait(() => t.qa("p.font-display.tabular.text-xl").length === 3); return t.qa("p.font-display.tabular.text-xl").map((p) => p.textContent.trim())`);
+  expect(JSON.stringify(after) === JSON.stringify(["₹2,000", "₹1,596", "₹504"]), "after reload " + JSON.stringify(after));
+  return r.withFixed;
+});
+
 await test("admin page is closed to everyone else", async () => {
   await go("/admin", 3000);
   const path = await ev(`await t.sleep(500); return location.pathname`);

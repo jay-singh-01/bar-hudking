@@ -1,4 +1,8 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
+import { Link } from "react-router-dom";
+import PlacePhoto from "./PlacePhoto";
+import { usePlaces } from "../lib/places";
+import { TYPE_META } from "../lib/discover";
 import Avatar from "./Avatar";
 import Icon from "./Icon";
 import { markSeen, social } from "../lib/socialState";
@@ -27,10 +31,14 @@ export interface ChatBoxProps {
   names?: boolean;
   /** Fill the screen (friend chat page) instead of a capped card. */
   full?: boolean;
+  /** Actions shown above the message box (share a place, split a bill…). */
+  toolbar?: ReactNode;
+  /** Where a bill card links to (group chats). */
+  billHref?: (billId: string) => string;
 }
 
 /** Live chat thread used by party chat and friend chat. */
-export default function ChatBox({ uid, seenKey, subscribe, send, remove, canDelete, quick = [], empty, names = true, full }: ChatBoxProps) {
+export default function ChatBox({ uid, seenKey, subscribe, send, remove, canDelete, quick = [], empty, names = true, full, toolbar, billHref }: ChatBoxProps) {
   const [messages, setMessages] = useState<Comment[] | null>(null);
   const [text, setText] = useState("");
   const [busy, setBusy] = useState(false);
@@ -93,13 +101,28 @@ export default function ChatBox({ uid, seenKey, subscribe, send, remove, canDele
                 {!mine && (grouped ? <span className="w-[26px] shrink-0" /> : <Avatar profile={c} size={26} />)}
                 <div className={`max-w-[78%] ${mine ? "text-right" : ""}`}>
                   {!mine && names && !grouped && <p className="mb-0.5 text-[11px] text-muted">{c.name.split(" ")[0]}</p>}
-                  <p
-                    className={`inline-block rounded-2xl px-3 py-2 text-left text-[15px] leading-snug break-words whitespace-pre-line ${
-                      mine ? "rounded-br-md bg-ink text-bg" : "rounded-bl-md bg-surface-2"
-                    }`}
-                  >
-                    {c.text}
-                  </p>
+                  {c.kind === "place" && c.placeId ? (
+                    <PlaceMessage placeId={c.placeId} fallback={c.text} />
+                  ) : c.kind === "bill" && c.billId && billHref ? (
+                    <Link to={billHref(c.billId)} className="card inline-flex max-w-full items-center gap-3 p-3 text-left">
+                      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-brand/40 text-brand">
+                        <Icon name="wallet" className="h-4 w-4" />
+                      </span>
+                      <span className="min-w-0">
+                        <span className="eyebrow block !text-[10px]">Bill split</span>
+                        <span className="block truncate text-[15px] font-semibold">{c.text}</span>
+                        <span className="block text-xs text-muted">Tap to see your share</span>
+                      </span>
+                    </Link>
+                  ) : (
+                    <p
+                      className={`inline-block rounded-2xl px-3 py-2 text-left text-[15px] leading-snug break-words whitespace-pre-line ${
+                        mine ? "rounded-br-md bg-ink text-bg" : "rounded-bl-md bg-surface-2"
+                      }`}
+                    >
+                      {c.text}
+                    </p>
+                  )}
                   <p className="mt-0.5 text-[10px] text-faint">
                     {stamp(c.at)}
                     {canDelete(c) && (
@@ -122,6 +145,7 @@ export default function ChatBox({ uid, seenKey, subscribe, send, remove, canDele
           <li ref={end} aria-hidden="true" />
         </ul>
       )}
+      {toolbar && <div className="no-scrollbar -mx-3 mt-2 flex gap-2 overflow-x-auto px-3">{toolbar}</div>}
       {quick.length > 0 && (
         <div className="no-scrollbar -mx-3 mt-2 flex gap-2 overflow-x-auto px-3">
           {quick.map((q) => (
@@ -158,5 +182,25 @@ export default function ChatBox({ uid, seenKey, subscribe, send, remove, canDele
         </button>
       </form>
     </div>
+  );
+}
+
+/** A place shared in a chat: photo, name, rating, area — tap to open it. */
+function PlaceMessage({ placeId, fallback }: { placeId: string; fallback: string }) {
+  const { index } = usePlaces();
+  const p = index?.byId.get(placeId);
+  if (!p) return <p className="inline-block rounded-2xl bg-surface-2 px-3 py-2 text-[15px]">{fallback}</p>;
+  return (
+    <Link to={`/place/${encodeURIComponent(p.id)}`} className="card inline-block w-60 max-w-full overflow-hidden text-left">
+      <div className="relative h-28">
+        <PlacePhoto place={p} className="h-full w-full" />
+      </div>
+      <div className="p-3">
+        <p className="truncate font-semibold">{p.name}</p>
+        <p className="truncate text-xs text-muted">
+          {[p.rating ? `★ ${p.rating.toFixed(1)}` : null, TYPE_META[p.type].label, p.area].filter(Boolean).join(" · ")}
+        </p>
+      </div>
+    </Link>
   );
 }

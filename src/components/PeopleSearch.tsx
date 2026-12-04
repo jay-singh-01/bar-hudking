@@ -16,7 +16,6 @@ export default function PeopleSearch({ me }: { me: Profile }) {
   const incoming = useSocial((s) => s.incoming);
   const outgoing = useSocial((s) => s.outgoing);
   const [q, setQ] = useState("");
-  const [focused, setFocused] = useState(false);
   const [people, setPeople] = useState<DirectoryEntry[] | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
@@ -38,14 +37,6 @@ export default function PeopleSearch({ me }: { me: Profile }) {
   }
 
   const results = useMemo(() => (people ? searchPeople(people, q, me.uid, 15) : []), [people, q, me.uid]);
-  const newcomers = useMemo(
-    () =>
-      (people ?? [])
-        .filter((p) => (relation.get(p.uid) ?? "none") === "none")
-        .sort((a, b) => b.createdAt - a.createdAt)
-        .slice(0, 6),
-    [people, relation],
-  );
 
   async function act(p: Profile, rel: Relation) {
     setBusy(p.uid);
@@ -68,9 +59,10 @@ export default function PeopleSearch({ me }: { me: Profile }) {
     }
   }
 
+  // Results only appear once something is typed.
   const typing = q.trim().length > 0;
-  const showPanel = typing || focused;
-  const list: Profile[] = typing ? results : newcomers;
+  const showPanel = typing;
+  const list: Profile[] = results;
 
   return (
     <section className="mt-4">
@@ -80,11 +72,7 @@ export default function PeopleSearch({ me }: { me: Profile }) {
           type="search"
           value={q}
           onChange={(e) => setQ(e.target.value)}
-          onFocus={() => {
-            setFocused(true);
-            load();
-          }}
-          onBlur={() => setTimeout(() => setFocused(false), 150)}
+          onFocus={() => load()}
           onKeyDown={(e) => e.key === "Escape" && (setQ(""), (e.target as HTMLInputElement).blur())}
           placeholder="Search people by name or @handle"
           className="input pl-10"
@@ -119,25 +107,16 @@ export default function PeopleSearch({ me }: { me: Profile }) {
             </div>
           ) : list.length === 0 ? (
             <div className="p-4 text-center text-sm text-muted">
-              {typing ? (
-                <>
-                  <p>
-                    No one matches “{q.trim()}” yet.
-                  </p>
-                  <button
-                    className="btn-ghost mt-3 px-4 py-2 text-[13px]"
-                    onClick={() => shareLink("Join me on BarHudking", `I'm @${me.handle} on BarHudking — add me so we can plan nights out:`, `${window.location.origin}/add/${me.handle}`)}
-                  >
-                    <Icon name="share" className="h-4 w-4" /> Invite them
-                  </button>
-                </>
-              ) : (
-                <p>Type a name or @handle to find friends.</p>
-              )}
+              <p>No one matches “{q.trim()}” yet.</p>
+              <button
+                className="btn-ghost mt-3 px-4 py-2 text-[13px]"
+                onClick={() => shareLink("Join me on BarHudking", `I'm @${me.handle} on BarHudking — add me so we can plan nights out:`, `${window.location.origin}/add/${me.handle}`)}
+              >
+                <Icon name="share" className="h-4 w-4" /> Invite them
+              </button>
             </div>
           ) : (
             <>
-              {!typing && <p className="eyebrow px-4 pt-3">New on BarHudking</p>}
               <ul className="divide-y divide-line">
                 {list.map((p) => {
                   const rel = relation.get(p.uid) ?? "none";

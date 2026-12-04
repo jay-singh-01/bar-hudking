@@ -159,9 +159,12 @@ export default function PartyDetail() {
               <Icon name="pin" className="h-4 w-4" /> The place
             </Link>
           )}
-          <a href={whatsapp} target="_blank" rel="noreferrer" className="btn-ghost col-span-2 py-2.5 text-[13px]">
-            <Icon name="share" className="h-4 w-4" /> Send to the WhatsApp group
+          <a href={whatsapp} target="_blank" rel="noreferrer" className="btn-ghost py-2.5 text-[13px]">
+            <Icon name="share" className="h-4 w-4" /> WhatsApp
           </a>
+          <Link to={`/split/me/new?party=${party.id}`} className="btn-ghost py-2.5 text-[13px]">
+            <Icon name="wallet" className="h-4 w-4" /> Split the bill
+          </Link>
         </div>
 
         {GROUPS.map(({ key, label }) => {

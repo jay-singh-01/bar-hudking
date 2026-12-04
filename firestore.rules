@@ -15,6 +15,9 @@ rules_version = '2';
 //                              tips:{placeId:{text,at}}, updatedAt}
 // users/{uid}/push/{id}       this person's Web Push subscriptions {sub, ua, at} (read by /api/notify via Admin SDK)
 // accounts/{uid}              admin directory {email, name, photo, createdAt, lastSeenAt, installed, platform, pushOn}
+// groups/{id}                {name, members, admins, createdBy, createdAt, lastAt, lastBy, lastText}
+//   messages/{m}              {uid, name, photo, text, createdAt, kind?: 'place'|'bill', placeId?, billId?}
+//   bills/{b}                 shared bill split {json, title, total, createdBy, updatedAt, updatedBy}
 // chats/{a_b}                 friend chat {users:[a,b] sorted, lastAt, lastBy, lastText}; messages/{m} {uid, text, createdAt}
 service cloud.firestore {
   match /databases/{database}/documents {
@@ -147,6 +150,66 @@ service cloud.firestore {
           && request.resource.data.text.size() <= 1000;
         allow delete: if member() && resource.data.uid == request.auth.uid;
         allow update: if false;
+      }
+    }
+
+    match /groups/{gid} {
+      function inGroup() { return signedIn() && request.auth.uid in resource.data.members; }
+      function groupAdmin() { return signedIn() && request.auth.uid in resource.data.admins; }
+      function changed() { return request.resource.data.diff(resource.data).affectedKeys(); }
+
+      allow read: if inGroup();
+      allow create: if signedIn()
+        && request.resource.data.createdBy == request.auth.uid
+        && request.auth.uid in request.resource.data.members
+        && request.resource.data.admins == [request.auth.uid]
+        && request.resource.data.members.size() <= 50
+        && request.resource.data.name is string
+        && request.resource.data.name.size() > 0
+        && request.resource.data.name.size() <= 50;
+      allow update: if
+        // Admins: rename, add/remove people, make admins (never change the creator).
+        (groupAdmin()
+          && changed().hasOnly(['name', 'members', 'admins'])
+          && request.resource.data.members.size() <= 50
+          && request.resource.data.name is string
+          && request.resource.data.name.size() > 0
+          && request.resource.data.name.size() <= 50)
+        // Anyone in the group: mark that they just posted.
+        || (inGroup()
+          && changed().hasOnly(['lastAt', 'lastBy', 'lastText'])
+          && request.resource.data.lastBy == request.auth.uid
+          && request.resource.data.lastText.size() <= 120)
+        // Anyone in the group: leave it (only removes themselves).
+        || (inGroup()
+          && changed().hasOnly(['members', 'admins'])
+          && request.resource.data.members.toSet() == resource.data.members.toSet().difference([request.auth.uid].toSet())
+          && request.resource.data.admins.toSet() == resource.data.admins.toSet().difference([request.auth.uid].toSet()));
+      allow delete: if signedIn() && resource.data.createdBy == request.auth.uid;
+
+      function groupData() { return get(/databases/$(database)/documents/groups/$(gid)).data; }
+
+      match /messages/{messageId} {
+        allow read: if signedIn() && request.auth.uid in groupData().members;
+        allow create: if signedIn()
+          && request.auth.uid in groupData().members
+          && request.resource.data.uid == request.auth.uid
+          && request.resource.data.text is string
+          && request.resource.data.text.size() > 0
+          && request.resource.data.text.size() <= 1000;
+        allow delete: if signedIn() && (resource.data.uid == request.auth.uid || request.auth.uid in groupData().admins);
+        allow update: if false;
+      }
+
+      match /bills/{billId} {
+        allow read: if signedIn() && request.auth.uid in groupData().members;
+        allow create, update: if signedIn()
+          && request.auth.uid in groupData().members
+          && request.resource.data.json is string
+          && request.resource.data.json.size() <= 60000
+          && request.resource.data.updatedBy == request.auth.uid;
+        allow delete: if signedIn()
+          && (resource.data.createdBy == request.auth.uid || request.auth.uid in groupData().admins);
       }
     }
 

@@ -53,6 +53,16 @@ v2:
   saved and their tips ("order the ghee roast", "service is slow on
   weekends") — on place pages, cards, a Discover row, a filter, a page and
   each friend's profile. Opt-out toggle; notes and spend never leave the device.
+- **Groups**: group chats with friends; share places as cards (also to a
+  single friend, from any place page), plan a night with the whole group,
+  admins add/remove people.
+- **Bill splitter** (`/split`, also from a party or a group): tag each person
+  veg / non-veg / drinks / soft drinks in any mix; each part of the bill is
+  split only among those who had it, taxes and service charge spread by
+  consumption, lock anyone to a fixed amount, record who paid and get who-owes-
+  whom. Scan a bill photo (Tesseract.js, on the device) to fill items with
+  guessed kinds. Group bills are shared and update live; others stay on the
+  device.
 - **Alerts**: in-app toasts and a dot on the Parties tab for invites, chat and
   friend requests, plus browser notifications while the app is open.
 - **Surprise me** picks from the categories, rating, budget and distance you

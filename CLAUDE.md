@@ -26,6 +26,13 @@ budget: everything must stay on free tiers.
   Friend chat: `chats/{a_b}` + messages (FriendChat page, `/chat/:uid`), both
   chats use `ChatBox`. Admin (`/admin`, owner email in `admin.ts` + rules)
   reads `accounts/{uid}` (written on sign-in), all parties and friendships.
+- **Groups & bills**: `groups/{id}` + messages (text / `kind: place|bill`) +
+  bills (`{json}` of a `Bill`); GroupPage, GroupSheets, PlaceSheets (pick /
+  send a place). `billSplit.ts` (pure: roles → per-kind split, taxes by
+  consumption, fixed shares, largest-remainder rounding, settle-up) and
+  `billScan.ts` (OCR text → items + kinds + grand total) are unit-tested;
+  `ocr.ts` lazy-loads tesseract.js. SplitPage: `/split/me/:id` (localStorage,
+  `bills.ts`) or `/split/:groupId/:id` (live via Firestore).
 - **Push**: `push.ts` subscribes via the PWA service worker (`public/push-sw.js`
   is importScripts-ed by workbox) and stores subs in `users/{uid}/push`.
   `social.ts ping()` POSTs `/api/notify` → `server/notify.ts` (jose verifies the

@@ -22,7 +22,22 @@ function hhmm(ms: number) {
 }
 
 /** Create a party, or edit one (host only) when `party` is passed. */
-export default function CreatePartySheet({ onClose, placeId, day, party }: { onClose: () => void; placeId?: string | null; day?: string | null; party?: Party }) {
+export default function CreatePartySheet({
+  onClose,
+  placeId,
+  day,
+  party,
+  defaultInvitees,
+  defaultTitle,
+}: {
+  onClose: () => void;
+  placeId?: string | null;
+  day?: string | null;
+  party?: Party;
+  /** e.g. a group's members when planning from a group chat. */
+  defaultInvitees?: string[];
+  defaultTitle?: string;
+}) {
   const navigate = useNavigate();
   const { index } = usePlaces();
   const friends = useSocial((s) => s.friends);
@@ -31,14 +46,14 @@ export default function CreatePartySheet({ onClose, placeId, day, party }: { onC
   const initialPlace = party?.placeId ?? placeId;
   const [place, setPlace] = useState<Place | null>(() => (initialPlace && index?.byId.get(initialPlace)) || null);
   const [q, setQ] = useState("");
-  const [title, setTitle] = useState(party?.title ?? "");
+  const [title, setTitle] = useState(party?.title ?? defaultTitle ?? "");
   const [date, setDate] = useState(() => {
     const want = party ? dayKey(party.startsAt) : day;
     return want && days.includes(want) ? want : days[0];
   });
   const [time, setTime] = useState(party ? hhmm(party.startsAt) : "20:00");
   const [note, setNote] = useState(party?.note ?? "");
-  const [invitees, setInvitees] = useState<string[]>(party?.invitees ?? []);
+  const [invitees, setInvitees] = useState<string[]>(party?.invitees ?? defaultInvitees ?? []);
   const [openToFriends, setOpenToFriends] = useState(party?.openToFriends ?? false);
   const [busy, setBusy] = useState(false);
 

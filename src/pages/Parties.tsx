@@ -8,7 +8,8 @@ import CreatePartySheet from "../components/CreatePartySheet";
 import { firebaseEnabled } from "../lib/firebase";
 import PushCard from "../components/PushCard";
 import PeopleSearch from "../components/PeopleSearch";
-import { hasUnread, hasUnreadChat, setShareActivity, social, useShareActivity, useSocial } from "../lib/socialState";
+import { CreateGroupSheet } from "../components/GroupSheets";
+import { hasUnread, hasUnreadChat, hasUnreadGroup, setShareActivity, social, useShareActivity, useSocial } from "../lib/socialState";
 import { usePlaces } from "../lib/places";
 import PlacePhoto from "../components/PlacePhoto";
 import {
@@ -44,7 +45,9 @@ export default function Parties() {
   const me = useSocial((s) => s.me);
   const incoming = useSocial((s) => s.incoming.length);
   const [params, setParams] = useSearchParams();
-  const tab = params.get("tab") === "friends" ? "friends" : "parties";
+  const tabParam = params.get("tab");
+  const tab = tabParam === "friends" || tabParam === "groups" ? tabParam : "parties";
+  const unreadGroups = useSocial((s) => s.groups.filter((g) => hasUnreadGroup(g, s.me?.uid)).length);
   const placeParam = params.get("place");
   const [creating, setCreating] = useState<{ day?: string | null } | null>(null);
   const ready = status === "signed-in" && !!me?.handle;
@@ -60,11 +63,16 @@ export default function Parties() {
         title="Parties"
         subtitle={ready ? `@${me!.handle}` : "Plan nights out with friends"}
         right={
-          ready && (
-            <button className="btn-primary mr-1 px-3.5 py-2 text-[13px]" onClick={() => setCreating({})}>
-              <Icon name="plus" className="h-4 w-4" /> Plan
-            </button>
-          )
+          <span className="mr-1 flex items-center gap-1">
+            <Link to="/split" className="rounded-full p-2.5 text-muted active:bg-surface-2" aria-label="Split a bill" title="Split a bill">
+              <Icon name="wallet" className="h-5 w-5" />
+            </Link>
+            {ready && (
+              <button className="btn-primary px-3.5 py-2 text-[13px]" onClick={() => setCreating({})}>
+                <Icon name="plus" className="h-4 w-4" /> Plan
+              </button>
+            )}
+          </span>
         }
       />
       {!firebaseEnabled ? (
@@ -85,16 +93,17 @@ export default function Parties() {
       ) : (
         <>
           <div className="px-4 pt-3">
-            <div className="grid grid-cols-2 rounded-full border border-line p-1 text-sm font-medium" role="tablist">
-              {(["parties", "friends"] as const).map((t) => (
+            <div className="grid grid-cols-3 rounded-full border border-line p-1 text-sm font-medium" role="tablist">
+              {(["parties", "groups", "friends"] as const).map((t) => (
                 <button
                   key={t}
                   role="tab"
                   aria-selected={tab === t}
-                  onClick={() => setParams(t === "friends" ? { tab: t } : {}, { replace: true })}
+                  onClick={() => setParams(t === "parties" ? {} : { tab: t }, { replace: true })}
                   className={`relative rounded-full py-2 capitalize transition-colors ${tab === t ? "bg-ink text-bg" : "text-muted"}`}
                 >
-                  {t}
+                  {t === "parties" ? "Plans" : t}
+                  {t === "groups" && unreadGroups > 0 && <span className="ml-1.5 inline-block h-2 w-2 rounded-full bg-brand-2 align-middle" aria-label="Unread" />}
                   {t === "friends" && incoming > 0 && (
                     <span className="tabular ml-1.5 rounded-full bg-brand-2 px-1.5 text-[10px] leading-4 text-white">{incoming}</span>
                   )}
@@ -102,7 +111,7 @@ export default function Parties() {
               ))}
             </div>
           </div>
-          {tab === "parties" ? <PartiesTab onCreate={(day) => setCreating({ day })} /> : <FriendsTab me={me!} />}
+          {tab === "parties" ? <PartiesTab onCreate={(day) => setCreating({ day })} /> : tab === "groups" ? <GroupsTab /> : <FriendsTab me={me!} />}
         </>
       )}
       {(creating || (ready && placeParam)) && <CreatePartySheet onClose={closeCreate} placeId={placeParam} day={creating?.day} />}
@@ -527,5 +536,65 @@ function Messages() {
         );
       })}
     </PeopleSection>
+  );
+}
+
+function GroupsTab() {
+  const groups = useSocial((s) => s.groups);
+  const friends = useSocial((s) => s.friends);
+  const uid = useSocial((s) => s.me?.uid);
+  const [creating, setCreating] = useState(false);
+  const lookup = useMemo(() => new Map(friends.map((f) => [f.uid, f])), [friends]);
+
+  return (
+    <div className="px-4">
+      <button className="card mt-5 flex w-full items-center gap-3 p-4 text-left" onClick={() => setCreating(true)}>
+        <span className="flex h-11 w-11 items-center justify-center rounded-full border border-brand/40 text-brand">
+          <Icon name="plus" className="h-5 w-5" />
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="block font-semibold">New group</span>
+          <span className="block text-xs text-muted">Chat, share places, plan nights and split bills together</span>
+        </span>
+      </button>
+
+      {groups.length === 0 ? (
+        <div className="mt-10 text-center">
+          <span className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full border border-brand/40 text-brand">
+            <Icon name="users" className="h-7 w-7" />
+          </span>
+          <p className="font-display text-xl font-semibold">No groups yet</p>
+          <p className="mt-1 text-sm text-muted">Make one for the Friday crew, the office gang or the trip.</p>
+        </div>
+      ) : (
+        <ul className="mt-4 divide-y divide-line">
+          {groups.map((g) => {
+            const unread = hasUnreadGroup(g, uid);
+            const people = g.members.filter((u) => u !== uid).map((u) => lookup.get(u)).filter((p): p is Profile => !!p);
+            const who = g.lastBy === uid ? "You: " : g.lastBy ? `${lookup.get(g.lastBy)?.name.split(" ")[0] ?? "Someone"}: ` : "";
+            return (
+              <li key={g.id}>
+                <Link to={`/group/${g.id}`} className="flex items-center gap-3 py-3">
+                  <span className="relative flex h-12 w-12 shrink-0 items-center justify-center">
+                    {people.length ? <AvatarStack people={people} max={2} size={30} /> : <Avatar profile={{ name: g.name, photo: null }} size={44} />}
+                  </span>
+                  <span className="min-w-0 flex-1">
+                    <span className="flex items-center justify-between gap-2">
+                      <span className={`truncate text-[15px] ${unread ? "font-semibold" : ""}`}>{g.name}</span>
+                      <span className="shrink-0 text-[11px] text-faint">{g.lastAt ? formatTime(g.lastAt) : ""}</span>
+                    </span>
+                    <span className={`flex items-center gap-1.5 text-xs ${unread ? "text-ink" : "text-muted"}`}>
+                      {unread && <span className="h-2 w-2 shrink-0 rounded-full bg-brand-2" />}
+                      <span className="truncate">{g.lastText ? `${who}${g.lastText}` : `${g.members.length} people`}</span>
+                    </span>
+                  </span>
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+      {creating && <CreateGroupSheet onClose={() => setCreating(false)} />}
+    </div>
   );
 }

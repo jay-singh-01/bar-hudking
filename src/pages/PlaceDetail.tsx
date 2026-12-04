@@ -26,6 +26,7 @@ import { toast } from "../lib/toast";
 import { firebaseEnabled } from "../lib/firebase";
 import { useSocial } from "../lib/socialState";
 import FriendsOnPlace from "../components/FriendsOnPlace";
+import { SendPlaceSheet } from "../components/PlaceSheets";
 import { rememberPlace } from "../lib/recent";
 
 function Action({ icon, label, href, onClick }: { icon: IconName; label: string; href?: string; onClick?: () => void }) {
@@ -182,6 +183,7 @@ export default function PlaceDetail() {
   const [showAllHours, setShowAllHours] = useState(false);
   const [sharing, setSharing] = useState(false);
   const socialReady = useSocial((s) => s.status === "signed-in" && !!s.me?.handle);
+  const [sendOpen, setSendOpen] = useState(false);
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -471,9 +473,16 @@ export default function PlaceDetail() {
             </a>
           </div>
           {firebaseEnabled && (
-            <Link to={`/parties?place=${encodeURIComponent(place.id)}`} className="btn-primary mt-2 w-full py-2.5 text-[13px]">
-              <Icon name="glass" className="h-4 w-4" /> Plan a night out here
-            </Link>
+            <div className={`mt-2 grid gap-2 ${socialReady ? "grid-cols-2" : ""}`}>
+              <Link to={`/parties?place=${encodeURIComponent(place.id)}`} className="btn-primary py-2.5 text-[13px]">
+                <Icon name="glass" className="h-4 w-4" /> Plan a night
+              </Link>
+              {socialReady && (
+                <button className="btn-ghost py-2.5 text-[13px]" onClick={() => setSendOpen(true)}>
+                  <Icon name="users" className="h-4 w-4" /> Send to friends
+                </button>
+              )}
+            </div>
           )}
         </Block>
 
@@ -511,6 +520,7 @@ export default function PlaceDetail() {
         </div>
       </div>
 
+      {sendOpen && <SendPlaceSheet place={place} onClose={() => setSendOpen(false)} />}
       {sheet?.kind === "visit" && <VisitSheet place={place} visit={sheet.visit} onClose={() => setSheet(null)} />}
       {sheet?.kind === "list" && <AddToListSheet placeId={place.id} onClose={() => setSheet(null)} />}
       {sheet?.kind === "report" && <ReportSheet place={place} onClose={() => setSheet(null)} onHidden={() => setSheet(null)} />}

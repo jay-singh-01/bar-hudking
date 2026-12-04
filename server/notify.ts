@@ -14,7 +14,7 @@
 import { createRemoteJWKSet, importPKCS8, jwtVerify, SignJWT } from "jose";
 import webpush from "web-push";
 
-type Kind = "party-new" | "party-update" | "party-cancel" | "party-chat" | "rsvp" | "friend-request" | "friend-accept" | "dm";
+type Kind = "party-new" | "party-update" | "party-cancel" | "party-chat" | "rsvp" | "friend-request" | "friend-accept" | "dm" | "group-msg" | "group-add";
 
 interface Body {
   kind: Kind;
@@ -22,6 +22,8 @@ interface Body {
   commentId?: string;
   otherUid?: string;
   messageId?: string;
+  groupId?: string;
+  members?: string[];
 }
 
 interface Push {
@@ -165,6 +167,28 @@ async function nameOf(store: Store, uid: string) {
 
 /** Who to notify and what to say, after checking the caller is allowed to trigger it. */
 async function plan(store: Store, caller: string, b: Body): Promise<{ to: string[]; push: Push }> {
+  if (b.kind === "group-msg" || b.kind === "group-add") {
+    if (!b.groupId || b.groupId.includes("/")) throw new HttpError(400, "groupId required");
+    const g = await store.get(`groups/${b.groupId}`);
+    if (!g) throw new HttpError(404, "No such group");
+    const members = (g.members as string[]) ?? [];
+    if (!members.includes(caller)) throw new HttpError(403, "Not your group");
+    const others = members.filter((u) => u !== caller);
+    const name = str(g.name) || "Your group";
+    const url = `/group/${b.groupId}`;
+    if (b.kind === "group-add") {
+      if (!((g.admins as string[]) ?? []).includes(caller)) throw new HttpError(403, "Only admins add people");
+      const to = b.members?.length ? others.filter((u) => b.members!.includes(u)) : others;
+      return { to, push: { title: name, body: `${await nameOf(store, caller)} added you to the group`, url, tag: `group-${b.groupId}-add` } };
+    }
+    if (!b.messageId || b.messageId.includes("/")) throw new HttpError(400, "messageId required");
+    const m = await store.get(`groups/${b.groupId}/messages/${b.messageId}`);
+    if (!m || m.uid !== caller) throw new HttpError(403, "Not your message");
+    const who = (str(m.name) || "Someone").split(" ")[0];
+    const body = m.kind === "place" ? `${who} shared ${str(m.text)}` : m.kind === "bill" ? `${who} added a bill: ${str(m.text)}` : `${who}: ${clip(str(m.text), 120)}`;
+    return { to: others, push: { title: name, body, url, tag: `group-${b.groupId}` } };
+  }
+
   if (b.kind === "friend-request" || b.kind === "friend-accept" || b.kind === "dm") {
     const other = b.otherUid;
     if (!other || other === caller || other.includes("/")) throw new HttpError(400, "otherUid required");

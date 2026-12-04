@@ -29,6 +29,7 @@ import { signIn, signOut, syncNow, useSyncState } from "../lib/sync";
 import { useSocial } from "../lib/socialState";
 import { useIsAdmin } from "../lib/admin";
 import PushCard from "../components/PushCard";
+import { useLocalBills } from "../lib/bills";
 import Avatar, { GoogleButton } from "../components/Avatar";
 import { promptInstall, useCanInstall, isStandalone } from "../lib/install";
 import { toast } from "../lib/toast";
@@ -151,6 +152,7 @@ export default function Me() {
           </Section>
         )}
 
+        <Bills />
         <SuperSuggestSettings />
         <Spots />
         <Appearance />
@@ -646,6 +648,34 @@ function About() {
         </ul>
         <p className="mt-3 text-[11px] text-faint">BarHudking v2 · Made for Bangalore 🍻</p>
       </div>
+    </Section>
+  );
+}
+
+function Bills() {
+  const bills = useLocalBills();
+  return (
+    <Section id="bills" title="Bill splitter" sub="Split by who had veg, non-veg, drinks or soft drinks. Scan the bill or type it in.">
+      <Link to="/split" className="btn-primary w-full">
+        <Icon name="wallet" className="h-4 w-4" /> Split a bill
+      </Link>
+      {bills.length > 0 && (
+        <ul className="mt-3 divide-y divide-line rounded-xl border border-line/70 bg-surface px-4">
+          {bills.slice(0, 5).map((b) => (
+            <li key={b.id}>
+              <Link to={`/split/me/${b.id}`} className="flex items-center justify-between gap-3 py-3">
+                <span className="min-w-0">
+                  <span className="block truncate text-[15px]">{b.title}</span>
+                  <span className="block text-xs text-muted">
+                    {b.people} {b.people === 1 ? "person" : "people"} · {new Date(b.updatedAt).toLocaleDateString("en-IN", { day: "numeric", month: "short" })}
+                  </span>
+                </span>
+                <span className="tabular font-semibold">₹{Math.round(b.total).toLocaleString("en-IN")}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      )}
     </Section>
   );
 }

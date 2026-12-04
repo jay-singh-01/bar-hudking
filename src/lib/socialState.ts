@@ -17,6 +17,17 @@ export interface ChatThread {
   lastText: string;
 }
 
+export interface GroupThread {
+  id: string;
+  name: string;
+  members: string[];
+  admins: string[];
+  createdBy: string;
+  lastAt: number;
+  lastBy: string | null;
+  lastText: string;
+}
+
 export interface SocialState {
   status: AuthStatus;
   email: string | null;
@@ -39,6 +50,8 @@ export interface SocialState {
   seenVersion: number;
   /** One-to-one chats with friends, newest first. */
   chats: ChatThread[];
+  /** Group chats I’m in, newest activity first. */
+  groups: GroupThread[];
   sync: { phase: SyncPhase; lastSyncedAt: number | null; error: string | null };
 }
 
@@ -56,6 +69,7 @@ let state: SocialState = {
   myTips: {},
   seenVersion: 0,
   chats: [],
+  groups: [],
   sync: { phase: firebaseEnabled ? "signed-out" : "disabled", lastSyncedAt: null, error: null },
 };
 const listeners = new Set<() => void>();
@@ -153,6 +167,10 @@ export function hasUnread(p: Party, uid: string | undefined): boolean {
 /** A friend chat whose latest message is from them and newer than when I last looked. */
 export function hasUnreadChat(c: ChatThread, uid: string | undefined): boolean {
   return !!c.lastBy && c.lastBy !== uid && c.lastAt > (seen[`dm:${c.id}`] ?? 0);
+}
+
+export function hasUnreadGroup(g: GroupThread, uid: string | undefined): boolean {
+  return !!g.lastBy && g.lastBy !== uid && g.lastAt > (seen[`grp:${g.id}`] ?? 0);
 }
 
 /** Mark a party chat (party id) or friend chat (`dm:<pairId>`) as read. */

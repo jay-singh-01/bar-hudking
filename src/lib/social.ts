@@ -48,7 +48,7 @@ import {
   type SharedActivity,
   type Tip,
 } from "./partyUtils";
-import { getShareActivity, getSocial, notify, setSocial, setSyncPhase, type ChatThread } from "./socialState";
+import { getShareActivity, getSocial, notify, setSocial, setSyncPhase, type ChatThread, type GroupThread } from "./socialState";
 import { clearUserData, coerceUserData, getUserData, live, mergeUserData, onLocalChange, replaceUserData, setProfileName } from "./store";
 
 const app = initializeApp(firebaseConfig);
@@ -125,6 +125,7 @@ export function start() {
         friendIndex: new Map(),
         myTips: {},
         chats: [],
+        groups: [],
       });
       setSyncPhase({ phase: "signed-out" });
       return;
@@ -182,6 +183,7 @@ function stopListeners() {
 
 function listen(myUid: string, displayName: string | null, photo: string | null) {
   listenChats(myUid);
+  listenGroups(myUid);
   let creating = false;
   unsubs.push(
     onSnapshot(doc(db, "users", myUid), (snap) => {
@@ -536,13 +538,26 @@ export async function setTip(placeId: string, text: string) {
 // Party chat: parties/{id}/comments
 // ---------------------------------------------------------------------------
 
-export interface Comment {
+/** Extra payload on a chat message: a shared place or a group bill. */
+export interface Attachment {
+  kind?: "text" | "place" | "bill";
+  placeId?: string;
+  billId?: string;
+}
+
+export interface Comment extends Attachment {
   id: string;
   uid: string;
   name: string;
   photo: string | null;
   text: string;
   at: number;
+}
+
+function attachment(c: DocumentData): Attachment {
+  if (c.kind === "place" && typeof c.placeId === "string") return { kind: "place", placeId: c.placeId };
+  if (c.kind === "bill" && typeof c.billId === "string") return { kind: "bill", billId: c.billId };
+  return {};
 }
 
 export function listenComments(partyId: string, cb: (c: Comment[]) => void): () => void {
@@ -552,7 +567,7 @@ export function listenComments(partyId: string, cb: (c: Comment[]) => void): () 
       cb(
         snap.docs.map((d) => {
           const c = d.data({ serverTimestamps: "estimate" });
-          return { id: d.id, uid: c.uid, name: c.name ?? "Someone", photo: c.photo ?? null, text: c.text ?? "", at: c.createdAt?.toMillis?.() ?? Date.now() };
+          return { id: d.id, uid: c.uid, name: c.name ?? "Someone", photo: c.photo ?? null, text: c.text ?? "", at: c.createdAt?.toMillis?.() ?? Date.now(), ...attachment(c) };
         }),
       ),
     () => cb([]),
@@ -611,7 +626,9 @@ type PingBody =
   | { kind: "party-new" | "party-update" | "party-cancel" | "rsvp"; partyId: string }
   | { kind: "party-chat"; partyId: string; commentId: string }
   | { kind: "friend-request" | "friend-accept"; otherUid: string }
-  | { kind: "dm"; otherUid: string; messageId: string };
+  | { kind: "dm"; otherUid: string; messageId: string }
+  | { kind: "group-msg"; groupId: string; messageId: string }
+  | { kind: "group-add"; groupId: string; members?: string[] };
 
 export async function ping(body: PingBody): Promise<void> {
   try {
@@ -774,20 +791,20 @@ export function listenDM(otherUid: string, cb: (c: Comment[]) => void): () => vo
         snap.docs.map((d) => {
           const c = d.data({ serverTimestamps: "estimate" });
           const p = c.uid === uid ? getSocial().me : getSocial().friends.find((f) => f.uid === c.uid);
-          return { id: d.id, uid: c.uid, name: p?.name ?? "Friend", photo: p?.photo ?? null, text: c.text ?? "", at: c.createdAt?.toMillis?.() ?? Date.now() };
+          return { id: d.id, uid: c.uid, name: p?.name ?? "Friend", photo: p?.photo ?? null, text: c.text ?? "", at: c.createdAt?.toMillis?.() ?? Date.now(), ...attachment(c) };
         }),
       ),
     () => cb([]),
   );
 }
 
-export async function sendDM(otherUid: string, text: string) {
+export async function sendDM(otherUid: string, text: string, extra: Attachment = {}) {
   const my = me();
   const clean = text.trim().slice(0, 1000);
   if (!clean) return;
   const id = pairId(my, otherUid);
   await setDoc(doc(db, "chats", id), { users: [my, otherUid].sort(), lastAt: serverTimestamp(), lastBy: my, lastText: clean.slice(0, 120) }, { merge: true });
-  const ref = await addDoc(collection(db, "chats", id, "messages"), { uid: my, text: clean, createdAt: serverTimestamp() });
+  const ref = await addDoc(collection(db, "chats", id, "messages"), { uid: my, text: clean, createdAt: serverTimestamp(), ...extra });
   ping({ kind: "dm", otherUid, messageId: ref.id });
 }
 
@@ -828,4 +845,183 @@ export function loadDirectory(force = false): Promise<DirectoryEntry[]> {
       directoryLoading = null;
     });
   return directoryLoading;
+}
+
+// ---------------------------------------------------------------------------
+// Groups: groups/{id} {name, members, admins, createdBy, createdAt, lastAt,
+// lastBy, lastText} with messages/{m} (text, shared places, bills) and
+// bills/{b} (a shared, live-editable bill split; see billSplit.ts).
+// ---------------------------------------------------------------------------
+
+function toGroup(id: string, x: DocumentData): GroupThread {
+  return {
+    id,
+    name: x.name ?? "Group",
+    members: x.members ?? [],
+    admins: x.admins ?? [],
+    createdBy: x.createdBy ?? "",
+    lastAt: x.lastAt?.toMillis?.() ?? x.createdAt?.toMillis?.() ?? 0,
+    lastBy: x.lastBy ?? null,
+    lastText: x.lastText ?? "",
+  };
+}
+
+function listenGroups(myUid: string) {
+  let first = true;
+  unsubs.push(
+    onSnapshot(
+      query(collection(db, "groups"), where("members", "array-contains", myUid)),
+      (snap) => {
+        const groups = snap.docs.map((d) => toGroup(d.id, d.data())).sort((a, b) => b.lastAt - a.lastAt);
+        if (!first) {
+          for (const ch of snap.docChanges()) {
+            const g = toGroup(ch.doc.id, ch.doc.data());
+            if (ch.type === "added" && g.createdBy !== myUid && !g.lastBy) notify(g.name, "You were added to the group", `/group/${g.id}`);
+            else if (ch.type === "modified" && g.lastBy && g.lastBy !== myUid && !location.pathname.startsWith(`/group/${g.id}`)) {
+              const who = getSocial().friends.find((f) => f.uid === g.lastBy)?.name.split(" ")[0] ?? "Someone";
+              notify(g.name, `${who}: ${g.lastText}`, `/group/${g.id}`);
+            }
+          }
+        }
+        first = false;
+        // Make sure everyone in my groups has a name to show.
+        void getProfiles(groups.flatMap((g) => g.members));
+        setSocial({ groups });
+      },
+      () => {},
+    ),
+  );
+}
+
+export async function createGroup(name: string, memberUids: string[]): Promise<string> {
+  const my = me();
+  const members = [...new Set([my, ...memberUids])].slice(0, 50);
+  const ref = await addDoc(collection(db, "groups"), {
+    name: name.trim().slice(0, 50) || "Group",
+    members,
+    admins: [my],
+    createdBy: my,
+    createdAt: serverTimestamp(),
+    lastAt: serverTimestamp(),
+    lastBy: null,
+    lastText: "",
+  });
+  if (members.length > 1) ping({ kind: "group-add", groupId: ref.id });
+  return ref.id;
+}
+
+export async function renameGroup(groupId: string, name: string) {
+  await updateDoc(doc(db, "groups", groupId), { name: name.trim().slice(0, 50) || "Group" });
+}
+
+export async function addGroupMembers(groupId: string, uids: string[]) {
+  const g = getSocial().groups.find((x) => x.id === groupId);
+  if (!g) throw new Error("Group not found");
+  const fresh = uids.filter((u) => !g.members.includes(u));
+  if (!fresh.length) return;
+  await updateDoc(doc(db, "groups", groupId), { members: [...g.members, ...fresh].slice(0, 50) });
+  ping({ kind: "group-add", groupId, members: fresh });
+}
+
+export async function removeGroupMember(groupId: string, uid: string) {
+  const g = getSocial().groups.find((x) => x.id === groupId);
+  if (!g) throw new Error("Group not found");
+  await updateDoc(doc(db, "groups", groupId), { members: g.members.filter((u) => u !== uid), admins: g.admins.filter((u) => u !== uid) });
+}
+
+export async function setGroupAdmin(groupId: string, uid: string, admin: boolean) {
+  const g = getSocial().groups.find((x) => x.id === groupId);
+  if (!g) throw new Error("Group not found");
+  const admins = admin ? [...new Set([...g.admins, uid])] : g.admins.filter((u) => u !== uid);
+  await updateDoc(doc(db, "groups", groupId), { admins });
+}
+
+export async function leaveGroup(groupId: string) {
+  const my = me();
+  const g = getSocial().groups.find((x) => x.id === groupId);
+  if (!g) return;
+  await updateDoc(doc(db, "groups", groupId), { members: g.members.filter((u) => u !== my), admins: g.admins.filter((u) => u !== my) });
+}
+
+/** Creator only: removes the chat and bills, then the group. */
+export async function deleteGroup(groupId: string) {
+  for (const sub of ["messages", "bills"]) {
+    const snap = await getDocs(collection(db, "groups", groupId, sub)).catch(() => null);
+    await Promise.all((snap?.docs ?? []).map((d) => deleteDoc(d.ref).catch(() => {})));
+  }
+  await deleteDoc(doc(db, "groups", groupId));
+}
+
+export function listenGroupMessages(groupId: string, cb: (c: Comment[]) => void): () => void {
+  return onSnapshot(
+    query(collection(db, "groups", groupId, "messages"), orderBy("createdAt", "asc"), limit(300)),
+    (snap) =>
+      cb(
+        snap.docs.map((d) => {
+          const c = d.data({ serverTimestamps: "estimate" });
+          return { id: d.id, uid: c.uid, name: c.name ?? "Someone", photo: c.photo ?? null, text: c.text ?? "", at: c.createdAt?.toMillis?.() ?? Date.now(), ...attachment(c) };
+        }),
+      ),
+    () => cb([]),
+  );
+}
+
+export async function sendGroupMessage(groupId: string, text: string, extra: Attachment = {}) {
+  const my = me();
+  const clean = text.trim().slice(0, 1000);
+  if (!clean) return;
+  const profile = getSocial().me;
+  const ref = await addDoc(collection(db, "groups", groupId, "messages"), {
+    uid: my,
+    name: profile?.name ?? "Someone",
+    photo: profile?.photo ?? null,
+    text: clean,
+    createdAt: serverTimestamp(),
+    ...extra,
+  });
+  await updateDoc(doc(db, "groups", groupId), { lastAt: serverTimestamp(), lastBy: my, lastText: clean.slice(0, 120) }).catch(() => {});
+  ping({ kind: "group-msg", groupId, messageId: ref.id });
+}
+
+export async function deleteGroupMessage(groupId: string, messageId: string) {
+  await deleteDoc(doc(db, "groups", groupId, "messages", messageId));
+}
+
+/** Send a place card to a group or a friend. */
+export async function sharePlace(target: { groupId: string } | { friendUid: string }, place: { id: string; name: string; area: string | null }) {
+  const text = `${place.name}${place.area ? ` · ${place.area}` : ""}`;
+  if ("groupId" in target) await sendGroupMessage(target.groupId, text, { kind: "place", placeId: place.id });
+  else await sendDM(target.friendUid, text, { kind: "place", placeId: place.id });
+}
+
+// Group bills ----------------------------------------------------------------
+
+export function listenBill(groupId: string, billId: string, cb: (json: string | null) => void): () => void {
+  return onSnapshot(
+    doc(db, "groups", groupId, "bills", billId),
+    (snap) => cb(snap.exists() ? ((snap.data().json as string) ?? null) : null),
+    () => cb(null),
+  );
+}
+
+export async function saveBill(groupId: string, bill: { id: string; title: string; createdBy?: string | null }, json: string, total: number) {
+  await setDoc(doc(db, "groups", groupId, "bills", bill.id), {
+    json,
+    title: bill.title.slice(0, 80),
+    total,
+    createdBy: bill.createdBy ?? me(),
+    updatedAt: serverTimestamp(),
+    updatedBy: me(),
+  });
+}
+
+export async function listBills(groupId: string): Promise<{ id: string; title: string; total: number; at: number }[]> {
+  const snap = await getDocs(collection(db, "groups", groupId, "bills"));
+  return snap.docs
+    .map((d) => ({ id: d.id, title: d.get("title") ?? "Bill", total: d.get("total") ?? 0, at: d.get("updatedAt")?.toMillis?.() ?? 0 }))
+    .sort((a, b) => b.at - a.at);
+}
+
+export async function deleteBill(groupId: string, billId: string) {
+  await deleteDoc(doc(db, "groups", groupId, "bills", billId));
 }
