@@ -1,6 +1,5 @@
 import { describe, expect, it } from "vitest";
 import { billSummary, coerceBill, computeSplit, emptyBill, roundToTotal, settle, type Bill, type BillPerson, type Role } from "./billSplit";
-import { guessKind, parseBillText } from "./billScan";
 
 const person = (id: string, roles: Role[], extra: Partial<BillPerson> = {}): BillPerson => ({ id, name: id.toUpperCase(), roles, paid: 0, fixed: null, ...extra });
 
@@ -88,50 +87,5 @@ describe("bill split", () => {
     expect(text).toContain("B → A: ₹500");
     expect(coerceBill(JSON.parse(JSON.stringify(b)))?.people).toHaveLength(2);
     expect(coerceBill({ nope: true })).toBeNull();
-  });
-});
-
-describe("bill scan", () => {
-  it("guesses veg, non-veg, drinks and soft drinks", () => {
-    expect(guessKind("Chicken Tikka")).toBe("nonveg");
-    expect(guessKind("Veg Seekh Kebab")).toBe("veg");
-    expect(guessKind("Paneer Butter Masala")).toBe("veg");
-    expect(guessKind("Kingfisher Pint")).toBe("drinks");
-    expect(guessKind("Virgin Mojito")).toBe("soft");
-    expect(guessKind("Fresh Lime Soda")).toBe("soft");
-    expect(guessKind("Small Fries")).toBe("veg");
-    expect(guessKind("Butter Naan")).toBe("veg");
-    expect(guessKind("Mutton Biryani")).toBe("nonveg");
-    expect(guessKind("Old Monk 60ml")).toBe("drinks");
-    expect(guessKind("Chef's Special")).toBe("shared");
-  });
-
-  it("reads items and the grand total, skipping taxes and headers", () => {
-    const text = [
-      "TOIT BREWPUB",
-      "GSTIN: 29ABCDE1234F1Z5",
-      "Date: 03/12/2026  Table 12",
-      "Item               Qty  Rate   Amount",
-      "Chicken Wings       1   420.00  420.00",
-      "Paneer Tikka        2   350.00  700.00",
-      "Toit Tintin Pint    3   395.00  1,185.00",
-      "Fresh Lime Soda     1   150.00  150.00",
-      "Sub Total                      2,455.00",
-      "CGST 2.5%                         61.38",
-      "SGST 2.5%                         61.38",
-      "Service Charge 10%               245.50",
-      "Round Off                          0.26",
-      "Grand Total               Rs. 2,824.00",
-      "Thank you, visit again!",
-    ].join("\n");
-    const r = parseBillText(text);
-    expect(r.items.map((i) => [i.label, i.amount, i.kind])).toEqual([
-      ["Chicken Wings", 420, "nonveg"],
-      ["Paneer Tikka", 700, "veg"],
-      ["Toit Tintin Pint", 1185, "drinks"],
-      ["Fresh Lime Soda", 150, "soft"],
-    ]);
-    expect(r.itemsTotal).toBe(2455);
-    expect(r.total).toBe(2824);
   });
 });

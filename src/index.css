@@ -333,6 +333,16 @@ body {
   font-weight: 600;
 }
 
+/* iOS Safari zooms the page when a focused field is under 16px; keep text
+   fields at 16px on touch screens so typing never jumps the layout. */
+@media (pointer: coarse) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;

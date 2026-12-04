@@ -29,9 +29,8 @@ budget: everything must stay on free tiers.
 - **Groups & bills**: `groups/{id}` + messages (text / `kind: place|bill`) +
   bills (`{json}` of a `Bill`); GroupPage, GroupSheets, PlaceSheets (pick /
   send a place). `billSplit.ts` (pure: roles → per-kind split, taxes by
-  consumption, fixed shares, largest-remainder rounding, settle-up) and
-  `billScan.ts` (OCR text → items + kinds + grand total) are unit-tested;
-  `ocr.ts` lazy-loads tesseract.js. SplitPage: `/split/me/:id` (localStorage,
+  consumption, fixed shares, largest-remainder rounding, settle-up) is
+  unit-tested (bill photo scanning was tried and removed). SplitPage: `/split/me/:id` (localStorage,
   `bills.ts`) or `/split/:groupId/:id` (live via Firestore).
 - **Push**: `push.ts` subscribes via the PWA service worker (`public/push-sw.js`
   is importScripts-ed by workbox) and stores subs in `users/{uid}/push`.

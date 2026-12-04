@@ -60,8 +60,7 @@ v2:
   veg / non-veg / drinks / soft drinks in any mix; each part of the bill is
   split only among those who had it, taxes and service charge spread by
   consumption, lock anyone to a fixed amount, record who paid and get who-owes-
-  whom. Scan a bill photo (Tesseract.js, on the device) to fill items with
-  guessed kinds. Group bills are shared and update live; others stay on the
+  whom. Group bills are shared and update live; others stay on the
   device.
 - **Alerts**: in-app toasts and a dot on the Parties tab for invites, chat and
   friend requests, plus browser notifications while the app is open.

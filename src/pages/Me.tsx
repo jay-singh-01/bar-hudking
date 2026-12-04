@@ -655,7 +655,7 @@ function About() {
 function Bills() {
   const bills = useLocalBills();
   return (
-    <Section id="bills" title="Bill splitter" sub="Split by who had veg, non-veg, drinks or soft drinks. Scan the bill or type it in.">
+    <Section id="bills" title="Bill splitter" sub="Split by who had veg, non-veg, drinks or soft drinks.">
       <Link to="/split" className="btn-primary w-full">
         <Icon name="wallet" className="h-4 w-4" /> Split a bill
       </Link>

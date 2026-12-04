@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { createPortal } from "react-dom";
 import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
 import EmptyState from "../components/EmptyState";
@@ -20,7 +21,6 @@ import {
   type LineKind,
   type Role,
 } from "../lib/billSplit";
-import { parseBillText } from "../lib/billScan";
 import { deleteLocalBill, getLocalBill, saveLocalBill } from "../lib/bills";
 import { social, useSocial } from "../lib/socialState";
 import { useUserData } from "../lib/store";
@@ -102,14 +102,25 @@ export default function SplitPage() {
   const [missing, setMissing] = useState(false);
   const [newName, setNewName] = useState("");
   const [picking, setPicking] = useState(false);
-  const [scan, setScan] = useState<{ progress: number; label: string } | null>(null);
-  const [undo, setUndo] = useState<Bill | null>(null);
   const [posted, setPosted] = useState(false);
-  const fileInput = useRef<HTMLInputElement>(null);
   const lastEdit = useRef(0);
   const saveTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   const resultRef = useRef<HTMLDivElement>(null);
   const started = useRef(false);
+  // The pinned total hides while typing (keyboard up) and once the split is on screen.
+  const [typing, setTyping] = useState(false);
+  const [resultVisible, setResultVisible] = useState(false);
+  useEffect(() => {
+    const isField = (t: EventTarget | null) => t instanceof HTMLElement && /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName);
+    const onIn = (e: FocusEvent) => isField(e.target) && setTyping(true);
+    const onOut = (e: FocusEvent) => isField(e.target) && setTyping(false);
+    document.addEventListener("focusin", onIn);
+    document.addEventListener("focusout", onOut);
+    return () => {
+      document.removeEventListener("focusin", onIn);
+      document.removeEventListener("focusout", onOut);
+    };
+  }, []);
 
   // --- Load or start a bill -------------------------------------------------
   useEffect(() => {
@@ -179,6 +190,14 @@ export default function SplitPage() {
   }, [billId, isGroup, groupId, status]);
 
   const result = useMemo(() => (bill ? computeSplit(bill) : null), [bill]);
+  const hasBill = !!bill;
+  useEffect(() => {
+    const el = resultRef.current;
+    if (!el || typeof IntersectionObserver === "undefined") return;
+    const io = new IntersectionObserver(([entry]) => setResultVisible(entry.isIntersecting), { rootMargin: "0px 0px -120px 0px" });
+    io.observe(el);
+    return () => io.disconnect();
+  }, [hasBill]);
 
   // --- Edits ------------------------------------------------------------------
   function update(fn: (b: Bill) => Bill) {
@@ -215,31 +234,6 @@ export default function SplitPage() {
     if (!clean) return;
     update((b) => ({ ...b, people: [...b.people, { id: newId(), name: clean, uid: uid ?? null, roles: [], paid: 0, fixed: null }] }));
   };
-
-  async function onScan(file: File) {
-    if (!bill) return;
-    setScan({ progress: 0, label: "Preparing photo" });
-    try {
-      const { readBillImage } = await import("../lib/ocr");
-      const text = await readBillImage(file, (progress, label) => setScan({ progress, label }));
-      const found = parseBillText(text);
-      if (!found.items.length && !found.total) {
-        toast("Couldn't read any amounts — try a straighter, closer photo, or type them in");
-        return;
-      }
-      setUndo(bill);
-      update((b) => ({
-        ...b,
-        lines: [...b.lines.filter((l) => l.amount > 0), ...found.items.map((i) => ({ id: newId(), label: i.label, amount: i.amount, kind: i.kind }))],
-        total: found.total ?? b.total,
-      }));
-      toast(`Found ${found.items.length} item${found.items.length === 1 ? "" : "s"}${found.total ? ` and a total of ${inr(found.total)}` : ""} — check the kinds`);
-    } catch (e) {
-      toast(`Scan failed: ${(e as Error).message}`);
-    } finally {
-      setScan(null);
-    }
-  }
 
   // --- Render -------------------------------------------------------------------
   if (isGroup && status === "signed-in" && !group && me) {
@@ -380,50 +374,8 @@ export default function SplitPage() {
         <Section
           step={2}
           title="What's on the bill"
-          hint="Type totals per kind, or scan the bill and check each item."
-          right={
-            <button className="btn-primary shrink-0 px-3.5 py-2 text-[13px]" disabled={!!scan} onClick={() => fileInput.current?.click()}>
-              <Icon name="image" className="h-4 w-4" /> Scan bill
-            </button>
-          }
+          hint="Type the total for each kind. Add items for things only some people had."
         >
-          <input
-            ref={fileInput}
-            type="file"
-            accept="image/*"
-            capture="environment"
-            className="hidden"
-            onChange={(e) => {
-              const f = e.target.files?.[0];
-              e.target.value = "";
-              if (f) void onScan(f);
-            }}
-          />
-          {scan && (
-            <div className="card mb-3 p-4">
-              <p className="text-sm">{scan.label}…</p>
-              <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-surface-2">
-                <div className="h-full rounded-full bg-brand transition-[width] duration-300" style={{ width: `${Math.round(scan.progress * 100)}%` }} />
-              </div>
-              <p className="mt-2 text-[11px] text-faint">Read on your phone — the photo isn't uploaded anywhere.</p>
-            </div>
-          )}
-          {undo && !scan && (
-            <div className="mb-3 flex items-center justify-between rounded-xl border border-dashed border-brand/50 px-3 py-2 text-xs">
-              <span>Scanned items added. Check each one's kind.</span>
-              <button
-                className="font-medium text-brand underline"
-                onClick={() => {
-                  const prev = undo;
-                  setUndo(null);
-                  update(() => prev);
-                }}
-              >
-                Undo
-              </button>
-            </div>
-          )}
-
           <div className="space-y-3">
             {KIND_ORDER.map((kind) => {
               const lines = linesByKind.get(kind)!;
@@ -448,23 +400,12 @@ export default function SplitPage() {
                           <input
                             value={l.label}
                             onChange={(e) => setLine(l.id, { label: e.target.value.slice(0, 60) })}
-                            className="input min-w-0 flex-1 py-2.5 text-sm"
+                            placeholder={KIND_META[kind].line}
+                            className="input min-w-0 flex-1 py-2.5"
                             aria-label="Item"
                           />
-                          <Money value={l.amount || null} onChange={(n) => setLine(l.id, { amount: n ?? 0 })} className="w-28" label={`${l.label} amount`} />
-                          <select
-                            value={l.kind}
-                            onChange={(e) => setLine(l.id, { kind: e.target.value as LineKind, people: e.target.value === "custom" ? [] : undefined })}
-                            className="input w-auto px-2 py-2.5 text-xs"
-                            aria-label="Kind"
-                          >
-                            {KIND_ORDER.map((k) => (
-                              <option key={k} value={k}>
-                                {KIND_META[k].person}
-                              </option>
-                            ))}
-                          </select>
-                          <button className="p-1 text-faint" aria-label="Remove line" onClick={() => update((b) => ({ ...b, lines: b.lines.filter((x) => x.id !== l.id) }))}>
+                          <Money value={l.amount || null} onChange={(n) => setLine(l.id, { amount: n ?? 0 })} className="w-[7.5rem] shrink-0" label={`${l.label} amount`} />
+                          <button className="-mr-1 shrink-0 p-1.5 text-faint" aria-label="Remove line" onClick={() => update((b) => ({ ...b, lines: b.lines.filter((x) => x.id !== l.id) }))}>
                             <Icon name="x" className="h-4 w-4" />
                           </button>
                         </div>
@@ -604,7 +545,7 @@ export default function SplitPage() {
                           className="h-5 w-5 accent-[var(--brand)]"
                         />
                         <span className={`flex-1 text-[15px] ${done ? "text-muted line-through" : ""}`}>
-                          <strong className="font-semibold">{nameOf(t.from)}</strong> pays <strong className="font-semibold">{nameOf(t.to)}</strong>
+                          <strong className="font-semibold">{nameOf(t.from).split(" ")[0]}</strong> pays <strong className="font-semibold">{nameOf(t.to).split(" ")[0]}</strong>
                         </span>
                         <span className={`font-display tabular text-lg font-semibold ${done ? "text-muted line-through" : ""}`}>{inr(t.amount)}</span>
                       </label>
@@ -664,10 +605,17 @@ export default function SplitPage() {
         </div>
       </div>
 
-      {/* Sticky total */}
-      <div className="pointer-events-none fixed inset-x-0 z-30 mx-auto max-w-lg px-4" style={{ bottom: "calc(4.5rem + env(safe-area-inset-bottom))" }}>
+      {/* Sticky total. Portaled to <body>: the page-transition wrapper is
+          transformed, which would pin a fixed element to the page instead of the screen. */}
+      {createPortal(
+      <div
+        className={`pointer-events-none fixed inset-x-0 z-30 mx-auto max-w-lg px-4 transition-[opacity,transform] duration-300 ${typing || resultVisible ? "translate-y-4 opacity-0" : ""}`}
+        style={{ bottom: "calc(4.75rem + env(safe-area-inset-bottom))" }}
+        aria-hidden={typing || resultVisible}
+      >
         <button
-          className="glass pointer-events-auto flex w-full items-center justify-between rounded-2xl border border-line px-4 py-3 shadow-lg"
+          className={`glass flex w-full items-center justify-between rounded-2xl border border-line px-4 py-3 shadow-lg ${typing || resultVisible ? "" : "pointer-events-auto"}`}
+          tabIndex={typing || resultVisible ? -1 : 0}
           onClick={() => resultRef.current?.scrollIntoView({ behavior: "smooth" })}
         >
           <span className="text-sm">
@@ -678,7 +626,9 @@ export default function SplitPage() {
             See the split <Icon name="chevronDown" className="h-4 w-4" />
           </span>
         </button>
-      </div>
+      </div>,
+        document.body,
+      )}
 
       {picking && (
         <PickPlaceSheet
