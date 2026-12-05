@@ -26,6 +26,15 @@ budget: everything must stay on free tiers.
   Friend chat: `chats/{a_b}` + messages (FriendChat page, `/chat/:uid`), both
   chats use `ChatBox`. Admin (`/admin`, owner email in `admin.ts` + rules)
   reads `accounts/{uid}` (written on sign-in), all parties and friendships.
+- **Polls** (groups): `groups/{id}/polls/{p}` + a `kind: poll` message; `Polls.tsx`
+  (CreatePollSheet, live PollCard via ChatBox `renderAttachment`). Members may
+  only set `votes.<own uid>`; the creator can close.
+- **Chat UI**: friend/group chats are full-screen (`isChatRoute` hides the nav;
+  page is `h-[100dvh]` flex, composer pinned). ChatBox groups messages, day
+  separators, scrolls its own list (never the page).
+- **Motion** (subtle, off under reduced motion): direction-aware page
+  transitions in App (`navTabs.ts`), `Segmented` gliding tabs, nav icon pop,
+  press feedback on chips/buttons/card links.
 - **Chat messages are permanent** (party, friend and group): no delete in the
   UI, `allow delete: if false` in the rules.
 - **Groups & bills**: `groups/{id}` + messages (text / `kind: place|bill`) +

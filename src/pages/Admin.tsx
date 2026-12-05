@@ -3,6 +3,7 @@ import { Link, Navigate } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
 import Avatar from "../components/Avatar";
 import Icon from "../components/Icon";
+import Segmented from "../components/Segmented";
 import { useIsAdmin } from "../lib/admin";
 import { social, useSocial } from "../lib/socialState";
 import { dayKey, formatDayLabel, formatTime, rsvpCounts, type Party } from "../lib/partyUtils";
@@ -154,18 +155,15 @@ export default function Admin() {
               ))}
             </div>
 
-            <div className="mt-4 grid grid-cols-2 rounded-full border border-line p-1 text-sm font-medium" role="tablist">
-              {(["people", "plans"] as const).map((t) => (
-                <button
-                  key={t}
-                  role="tab"
-                  aria-selected={tab === t}
-                  onClick={() => setTab(t)}
-                  className={`rounded-full py-2 capitalize transition-colors ${tab === t ? "bg-ink text-bg" : "text-muted"}`}
-                >
-                  {t === "people" ? `People · ${people.length}` : `Plans · ${data.parties.length}`}
-                </button>
-              ))}
+            <div className="mt-4">
+              <Segmented
+                value={tab}
+                onChange={setTab}
+                options={[
+                  { id: "people", label: `People · ${people.length}` },
+                  { id: "plans", label: `Plans · ${data.parties.length}` },
+                ]}
+              />
             </div>
 
             {tab === "people" ? (

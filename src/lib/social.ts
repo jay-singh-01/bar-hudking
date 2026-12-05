@@ -538,9 +538,10 @@ export async function setTip(placeId: string, text: string) {
 
 /** Extra payload on a chat message: a shared place or a group bill. */
 export interface Attachment {
-  kind?: "text" | "place" | "bill";
+  kind?: "text" | "place" | "bill" | "poll";
   placeId?: string;
   billId?: string;
+  pollId?: string;
 }
 
 export interface Comment extends Attachment {
@@ -555,6 +556,7 @@ export interface Comment extends Attachment {
 function attachment(c: DocumentData): Attachment {
   if (c.kind === "place" && typeof c.placeId === "string") return { kind: "place", placeId: c.placeId };
   if (c.kind === "bill" && typeof c.billId === "string") return { kind: "bill", billId: c.billId };
+  if (c.kind === "poll" && typeof c.pollId === "string") return { kind: "poll", pollId: c.pollId };
   return {};
 }
 
@@ -1017,4 +1019,73 @@ export async function listBills(groupId: string): Promise<{ id: string; title: s
 
 export async function deleteBill(groupId: string, billId: string) {
   await deleteDoc(doc(db, "groups", groupId, "bills", billId));
+}
+
+// Group polls: groups/{id}/polls/{pollId} {question, options, votes: {uid: optionIds}, multi, createdBy, createdAt, closed}
+
+export interface PollOption {
+  id: string;
+  text: string;
+  placeId?: string | null;
+}
+
+export interface Poll {
+  id: string;
+  question: string;
+  options: PollOption[];
+  votes: Record<string, string[]>;
+  multi: boolean;
+  createdBy: string;
+  createdAt: number;
+  closed: boolean;
+}
+
+function toPoll(id: string, x: DocumentData): Poll {
+  return {
+    id,
+    question: x.question ?? "",
+    options: (x.options ?? []).map((o: DocumentData) => ({ id: String(o.id), text: String(o.text ?? ""), placeId: o.placeId ?? null })),
+    votes: x.votes ?? {},
+    multi: !!x.multi,
+    createdBy: x.createdBy ?? "",
+    createdAt: x.createdAt?.toMillis?.() ?? Date.now(),
+    closed: !!x.closed,
+  };
+}
+
+export async function createPoll(groupId: string, question: string, options: { text: string; placeId?: string | null }[], multi: boolean) {
+  const my = me();
+  const clean = options
+    .map((o, i) => ({ id: String(i + 1), text: o.text.trim().slice(0, 80), placeId: o.placeId ?? null }))
+    .filter((o) => o.text)
+    .slice(0, 10);
+  if (clean.length < 2) throw new Error("Add at least two options");
+  const q = question.trim().slice(0, 140) || "Quick poll";
+  const ref = await addDoc(collection(db, "groups", groupId, "polls"), {
+    question: q,
+    options: clean,
+    votes: {},
+    multi,
+    createdBy: my,
+    createdAt: serverTimestamp(),
+    closed: false,
+  });
+  await sendGroupMessage(groupId, q, { kind: "poll", pollId: ref.id });
+}
+
+export function listenPoll(groupId: string, pollId: string, cb: (p: Poll | null) => void): () => void {
+  return onSnapshot(
+    doc(db, "groups", groupId, "polls", pollId),
+    (snap) => cb(snap.exists() ? toPoll(snap.id, snap.data({ serverTimestamps: "estimate" })) : null),
+    () => cb(null),
+  );
+}
+
+/** Set my answer(s); an empty list takes my vote back. */
+export async function votePoll(groupId: string, pollId: string, optionIds: string[]) {
+  await updateDoc(doc(db, "groups", groupId, "polls", pollId), { [`votes.${me()}`]: optionIds.slice(0, 10) });
+}
+
+export async function closePoll(groupId: string, pollId: string) {
+  await updateDoc(doc(db, "groups", groupId, "polls", pollId), { closed: true });
 }

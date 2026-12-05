@@ -7,6 +7,7 @@ import Avatar, { AvatarStack, GoogleButton } from "../components/Avatar";
 import CreatePartySheet from "../components/CreatePartySheet";
 import { firebaseEnabled } from "../lib/firebase";
 import PushCard from "../components/PushCard";
+import Segmented from "../components/Segmented";
 import PeopleSearch from "../components/PeopleSearch";
 import { CreateGroupSheet } from "../components/GroupSheets";
 import { hasUnread, hasUnreadChat, hasUnreadGroup, setShareActivity, social, useShareActivity, useSocial } from "../lib/socialState";
@@ -93,23 +94,31 @@ export default function Parties() {
       ) : (
         <>
           <div className="px-4 pt-3">
-            <div className="grid grid-cols-3 rounded-full border border-line p-1 text-sm font-medium" role="tablist">
-              {(["parties", "groups", "friends"] as const).map((t) => (
-                <button
-                  key={t}
-                  role="tab"
-                  aria-selected={tab === t}
-                  onClick={() => setParams(t === "parties" ? {} : { tab: t }, { replace: true })}
-                  className={`relative rounded-full py-2 capitalize transition-colors ${tab === t ? "bg-ink text-bg" : "text-muted"}`}
-                >
-                  {t === "parties" ? "Plans" : t}
-                  {t === "groups" && unreadGroups > 0 && <span className="ml-1.5 inline-block h-2 w-2 rounded-full bg-brand-2 align-middle" aria-label="Unread" />}
-                  {t === "friends" && incoming > 0 && (
-                    <span className="tabular ml-1.5 rounded-full bg-brand-2 px-1.5 text-[10px] leading-4 text-white">{incoming}</span>
-                  )}
-                </button>
-              ))}
-            </div>
+            <Segmented
+              value={tab}
+              onChange={(t) => setParams(t === "parties" ? {} : { tab: t }, { replace: true })}
+              options={[
+                { id: "parties", label: "Plans" },
+                {
+                  id: "groups",
+                  label: (
+                    <>
+                      Groups
+                      {unreadGroups > 0 && <span className="ml-1.5 inline-block h-2 w-2 rounded-full bg-brand-2 align-middle" aria-label="Unread" />}
+                    </>
+                  ),
+                },
+                {
+                  id: "friends",
+                  label: (
+                    <>
+                      Friends
+                      {incoming > 0 && <span className="tabular ml-1.5 rounded-full bg-brand-2 px-1.5 text-[10px] leading-4 text-white">{incoming}</span>}
+                    </>
+                  ),
+                },
+              ]}
+            />
           </div>
           {tab === "parties" ? <PartiesTab onCreate={(day) => setCreating({ day })} /> : tab === "groups" ? <GroupsTab /> : <FriendsTab me={me!} />}
         </>
@@ -321,18 +330,14 @@ function PartyCard({ party: p, uid }: { party: Party; uid: string }) {
 export function RsvpButtons({ party, uid, compact }: { party: Party; uid: string; compact?: boolean }) {
   const current = party.rsvps[uid] ?? (party.hostUid === uid ? "going" : null);
   return (
-    <div className={`grid grid-cols-3 gap-2 ${compact ? "mt-3" : ""}`} role="radiogroup" aria-label="Your RSVP">
-      {(Object.keys(RSVP_LABEL) as Rsvp[]).map((r) => (
-        <button
-          key={r}
-          role="radio"
-          aria-checked={current === r}
-          onClick={() => run(async () => (await social()).setRsvp(party.id, r))}
-          className={`rounded-full border py-2 text-[13px] font-medium transition ${current === r ? "rsvp-pop border-ink bg-ink text-bg" : "border-line"}`}
-        >
-          {RSVP_LABEL[r]}
-        </button>
-      ))}
+    <div className={compact ? "mt-3" : ""}>
+      <Segmented
+        role="radiogroup"
+        label="Your RSVP"
+        value={current}
+        onChange={(r) => run(async () => (await social()).setRsvp(party.id, r))}
+        options={(Object.keys(RSVP_LABEL) as Rsvp[]).map((r) => ({ id: r, label: RSVP_LABEL[r] }))}
+      />
     </div>
   );
 }

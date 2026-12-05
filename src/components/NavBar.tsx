@@ -1,6 +1,7 @@
 import { NavLink, useLocation } from "react-router-dom";
 import Icon, { type IconName } from "./Icon";
 import { live, useUserData } from "../lib/store";
+import { isChatRoute, tabIndex } from "../lib/navTabs";
 import { hasUnread, hasUnreadChat, hasUnreadGroup, useSocial } from "../lib/socialState";
 import { needsReply } from "../lib/partyUtils";
 
@@ -12,19 +13,13 @@ const links: { to: string; label: string; icon: IconName; end?: boolean }[] = [
   { to: "/me", label: "Me", icon: "user" },
 ];
 
-function activeIndex(pathname: string) {
-  if (pathname.startsWith("/map")) return 1;
-  if (pathname.startsWith("/parties") || pathname.startsWith("/party") || pathname.startsWith("/add/") || pathname.startsWith("/friend") || pathname.startsWith("/chat/") || pathname.startsWith("/group/") || pathname.startsWith("/split")) return 2;
-  if (pathname.startsWith("/saved") || pathname.startsWith("/lists") || pathname.startsWith("/plans")) return 3;
-  if (pathname.startsWith("/me")) return 4;
-  if (pathname === "/" || pathname.startsWith("/collection")) return 0;
-  return -1;
-}
-
 export default function NavBar() {
   const favCount = useUserData((d) => live(d.favorites).length);
-  const active = activeIndex(useLocation().pathname);
+  const pathname = useLocation().pathname;
+  const active = tabIndex(pathname);
   const invites = useSocial((s) => s.incoming.length + s.parties.filter((p) => s.me && (needsReply(p, s.me.uid) || hasUnread(p, s.me.uid))).length + s.chats.filter((c) => hasUnreadChat(c, s.me?.uid)).length + s.groups.filter((g) => hasUnreadGroup(g, s.me?.uid)).length);
+
+  if (isChatRoute(pathname)) return null;
 
   return (
     <nav className="glass fixed inset-x-0 bottom-0 z-40 border-t border-line" style={{ paddingBottom: "env(safe-area-inset-bottom)" }}>
@@ -46,7 +41,10 @@ export default function NavBar() {
                 active === i ? "text-ink" : "text-faint"
               }`}
             >
-              <Icon name={icon} className="h-[21px] w-[21px]" strokeWidth={active === i ? 2 : 1.6} filled={active === i && icon === "heart"} />
+              {/* Re-keyed when it becomes active, so the icon gives one soft pop. */}
+              <span key={active === i ? "on" : "off"} className={active === i ? "nav-pop" : ""}>
+                <Icon name={icon} className="h-[21px] w-[21px]" strokeWidth={active === i ? 2 : 1.6} filled={active === i && icon === "heart"} />
+              </span>
               {label}
               {to === "/parties" && invites > 0 && active !== i && (
                 <span className="absolute top-2 left-1/2 ml-2 h-2 w-2 rounded-full bg-brand-2" aria-label={`${invites} waiting`} />

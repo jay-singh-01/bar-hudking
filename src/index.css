@@ -27,6 +27,8 @@
   --animate-pop: pop 0.35s cubic-bezier(0.3, 1.6, 0.5, 1) both;
   --animate-shimmer: shimmer 1.4s linear infinite;
   --animate-page-in: page-in 0.32s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-page-forward: page-forward 0.34s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-page-back: page-back 0.34s cubic-bezier(0.2, 0.8, 0.2, 1) both;
   --animate-sheet-down: sheet-down 0.24s cubic-bezier(0.4, 0, 1, 1) both;
   --animate-fade-in: fade-in 0.25s ease both;
   --animate-fade-out: fade-out 0.24s ease both;
@@ -47,6 +49,15 @@
   }
   @keyframes page-in {
     from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: none; }
+  }
+  /* Going deeper slides in a touch from the right; going back, from the left. */
+  @keyframes page-forward {
+    from { opacity: 0; transform: translateX(18px); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes page-back {
+    from { opacity: 0; transform: translateX(-18px); }
     to { opacity: 1; transform: none; }
   }
   @keyframes sheet-down {
@@ -148,7 +159,7 @@ body {
 }
 
 @utility chip {
-  @apply inline-flex shrink-0 items-center gap-1.5 rounded-full border border-line px-3 py-1.5 text-[13px] font-medium whitespace-nowrap text-ink/85 transition-colors active:scale-[0.97];
+  @apply inline-flex shrink-0 items-center gap-1.5 rounded-full border border-line px-3 py-1.5 text-[13px] font-medium whitespace-nowrap text-ink/85 transition-[color,background-color,border-color,transform] duration-200 active:scale-[0.95];
 }
 /* Selected chips invert (ink on paper / paper on ink) rather than glowing. */
 @utility chip-on {
@@ -171,6 +182,10 @@ body {
 
 @utility card {
   @apply rounded-2xl border border-line bg-surface;
+}
+/* A gentle press for anything tappable that isn't a button (card links, rows). */
+@utility press {
+  @apply transition-transform duration-150 ease-out active:scale-[0.985];
 }
 
 @utility skeleton {
@@ -331,6 +346,43 @@ body {
   color: white;
   font-size: 13px;
   font-weight: 600;
+}
+
+/* No grey flash on tap (Android/iOS); our own press states replace it. */
+a,
+button,
+[role="tab"],
+label {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Tappable cards sink a hair when pressed. */
+a.card,
+button.card {
+  transition: transform 0.15s ease-out, background-color 0.2s;
+}
+a.card:active,
+button.card:active {
+  transform: scale(0.985);
+}
+
+/* Bottom nav: the newly selected icon gives one small, soft pop. */
+.nav-pop {
+  animation: nav-pop 0.42s cubic-bezier(0.3, 1.5, 0.5, 1);
+}
+@keyframes nav-pop {
+  0% { transform: scale(0.82); }
+  55% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+
+/* Chat: a new message rises into place. */
+.msg-in {
+  animation: msg-in 0.28s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+@keyframes msg-in {
+  from { opacity: 0; transform: translateY(8px) scale(0.98); }
+  to { opacity: 1; transform: none; }
 }
 
 /* iOS Safari zooms the page when a focused field is under 16px; keep text

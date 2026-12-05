@@ -8,6 +8,7 @@ import ChatBox from "../components/ChatBox";
 import CreatePartySheet from "../components/CreatePartySheet";
 import { PickPlaceSheet } from "../components/PlaceSheets";
 import { GroupInfoSheet } from "../components/GroupSheets";
+import { CreatePollSheet, PollCard } from "../components/Polls";
 import { social, useSocial } from "../lib/socialState";
 import type { Profile } from "../lib/partyUtils";
 import { toast } from "../lib/toast";
@@ -20,7 +21,7 @@ export default function GroupPage() {
   const me = useSocial((s) => s.me);
   const group = useSocial((s) => s.groups.find((g) => g.id === id) ?? null);
   const [people, setPeople] = useState<Map<string, Profile>>(new Map());
-  const [sheet, setSheet] = useState<"info" | "place" | "plan" | null>(null);
+  const [sheet, setSheet] = useState<"info" | "place" | "plan" | "poll" | null>(null);
   const memberKey = group?.members.join(",") ?? "";
 
   useEffect(() => {
@@ -44,7 +45,7 @@ export default function GroupPage() {
   const chip = "chip shrink-0 gap-1.5 text-xs";
 
   return (
-    <div className="pb-nav">
+    <div className="flex h-[100dvh] flex-col">
       <PageHeader
         title={group.name}
         subtitle={`${group.members.length} people · tap for info`}
@@ -55,19 +56,22 @@ export default function GroupPage() {
           </button>
         }
       />
-      <div className="px-4 pt-4">
-        <ChatBox
+      <ChatBox
           uid={me.uid}
           seenKey={`grp:${group.id}`}
           subscribe={(m, cb) => m.listenGroupMessages(group.id, cb)}
           send={(m, text) => m.sendGroupMessage(group.id, text)}
           billHref={(bid) => `/split/${group.id}/${bid}`}
+          renderAttachment={(c) => (c.kind === "poll" && c.pollId ? <PollCard groupId={group.id} pollId={c.pollId} uid={me.uid} people={people} fallback={c.text} /> : null)}
           full
           empty={`Say hi to ${group.name}. Share a place, plan a night, split the bill.`}
           toolbar={
             <>
               <button className={chip} onClick={() => setSheet("place")}>
                 <Icon name="pin" className="h-3.5 w-3.5" /> Share a place
+              </button>
+              <button className={chip} onClick={() => setSheet("poll")}>
+                <Icon name="vote" className="h-3.5 w-3.5" /> Poll
               </button>
               <button className={chip} onClick={() => navigate(`/split/${group.id}/new`)}>
                 <Icon name="wallet" className="h-3.5 w-3.5" /> Split a bill
@@ -77,8 +81,8 @@ export default function GroupPage() {
               </button>
             </>
           }
-        />
-      </div>
+      />
+      {sheet === "poll" && <CreatePollSheet groupId={group.id} onClose={() => setSheet(null)} />}
       {sheet === "info" && <GroupInfoSheet group={group} people={people} onClose={() => setSheet(null)} />}
       {sheet === "place" && (
         <PickPlaceSheet

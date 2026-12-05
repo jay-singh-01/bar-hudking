@@ -27,7 +27,7 @@ export default function FriendChat() {
   }
 
   return (
-    <div className="pb-nav">
+    <div className="flex h-[100dvh] flex-col">
       <PageHeader
         title={friend.name}
         subtitle={friend.handle ? `@${friend.handle}` : undefined}
@@ -38,8 +38,7 @@ export default function FriendChat() {
           </Link>
         }
       />
-      <div className="px-4 pt-4">
-        <ChatBox
+      <ChatBox
           uid={me.uid}
           seenKey={`dm:${pairId(me.uid, friend.uid)}`}
           subscribe={(m, cb) => m.listenDM(friend.uid, cb)}
@@ -48,8 +47,7 @@ export default function FriendChat() {
           names={false}
           full
           empty={`Say hi to ${friend.name.split(" ")[0]}. Plan something, share a place, sort out the night.`}
-        />
-      </div>
+      />
     </div>
   );
 }

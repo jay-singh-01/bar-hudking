@@ -17,6 +17,7 @@ rules_version = '2';
 // accounts/{uid}              admin directory {email, name, photo, createdAt, lastSeenAt, installed, platform, pushOn}
 // groups/{id}                {name, members, admins, createdBy, createdAt, lastAt, lastBy, lastText}
 //   messages/{m}              {uid, name, photo, text, createdAt, kind?: 'place'|'bill', placeId?, billId?}
+//   polls/{p}                 {question, options:[{id,text,placeId}], votes:{uid:[optionId]}, multi, createdBy, createdAt, closed}
 //   bills/{b}                 shared bill split {json, title, total, createdBy, updatedAt, updatedBy}
 // chats/{a_b}                 friend chat {users:[a,b] sorted, lastAt, lastBy, lastText}; messages/{m} {uid, text, createdAt}
 service cloud.firestore {
@@ -200,6 +201,34 @@ service cloud.firestore {
           && request.resource.data.text.size() <= 1000;
         allow delete: if false; // permanent
         allow update: if false;
+      }
+
+      match /polls/{pollId} {
+        allow read: if signedIn() && request.auth.uid in groupData().members;
+        allow create: if signedIn()
+          && request.auth.uid in groupData().members
+          && request.resource.data.createdBy == request.auth.uid
+          && request.resource.data.question is string
+          && request.resource.data.question.size() > 0
+          && request.resource.data.question.size() <= 140
+          && request.resource.data.options is list
+          && request.resource.data.options.size() >= 2
+          && request.resource.data.options.size() <= 10
+          && request.resource.data.votes.size() == 0
+          && request.resource.data.closed == false;
+        allow update: if signedIn() && request.auth.uid in groupData().members && (
+          // Anyone in the group: set only their own answer, while the poll is open.
+          (resource.data.closed == false
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['votes'])
+            && request.resource.data.votes.diff(resource.data.votes).affectedKeys().hasOnly([request.auth.uid])
+            && request.resource.data.votes[request.auth.uid] is list
+            && request.resource.data.votes[request.auth.uid].size() <= 10)
+          // The creator: close it.
+          || (resource.data.createdBy == request.auth.uid
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['closed'])
+            && request.resource.data.closed == true)
+        );
+        allow delete: if false;
       }
 
       match /bills/{billId} {

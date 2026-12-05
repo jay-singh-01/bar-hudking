@@ -185,7 +185,7 @@ async function plan(store: Store, caller: string, b: Body): Promise<{ to: string
     const m = await store.get(`groups/${b.groupId}/messages/${b.messageId}`);
     if (!m || m.uid !== caller) throw new HttpError(403, "Not your message");
     const who = (str(m.name) || "Someone").split(" ")[0];
-    const body = m.kind === "place" ? `${who} shared ${str(m.text)}` : m.kind === "bill" ? `${who} added a bill: ${str(m.text)}` : `${who}: ${clip(str(m.text), 120)}`;
+    const body = m.kind === "poll" ? `${who} started a poll: ${clip(str(m.text), 100)}` : m.kind === "place" ? `${who} shared ${str(m.text)}` : m.kind === "bill" ? `${who} added a bill: ${str(m.text)}` : `${who}: ${clip(str(m.text), 120)}`;
     return { to: others, push: { title: name, body, url, tag: `group-${b.groupId}` } };
   }
 
