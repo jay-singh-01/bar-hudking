@@ -113,7 +113,8 @@ service cloud.firestore {
           && request.resource.data.text is string
           && request.resource.data.text.size() > 0
           && request.resource.data.text.size() <= 500;
-        allow delete: if signedIn() && (resource.data.uid == request.auth.uid || party().hostUid == request.auth.uid);
+        // Chat messages are permanent: nobody can delete them.
+        allow delete: if false;
         allow update: if false;
       }
     }
@@ -148,7 +149,7 @@ service cloud.firestore {
           && request.resource.data.text is string
           && request.resource.data.text.size() > 0
           && request.resource.data.text.size() <= 1000;
-        allow delete: if member() && resource.data.uid == request.auth.uid;
+        allow delete: if false; // permanent
         allow update: if false;
       }
     }
@@ -197,7 +198,7 @@ service cloud.firestore {
           && request.resource.data.text is string
           && request.resource.data.text.size() > 0
           && request.resource.data.text.size() <= 1000;
-        allow delete: if signedIn() && (resource.data.uid == request.auth.uid || request.auth.uid in groupData().admins);
+        allow delete: if false; // permanent
         allow update: if false;
       }
 

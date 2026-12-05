@@ -40,7 +40,6 @@ export default function GroupPage() {
     );
   }
 
-  const isAdmin = group.admins.includes(me.uid);
   const members = group.members.map((u) => people.get(u)).filter((p): p is Profile => !!p);
   const chip = "chip shrink-0 gap-1.5 text-xs";
 
@@ -62,8 +61,6 @@ export default function GroupPage() {
           seenKey={`grp:${group.id}`}
           subscribe={(m, cb) => m.listenGroupMessages(group.id, cb)}
           send={(m, text) => m.sendGroupMessage(group.id, text)}
-          remove={(m, mid) => m.deleteGroupMessage(group.id, mid)}
-          canDelete={(c) => c.uid === me.uid || isAdmin}
           billHref={(bid) => `/split/${group.id}/${bid}`}
           full
           empty={`Say hi to ${group.name}. Share a place, plan a night, split the bill.`}

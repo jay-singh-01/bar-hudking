@@ -280,7 +280,14 @@ export default function SplitPage() {
             <span className="text-sm text-muted">
               {bill.people.length} {bill.people.length === 1 ? "person" : "people"}
             </span>
-            <span className="font-display tabular text-3xl font-semibold">{inr(result.total)}</span>
+            <span className="text-right">
+              <span className="font-display tabular block text-3xl font-semibold">{inr(result.total)}</span>
+              {result.discount > 0 && (
+                <span className="tabular block text-xs text-muted">
+                  Bill <span className="line-through">{inr(result.billAmount)}</span> · {inr(result.discount)} off
+                </span>
+              )}
+            </span>
           </div>
         </div>
 
@@ -456,20 +463,42 @@ export default function SplitPage() {
             </div>
             <div className="mt-3 flex items-center justify-between gap-3">
               <span className="text-sm">
-                Bill total
-                <span className="block text-[11px] text-muted">With GST, service charge, discounts</span>
+                Bill amount
+                <span className="block text-[11px] text-muted">The total printed on the bill, with GST & service</span>
               </span>
               <Money
                 value={bill.total}
                 onChange={(n) => update((b) => ({ ...b, total: n }))}
                 placeholder={result.subtotal ? String(Math.round(result.subtotal)) : "0"}
-                className="w-36"
-                label="Bill total"
+                className="w-36 shrink-0"
+                label="Bill amount"
               />
             </div>
-            {Math.abs(result.extras) >= 1 && result.subtotal > 0 && (
-              <p className="mt-2 text-xs text-muted">
-                {result.extras > 0 ? `Taxes & charges ${inr(result.extras)}` : `Discount ${inr(-result.extras)}`} — shared in proportion to what each person had.
+            {result.subtotal > 0 && Math.abs(result.extras) >= 1 && (
+              <p className="mt-1.5 text-right text-[11px] text-muted">
+                {result.extras > 0 ? `includes ${inr(result.extras)} taxes & charges` : `${inr(-result.extras)} less than the items`}
+              </p>
+            )}
+            <div className="mt-3 flex items-center justify-between gap-3">
+              <span className="text-sm">
+                Discount
+                <span className="block text-[11px] text-muted">Offer, coupon or card discount off the bill</span>
+              </span>
+              <Money value={bill.discount ?? null} onChange={(n) => update((b) => ({ ...b, discount: n }))} className="w-36 shrink-0" label="Discount" />
+            </div>
+            {result.discount > 0 && result.billAmount > 0 && (
+              <p className="mt-1.5 text-right text-[11px] text-muted">{Math.round((result.discount / result.billAmount) * 1000) / 10}% off</p>
+            )}
+            <div className="mt-4 flex items-baseline justify-between border-t border-line pt-3">
+              <span className="text-sm font-semibold">You pay</span>
+              <span className="text-right">
+                {result.discount > 0 && <span className="tabular mr-2 text-sm text-muted line-through">{inr(result.billAmount)}</span>}
+                <span className="font-display tabular text-2xl font-semibold">{inr(result.total)}</span>
+              </span>
+            </div>
+            {result.subtotal > 0 && (Math.abs(result.extras) >= 1 || result.discount > 0) && (
+              <p className="mt-2 text-[11px] text-muted">
+                {result.extras >= 1 && result.discount > 0 ? "Taxes and the discount are" : result.discount > 0 ? "The discount is" : "Taxes & charges are"} shared in proportion to what each person had.
               </p>
             )}
           </div>

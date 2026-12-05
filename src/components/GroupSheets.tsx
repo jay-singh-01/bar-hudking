@@ -236,7 +236,7 @@ export function GroupInfoSheet({ group, people, onClose }: { group: GroupThread;
           <button
             className="w-full py-2 text-center text-xs text-rose-400 underline"
             onClick={() =>
-              window.confirm(`Delete ${group.name} for everyone? The chat and bills are removed too.`) &&
+              window.confirm(`Delete ${group.name} for everyone? Nobody will be able to open it again.`) &&
               run((m) => m.deleteGroup(group.id), "Group deleted").then(() => {
                 onClose();
                 navigate("/parties?tab=groups", { replace: true });

@@ -558,6 +558,22 @@ await test("bill splitter: roles, fixed share, who paid, saved", async () => {
   return r.withFixed;
 });
 
+await test("bill splitter keeps the bill amount and shows the discount", async () => {
+  await go("/split", 2500);
+  const r = await ev(`
+    await t.wait(() => t.byText("h2", "Who was there"));
+    t.type(t.qa('input[aria-label="Veg food amount"]')[0], "8300");
+    t.type(t.qa('input[aria-label="Bill amount"]')[0], "9450");
+    t.type(t.qa('input[aria-label="Discount"]')[0], "950");
+    await t.sleep(200);
+    const youPay = t.byText("div", "You pay")?.textContent.replace(/\\s+/g, " ");
+    const header = t.byText("span", "off")?.closest("span.text-right")?.textContent.replace(/\\s+/g, " ");
+    return { youPay, header, taxes: !!t.byText("p", "includes ₹1,150 taxes"), pct: !!t.byText("p", "10.1% off") };`);
+  expect(r.youPay?.includes("₹9,450") && r.youPay?.includes("₹8,500"), "you pay " + r.youPay);
+  expect(r.header?.includes("₹8,500") && r.header?.includes("₹950 off"), "header " + r.header);
+  expect(r.taxes && r.pct, JSON.stringify(r));
+});
+
 await test("admin page is closed to everyone else", async () => {
   await go("/admin", 3000);
   const path = await ev(`await t.sleep(500); return location.pathname`);

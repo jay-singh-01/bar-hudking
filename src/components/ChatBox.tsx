@@ -23,8 +23,6 @@ export interface ChatBoxProps {
   seenKey: string;
   subscribe: (m: Social, cb: (c: Comment[]) => void) => () => void;
   send: (m: Social, text: string) => Promise<void>;
-  remove: (m: Social, id: string) => Promise<void>;
-  canDelete: (c: Comment) => boolean;
   quick?: string[];
   empty: string;
   /** Show sender names above bubbles (group chats). */
@@ -37,8 +35,8 @@ export interface ChatBoxProps {
   billHref?: (billId: string) => string;
 }
 
-/** Live chat thread used by party chat and friend chat. */
-export default function ChatBox({ uid, seenKey, subscribe, send, remove, canDelete, quick = [], empty, names = true, full, toolbar, billHref }: ChatBoxProps) {
+/** Live chat thread used by party, friend and group chat. Messages are permanent: no delete. */
+export default function ChatBox({ uid, seenKey, subscribe, send, quick = [], empty, names = true, full, toolbar, billHref }: ChatBoxProps) {
   const [messages, setMessages] = useState<Comment[] | null>(null);
   const [text, setText] = useState("");
   const [busy, setBusy] = useState(false);
@@ -125,18 +123,6 @@ export default function ChatBox({ uid, seenKey, subscribe, send, remove, canDele
                   )}
                   <p className="mt-0.5 text-[10px] text-faint">
                     {stamp(c.at)}
-                    {canDelete(c) && (
-                      <button
-                        className="ml-2 underline opacity-70"
-                        onClick={() =>
-                          social()
-                            .then((m) => remove(m, c.id).catch((e) => toast(m.friendlyError(e))))
-                            .catch(() => {})
-                        }
-                      >
-                        Delete
-                      </button>
-                    )}
                   </p>
                 </div>
               </li>

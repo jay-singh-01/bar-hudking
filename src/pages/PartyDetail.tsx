@@ -194,7 +194,7 @@ export default function PartyDetail() {
           );
         })}
 
-        {uid && party.audience.includes(uid) && <PartyChat partyId={party.id} uid={uid} hostUid={party.hostUid} />}
+        {uid && party.audience.includes(uid) && <PartyChat partyId={party.id} uid={uid} />}
 
         {isHost && !past && (
           <button className="btn-ghost mt-8 w-full" onClick={() => setEditing(true)}>

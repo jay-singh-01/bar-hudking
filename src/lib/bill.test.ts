@@ -36,6 +36,17 @@ describe("bill split", () => {
     expect(share(b)).toEqual({ a: 900, b: 900 });
   });
 
+  it("keeps the bill amount and takes a discount off it", () => {
+    // Items 8,300; bill with taxes 9,450; 950 off → 8,500 actually paid.
+    const b = { ...bill([person("a", ["veg"]), person("b", ["drinks"])], [["veg", 3300], ["drinks", 5000]], 9450), discount: 950 };
+    const r = computeSplit(b);
+    expect([r.subtotal, r.extras, r.billAmount, r.discount, r.total]).toEqual([8300, 1150, 9450, 950, 8500]);
+    expect(r.people.reduce((s, p) => s + p.share, 0)).toBe(8500);
+    expect(share(b)).toEqual({ a: 3380, b: 5120 }); // 3,300 : 5,000 of 8,500
+    expect(billSummary(b, r)).toContain("Bill ₹9,450, discount ₹950");
+    expect(computeSplit({ ...b, discount: 99999 }).total).toBe(0);
+  });
+
   it("10,000 bill: one person pays 5,000, the rest split among the others", () => {
     const people = [person("a", ["veg"], { fixed: 5000 }), person("b", ["veg"]), person("c", ["veg"]), person("d", ["veg"]), person("e", ["veg"])];
     const b = bill(people, [], 10000);

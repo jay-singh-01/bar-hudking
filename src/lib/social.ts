@@ -402,10 +402,8 @@ export async function setRsvp(partyId: string, rsvp: Rsvp) {
 }
 
 export async function deleteParty(partyId: string) {
-  // Clear the chat first; once the party is gone nobody could read or delete it.
+  // Chat messages are permanent; once the party is gone nobody can open them.
   await ping({ kind: "party-cancel", partyId });
-  const comments = await getDocs(collection(db, "parties", partyId, "comments")).catch(() => null);
-  await Promise.all((comments?.docs ?? []).map((c) => deleteDoc(c.ref).catch(() => {})));
   await deleteDoc(doc(db, "parties", partyId));
 }
 
@@ -588,10 +586,6 @@ export async function addComment(partyId: string, text: string) {
   });
   await updateDoc(doc(db, "parties", partyId), { lastCommentAt: serverTimestamp(), lastCommentBy: my }).catch(() => {});
   ping({ kind: "party-chat", partyId, commentId: ref.id });
-}
-
-export async function deleteComment(partyId: string, commentId: string) {
-  await deleteDoc(doc(db, "parties", partyId, "comments", commentId));
 }
 
 /** Host edits: place, time, details and guest list. Anyone who already replied stays in. */
@@ -808,10 +802,6 @@ export async function sendDM(otherUid: string, text: string, extra: Attachment =
   ping({ kind: "dm", otherUid, messageId: ref.id });
 }
 
-export async function deleteDM(otherUid: string, messageId: string) {
-  await deleteDoc(doc(db, "chats", pairId(me(), otherUid), "messages", messageId));
-}
-
 // ---------------------------------------------------------------------------
 // People directory for the friend search box. Profiles are public to signed-in
 // users (see firestore.rules), so load them once and match as you type. At
@@ -951,12 +941,11 @@ export async function leaveGroup(groupId: string) {
   await updateDoc(doc(db, "groups", groupId), { members: g.members.filter((u) => u !== my), admins: g.admins.filter((u) => u !== my) });
 }
 
-/** Creator only: removes the chat and bills, then the group. */
+/** Creator only: removes the bills, then the group (nobody can open its chat after). */
 export async function deleteGroup(groupId: string) {
-  for (const sub of ["messages", "bills"]) {
-    const snap = await getDocs(collection(db, "groups", groupId, sub)).catch(() => null);
-    await Promise.all((snap?.docs ?? []).map((d) => deleteDoc(d.ref).catch(() => {})));
-  }
+  // Bills go; chat messages are permanent and simply become unreachable.
+  const bills = await getDocs(collection(db, "groups", groupId, "bills")).catch(() => null);
+  await Promise.all((bills?.docs ?? []).map((d) => deleteDoc(d.ref).catch(() => {})));
   await deleteDoc(doc(db, "groups", groupId));
 }
 
@@ -989,10 +978,6 @@ export async function sendGroupMessage(groupId: string, text: string, extra: Att
   });
   await updateDoc(doc(db, "groups", groupId), { lastAt: serverTimestamp(), lastBy: my, lastText: clean.slice(0, 120) }).catch(() => {});
   ping({ kind: "group-msg", groupId, messageId: ref.id });
-}
-
-export async function deleteGroupMessage(groupId: string, messageId: string) {
-  await deleteDoc(doc(db, "groups", groupId, "messages", messageId));
 }
 
 /** Send a place card to a group or a friend. */

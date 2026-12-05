@@ -26,6 +26,8 @@ budget: everything must stay on free tiers.
   Friend chat: `chats/{a_b}` + messages (FriendChat page, `/chat/:uid`), both
   chats use `ChatBox`. Admin (`/admin`, owner email in `admin.ts` + rules)
   reads `accounts/{uid}` (written on sign-in), all parties and friendships.
+- **Chat messages are permanent** (party, friend and group): no delete in the
+  UI, `allow delete: if false` in the rules.
 - **Groups & bills**: `groups/{id}` + messages (text / `kind: place|bill`) +
   bills (`{json}` of a `Bill`); GroupPage, GroupSheets, PlaceSheets (pick /
   send a place). `billSplit.ts` (pure: roles → per-kind split, taxes by

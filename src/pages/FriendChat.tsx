@@ -44,8 +44,6 @@ export default function FriendChat() {
           seenKey={`dm:${pairId(me.uid, friend.uid)}`}
           subscribe={(m, cb) => m.listenDM(friend.uid, cb)}
           send={(m, text) => m.sendDM(friend.uid, text)}
-          remove={(m, id) => m.deleteDM(friend.uid, id)}
-          canDelete={(c) => c.uid === me.uid}
           quick={QUICK}
           names={false}
           full

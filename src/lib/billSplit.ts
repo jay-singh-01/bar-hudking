@@ -53,6 +53,8 @@ export interface Bill {
   lines: BillLine[];
   /** Grand total from the bill, incl. taxes/charges/discounts. null = sum of lines. */
   total: number | null;
+  /** Discount taken off the bill amount (₹). What everyone pays = bill − discount. */
+  discount?: number | null;
   /** Settled transfers, as "fromId>toId". */
   settled: string[];
   createdBy?: string | null;
@@ -78,9 +80,15 @@ export interface PersonShare {
 }
 
 export interface SplitResult {
+  /** Sum of the items. */
   subtotal: number;
+  /** The bill amount, with taxes and charges (before any discount). */
+  billAmount: number;
+  /** Discount off the bill amount. */
+  discount: number;
+  /** What is actually paid: billAmount − discount. Shares add up to this. */
   total: number;
-  /** total − subtotal: taxes and charges (positive) or discount (negative). */
+  /** billAmount − subtotal: taxes and charges (or negative if the bill is below the items). */
   extras: number;
   people: PersonShare[];
   transfers: Transfer[];
@@ -136,10 +144,13 @@ export function computeSplit(bill: Bill): SplitResult {
   const warnings: string[] = [];
   const lines = bill.lines.filter((l) => l.amount > 0);
   const subtotal = r2(lines.reduce((s, l) => s + l.amount, 0));
-  const total = r2(bill.total !== null && bill.total > 0 ? bill.total : subtotal);
+  const billAmount = r2(bill.total !== null && bill.total > 0 ? bill.total : subtotal);
+  const discount = r2(Math.min(Math.max(bill.discount ?? 0, 0), billAmount));
+  const total = r2(billAmount - discount);
+  const amounts = { subtotal, billAmount, discount, total, extras: r2(billAmount - subtotal) };
 
   if (!people.length) {
-    return { subtotal, total, extras: r2(total - subtotal), people: [], transfers: [], paidTotal: 0, warnings: ["Add the people who were there."], ok: false };
+    return { ...amounts, people: [], transfers: [], paidTotal: 0, warnings: ["Add the people who were there."], ok: false };
   }
 
   // What each person consumed, before taxes, per kind.
@@ -201,7 +212,8 @@ export function computeSplit(bill: Bill): SplitResult {
     );
   }
   const transfers = paidTotal > 0 ? settle(shares) : [];
-  return { subtotal, total, extras: r2(total - subtotal), people: shares, transfers, paidTotal, warnings, ok };
+  if ((bill.discount ?? 0) > billAmount && billAmount > 0) warnings.push("The discount is bigger than the bill.");
+  return { ...amounts, people: shares, transfers, paidTotal, warnings, ok };
 }
 
 export function newId() {
@@ -221,6 +233,7 @@ export function emptyBill(title = "Tonight's bill"): Bill {
       { id: newId(), label: KIND_META.soft.line, amount: 0, kind: "soft" },
     ],
     total: null,
+    discount: null,
     settled: [],
     createdAt: now,
     updatedAt: now,
@@ -232,6 +245,7 @@ export function billSummary(bill: Bill, result: SplitResult): string {
   const name = (id: string) => bill.people.find((p) => p.id === id)?.name ?? "Someone";
   const inr = (n: number) => `₹${Math.round(n).toLocaleString("en-IN")}`;
   const lines = [`${bill.title}${bill.placeName ? ` · ${bill.placeName}` : ""} — ${inr(result.total)}`];
+  if (result.discount > 0) lines.push(`Bill ${inr(result.billAmount)}, discount ${inr(result.discount)}`);
   for (const p of result.people) lines.push(`${name(p.id)}: ${inr(p.share)}`);
   if (result.transfers.length) {
     lines.push("", "Settle up:");
@@ -265,6 +279,7 @@ export function coerceBill(raw: unknown): Bill | null {
       .filter((l) => l && typeof l.id === "string" && LINE_KINDS.includes(l.kind as LineKind))
       .map((l) => ({ id: l.id, label: String(l.label ?? "").slice(0, 60), amount: num(l.amount), kind: l.kind, people: Array.isArray(l.people) ? l.people : undefined })),
     total: b.total === null || b.total === undefined ? null : num(b.total),
+    discount: b.discount === null || b.discount === undefined ? null : num(b.discount),
     settled: Array.isArray(b.settled) ? b.settled.filter((s) => typeof s === "string") : [],
     createdBy: b.createdBy ?? null,
     createdAt: num(b.createdAt, Date.now()),
