@@ -98,6 +98,10 @@ window.__t = {
 await send("Runtime.enable");
 await send("Page.enable");
 await send("Page.addScriptToEvaluateOnNewDocument", { source: HELPERS });
+// The welcome/sign-in overlay is skipped for the walkthrough; one test turns it back on.
+await send("Page.addScriptToEvaluateOnNewDocument", {
+  source: `try { if (!sessionStorage.getItem("e2e-onboard")) localStorage.setItem("barhudking:onboard:signin", String(Date.now())); } catch {}`,
+});
 await send("Emulation.setDeviceMetricsOverride", { width: 390, height: 844, deviceScaleFactor: 2, mobile: true });
 await send("Emulation.setTouchEmulationEnabled", { enabled: true });
 await send("Browser.grantPermissions", { permissions: ["geolocation"], origin: BASE }).catch(() => {});
@@ -572,6 +576,22 @@ await test("bill splitter keeps the bill amount and shows the discount", async (
   expect(r.youPay?.includes("₹9,450") && r.youPay?.includes("₹8,500"), "you pay " + r.youPay);
   expect(r.header?.includes("₹8,500") && r.header?.includes("₹950 off"), "header " + r.header);
   expect(r.taxes && r.pct, JSON.stringify(r));
+});
+
+await test("welcome sign-in shows on first open and can be skipped", async () => {
+  await ev(`localStorage.removeItem("barhudking:onboard:signin"); sessionStorage.setItem("e2e-onboard", "1"); return true`);
+  await go("/", 4000);
+  const r = await ev(`
+    // Firebase reports "signed out" before the overlay shows; give it time on a cold start.
+    const shown = await t.wait(() => t.byText("h1", "best nights"), 20000).then(() => true, () => false);
+    const google = !!t.byText("button", "Continue with Google");
+    const email = !!t.qa('input[type="email"]').length && !!t.byText("button", "Email me a sign-in link");
+    t.byText("button", "Not now")?.click();
+    await t.sleep(300);
+    const gone = !t.byText("h1", "best nights");
+    sessionStorage.removeItem("e2e-onboard");
+    return { shown, google, email, gone };`);
+  expect(r.shown && r.google && r.email && r.gone, JSON.stringify(r));
 });
 
 await test("admin page is closed to everyone else", async () => {

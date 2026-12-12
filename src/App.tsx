@@ -2,6 +2,7 @@ import { lazy, Suspense, useState } from "react";
 import { Navigate, Route, Routes, useLocation, useNavigationType } from "react-router-dom";
 import { TAB_ROOTS, tabIndex } from "./lib/navTabs";
 import NavBar from "./components/NavBar";
+import Onboarding from "./components/Onboarding";
 import Toaster from "./components/Toaster";
 import OfflineBar from "./components/OfflineBar";
 import EmptyState from "./components/EmptyState";
@@ -78,6 +79,7 @@ export default function App() {
       </Routes>
       </div>
       <NavBar />
+      <Onboarding />
       <OfflineBar />
       <Toaster />
     </div>

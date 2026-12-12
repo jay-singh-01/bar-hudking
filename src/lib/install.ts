@@ -6,6 +6,8 @@ interface BeforeInstallPromptEvent extends Event {
 }
 
 let deferred: BeforeInstallPromptEvent | null = null;
+/** Installed during this visit (the page is still the browser tab). */
+let installedNow = false;
 const listeners = new Set<() => void>();
 
 export function initInstallPrompt() {
@@ -16,6 +18,7 @@ export function initInstallPrompt() {
   });
   window.addEventListener("appinstalled", () => {
     deferred = null;
+    installedNow = true;
     listeners.forEach((l) => l());
   });
 }
@@ -30,11 +33,19 @@ export function useCanInstall() {
   );
 }
 
-export async function promptInstall() {
-  if (!deferred) return;
-  await deferred.prompt();
+export async function promptInstall(): Promise<"accepted" | "dismissed" | "unavailable"> {
+  if (!deferred) return "unavailable";
+  const e = deferred;
+  await e.prompt();
+  const { outcome } = await e.userChoice.catch(() => ({ outcome: "dismissed" as const }));
   deferred = null;
+  if (outcome === "accepted") installedNow = true;
   listeners.forEach((l) => l());
+  return outcome;
+}
+
+export function wasInstalledNow() {
+  return installedNow;
 }
 
 export function isStandalone() {

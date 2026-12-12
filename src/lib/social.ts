@@ -6,7 +6,10 @@ import {
   getAuth,
   getRedirectResult,
   GoogleAuthProvider,
+  isSignInWithEmailLink,
   onAuthStateChanged,
+  sendSignInLinkToEmail,
+  signInWithEmailLink,
   signInWithPopup,
   signInWithRedirect,
   signOut as fbSignOut,
@@ -95,7 +98,13 @@ export function friendlyError(e: unknown): string {
   if (code.includes("permission-denied"))
     return "Firebase blocked this. If you own the app, publish the latest firestore.rules (Firebase console → Firestore → Rules).";
   if (code.includes("unavailable") || code.includes("network")) return "You're offline — try again in a moment.";
-  if (code.includes("unauthorized-domain")) return "This site isn't allowed to sign in yet (add it under Firebase Auth → Authorized domains).";
+  if (code.includes("unauthorized-domain") || code.includes("unauthorized-continue-uri"))
+    return "This site isn't allowed to sign in yet (add it under Firebase Auth → Settings → Authorized domains).";
+  if (code.includes("operation-not-allowed"))
+    return "Email sign-in isn't switched on yet (Firebase console → Authentication → Sign-in method → Email/Password → Email link).";
+  if (code.includes("invalid-email")) return "That email address doesn't look right.";
+  if (code.includes("invalid-action-code") || code.includes("expired-action-code")) return "That sign-in link has expired or was already used — ask for a new one.";
+  if (code.includes("quota-exceeded") || code.includes("too-many-requests")) return "Too many sign-in emails today — try again later, or continue with Google.";
   return (e as Error)?.message || "Something went wrong";
 }
 
@@ -107,6 +116,7 @@ let pushTimer: ReturnType<typeof setTimeout> | undefined;
 
 export function start() {
   getRedirectResult(auth).catch(() => {});
+  void finishEmailLink();
   onAuthStateChanged(auth, (user) => {
     stopListeners();
     if (!user) {
@@ -133,7 +143,7 @@ export function start() {
     uid = user.uid;
     setSocial({ status: "signed-in", email: user.email });
     void recordAccount(user.uid, user.email, user.displayName, user.photoURL, user.metadata.creationTime);
-    listen(user.uid, user.displayName, user.photoURL);
+    listen(user.uid, user.displayName || nameFromEmail(user.email), user.photoURL);
     void syncNow().then(() => publishActivity());
     void refreshPush();
   });
@@ -1088,4 +1098,66 @@ export async function votePoll(groupId: string, pollId: string, optionIds: strin
 
 export async function closePoll(groupId: string, pollId: string) {
   await updateDoc(doc(db, "groups", groupId, "polls", pollId), { closed: true });
+}
+
+// ---------------------------------------------------------------------------
+// Email-link sign-in (passwordless, free): we email a link; opening it signs
+// you in. The address is remembered on this device so the link just works; on
+// another device the app asks you to confirm it (emailLinkPending).
+// ---------------------------------------------------------------------------
+
+const EMAIL_KEY = "barhudking:emailForSignIn";
+
+function nameFromEmail(email: string | null): string | null {
+  const local = email?.split("@")[0]?.replace(/[._\-+0-9]+/g, " ").trim();
+  if (!local) return null;
+  return local
+    .split(/\s+/)
+    .map((w) => w[0].toUpperCase() + w.slice(1))
+    .join(" ")
+    .slice(0, 40);
+}
+
+export async function sendEmailLink(email: string) {
+  const clean = email.trim().toLowerCase();
+  try {
+    await sendSignInLinkToEmail(auth, clean, { url: `${window.location.origin}/?signin=email`, handleCodeInApp: true });
+  } catch (e) {
+    throw new Error(friendlyError(e));
+  }
+  try {
+    localStorage.setItem(EMAIL_KEY, clean);
+  } catch {
+    // ignore: they'll be asked to confirm the address when the link opens
+  }
+}
+
+async function finishEmailLink() {
+  if (!isSignInWithEmailLink(auth, window.location.href)) return;
+  let email: string | null = null;
+  try {
+    email = localStorage.getItem(EMAIL_KEY);
+  } catch {
+    // ignore
+  }
+  if (email) await completeEmailLink(email).catch((e) => setSocial({ emailLinkError: (e as Error).message }));
+  else setSocial({ emailLinkPending: true });
+}
+
+/** Finish signing in from an email link (pass the address if it wasn't remembered). */
+export async function completeEmailLink(email: string) {
+  try {
+    await signInWithEmailLink(auth, email.trim().toLowerCase(), window.location.href);
+  } catch (e) {
+    throw new Error(friendlyError(e));
+  } finally {
+    // Drop the one-time code from the address bar either way.
+    window.history.replaceState(null, "", window.location.pathname);
+  }
+  try {
+    localStorage.removeItem(EMAIL_KEY);
+  } catch {
+    // ignore
+  }
+  setSocial({ emailLinkPending: false, emailLinkError: null });
 }

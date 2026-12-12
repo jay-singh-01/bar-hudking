@@ -29,6 +29,7 @@ import { signIn, signOut, syncNow, useSyncState } from "../lib/sync";
 import { useSocial } from "../lib/socialState";
 import { useIsAdmin } from "../lib/admin";
 import PushCard from "../components/PushCard";
+import EmailSignIn from "../components/EmailSignIn";
 import { useLocalBills } from "../lib/bills";
 import Avatar, { GoogleButton } from "../components/Avatar";
 import { promptInstall, useCanInstall, isStandalone } from "../lib/install";
@@ -560,6 +561,10 @@ function Account() {
           }}
         />
         {err && <p className="mt-2 text-xs text-rose-400">{err}</p>}
+        <div className="my-3 flex items-center gap-3 text-[11px] tracking-wide text-faint uppercase">
+          <span className="h-px flex-1 bg-line" /> or <span className="h-px flex-1 bg-line" />
+        </div>
+        <EmailSignIn compact />
         <p className="mt-3 text-[11px] leading-relaxed text-faint">
           Anything you've already saved on this device is merged into your account when you sign in — nothing is lost.
         </p>

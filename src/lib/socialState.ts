@@ -52,6 +52,9 @@ export interface SocialState {
   chats: ChatThread[];
   /** Group chats I’m in, newest activity first. */
   groups: GroupThread[];
+  /** Opened an email sign-in link on a device that doesn't know the address yet. */
+  emailLinkPending: boolean;
+  emailLinkError: string | null;
   sync: { phase: SyncPhase; lastSyncedAt: number | null; error: string | null };
 }
 
@@ -70,6 +73,8 @@ let state: SocialState = {
   seenVersion: 0,
   chats: [],
   groups: [],
+  emailLinkPending: false,
+  emailLinkError: null,
   sync: { phase: firebaseEnabled ? "signed-out" : "disabled", lastSyncedAt: null, error: null },
 };
 const listeners = new Set<() => void>();

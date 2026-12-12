@@ -105,7 +105,8 @@ with a date and time, invite friends (or show it to all of them), RSVP live,
 add it to their calendar (.ics), and their saved data syncs across devices.
 
 1. console.firebase.google.com → Add project (Analytics not needed).
-2. Build → Authentication → Get started → Sign-in method → enable **Google**.
+2. Build → Authentication → Get started → Sign-in method → enable **Google**,
+   and **Email/Password** with **Email link (passwordless sign-in)** turned on.
    Settings → Authorized domains → add your deployed domain.
 3. Build → Firestore Database → Create database (production mode, region
    `asia-south1`). Rules tab → paste `firestore.rules` → Publish.

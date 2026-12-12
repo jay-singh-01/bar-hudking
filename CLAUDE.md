@@ -26,6 +26,12 @@ budget: everything must stay on free tiers.
   Friend chat: `chats/{a_b}` + messages (FriendChat page, `/chat/:uid`), both
   chats use `ChatBox`. Admin (`/admin`, owner email in `admin.ts` + rules)
   reads `accounts/{uid}` (written on sign-in), all parties and friendships.
+- **Sign-in**: Google (popup → redirect fallback) or passwordless email link
+  (`sendEmailLink` / `completeEmailLink` in social.ts; needs Email/Password →
+  Email link enabled in the Firebase console). `Onboarding.tsx` overlay on open:
+  sign in → name + @handle → install (beforeinstallprompt or iOS/Android steps)
+  → allow notifications; each step snoozes in localStorage
+  (`barhudking:onboard:*`). e2e pre-snoozes it except in its own test.
 - **Polls** (groups): `groups/{id}/polls/{p}` + a `kind: poll` message; `Polls.tsx`
   (CreatePollSheet, live PollCard via ChatBox `renderAttachment`). Members may
   only set `votes.<own uid>`; the creator can close.

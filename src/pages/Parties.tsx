@@ -7,6 +7,7 @@ import Avatar, { AvatarStack, GoogleButton } from "../components/Avatar";
 import CreatePartySheet from "../components/CreatePartySheet";
 import { firebaseEnabled } from "../lib/firebase";
 import PushCard from "../components/PushCard";
+import EmailSignIn from "../components/EmailSignIn";
 import Segmented from "../components/Segmented";
 import PeopleSearch from "../components/PeopleSearch";
 import { CreateGroupSheet } from "../components/GroupSheets";
@@ -149,6 +150,10 @@ function SignInHero() {
         </ul>
         <div className="mt-6">
           <GoogleButton busy={busy} onClick={() => (setBusy(true), run(async () => (await social()).signIn()).finally(() => setBusy(false)))} />
+          <div className="my-3 flex items-center gap-3 text-[11px] tracking-wide text-faint uppercase">
+          <span className="h-px flex-1 bg-line" /> or <span className="h-px flex-1 bg-line" />
+        </div>
+        <EmailSignIn compact />
         </div>
         <p className="mt-3 text-[11px] leading-relaxed text-faint">Your favorites and lists also sync to your account. Only your name, photo and handle are visible to others.</p>
       </div>
