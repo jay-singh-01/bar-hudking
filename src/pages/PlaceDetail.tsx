@@ -28,6 +28,7 @@ import { occasionNow } from "../lib/occasion";
 import { useSocial } from "../lib/socialState";
 import FriendsOnPlace from "../components/FriendsOnPlace";
 import { SendPlaceSheet } from "../components/PlaceSheets";
+import { PlaceCommunity } from "../components/Community";
 import { rememberPlace } from "../lib/recent";
 
 function Action({ icon, label, href, onClick }: { icon: IconName; label: string; href?: string; onClick?: () => void }) {
@@ -459,6 +460,8 @@ export default function PlaceDetail() {
             <FriendsOnPlace placeId={place.id} />
           </Block>
         )}
+
+        {firebaseEnabled && <PlaceCommunity place={place} />}
 
         <Block title="Where">
           <a href={googleMapsUrl(place)} target="_blank" rel="noreferrer" className="block">

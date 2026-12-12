@@ -48,6 +48,16 @@ budget: everything must stay on free tiers.
   `/bill/:id` (BillView) opens for anyone with the link; editors = owner or the
   group's members). Local bills also save there when signed in. Old
   `groups/{id}/bills` docs are migrated on open (`migrateGroupBill`).
+- **Crew features** (`crew.ts` pure + tested; `GroupTools.tsx`, `PartyExtras.tsx`,
+  `Community.tsx`, `UpiPay.tsx`, `Wrapped.tsx` + `wrappedCard.ts`):
+  who's free (`groups/{id}/availability/{uid}`), where-to picks (taste of each
+  member from shared activity), running tab (`groups/{id}/settlements` + group
+  bills), arrivals (`parties/{id}.arrivals.{uid}`), repeat, rate the night
+  (`parties/{id}/reviews/{uid}`, also logs a visit `party-<id>`), photo wall
+  (`parties/{id}/photos` thumb + `photoFull` JPEG data URLs — no Storage on
+  Spark), community `offers`/`events` (public read, Happy hour now filter),
+  UPI id on `users/{uid}.upi`. useSocial selectors must return stable values
+  (never `.filter()` inside a selector — infinite render loop).
 - **Planning copy** follows the time of day: `occasion.ts` (brunch/lunch/
   evening/night) — never hard-code "night out".
 - **Groups**: `groups/{id}` + messages (text / `kind: place|bill|poll`); GroupPage, GroupSheets, PlaceSheets (pick /

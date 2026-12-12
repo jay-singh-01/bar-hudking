@@ -7,6 +7,10 @@ import Avatar, { GoogleButton } from "../components/Avatar";
 import PlacePhoto from "../components/PlacePhoto";
 import { RsvpButtons } from "./Parties";
 import PartyChat from "../components/PartyChat";
+import { ArrivalBar, PhotoWall, RateNight, RepeatParty } from "../components/PartyExtras";
+import { isAroundStart } from "../lib/partyUtils";
+
+const HOUR = 3600000;
 import CreatePartySheet from "../components/CreatePartySheet";
 import { firebaseEnabled } from "../lib/firebase";
 import { social, useSocial } from "../lib/socialState";
@@ -146,6 +150,8 @@ export default function PartyDetail() {
           </section>
         )}
 
+        {uid && party.audience.includes(uid) && isAroundStart(party) && <ArrivalBar party={party} uid={uid} guests={guests} />}
+
         <div className="mt-4 grid grid-cols-2 gap-2">
           <button className="btn-ghost py-2.5 text-[13px]" onClick={downloadIcs}>
             <Icon name="calendar" className="h-4 w-4" /> Add to calendar
@@ -194,7 +200,16 @@ export default function PartyDetail() {
           );
         })}
 
+        {uid && party.audience.includes(uid) && party.startsAt < Date.now() + HOUR && (
+          <>
+            <RateNight party={party} uid={uid} />
+            <PhotoWall party={party} uid={uid} />
+          </>
+        )}
+
         {uid && party.audience.includes(uid) && <PartyChat partyId={party.id} uid={uid} />}
+
+        {isHost && <RepeatParty party={party} />}
 
         {isHost && !past && (
           <button className="btn-ghost mt-8 w-full" onClick={() => setEditing(true)}>

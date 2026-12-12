@@ -31,6 +31,7 @@ import { useIsAdmin } from "../lib/admin";
 import PushCard from "../components/PushCard";
 import EmailSignIn from "../components/EmailSignIn";
 import { useLocalBills } from "../lib/bills";
+import { UPI_RE } from "../lib/crew";
 import Avatar, { GoogleButton } from "../components/Avatar";
 import { promptInstall, useCanInstall, isStandalone } from "../lib/install";
 import { toast } from "../lib/toast";
@@ -153,6 +154,7 @@ export default function Me() {
           </Section>
         )}
 
+        <WrappedCard />
         <Bills />
         <SuperSuggestSettings />
         <Spots />
@@ -523,6 +525,7 @@ function Account() {
           <div className="mt-3">
             <PushCard />
           </div>
+          <UpiSetting />
           <div className="mt-2 grid grid-cols-2 gap-2">
             <button className="btn-ghost py-2.5 text-xs" onClick={() => signOut(false).then(() => toast("Signed out"))}>
               <Icon name="logout" className="h-4 w-4" /> Sign out
@@ -696,5 +699,52 @@ function Bills() {
         </ul>
       )}
     </Section>
+  );
+}
+
+function UpiSetting() {
+  const saved = useSocial((s) => s.me?.upi ?? "");
+  const [value, setValue] = useState(saved);
+  const [busy, setBusy] = useState(false);
+  useEffect(() => setValue(saved), [saved]);
+  const clean = value.trim().toLowerCase();
+  const valid = !clean || UPI_RE.test(clean);
+  return (
+    <form
+      className="mt-3 rounded-xl border border-line/70 bg-surface p-4"
+      onSubmit={(e) => {
+        e.preventDefault();
+        if (!valid || clean === saved) return;
+        setBusy(true);
+        social()
+          .then((m) => m.setMyUpi(clean || null))
+          .then(() => toast(clean ? "UPI ID saved — friends can pay you in one tap" : "UPI ID removed"), (e2) => toast((e2 as Error).message))
+          .finally(() => setBusy(false));
+      }}
+    >
+      <p className="font-semibold">Your UPI ID</p>
+      <p className="mt-0.5 text-xs text-muted">When a bill says a friend owes you, they get a “Pay via UPI” button with the amount filled in. Visible to signed-in people.</p>
+      <div className="mt-3 flex gap-2">
+        <input value={value} onChange={(e) => setValue(e.target.value)} placeholder="yourname@okaxis" className="input flex-1" autoCapitalize="off" autoCorrect="off" spellCheck={false} inputMode="email" aria-label="UPI ID" />
+        <button className="btn-ghost px-4" disabled={busy || !valid || clean === saved}>
+          Save
+        </button>
+      </div>
+      {!valid && <p className="mt-1.5 text-xs text-rose-400">That doesn't look like a UPI ID (name@bank).</p>}
+    </form>
+  );
+}
+
+function WrappedCard() {
+  const year = new Date().getMonth() >= 10 ? new Date().getFullYear() : new Date().getFullYear() - 1;
+  return (
+    <Link to={`/wrapped/${year}`} className="card mt-6 flex items-center gap-4 overflow-hidden p-4">
+      <span className="font-display flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-ink text-lg font-semibold text-bg">{String(year).slice(2)}</span>
+      <span className="min-w-0 flex-1">
+        <span className="block font-semibold">Your {year} Wrapped</span>
+        <span className="block text-xs text-muted">Your nights out, favourite spots and crew — made to share</span>
+      </span>
+      <Icon name="chevronRight" className="h-4 w-4 text-faint" />
+    </Link>
   );
 }

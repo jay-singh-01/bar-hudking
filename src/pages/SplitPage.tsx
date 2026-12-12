@@ -6,6 +6,7 @@ import EmptyState from "../components/EmptyState";
 import Icon from "../components/Icon";
 import Avatar from "../components/Avatar";
 import { PickPlaceSheet, SendSheet } from "../components/PlaceSheets";
+import UpiPay from "../components/UpiPay";
 import {
   billSummary,
   coerceBill,
@@ -608,7 +609,8 @@ See the split:`, billUrl);
                     const key = `${t.from}>${t.to}`;
                     const done = bill.settled.includes(key);
                     return (
-                      <label key={key} className="flex items-center gap-3 py-3">
+                      <div key={key} className="py-3">
+                      <label className="flex items-center gap-3">
                         <input
                           type="checkbox"
                           checked={done}
@@ -620,6 +622,16 @@ See the split:`, billUrl);
                         </span>
                         <span className={`font-display tabular text-lg font-semibold ${done ? "text-muted line-through" : ""}`}>{inr(t.amount)}</span>
                       </label>
+                      {!done && (
+                        <UpiPay
+                          fromUid={bill.people.find((p) => p.id === t.from)?.uid}
+                          toUid={bill.people.find((p) => p.id === t.to)?.uid}
+                          toName={nameOf(t.to)}
+                          amount={t.amount}
+                          note={`BarHudking · ${bill.title}`}
+                        />
+                      )}
+                      </div>
                     );
                   })}
                 </div>

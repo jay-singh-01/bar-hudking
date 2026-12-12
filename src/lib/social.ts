@@ -38,6 +38,7 @@ import {
   type Unsubscribe,
 } from "firebase/firestore";
 import { firebaseConfig } from "./firebase";
+import type { Offer, PlaceEvent } from "./crew";
 import { refreshPush } from "./push";
 import {
   buildFriendIndex,
@@ -63,7 +64,7 @@ let unsubs: Unsubscribe[] = [];
 const profileCache = new Map<string, Profile>();
 
 function toProfile(id: string, d: DocumentData | undefined): Profile {
-  return { uid: id, name: d?.name || "Someone", handle: d?.handle ?? null, photo: d?.photo ?? null };
+  return { uid: id, name: d?.name || "Someone", handle: d?.handle ?? null, photo: d?.photo ?? null, upi: d?.upi ?? null };
 }
 
 function toParty(id: string, d: DocumentData): Party {
@@ -84,6 +85,7 @@ function toParty(id: string, d: DocumentData): Party {
     createdAt: d.createdAt?.toMillis?.() ?? Date.now(),
     lastCommentAt: d.lastCommentAt?.toMillis?.() ?? null,
     lastCommentBy: d.lastCommentBy ?? null,
+    arrivals: d.arrivals ?? {},
   };
 }
 
@@ -117,6 +119,7 @@ let pushTimer: ReturnType<typeof setTimeout> | undefined;
 export function start() {
   getRedirectResult(auth).catch(() => {});
   void finishEmailLink();
+  void loadCommunity();
   onAuthStateChanged(auth, (user) => {
     stopListeners();
     if (!user) {
@@ -1226,4 +1229,233 @@ export async function completeEmailLink(email: string) {
     // ignore
   }
   setSocial({ emailLinkPending: false, emailLinkError: null });
+}
+
+// ---------------------------------------------------------------------------
+// Crew features: availability, arrivals, repeat, reviews, photos, settlements,
+// UPI, and the community's happy hours / offers / events.
+// ---------------------------------------------------------------------------
+
+// Who's free? groups/{gid}/availability/{uid} {days: ["YYYY-MM-DD"], updatedAt}
+export function listenAvailability(groupId: string, cb: (a: Record<string, string[]>) => void): () => void {
+  return onSnapshot(
+    collection(db, "groups", groupId, "availability"),
+    (snap) => cb(Object.fromEntries(snap.docs.map((d) => [d.id, (d.get("days") as string[]) ?? []]))),
+    () => cb({}),
+  );
+}
+
+export async function setAvailability(groupId: string, days: string[]) {
+  await setDoc(doc(db, "groups", groupId, "availability", me()), { days: [...new Set(days)].sort().slice(0, 60), updatedAt: serverTimestamp() });
+}
+
+// On my way / I'm here: parties/{id}.arrivals.{uid}
+export type Arrival = "on-way" | "here";
+
+export async function setArrival(partyId: string, arrival: Arrival | null) {
+  await updateDoc(doc(db, "parties", partyId), { [`arrivals.${me()}`]: arrival ?? deleteField() });
+}
+
+/** Host: the same plan again, some days later, for the same people. */
+export async function repeatParty(p: Party, addDays: number): Promise<string> {
+  return createParty({
+    title: p.title,
+    placeId: p.placeId,
+    placeName: p.placeName,
+    area: p.area,
+    startsAt: p.startsAt + addDays * 86400000,
+    note: p.note,
+    invitees: p.invitees,
+    openToFriends: p.openToFriends,
+  });
+}
+
+// Rate the night: parties/{id}/reviews/{uid} {rating 1-5, text, name, photo, at}
+export interface Review {
+  uid: string;
+  name: string;
+  photo: string | null;
+  rating: number;
+  text: string;
+  at: number;
+}
+
+export function listenReviews(partyId: string, cb: (r: Review[]) => void): () => void {
+  return onSnapshot(
+    collection(db, "parties", partyId, "reviews"),
+    (snap) =>
+      cb(
+        snap.docs
+          .map((d) => ({ uid: d.id, name: d.get("name") ?? "Someone", photo: d.get("photo") ?? null, rating: d.get("rating") ?? 0, text: d.get("text") ?? "", at: d.get("at")?.toMillis?.() ?? 0 }))
+          .sort((a, b) => b.at - a.at),
+      ),
+    () => cb([]),
+  );
+}
+
+export async function saveReview(partyId: string, rating: number, text: string) {
+  const p = getSocial().me;
+  await setDoc(doc(db, "parties", partyId, "reviews", me()), {
+    rating: Math.max(1, Math.min(5, Math.round(rating))),
+    text: text.trim().slice(0, 280),
+    name: p?.name ?? "Someone",
+    photo: p?.photo ?? null,
+    at: serverTimestamp(),
+  });
+}
+
+// Photo wall: parties/{id}/photos/{pid} {uid, name, thumb, w, h, at} + photoFull/{pid} {data}
+// Firebase's free plan has no file storage, so photos are compressed JPEG data
+// URLs inside Firestore documents (thumb ~30 KB, full ~250 KB).
+export interface PartyPhoto {
+  id: string;
+  uid: string;
+  name: string;
+  thumb: string;
+  w: number;
+  h: number;
+  at: number;
+}
+
+export function listenPhotos(partyId: string, cb: (p: PartyPhoto[]) => void): () => void {
+  return onSnapshot(
+    query(collection(db, "parties", partyId, "photos"), orderBy("at", "desc"), limit(120)),
+    (snap) =>
+      cb(
+        snap.docs.map((d) => {
+          const x = d.data({ serverTimestamps: "estimate" });
+          return { id: d.id, uid: x.uid, name: x.name ?? "Someone", thumb: x.thumb ?? "", w: x.w ?? 1, h: x.h ?? 1, at: x.at?.toMillis?.() ?? Date.now() };
+        }),
+      ),
+    () => cb([]),
+  );
+}
+
+export async function addPhoto(partyId: string, thumb: string, full: string, w: number, h: number) {
+  const my = me();
+  const ref = doc(collection(db, "parties", partyId, "photos"));
+  await setDoc(doc(db, "parties", partyId, "photoFull", ref.id), { uid: my, data: full });
+  await setDoc(ref, { uid: my, name: getSocial().me?.name ?? "Someone", thumb, w, h, at: serverTimestamp() });
+}
+
+export async function getPhotoFull(partyId: string, photoId: string): Promise<string | null> {
+  const snap = await getDoc(doc(db, "parties", partyId, "photoFull", photoId)).catch(() => null);
+  return (snap?.get("data") as string) ?? null;
+}
+
+export async function deletePhoto(partyId: string, photoId: string) {
+  await deleteDoc(doc(db, "parties", partyId, "photos", photoId));
+  await deleteDoc(doc(db, "parties", partyId, "photoFull", photoId)).catch(() => {});
+}
+
+// Group tab: groups/{gid}/settlements/{id} {from, to, amount, by, at}
+export interface SettlementRecord {
+  id: string;
+  from: string;
+  to: string;
+  amount: number;
+  by: string;
+  at: number;
+}
+
+export function listenSettlements(groupId: string, cb: (s: SettlementRecord[]) => void): () => void {
+  return onSnapshot(
+    collection(db, "groups", groupId, "settlements"),
+    (snap) =>
+      cb(
+        snap.docs
+          .map((d) => ({ id: d.id, from: d.get("from"), to: d.get("to"), amount: d.get("amount") ?? 0, by: d.get("by") ?? "", at: d.get("at")?.toMillis?.() ?? 0 }))
+          .sort((a, b) => b.at - a.at),
+      ),
+    () => cb([]),
+  );
+}
+
+export async function addSettlement(groupId: string, from: string, to: string, amount: number) {
+  await addDoc(collection(db, "groups", groupId, "settlements"), { from, to, amount: Math.round(amount), by: me(), at: serverTimestamp() });
+}
+
+export async function deleteSettlement(groupId: string, id: string) {
+  await deleteDoc(doc(db, "groups", groupId, "settlements", id));
+}
+
+/** Every bill of a group I can edit, as JSON (for the running tab). */
+export async function groupBillJson(groupId: string): Promise<string[]> {
+  const snap = await getDocs(query(collection(db, "bills"), where("editors", "array-contains", me()), limit(300)));
+  return snap.docs.filter((d) => d.get("groupId") === groupId).map((d) => d.get("json") as string);
+}
+
+// UPI id on my public profile.
+export async function setMyUpi(upi: string | null) {
+  await setDoc(doc(db, "users", me()), { upi: upi ? upi.trim().toLowerCase() : null, updatedAt: serverTimestamp() }, { merge: true });
+}
+
+// Community: offers/{id} and events/{id}, readable by everyone.
+function toOffer(id: string, x: DocumentData): Offer {
+  return {
+    id,
+    placeId: x.placeId,
+    kind: x.kind === "offer" ? "offer" : "happy-hour",
+    text: x.text ?? "",
+    days: x.days ?? [],
+    from: x.from ?? null,
+    to: x.to ?? null,
+    uid: x.uid ?? "",
+    name: x.name ?? "Someone",
+    createdAt: x.createdAt?.toMillis?.() ?? 0,
+  };
+}
+
+function toEvent(id: string, x: DocumentData): PlaceEvent {
+  return {
+    id,
+    placeId: x.placeId,
+    placeName: x.placeName ?? "",
+    area: x.area ?? null,
+    title: x.title ?? "",
+    kind: x.kind ?? "other",
+    startsAt: x.startsAt?.toMillis?.() ?? 0,
+    uid: x.uid ?? "",
+    name: x.name ?? "Someone",
+  };
+}
+
+/** Load the community's offers and upcoming events (a few hundred small docs). */
+export async function loadCommunity() {
+  try {
+    const [offers, events] = await Promise.all([
+      getDocs(query(collection(db, "offers"), limit(500))),
+      getDocs(query(collection(db, "events"), where("startsAt", ">=", Timestamp.fromMillis(Date.now() - 6 * 3600000)), orderBy("startsAt", "asc"), limit(300))),
+    ]);
+    setSocial({ offers: offers.docs.map((d) => toOffer(d.id, d.data())), events: events.docs.map((d) => toEvent(d.id, d.data())) });
+  } catch (e) {
+    console.warn("community", e);
+  }
+}
+
+export async function addOffer(o: Pick<Offer, "placeId" | "kind" | "text" | "days" | "from" | "to">) {
+  await addDoc(collection(db, "offers"), { ...o, text: o.text.trim().slice(0, 160), uid: me(), name: getSocial().me?.name ?? "Someone", createdAt: serverTimestamp() });
+  await loadCommunity();
+}
+
+export async function deleteOffer(id: string) {
+  await deleteDoc(doc(db, "offers", id));
+  await loadCommunity();
+}
+
+export async function addEvent(e: Pick<PlaceEvent, "placeId" | "placeName" | "area" | "title" | "kind" | "startsAt">) {
+  await addDoc(collection(db, "events"), {
+    ...e,
+    title: e.title.trim().slice(0, 80),
+    startsAt: Timestamp.fromMillis(e.startsAt),
+    uid: me(),
+    name: getSocial().me?.name ?? "Someone",
+    createdAt: serverTimestamp(),
+  });
+  await loadCommunity();
+}
+
+export async function deleteEvent(id: string) {
+  await deleteDoc(doc(db, "events", id));
+  await loadCommunity();
 }

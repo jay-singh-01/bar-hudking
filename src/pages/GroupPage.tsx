@@ -11,6 +11,7 @@ import CreatePartySheet from "../components/CreatePartySheet";
 import { PickPlaceSheet } from "../components/PlaceSheets";
 import { GroupInfoSheet } from "../components/GroupSheets";
 import { CreatePollSheet, PollCard } from "../components/Polls";
+import { GroupPicksSheet, GroupTabSheet, WhosFreeSheet } from "../components/GroupTools";
 import { social, useSocial } from "../lib/socialState";
 import type { Profile } from "../lib/partyUtils";
 import { toast } from "../lib/toast";
@@ -23,7 +24,8 @@ export default function GroupPage() {
   const me = useSocial((s) => s.me);
   const group = useSocial((s) => s.groups.find((g) => g.id === id) ?? null);
   const [people, setPeople] = useState<Map<string, Profile>>(new Map());
-  const [sheet, setSheet] = useState<"info" | "place" | "plan" | "poll" | null>(null);
+  const [sheet, setSheet] = useState<"info" | "place" | "plan" | "poll" | "free" | "picks" | "tab" | null>(null);
+  const [planDay, setPlanDay] = useState<string | null>(null);
   const memberKey = group?.members.join(",") ?? "";
 
   useEffect(() => {
@@ -72,14 +74,23 @@ export default function GroupPage() {
               <button className={chip} onClick={() => setSheet("place")}>
                 <Icon name="pin" className="h-3.5 w-3.5" /> Share a place
               </button>
+              <button className={chip} onClick={() => setSheet("free")}>
+                <Icon name="calendar" className="h-3.5 w-3.5" /> Who's free?
+              </button>
+              <button className={chip} onClick={() => setSheet("picks")}>
+                <Icon name="sparkles" className="h-3.5 w-3.5" /> Where to?
+              </button>
               <button className={chip} onClick={() => setSheet("poll")}>
                 <Icon name="vote" className="h-3.5 w-3.5" /> Poll
+              </button>
+              <button className={chip} onClick={() => { setPlanDay(null); setSheet("plan"); }}>
+                <Icon name="glass" className="h-3.5 w-3.5" /> {occasionNow().short}
               </button>
               <button className={chip} onClick={() => navigate(`/split/${group.id}/new`)}>
                 <Icon name="wallet" className="h-3.5 w-3.5" /> Split a bill
               </button>
-              <button className={chip} onClick={() => setSheet("plan")}>
-                <Icon name="glass" className="h-3.5 w-3.5" /> {occasionNow().short}
+              <button className={chip} onClick={() => setSheet("tab")}>
+                <Icon name="wallet" className="h-3.5 w-3.5" /> Tab
               </button>
             </>
           }
@@ -98,7 +109,32 @@ export default function GroupPage() {
           }}
         />
       )}
-      {sheet === "plan" && <CreatePartySheet onClose={() => setSheet(null)} defaultInvitees={group.members.filter((u) => u !== me.uid)} />}
+      {sheet === "plan" && <CreatePartySheet onClose={() => setSheet(null)} day={planDay} defaultInvitees={group.members.filter((u) => u !== me.uid)} />}
+      {sheet === "free" && (
+        <WhosFreeSheet
+          group={group}
+          people={people}
+          onClose={() => setSheet(null)}
+          onPlan={(day) => {
+            setPlanDay(day);
+            setSheet("plan");
+          }}
+        />
+      )}
+      {sheet === "picks" && (
+        <GroupPicksSheet
+          group={group}
+          people={people}
+          onClose={() => setSheet(null)}
+          onPoll={(picks) => {
+            setSheet(null);
+            social()
+              .then((m) => m.createPoll(group.id, "Where should we go?", picks.map((p) => ({ text: p.place.name, placeId: p.place.id })), false).catch((e) => toast(m.friendlyError(e))))
+              .catch(() => {});
+          }}
+        />
+      )}
+      {sheet === "tab" && <GroupTabSheet group={group} people={people} onClose={() => setSheet(null)} />}
     </ChatScreen>
   );
 }

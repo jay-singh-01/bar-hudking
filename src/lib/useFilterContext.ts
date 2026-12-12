@@ -4,6 +4,7 @@ import { useLocation } from "./location";
 import { live, useUserData } from "./store";
 import { useAnchors } from "./superSuggest";
 import { useSocial } from "./socialState";
+import { offerActive } from "./crew";
 
 /** Re-renders every minute so "open now" stays honest while the app is left open. */
 export function useNow(intervalMs = 60_000) {
@@ -24,11 +25,12 @@ export function useFilterContext(): FilterContext {
   const anchors = useAnchors();
   const friendIndex = useSocial((s) => s.friendIndex);
   const friendPlaceIds = useMemo(() => new Set(friendIndex.keys()), [friendIndex]);
+  const offers = useSocial((s) => s.offers);
   const spots = useMemo(() => live(spotsRec), [spotsRec]);
   const visitedIds = useMemo(() => new Set(live(visitsRec).map((v) => v.placeId)), [visitsRec]);
   const hiddenIds = useMemo(() => new Set(live(hiddenRec).map((h) => h.placeId)), [hiddenRec]);
   return useMemo(
-    () => ({ coords, spots, anchors, visitedIds, hiddenIds, now, friendPlaceIds }),
-    [coords, spots, anchors, visitedIds, hiddenIds, now, friendPlaceIds],
+    () => ({ coords, spots, anchors, visitedIds, hiddenIds, now, friendPlaceIds, happyNowIds: new Set(offers.filter((o) => offerActive(o, now)).map((o) => o.placeId)) }),
+    [coords, spots, anchors, visitedIds, hiddenIds, now, friendPlaceIds, offers],
   );
 }

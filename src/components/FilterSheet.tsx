@@ -67,6 +67,7 @@ export default function FilterSheet({ filters, onChange, onClose, index, resultC
   const visits = useUserData((d) => d.visits);
   const set = (patch: Partial<Filters>) => onChange({ ...filters, ...patch });
   const friendCount = useSocial((s) => s.friendIndex.size);
+  const offerCount = useSocial((s) => s.offers.length);
 
   // What this person actually spends, from their own journal.
   const usualSpend = useMemo(() => {
@@ -141,6 +142,9 @@ export default function FilterSheet({ filters, onChange, onClose, index, resultC
           onChange={(v) => set({ nearMySpots: v })}
         />
         <Switch label="Hide places I've been" checked={filters.hideVisited} onChange={(v) => set({ hideVisited: v })} />
+        {offerCount > 0 && (
+          <Switch label="Happy hour now" sub="Happy hours and offers on right now, added by people on BarHudking" checked={filters.happyHour} onChange={(v) => set({ happyHour: v })} />
+        )}
         {friendCount > 0 && (
           <Switch label="Friends' places" sub={`Where your friends have been, saved or left tips · ${friendCount}`} checked={filters.friends} onChange={(v) => set({ friends: v })} />
         )}

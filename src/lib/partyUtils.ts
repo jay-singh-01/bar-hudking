@@ -24,6 +24,8 @@ export interface Party {
   /** Latest chat message, for unread dots and alerts. */
   lastCommentAt: number | null;
   lastCommentBy: string | null;
+  /** On the day: who's on their way or already there. */
+  arrivals?: Record<string, "on-way" | "here">;
 }
 
 export interface Profile {
@@ -31,6 +33,8 @@ export interface Profile {
   name: string;
   handle: string | null;
   photo: string | null;
+  /** UPI id for "Pay via UPI" (optional, set in Me). */
+  upi?: string | null;
 }
 
 /** Deterministic id for a friendship between two users. */
@@ -274,4 +278,9 @@ export function searchPeople<T extends Pick<Profile, "uid" | "name" | "handle">>
     .sort((a, b) => b.score - a.score || a.p.name.localeCompare(b.p.name))
     .slice(0, limit)
     .map((x) => x.p);
+}
+
+/** Around a plan's start time (3 h before to 6 h after): show who's on the way and who's there. */
+export function isAroundStart(p: Pick<Party, "startsAt">, now = Date.now()): boolean {
+  return now > p.startsAt - 3 * 3600000 && now < p.startsAt + 6 * 3600000;
 }

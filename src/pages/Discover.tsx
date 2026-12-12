@@ -40,6 +40,7 @@ import { surprisePool, useSurprisePrefs } from "../lib/surprise";
 import { useSocial } from "../lib/socialState";
 import { friendScore, type FriendSignal } from "../lib/partyUtils";
 import TonightWithFriends from "../components/TonightWithFriends";
+import { CommunityRows } from "../components/Community";
 import { clearRecentSearches, rememberSearch, SEARCH_IDEAS, useRecentPlaces, useRecentSearches } from "../lib/recent";
 
 function greeting(now: Date) {
@@ -357,6 +358,7 @@ export default function Discover() {
             )}
 
             <TonightWithFriends />
+            <CommunityRows />
 
             {tonight.length > 0 && (
               <Section

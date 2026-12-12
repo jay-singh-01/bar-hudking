@@ -9,6 +9,7 @@ import { social, useSocial } from "../lib/socialState";
 import { billSummary, coerceBill, computeSplit, KIND_META, type Bill, type LineKind } from "../lib/billSplit";
 import type { BillDoc } from "../lib/social";
 import { shareLink } from "../lib/share";
+import UpiPay from "../components/UpiPay";
 
 const inr = (n: number) => `₹${Math.round(n).toLocaleString("en-IN")}`;
 
@@ -133,11 +134,22 @@ export default function BillView() {
                   const done = bill.settled.includes(`${t.from}>${t.to}`);
                   const mine = highlight === t.from || highlight === t.to;
                   return (
-                    <li key={`${t.from}>${t.to}`} className={`flex items-center justify-between gap-3 text-[15px] ${done ? "text-muted line-through" : ""} ${highlight && !mine ? "opacity-40" : ""}`}>
-                      <span>
-                        <strong className="font-semibold">{first(t.from)}</strong> pays <strong className="font-semibold">{first(t.to)}</strong>
+                    <li key={`${t.from}>${t.to}`} className={`text-[15px] ${highlight && !mine ? "opacity-40" : ""}`}>
+                      <span className={`flex items-center justify-between gap-3 ${done ? "text-muted line-through" : ""}`}>
+                        <span>
+                          <strong className="font-semibold">{first(t.from)}</strong> pays <strong className="font-semibold">{first(t.to)}</strong>
+                        </span>
+                        <span className="font-display tabular text-lg font-semibold">{inr(t.amount)}</span>
                       </span>
-                      <span className="font-display tabular text-lg font-semibold">{inr(t.amount)}</span>
+                      {!done && (
+                        <UpiPay
+                          fromUid={bill.people.find((p) => p.id === t.from)?.uid}
+                          toUid={bill.people.find((p) => p.id === t.to)?.uid}
+                          toName={nameOf(t.to)}
+                          amount={t.amount}
+                          note={`BarHudking · ${bill.title}`}
+                        />
+                      )}
                     </li>
                   );
                 })}

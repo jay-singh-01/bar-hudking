@@ -47,8 +47,19 @@ export default function FriendsOnPlace({ placeId }: { placeId: string }) {
     }
   }
 
+  const ratings = been.map((b) => b.rating).filter((r): r is number => r !== null);
+  const crewAvg = ratings.length ? ratings.reduce((a, b) => a + b, 0) / ratings.length : null;
+
   return (
     <div>
+      {crewAvg !== null && (
+        <p className="mb-3 flex items-baseline gap-2">
+          <span className="font-display tabular text-2xl font-semibold text-brand">★ {crewAvg.toFixed(1)}</span>
+          <span className="text-sm text-muted">
+            your crew's rating · {ratings.length} {ratings.length === 1 ? "rating" : "ratings"}
+          </span>
+        </p>
+      )}
       {been.length > 0 && (
         <ul className="mb-3 space-y-2.5">
           {been.map((b) => (

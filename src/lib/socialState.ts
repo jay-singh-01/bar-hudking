@@ -4,6 +4,7 @@ import { useSyncExternalStore } from "react";
 import { firebaseEnabled, loadSocial } from "./firebase";
 import { toast } from "./toast";
 import type { FriendSignal, Party, Profile, SharedActivity, Tip } from "./partyUtils";
+import type { Offer, PlaceEvent } from "./crew";
 
 export type AuthStatus = "disabled" | "loading" | "signed-out" | "signed-in";
 export type SyncPhase = "disabled" | "signed-out" | "syncing" | "synced" | "offline" | "error";
@@ -55,6 +56,9 @@ export interface SocialState {
   /** Opened an email sign-in link on a device that doesn't know the address yet. */
   emailLinkPending: boolean;
   emailLinkError: string | null;
+  /** Community happy hours / offers and upcoming events (public). */
+  offers: Offer[];
+  events: PlaceEvent[];
   sync: { phase: SyncPhase; lastSyncedAt: number | null; error: string | null };
 }
 
@@ -75,6 +79,8 @@ let state: SocialState = {
   groups: [],
   emailLinkPending: false,
   emailLinkError: null,
+  offers: [],
+  events: [],
   sync: { phase: firebaseEnabled ? "signed-out" : "disabled", lastSyncedAt: null, error: null },
 };
 const listeners = new Set<() => void>();
