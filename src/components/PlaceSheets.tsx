@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useMemo, useState, type ReactNode } from "react";
 import BottomSheet from "./BottomSheet";
 import Icon from "./Icon";
 import Avatar, { AvatarStack } from "./Avatar";
@@ -67,19 +67,40 @@ export function PickPlaceSheet({ title = "Share a place", onPick, onClose }: { t
   );
 }
 
-/** From a place page: send it to any of my groups or friends. */
-export function SendPlaceSheet({ place, onClose }: { place: Place; onClose: () => void }) {
+type Target = { groupId: string } | { friendUid: string };
+type SocialModule = Awaited<ReturnType<typeof social>>;
+
+/** Send something (a place, a bill) to any of my groups or friends. */
+export function SendSheet({
+  title,
+  preview,
+  send,
+  prepare,
+  onClose,
+}: {
+  title: string;
+  preview: ReactNode;
+  send: (m: SocialModule, target: Target) => Promise<void>;
+  /** Runs once before the first send (e.g. save the bill to the account). */
+  prepare?: () => Promise<void>;
+  onClose: () => void;
+}) {
   const groups = useSocial((s) => s.groups);
   const friends = useSocial((s) => s.friends);
   const [sent, setSent] = useState<Set<string>>(new Set());
   const [busy, setBusy] = useState<string | null>(null);
+  const [prepared, setPrepared] = useState(false);
   const lookup = useMemo(() => new Map(friends.map((f) => [f.uid, f])), [friends]);
 
-  async function send(key: string, target: { groupId: string } | { friendUid: string }) {
+  async function go(key: string, target: Target) {
     setBusy(key);
     const m = await social();
     try {
-      await m.sharePlace(target, place);
+      if (prepare && !prepared) {
+        await prepare();
+        setPrepared(true);
+      }
+      await send(m, target);
       setSent((s) => new Set(s).add(key));
     } catch (e) {
       toast(m.friendlyError(e));
@@ -88,24 +109,22 @@ export function SendPlaceSheet({ place, onClose }: { place: Place; onClose: () =
     }
   }
 
-  const button = (key: string, target: { groupId: string } | { friendUid: string }) =>
+  const button = (key: string, target: Target) =>
     sent.has(key) ? (
       <span className="flex items-center gap-1 text-xs font-medium text-brand">
         <Icon name="check" className="h-4 w-4" /> Sent
       </span>
     ) : (
-      <button className="btn-primary shrink-0 px-3.5 py-1.5 text-xs" disabled={busy === key} onClick={() => send(key, target)}>
+      <button className="btn-primary shrink-0 px-3.5 py-1.5 text-xs" disabled={busy === key} onClick={() => go(key, target)}>
         {busy === key ? "…" : "Send"}
       </button>
     );
 
   return (
-    <BottomSheet title="Send to friends" tall onClose={onClose}>
-      <div className="mt-3 rounded-xl border border-line px-3">
-        <PlaceRow p={place} />
-      </div>
+    <BottomSheet title={title} tall onClose={onClose}>
+      <div className="mt-3 rounded-xl border border-line px-3">{preview}</div>
       {groups.length === 0 && friends.length === 0 && (
-        <p className="py-8 text-center text-sm text-muted">Add friends or create a group in Parties to share places with them.</p>
+        <p className="py-8 text-center text-sm text-muted">Add friends or create a group in Parties to share with them.</p>
       )}
       {groups.length > 0 && (
         <>
@@ -140,4 +159,9 @@ export function SendPlaceSheet({ place, onClose }: { place: Place; onClose: () =
       )}
     </BottomSheet>
   );
+}
+
+/** From a place page: send it to any of my groups or friends. */
+export function SendPlaceSheet({ place, onClose }: { place: Place; onClose: () => void }) {
+  return <SendSheet title="Send to friends" preview={<PlaceRow p={place} />} send={(m, target) => m.sharePlace(target, place)} onClose={onClose} />;
 }

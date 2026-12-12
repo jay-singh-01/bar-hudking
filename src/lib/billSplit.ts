@@ -223,7 +223,8 @@ export function newId() {
 export function emptyBill(title = "Tonight's bill"): Bill {
   const now = Date.now();
   return {
-    id: newId(),
+    // Long and random: a bill link is the only key to view it.
+    id: newId() + newId(),
     title,
     people: [],
     lines: [

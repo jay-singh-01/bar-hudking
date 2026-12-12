@@ -510,6 +510,7 @@ await test("social links open cleanly when signed out", async () => {
     ["/party/abc123", ["You've been invited", "Parties aren't set up"]],
     ["/add/someone", ["@someone wants to plan nights out with you", "Friends aren't set up"]],
     ["/chat/someone", ["Friends only"]],
+    ["/bill/nosuchbill", ["Bill not found"]],
   ]) {
     await go(path, 2500);
     seen[path] = await ev(`

@@ -24,6 +24,7 @@ import { sizedPhoto } from "../lib/photo";
 import { loadCommunityStats, type CommunityStat } from "../lib/sync";
 import { toast } from "../lib/toast";
 import { firebaseEnabled } from "../lib/firebase";
+import { occasionNow } from "../lib/occasion";
 import { useSocial } from "../lib/socialState";
 import FriendsOnPlace from "../components/FriendsOnPlace";
 import { SendPlaceSheet } from "../components/PlaceSheets";
@@ -475,7 +476,7 @@ export default function PlaceDetail() {
           {firebaseEnabled && (
             <div className={`mt-2 grid gap-2 ${socialReady ? "grid-cols-2" : ""}`}>
               <Link to={`/parties?place=${encodeURIComponent(place.id)}`} className="btn-primary py-2.5 text-[13px]">
-                <Icon name="glass" className="h-4 w-4" /> Plan a night
+                <Icon name="glass" className="h-4 w-4" /> {occasionNow().short}
               </Link>
               {socialReady && (
                 <button className="btn-ghost py-2.5 text-[13px]" onClick={() => setSendOpen(true)}>

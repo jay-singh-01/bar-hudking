@@ -1,6 +1,6 @@
 import { useState } from "react";
 import Icon from "./Icon";
-import { disablePush, enablePush, usePushStatus } from "../lib/push";
+import { enablePush, usePushStatus } from "../lib/push";
 import { toast } from "../lib/toast";
 
 const DISMISS_KEY = "barhudking:pushNudgeDismissed";
@@ -51,11 +51,6 @@ export default function PushCard({ nudge }: { nudge?: boolean }) {
           {(status === "off" || status === "working") && (
             <button className="btn-primary px-4 py-2 text-[13px]" disabled={status === "working"} onClick={turnOn}>
               {status === "working" ? "Turning on…" : "Turn on"}
-            </button>
-          )}
-          {status === "on" && (
-            <button className="text-xs text-muted underline" onClick={() => disablePush().then(() => toast("Notifications off for this device"))}>
-              Turn off on this device
             </button>
           )}
           {nudge && (

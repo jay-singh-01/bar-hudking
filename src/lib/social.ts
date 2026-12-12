@@ -999,36 +999,102 @@ export async function sharePlace(target: { groupId: string } | { friendUid: stri
   else await sendDM(target.friendUid, text, { kind: "place", placeId: place.id });
 }
 
-// Group bills ----------------------------------------------------------------
+// Bills ------------------------------------------------------------------------
+// bills/{id} {json, title, total, owner, editors[], groupId, updatedAt, updatedBy}.
+// Anyone with the link can view a bill (ids are long and random); only its
+// editors (the owner, or the group's members for group bills) can change it.
 
-export function listenBill(groupId: string, billId: string, cb: (json: string | null) => void): () => void {
+export interface BillDoc {
+  json: string;
+  owner: string;
+  editors: string[];
+  groupId: string | null;
+}
+
+function toBillDoc(x: DocumentData): BillDoc {
+  return { json: x.json ?? "", owner: x.owner ?? "", editors: x.editors ?? [], groupId: x.groupId ?? null };
+}
+
+/** Live copy of a bill; null when it doesn't exist (or can't be read). */
+export function listenBillDoc(billId: string, cb: (b: BillDoc | null) => void): () => void {
   return onSnapshot(
-    doc(db, "groups", groupId, "bills", billId),
-    (snap) => cb(snap.exists() ? ((snap.data().json as string) ?? null) : null),
+    doc(db, "bills", billId),
+    (snap) => cb(snap.exists() ? toBillDoc(snap.data()) : null),
     () => cb(null),
   );
 }
 
-export async function saveBill(groupId: string, bill: { id: string; title: string; createdBy?: string | null }, json: string, total: number) {
-  await setDoc(doc(db, "groups", groupId, "bills", bill.id), {
-    json,
-    title: bill.title.slice(0, 80),
-    total,
-    createdBy: bill.createdBy ?? me(),
-    updatedAt: serverTimestamp(),
-    updatedBy: me(),
-  });
+export async function getBillDoc(billId: string): Promise<BillDoc | null> {
+  try {
+    const snap = await getDoc(doc(db, "bills", billId));
+    return snap.exists() ? toBillDoc(snap.data()) : null;
+  } catch {
+    return null;
+  }
 }
 
-export async function listBills(groupId: string): Promise<{ id: string; title: string; total: number; at: number }[]> {
-  const snap = await getDocs(collection(db, "groups", groupId, "bills"));
+const knownBills = new Set<string>();
+
+/**
+ * Save a bill to the account. The first save creates it (owner = me, editors =
+ * me, or the group's members); later saves only update its content.
+ */
+export async function saveBillDoc(bill: { id: string; title: string }, json: string, total: number, opts: { groupId?: string | null; editors?: string[] } = {}) {
+  const my = me();
+  const ref = doc(db, "bills", bill.id);
+  const content = { json, title: bill.title.slice(0, 80), total, updatedAt: serverTimestamp(), updatedBy: my };
+  if (knownBills.has(bill.id)) {
+    await updateDoc(ref, content);
+    return;
+  }
+  try {
+    await updateDoc(ref, content);
+  } catch (e) {
+    if ((e as { code?: string }).code !== "not-found") throw e;
+    const editors = [...new Set([my, ...(opts.editors ?? [])])].slice(0, 60);
+    await setDoc(ref, { ...content, owner: my, editors, groupId: opts.groupId ?? null, createdAt: serverTimestamp() });
+  }
+  knownBills.add(bill.id);
+}
+
+export interface BillMeta {
+  id: string;
+  title: string;
+  total: number;
+  at: number;
+  groupId: string | null;
+}
+
+/** Bills I can edit (mine and my groups'), newest first. */
+export async function listMyBills(): Promise<BillMeta[]> {
+  const snap = await getDocs(query(collection(db, "bills"), where("editors", "array-contains", me()), limit(200)));
   return snap.docs
-    .map((d) => ({ id: d.id, title: d.get("title") ?? "Bill", total: d.get("total") ?? 0, at: d.get("updatedAt")?.toMillis?.() ?? 0 }))
+    .map((d) => ({ id: d.id, title: d.get("title") ?? "Bill", total: d.get("total") ?? 0, at: d.get("updatedAt")?.toMillis?.() ?? 0, groupId: d.get("groupId") ?? null }))
     .sort((a, b) => b.at - a.at);
 }
 
-export async function deleteBill(groupId: string, billId: string) {
-  await deleteDoc(doc(db, "groups", groupId, "bills", billId));
+export async function listBills(groupId: string): Promise<BillMeta[]> {
+  return (await listMyBills()).filter((b) => b.groupId === groupId);
+}
+
+export async function deleteBillDoc(billId: string) {
+  await deleteDoc(doc(db, "bills", billId)).catch(() => {});
+}
+
+/** Bills made before bills/{id} existed lived under groups/{gid}/bills; move one across on first open. */
+export async function migrateGroupBill(groupId: string, billId: string): Promise<boolean> {
+  const old = await getDoc(doc(db, "groups", groupId, "bills", billId)).catch(() => null);
+  if (!old?.exists()) return false;
+  const g = getSocial().groups.find((x) => x.id === groupId);
+  await saveBillDoc({ id: billId, title: old.get("title") ?? "Bill" }, old.get("json") ?? "", old.get("total") ?? 0, { groupId, editors: g?.members ?? [] });
+  return true;
+}
+
+/** Drop a bill card into a group or friend chat. */
+export async function shareBill(target: { groupId: string } | { friendUid: string }, bill: { id: string; title: string }, total: number) {
+  const text = `${bill.title} · ₹${Math.round(total).toLocaleString("en-IN")}`;
+  if ("groupId" in target) await sendGroupMessage(target.groupId, text, { kind: "bill", billId: bill.id });
+  else await sendDM(target.friendUid, text, { kind: "bill", billId: bill.id });
 }
 
 // Group polls: groups/{id}/polls/{pollId} {question, options, votes: {uid: optionIds}, multi, createdBy, createdAt, closed}

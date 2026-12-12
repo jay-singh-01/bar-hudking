@@ -5,7 +5,7 @@ import PageHeader from "../components/PageHeader";
 import EmptyState from "../components/EmptyState";
 import Icon from "../components/Icon";
 import Avatar from "../components/Avatar";
-import { PickPlaceSheet } from "../components/PlaceSheets";
+import { PickPlaceSheet, SendSheet } from "../components/PlaceSheets";
 import {
   billSummary,
   coerceBill,
@@ -102,7 +102,7 @@ export default function SplitPage() {
   const [missing, setMissing] = useState(false);
   const [newName, setNewName] = useState("");
   const [picking, setPicking] = useState(false);
-  const [posted, setPosted] = useState(false);
+  const [sending, setSending] = useState(false);
   const lastEdit = useRef(0);
   const saveTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   const resultRef = useRef<HTMLDivElement>(null);
@@ -160,24 +160,39 @@ export default function SplitPage() {
 
   useEffect(() => {
     if (billId === "new") return;
-    if (!isGroup) {
-      if (bill?.id === billId) return;
-      const b = getLocalBill(billId);
-      if (b) setBill(b);
-      else setMissing(true);
+    const local = isGroup ? null : getLocalBill(billId);
+    if (local) setBill((cur) => (cur?.id === billId ? cur : local));
+    if (status === "loading") return;
+    if (status !== "signed-in") {
+      // Not on this device and no account to look in: show the shared view.
+      if (!isGroup && !local) navigate(`/bill/${billId}`, { replace: true });
       return;
     }
-    if (status !== "signed-in") return;
+    // Signed in: follow the account copy, so the bill is the same on every
+    // device and for everyone who can edit it.
     let unsub = () => {};
     let alive = true;
+    let seenRemote = false;
     social().then((m) => {
       if (!alive) return;
-      unsub = m.listenBill(groupId, billId, (json) => {
-        const remote = json ? coerceBill(JSON.parse(json)) : null;
+      unsub = m.listenBillDoc(billId, async (d) => {
+        if (!d) {
+          if (seenRemote) return;
+          if (isGroup && (await m.migrateGroupBill(groupId, billId).catch(() => false))) return; // fires again
+          if (!local) setMissing(true);
+          return;
+        }
+        seenRemote = true;
+        if (me && !d.editors.includes(me.uid)) {
+          navigate(`/bill/${billId}`, { replace: true });
+          return;
+        }
+        const remote = coerceBill(JSON.parse(d.json || "null"));
         setBill((cur) => {
           if (!remote) return cur;
           // Keep my in-flight edits; otherwise take the newer copy.
           if (cur && (Date.now() - lastEdit.current < 1500 || remote.updatedAt <= cur.updatedAt)) return cur;
+          if (!isGroup) saveLocalBill(remote);
           return remote;
         });
       });
@@ -187,7 +202,7 @@ export default function SplitPage() {
       unsub();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [billId, isGroup, groupId, status]);
+  }, [billId, isGroup, groupId, status, me?.uid]);
 
   const result = useMemo(() => (bill ? computeSplit(bill) : null), [bill]);
   const hasBill = !!bill;
@@ -212,10 +227,35 @@ export default function SplitPage() {
   }
 
   function persist(b: Bill) {
-    if (!isGroup) return saveLocalBill(b);
-    social()
-      .then((m) => m.saveBill(groupId, b, JSON.stringify(b), computeSplit(b).total))
-      .catch((e) => toast((e as Error).message));
+    if (!isGroup) saveLocalBill(b);
+    if (status === "signed-in") void saveToAccount(b).catch((e) => toast((e as Error).message));
+  }
+
+  /** Save to the account (needed before a link or chat card can open it). */
+  async function saveToAccount(b: Bill) {
+    const m = await social();
+    try {
+      await m.saveBillDoc(b, JSON.stringify(b), computeSplit(b).total, isGroup ? { groupId, editors: group?.members ?? [] } : {});
+    } catch (e) {
+      throw new Error(m.friendlyError(e));
+    }
+  }
+
+  async function shareBillLink() {
+    if (!bill || !result) return;
+    if (status !== "signed-in") {
+      toast("Sign in to share a link that opens for everyone — sending the summary instead");
+      void shareLink(bill.title, summaryText, window.location.origin);
+      return;
+    }
+    try {
+      await saveToAccount(bill);
+      await shareLink(bill.title, `${summaryText}
+
+See the split:`, billUrl);
+    } catch (e) {
+      toast((e as Error).message);
+    }
   }
 
   useEffect(() => () => clearTimeout(saveTimer.current), []);
@@ -250,15 +290,17 @@ export default function SplitPage() {
   const linesByKind = new Map<LineKind, BillLine[]>(KIND_ORDER.map((k) => [k, bill.lines.filter((l) => l.kind === k)]));
   const payer = bill.people.find((p) => p.paid > 0 && Math.abs(p.paid - result.total) < 1 && bill.people.every((q) => q.id === p.id || !q.paid));
   const summary = billSummary(bill, result);
+  const summaryText = summary;
+  const billUrl = `${window.location.origin}/bill/${bill.id}`;
 
   return (
     <div className="pb-nav">
       <PageHeader
         title="Split the bill"
-        subtitle={isGroup ? `${group?.name ?? "Group"} · everyone sees changes live` : "Saved on this device"}
+        subtitle={isGroup ? `${group?.name ?? "Group"} · everyone sees changes live` : status === "signed-in" ? "Saved to your account" : "Saved on this device"}
         back
         right={
-          <button className="rounded-full p-2.5 active:bg-surface-2" aria-label="Share split" onClick={() => shareLink(bill.title, summary, window.location.href)}>
+          <button className="rounded-full p-2.5 active:bg-surface-2" aria-label="Share split" onClick={() => void shareBillLink()}>
             <Icon name="share" className="h-5 w-5" />
           </button>
         }
@@ -585,40 +627,66 @@ export default function SplitPage() {
             )}
 
             <div className="mt-4 grid grid-cols-2 gap-2">
-              <a href={`https://wa.me/?text=${encodeURIComponent(summary)}`} target="_blank" rel="noreferrer" className="btn-ghost py-2.5 text-[13px]">
-                <Icon name="share" className="h-4 w-4" /> WhatsApp
-              </a>
-              <button
-                className="btn-ghost py-2.5 text-[13px]"
-                onClick={() => navigator.clipboard.writeText(summary).then(() => toast("Split copied"), () => toast("Couldn't copy"))}
-              >
-                <Icon name="note" className="h-4 w-4" /> Copy
+              <button className="btn-primary col-span-2 py-2.5 text-[13px]" onClick={() => void shareBillLink()}>
+                <Icon name="share" className="h-4 w-4" /> Share bill link
               </button>
-              {isGroup && (
-                <button
-                  className="btn-primary col-span-2 py-2.5 text-[13px]"
-                  disabled={posted}
-                  onClick={() =>
-                    social()
-                      .then(async (m) => {
-                        await m.saveBill(groupId, bill, JSON.stringify(bill), result.total);
-                        await m.sendGroupMessage(groupId, `${bill.title} · ${inr(result.total)}`, { kind: "bill", billId: bill.id });
-                        setPosted(true);
-                        toast(`Posted to ${group?.name ?? "the group"}`);
-                      })
-                      .catch((e) => toast((e as Error).message))
-                  }
-                >
-                  <Icon name="users" className="h-4 w-4" /> {posted ? "Posted to the group" : `Post to ${group?.name ?? "the group"}`}
+              {status === "signed-in" && (
+                <button className="btn-ghost py-2.5 text-[13px]" onClick={() => setSending(true)}>
+                  <Icon name="users" className="h-4 w-4" /> Send in a chat
                 </button>
               )}
+              <button
+                className={`btn-ghost py-2.5 text-[13px] ${status === "signed-in" ? "" : "col-span-2"}`}
+                onClick={async () => {
+                  let text = summaryText;
+                  if (status === "signed-in") {
+                    try {
+                      await saveToAccount(bill);
+                      text += `
+
+${billUrl}`;
+                    } catch {
+                      // send the summary on its own
+                    }
+                  }
+                  window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, "_blank", "noreferrer");
+                }}
+              >
+                <Icon name="share" className="h-4 w-4" /> WhatsApp
+              </button>
             </div>
+            <button
+              className="mt-3 w-full text-center text-xs text-muted underline"
+              onClick={() => navigator.clipboard.writeText(summaryText).then(() => toast("Split copied"), () => toast("Couldn't copy"))}
+            >
+              Copy the split as text
+            </button>
+            {sending && (
+              <SendSheet
+                title="Send the bill"
+                preview={
+                  <div className="flex items-center gap-3 py-3">
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-brand/40 text-brand">
+                      <Icon name="wallet" className="h-4 w-4" />
+                    </span>
+                    <span className="min-w-0">
+                      <span className="block truncate font-semibold">{bill.title}</span>
+                      <span className="block text-xs text-muted">{inr(result.total)} · {bill.people.length} people</span>
+                    </span>
+                  </div>
+                }
+                prepare={() => saveToAccount(bill)}
+                send={(m, target) => m.shareBill(target, bill, result.total)}
+                onClose={() => setSending(false)}
+              />
+            )}
             {!isGroup && (
               <button
                 className="mt-6 w-full text-center text-xs text-rose-400 underline"
                 onClick={() => {
                   if (!window.confirm("Delete this bill?")) return;
                   deleteLocalBill(bill.id);
+                  if (status === "signed-in") void social().then((m) => m.deleteBillDoc(bill.id));
                   navigate(-1);
                 }}
               >

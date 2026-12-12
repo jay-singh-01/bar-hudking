@@ -93,6 +93,19 @@ export default function ChatBox({ uid, seenKey, subscribe, send, quick = [], emp
     }
   }, [count, lastMine]);
 
+  // Like WhatsApp: if you were at the latest message when the keyboard opens
+  // (or the screen otherwise resizes), stay pinned to it.
+  const atBottom = useRef(true);
+  useEffect(() => {
+    const el = list.current;
+    if (!el || typeof ResizeObserver === "undefined") return;
+    const ro = new ResizeObserver(() => {
+      if (atBottom.current) el.scrollTop = el.scrollHeight;
+    });
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+
   // Grow the box with what you type (up to ~5 lines).
   useLayoutEffect(() => {
     const el = input.current;
@@ -121,6 +134,10 @@ export default function ChatBox({ uid, seenKey, subscribe, send, quick = [], emp
       className={full ? "min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 pt-3 pb-2" : "max-h-96 overflow-y-auto overscroll-contain px-1 py-1"}
       role="log"
       aria-live="polite"
+      onScroll={(e) => {
+        const el = e.currentTarget;
+        atBottom.current = el.scrollHeight - el.scrollTop - el.clientHeight < 48;
+      }}
     >
       {messages === null ? (
         <div className="space-y-3 py-2">
@@ -145,7 +162,7 @@ export default function ChatBox({ uid, seenKey, subscribe, send, quick = [], emp
           const last = !next || next.uid !== c.uid || next.at - c.at > GROUP_GAP || new Date(next.at).toDateString() !== new Date(c.at).toDateString();
           const mine = c.uid === uid;
           const animate = initial.current && !initial.current.has(c.id);
-          const rich = renderAttachment?.(c, mine) ?? (c.kind === "place" && c.placeId ? <PlaceMessage placeId={c.placeId} fallback={c.text} /> : c.kind === "bill" && c.billId && billHref ? <BillMessage href={billHref(c.billId)} text={c.text} /> : null);
+          const rich = renderAttachment?.(c, mine) ?? (c.kind === "place" && c.placeId ? <PlaceMessage placeId={c.placeId} fallback={c.text} /> : c.kind === "bill" && c.billId ? <BillMessage href={billHref?.(c.billId) ?? `/bill/${c.billId}`} text={c.text} /> : null);
           const corners = mine ? `rounded-[20px] ${first ? "" : "rounded-tr-md"} rounded-br-md` : `rounded-[20px] ${first ? "" : "rounded-tl-md"} rounded-bl-md`;
           return (
             <Fragment key={c.id}>
@@ -172,7 +189,7 @@ export default function ChatBox({ uid, seenKey, subscribe, send, quick = [], emp
   );
 
   const composer = (
-    <div className={full ? "glass border-t border-line px-3 pt-2" : "mt-2"} style={full ? { paddingBottom: "calc(0.6rem + env(safe-area-inset-bottom))" } : undefined}>
+    <div className={full ? "chat-composer glass border-t border-line px-3 pt-2" : "mt-2"} style={full ? { paddingBottom: "calc(0.6rem + env(safe-area-inset-bottom))" } : undefined}>
       {toolbar && <div className="no-scrollbar -mx-3 mb-2 flex gap-2 overflow-x-auto px-3">{toolbar}</div>}
       {quick.length > 0 && messages?.length === 0 && (
         <div className="no-scrollbar -mx-3 mb-2 flex gap-2 overflow-x-auto px-3">

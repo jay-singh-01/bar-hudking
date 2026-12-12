@@ -93,15 +93,3 @@ export async function enablePush(): Promise<PushStatus> {
   }
   return status;
 }
-
-export async function disablePush() {
-  try {
-    const sub = await (await registration()).pushManager.getSubscription();
-    if (sub) {
-      await (await social()).removePushSub(sub.endpoint);
-      await sub.unsubscribe();
-    }
-  } finally {
-    set(baseStatus());
-  }
-}

@@ -376,6 +376,11 @@ button.card:active {
   100% { transform: scale(1); }
 }
 
+/* With the keyboard up there's no home bar to clear: sit right on the keyboard. */
+[data-keyboard="open"] .chat-composer {
+  padding-bottom: 0.6rem !important;
+}
+
 /* Chat: a new message rises into place. */
 .msg-in {
   animation: msg-in 0.28s cubic-bezier(0.2, 0.8, 0.2, 1) both;

@@ -3,6 +3,7 @@ import { Link, useSearchParams } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
 import EmptyState from "../components/EmptyState";
 import Icon from "../components/Icon";
+import { occasionNow } from "../lib/occasion";
 import Avatar, { AvatarStack, GoogleButton } from "../components/Avatar";
 import CreatePartySheet from "../components/CreatePartySheet";
 import { firebaseEnabled } from "../lib/firebase";
@@ -277,7 +278,7 @@ function PartiesTab({ onCreate }: { onCreate: (day: string | null) => void }) {
           <p className="font-display text-xl font-semibold">{day ? `Nothing on ${formatDayLabel(day)}` : "No plans yet"}</p>
           <p className="mt-1 text-sm text-muted">{day ? "Be the one who gets everyone out." : "Pick a place, pick a night, invite your friends."}</p>
           <button className="btn-primary mt-4" onClick={() => onCreate(day)}>
-            <Icon name="plus" className="h-4 w-4" /> Plan a night out
+            <Icon name="plus" className="h-4 w-4" /> {occasionNow().plan}
           </button>
         </div>
       ) : (

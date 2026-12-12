@@ -3,6 +3,7 @@ import PageHeader from "../components/PageHeader";
 import EmptyState from "../components/EmptyState";
 import Avatar from "../components/Avatar";
 import ChatBox from "../components/ChatBox";
+import ChatScreen from "../components/ChatScreen";
 import { useSocial } from "../lib/socialState";
 import { pairId } from "../lib/partyUtils";
 
@@ -27,7 +28,7 @@ export default function FriendChat() {
   }
 
   return (
-    <div className="flex h-[100dvh] flex-col">
+    <ChatScreen>
       <PageHeader
         title={friend.name}
         subtitle={friend.handle ? `@${friend.handle}` : undefined}
@@ -48,6 +49,6 @@ export default function FriendChat() {
           full
           empty={`Say hi to ${friend.name.split(" ")[0]}. Plan something, share a place, sort out the night.`}
       />
-    </div>
+    </ChatScreen>
   );
 }

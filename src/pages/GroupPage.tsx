@@ -3,8 +3,10 @@ import { useNavigate, useParams } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
 import EmptyState from "../components/EmptyState";
 import Icon from "../components/Icon";
+import { occasionNow } from "../lib/occasion";
 import { AvatarStack } from "../components/Avatar";
 import ChatBox from "../components/ChatBox";
+import ChatScreen from "../components/ChatScreen";
 import CreatePartySheet from "../components/CreatePartySheet";
 import { PickPlaceSheet } from "../components/PlaceSheets";
 import { GroupInfoSheet } from "../components/GroupSheets";
@@ -45,7 +47,7 @@ export default function GroupPage() {
   const chip = "chip shrink-0 gap-1.5 text-xs";
 
   return (
-    <div className="flex h-[100dvh] flex-col">
+    <ChatScreen>
       <PageHeader
         title={group.name}
         subtitle={`${group.members.length} people · tap for info`}
@@ -61,7 +63,7 @@ export default function GroupPage() {
           seenKey={`grp:${group.id}`}
           subscribe={(m, cb) => m.listenGroupMessages(group.id, cb)}
           send={(m, text) => m.sendGroupMessage(group.id, text)}
-          billHref={(bid) => `/split/${group.id}/${bid}`}
+          billHref={(bid) => `/bill/${bid}`}
           renderAttachment={(c) => (c.kind === "poll" && c.pollId ? <PollCard groupId={group.id} pollId={c.pollId} uid={me.uid} people={people} fallback={c.text} /> : null)}
           full
           empty={`Say hi to ${group.name}. Share a place, plan a night, split the bill.`}
@@ -77,7 +79,7 @@ export default function GroupPage() {
                 <Icon name="wallet" className="h-3.5 w-3.5" /> Split a bill
               </button>
               <button className={chip} onClick={() => setSheet("plan")}>
-                <Icon name="glass" className="h-3.5 w-3.5" /> Plan a night
+                <Icon name="glass" className="h-3.5 w-3.5" /> {occasionNow().short}
               </button>
             </>
           }
@@ -96,7 +98,7 @@ export default function GroupPage() {
           }}
         />
       )}
-      {sheet === "plan" && <CreatePartySheet onClose={() => setSheet(null)} defaultInvitees={group.members.filter((u) => u !== me.uid)} defaultTitle={`${group.name} night out`} />}
-    </div>
+      {sheet === "plan" && <CreatePartySheet onClose={() => setSheet(null)} defaultInvitees={group.members.filter((u) => u !== me.uid)} />}
+    </ChatScreen>
   );
 }

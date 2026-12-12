@@ -27,6 +27,7 @@ const FriendChat = lazy(() => import("./pages/FriendChat"));
 const Admin = lazy(() => import("./pages/Admin"));
 const GroupPage = lazy(() => import("./pages/GroupPage"));
 const SplitPage = lazy(() => import("./pages/SplitPage"));
+const BillView = lazy(() => import("./pages/BillView"));
 const FriendProfile = lazy(() => import("./pages/FriendsPlaces").then((m) => ({ default: m.FriendProfile })));
 const pageFallback = <div className="skeleton mx-4 mt-20 h-64 rounded-2xl" />;
 
@@ -72,6 +73,7 @@ export default function App() {
         <Route path="/chat/:uid" element={<Suspense fallback={pageFallback}><FriendChat /></Suspense>} />
         <Route path="/group/:id" element={<Suspense fallback={pageFallback}><GroupPage /></Suspense>} />
         <Route path="/split" element={<Navigate to="/split/me/new" replace />} />
+        <Route path="/bill/:id" element={<Suspense fallback={pageFallback}><BillView /></Suspense>} />
         <Route path="/split/:groupId/:billId" element={<Suspense fallback={pageFallback}><SplitPage /></Suspense>} />
         <Route path="/admin" element={<Suspense fallback={pageFallback}><Admin /></Suspense>} />
         <Route path="/add/:handle" element={<Suspense fallback={pageFallback}><AddFriend /></Suspense>} />

@@ -5,6 +5,7 @@ import EmptyState from "../components/EmptyState";
 import PlaceCard from "../components/PlaceCard";
 import Avatar from "../components/Avatar";
 import Icon from "../components/Icon";
+import { occasionNow } from "../lib/occasion";
 import { useFriendLookup } from "../lib/useFriends";
 import { usePlaces } from "../lib/places";
 import { useSocial } from "../lib/socialState";
@@ -155,7 +156,7 @@ export function FriendProfile() {
             <Icon name="note" className="h-4 w-4" /> Message
           </Link>
           <Link to="/parties" className="btn-primary">
-            <Icon name="glass" className="h-4 w-4" /> Plan a night
+            <Icon name="glass" className="h-4 w-4" /> {occasionNow().short}
           </Link>
         </div>
         <KindChips kind={kind} onChange={setKind} />

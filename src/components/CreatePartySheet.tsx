@@ -7,6 +7,7 @@ import PlacePhoto from "./PlacePhoto";
 import { usePlaces } from "../lib/places";
 import { isComplete, qualityScore, searchScore, TYPE_META } from "../lib/discover";
 import { dayKey, formatDayLabel, nextDays, type Party } from "../lib/partyUtils";
+import { occasionForTime, occasionNow, timeLabel } from "../lib/occasion";
 import { social, useSocial } from "../lib/socialState";
 import { toast } from "../lib/toast";
 import type { Place } from "../lib/types";
@@ -14,6 +15,17 @@ import type { Place } from "../lib/types";
 function shortDay(day: string) {
   const d = new Date(`${day}T00:00:00`);
   return { wd: d.toLocaleDateString("en-IN", { weekday: "short" }), n: d.getDate() };
+}
+
+/** The usual start time for what people plan right now; later today if that has passed. */
+function defaultStart() {
+  const usual = occasionNow().defaultTime;
+  const now = new Date();
+  const [h, m] = usual.split(":").map(Number);
+  if (h * 60 + m > now.getHours() * 60 + now.getMinutes() + 30) return usual;
+  const next = new Date(now.getTime() + 45 * 60 * 1000);
+  next.setMinutes(next.getMinutes() < 30 ? 30 : 60, 0, 0);
+  return next.getDate() === now.getDate() ? hhmm(next.getTime()) : "23:30";
 }
 
 function hhmm(ms: number) {
@@ -51,7 +63,8 @@ export default function CreatePartySheet({
     const want = party ? dayKey(party.startsAt) : day;
     return want && days.includes(want) ? want : days[0];
   });
-  const [time, setTime] = useState(party ? hhmm(party.startsAt) : "20:00");
+  const [time, setTime] = useState(() => (party ? hhmm(party.startsAt) : defaultStart()));
+  const occasion = occasionForTime(time || "20:00");
   const [note, setNote] = useState(party?.note ?? "");
   const [invitees, setInvitees] = useState<string[]>(party?.invitees ?? defaultInvitees ?? []);
   const [openToFriends, setOpenToFriends] = useState(party?.openToFriends ?? false);
@@ -79,7 +92,7 @@ export default function CreatePartySheet({
     try {
       const m = await social();
       const input = {
-        title: title.trim() || `Night out at ${place.name}`,
+        title: title.trim() || occasion.titleAt(place.name),
         placeId: place.id,
         placeName: place.name,
         area: place.area,
@@ -106,7 +119,7 @@ export default function CreatePartySheet({
 
   return (
     <BottomSheet
-      title={party ? "Edit party" : "Plan a night out"}
+      title={party ? "Edit plan" : occasion.plan}
       tall
       onClose={onClose}
       footer={
@@ -173,9 +186,9 @@ export default function CreatePartySheet({
         </div>
         <div className="mt-3 flex items-center gap-2">
           <input type="time" value={time} onChange={(e) => setTime(e.target.value)} className="input w-32" aria-label="Start time" />
-          {["19:00", "20:00", "21:00", "22:00"].map((t) => (
+          {["11:00", "13:00", "18:00", "20:00", "22:00"].map((t) => (
             <button key={t} className={`chip ${time === t ? "chip-on" : ""}`} onClick={() => setTime(t)}>
-              {Number(t.slice(0, 2)) - 12} pm
+              {timeLabel(t)}
             </button>
           ))}
         </div>
@@ -183,7 +196,7 @@ export default function CreatePartySheet({
 
       <section className="border-t border-line py-4">
         <h3 className="eyebrow mb-3">Details</h3>
-        <input value={title} onChange={(e) => setTitle(e.target.value)} maxLength={80} placeholder={place ? `Night out at ${place.name}` : "Title"} className="input" />
+        <input value={title} onChange={(e) => setTitle(e.target.value)} maxLength={80} placeholder={place ? occasion.titleAt(place.name) : "Title"} className="input" />
         <textarea
           value={note}
           onChange={(e) => setNote(e.target.value)}

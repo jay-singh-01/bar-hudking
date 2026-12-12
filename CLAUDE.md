@@ -35,16 +35,22 @@ budget: everything must stay on free tiers.
 - **Polls** (groups): `groups/{id}/polls/{p}` + a `kind: poll` message; `Polls.tsx`
   (CreatePollSheet, live PollCard via ChatBox `renderAttachment`). Members may
   only set `votes.<own uid>`; the creator can close.
-- **Chat UI**: friend/group chats are full-screen (`isChatRoute` hides the nav;
-  page is `h-[100dvh]` flex, composer pinned). ChatBox groups messages, day
+- **Chat UI**: friend/group chats render in `ChatScreen` (portal, fixed, sized to
+  `visualViewport` so the keyboard never pushes the page; body scroll locked;
+  `isChatRoute` hides the nav). Viewport meta has `interactive-widget=resizes-content`. ChatBox groups messages, day
   separators, scrolls its own list (never the page).
 - **Motion** (subtle, off under reduced motion): direction-aware page
   transitions in App (`navTabs.ts`), `Segmented` gliding tabs, nav icon pop,
   press feedback on chips/buttons/card links.
 - **Chat messages are permanent** (party, friend and group): no delete in the
   UI, `allow delete: if false` in the rules.
-- **Groups & bills**: `groups/{id}` + messages (text / `kind: place|bill`) +
-  bills (`{json}` of a `Bill`); GroupPage, GroupSheets, PlaceSheets (pick /
+- **Bills** live in top-level `bills/{id}` (16-char random id; `get` is public so
+  `/bill/:id` (BillView) opens for anyone with the link; editors = owner or the
+  group's members). Local bills also save there when signed in. Old
+  `groups/{id}/bills` docs are migrated on open (`migrateGroupBill`).
+- **Planning copy** follows the time of day: `occasion.ts` (brunch/lunch/
+  evening/night) — never hard-code "night out".
+- **Groups**: `groups/{id}` + messages (text / `kind: place|bill|poll`); GroupPage, GroupSheets, PlaceSheets (pick /
   send a place). `billSplit.ts` (pure: roles → per-kind split, taxes by
   consumption, fixed shares, largest-remainder rounding, settle-up) is
   unit-tested (bill photo scanning was tried and removed). SplitPage: `/split/me/:id` (localStorage,

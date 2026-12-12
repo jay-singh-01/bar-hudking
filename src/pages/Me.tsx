@@ -26,7 +26,7 @@ import { formatINR, TYPE_META } from "../lib/discover";
 import { AREAS } from "../lib/areas";
 import { requestLocation, useLocation } from "../lib/location";
 import { signIn, signOut, syncNow, useSyncState } from "../lib/sync";
-import { useSocial } from "../lib/socialState";
+import { social, useSocial } from "../lib/socialState";
 import { useIsAdmin } from "../lib/admin";
 import PushCard from "../components/PushCard";
 import EmailSignIn from "../components/EmailSignIn";
@@ -658,7 +658,21 @@ function About() {
 }
 
 function Bills() {
-  const bills = useLocalBills();
+  const local = useLocalBills();
+  const signedIn = useSocial((s) => s.status === "signed-in");
+  const [account, setAccount] = useState<{ id: string; title: string; total: number; at: number; groupId: string | null }[]>([]);
+  useEffect(() => {
+    if (!signedIn) return;
+    social()
+      .then((m) => m.listMyBills())
+      .then(setAccount, () => {});
+  }, [signedIn]);
+  // This device's bills plus the ones saved to the account (other devices, groups).
+  const bills = useMemo(() => {
+    const byId = new Map(local.map((b) => [b.id, { id: b.id, title: b.title, total: b.total, at: b.updatedAt, people: b.people as number | null, groupId: null as string | null }]));
+    for (const a of account) if (!byId.has(a.id)) byId.set(a.id, { id: a.id, title: a.title, total: a.total, at: a.at, people: null, groupId: a.groupId });
+    return [...byId.values()].sort((x, y) => y.at - x.at);
+  }, [local, account]);
   return (
     <Section id="bills" title="Bill splitter" sub="Split by who had veg, non-veg, drinks or soft drinks.">
       <Link to="/split" className="btn-primary w-full">
@@ -668,11 +682,11 @@ function Bills() {
         <ul className="mt-3 divide-y divide-line rounded-xl border border-line/70 bg-surface px-4">
           {bills.slice(0, 5).map((b) => (
             <li key={b.id}>
-              <Link to={`/split/me/${b.id}`} className="flex items-center justify-between gap-3 py-3">
+              <Link to={`/split/${b.groupId ?? "me"}/${b.id}`} className="flex items-center justify-between gap-3 py-3">
                 <span className="min-w-0">
                   <span className="block truncate text-[15px]">{b.title}</span>
                   <span className="block text-xs text-muted">
-                    {b.people} {b.people === 1 ? "person" : "people"} · {new Date(b.updatedAt).toLocaleDateString("en-IN", { day: "numeric", month: "short" })}
+                    {[b.people !== null ? `${b.people} ${b.people === 1 ? "person" : "people"}` : b.groupId ? "Group bill" : null, b.at ? new Date(b.at).toLocaleDateString("en-IN", { day: "numeric", month: "short" }) : null].filter(Boolean).join(" · ")}
                   </span>
                 </span>
                 <span className="tabular font-semibold">₹{Math.round(b.total).toLocaleString("en-IN")}</span>
