@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+Disallow: /chat/
+Disallow: /split/
+
+Sitemap: https://bar-hudking.vercel.app/sitemap.xml

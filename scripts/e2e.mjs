@@ -507,7 +507,7 @@ await test("social links open cleanly when signed out", async () => {
   const seen = {};
   for (const [path, texts] of [
     ["/friends/places", ["Add friends first"]],
-    ["/party/abc123", ["You've been invited", "Parties aren't set up"]],
+    ["/party/abc123", ["Sign in to open this plan", "Parties aren't set up"]],
     ["/add/someone", ["@someone wants to plan nights out with you", "Friends aren't set up"]],
     ["/chat/someone", ["Friends only"]],
     ["/bill/nosuchbill", ["Bill not found"]],
@@ -586,13 +586,56 @@ await test("welcome sign-in shows on first open and can be skipped", async () =>
     // Firebase reports "signed out" before the overlay shows; give it time on a cold start.
     const shown = await t.wait(() => t.byText("h1", "best nights"), 20000).then(() => true, () => false);
     const google = !!t.byText("button", "Continue with Google");
-    const email = !!t.qa('input[type="email"]').length && !!t.byText("button", "Email me a sign-in link");
+    const email = !!t.qa('input[type="email"]').length && !!t.qa('input[type="password"]').length && !!t.byText("button", "Sign in with email");
     t.byText("button", "Not now")?.click();
     await t.sleep(300);
     const gone = !t.byText("h1", "best nights");
     sessionStorage.removeItem("e2e-onboard");
     return { shown, google, email, gone };`);
   expect(r.shown && r.google && r.email && r.gone, JSON.stringify(r));
+});
+
+await test("shared link: page first, then a closable sign-in sheet", async () => {
+  await ev(`localStorage.removeItem("barhudking:onboard:signin"); localStorage.removeItem("barhudking:onboard:install"); sessionStorage.setItem("e2e-onboard", "1"); return true`);
+  await go("/collection/top-rated", 2500);
+  const r = await ev(`
+    const pageFirst = !!t.byText("h1", "Bangalore's best") && !t.byText("h1", "best nights");
+    const sheet = await t.wait(() => document.querySelector('[aria-labelledby="link-sheet-title"]'), 20000).then(() => true, () => false);
+    const fullScreen = !!t.byText("h1", "best nights");
+    const pageStillVisible = !!t.byText("h1", "Bangalore's best");
+    document.querySelector('[aria-labelledby="link-sheet-title"] button[aria-label="Close"]')?.click();
+    await t.sleep(500);
+    const closed = !document.querySelector('[aria-labelledby="link-sheet-title"]');
+    sessionStorage.removeItem("e2e-onboard");
+    return { pageFirst, sheet, fullScreen, pageStillVisible, closed };`);
+  expect(r.pageFirst && r.sheet && !r.fullScreen && r.pageStillVisible && r.closed, JSON.stringify(r));
+});
+
+await test("search: symbols match nothing, swapped letters still match, long text wraps", async () => {
+  await go("/");
+  const r = await ev(`
+    await t.wait(() => t.qa('main a[href^="/place/"]').length >= 5);
+    const input = t.qa('input[placeholder*="Search" i]')[0];
+    const results = async (q) => {
+      t.type(input, q);
+      await t.sleep(700);
+      return t.qa('main a[href^="/place/"] h3').map((h) => h.textContent);
+    };
+    const symbols = (await results("&")).length;
+    const emoji = (await results("🍺")).length;
+    const swapped = (await results("tiot")).some((n) => /toit/i.test(n));
+    await results("x".repeat(400));
+    const overflow = document.documentElement.scrollWidth > innerWidth + 1;
+    t.type(input, "");
+    return { symbols, emoji, swapped, overflow };`);
+  expect(r.symbols === 0 && r.emoji === 0 && r.swapped && !r.overflow, JSON.stringify(r));
+});
+
+await test("bad links and site files", async () => {
+  await go("/wrapped/abc", 2500);
+  const wrapped = await ev(`return !!t.byText("h2", "Page not found")`);
+  const robots = await ev(`const r = await fetch("/robots.txt"); const text = await r.text(); return text.startsWith("User-agent") && !text.includes("<html")`);
+  expect(wrapped && robots, JSON.stringify({ wrapped, robots }));
 });
 
 await test("admin page is closed to everyone else", async () => {

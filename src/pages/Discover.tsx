@@ -43,12 +43,12 @@ import TonightWithFriends from "../components/TonightWithFriends";
 import { CommunityRows } from "../components/Community";
 import { clearRecentSearches, rememberSearch, SEARCH_IDEAS, useRecentPlaces, useRecentSearches } from "../lib/recent";
 
-function greeting(now: Date) {
+/** "Good evening, Jay." — or, after midnight, "Still out, Jay?" (never "Still out?."). */
+function greeting(now: Date, name: string) {
   const h = now.getHours();
-  if (h < 5) return "Still out?";
-  if (h < 12) return "Good morning";
-  if (h < 17) return "Good afternoon";
-  return "Good evening";
+  const who = name ? `, ${name}` : "";
+  if (h < 5) return `Still out${who}?`;
+  return `${h < 12 ? "Good morning" : h < 17 ? "Good afternoon" : "Good evening"}${who}.`;
 }
 
 function isEvening(now: Date) {
@@ -252,7 +252,7 @@ export default function Discover() {
 
         <div className="no-scrollbar flex gap-2 overflow-x-auto px-4 py-2.5">
           <SuperSuggestChip active={filters.superSuggest} onToggle={(v) => set({ superSuggest: v })} />
-          <button className={`chip ${filters.tonight ? "chip-on" : ""}`} onClick={() => set({ tonight: !filters.tonight, openNow: false })}>
+          <button aria-pressed={!!(filters.tonight)} className={`chip ${filters.tonight ? "chip-on" : ""}`} onClick={() => set({ tonight: !filters.tonight, openNow: false })}>
             <Icon name="moon" className="h-3.5 w-3.5" /> Tonight
           </button>
           <button className={`chip ${sheetFilterCount ? "chip-on" : ""}`} onClick={() => setSheet("filters")}>
@@ -264,7 +264,7 @@ export default function Discover() {
             {SORT_OPTIONS.find((o) => o.id === effectiveSort)?.label}
           </button>
           <button
-            className={`chip ${nearMeOn ? "chip-on" : ""}`}
+            aria-pressed={!!(nearMeOn)} className={`chip ${nearMeOn ? "chip-on" : ""}`}
             onClick={() => {
               if (nearMeOn) return set({ maxDistanceKm: null });
               requestLocation();
@@ -279,7 +279,7 @@ export default function Discover() {
             return (
               <button
                 key={t}
-                className={`chip ${on ? "chip-on" : ""}`}
+                aria-pressed={!!(on)} className={`chip ${on ? "chip-on" : ""}`}
                 onClick={() => set({ types: on ? filters.types.filter((x) => x !== t) : [...filters.types, t] })}
               >
                 <span className="h-1.5 w-1.5 rounded-full" style={{ background: TYPE_META[t].color }} />
@@ -336,8 +336,7 @@ export default function Discover() {
             <div className="mb-7 animate-fade-up">
               <p className="eyebrow">{dateLine}</p>
               <h1 className="font-display mt-1 text-[32px] leading-[1.1] font-semibold">
-                {greeting(ctx.now)}
-                {name ? `, ${name}` : ""}.
+                {greeting(ctx.now, name)}
                 <br />
                 <span className="text-muted">{evening ? "Where to tonight?" : "Where to next?"}</span>
               </h1>
@@ -364,7 +363,7 @@ export default function Discover() {
               <Section
                 title={moment.title}
                 link={
-                  <button className="text-[13px] text-muted underline-offset-4 hover:underline" onClick={() => set({ tonight: true })}>
+                  <button className="-my-2 py-2 text-[13px] text-muted underline-offset-4 hover:underline" onClick={() => set({ tonight: true })}>
                     See all
                   </button>
                 }
@@ -404,7 +403,7 @@ export default function Discover() {
               <Section
                 title="Where your friends go"
                 link={
-                  <Link to="/friends/places" className="text-[13px] text-muted underline-offset-4 hover:underline">
+                  <Link to="/friends/places" className="-my-2 py-2 text-[13px] text-muted underline-offset-4 hover:underline">
                     See all
                   </Link>
                 }
@@ -511,7 +510,7 @@ export default function Discover() {
           <EmptyState
             icon="search"
             title="Nothing matches"
-            message={query ? `No places match “${query}” with these filters.` : "Try loosening a filter or two."}
+            message={query ? `No places match “${query.length > 40 ? `${query.slice(0, 40)}…` : query}” with these filters.` : "Try loosening a filter or two."}
             action={{ label: "Clear everything", onClick: () => setFilters(EMPTY_FILTERS) }}
           />
         )}

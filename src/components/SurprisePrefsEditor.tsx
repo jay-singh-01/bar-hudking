@@ -34,7 +34,7 @@ export default function SurprisePrefsEditor({ poolSize }: { poolSize: number }) 
       <p className="eyebrow mt-5 mb-2">Google rating at least</p>
       <div className="flex gap-2">
         {RATINGS.map((r) => (
-          <button key={r} className={`chip flex-1 justify-center ${prefs.minRating === r ? "chip-on" : ""}`} onClick={() => set({ minRating: r })}>
+          <button key={r} aria-pressed={!!(prefs.minRating === r)} className={`chip flex-1 justify-center ${prefs.minRating === r ? "chip-on" : ""}`} onClick={() => set({ minRating: r })}>
             {r.toFixed(1)}
           </button>
         ))}
@@ -43,7 +43,7 @@ export default function SurprisePrefsEditor({ poolSize }: { poolSize: number }) 
       <p className="eyebrow mt-5 mb-2">Budget for two</p>
       <div className="flex gap-2">
         {BUDGETS.map((b) => (
-          <button key={String(b)} className={`chip flex-1 justify-center ${prefs.maxBudget === b ? "chip-on" : ""}`} onClick={() => set({ maxBudget: b })}>
+          <button key={String(b)} aria-pressed={!!(prefs.maxBudget === b)} className={`chip flex-1 justify-center ${prefs.maxBudget === b ? "chip-on" : ""}`} onClick={() => set({ maxBudget: b })}>
             {b === null ? "Any" : `≤ ${formatINR(b)}`}
           </button>
         ))}
@@ -52,7 +52,7 @@ export default function SurprisePrefsEditor({ poolSize }: { poolSize: number }) 
       <p className="eyebrow mt-5 mb-2">Distance</p>
       <div className="flex gap-2">
         {DISTANCES.map((d) => (
-          <button key={String(d)} className={`chip flex-1 justify-center ${prefs.maxKm === d ? "chip-on" : ""}`} onClick={() => set({ maxKm: d })}>
+          <button key={String(d)} aria-pressed={!!(prefs.maxKm === d)} className={`chip flex-1 justify-center ${prefs.maxKm === d ? "chip-on" : ""}`} onClick={() => set({ maxKm: d })}>
             {d === null ? "Anywhere" : `${d} km`}
           </button>
         ))}

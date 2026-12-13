@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { useNavigate, useParams } from "react-router-dom";
 import Icon from "../components/Icon";
+import EmptyState from "../components/EmptyState";
 import Avatar from "../components/Avatar";
 import PlacePhoto from "../components/PlacePhoto";
 import { usePlaces } from "../lib/places";
@@ -28,7 +29,10 @@ function Slide({ eyebrow, children, bg }: { eyebrow: string; children: ReactNode
 /** /wrapped/:year — your year of nights out, as tap-through story cards. */
 export default function Wrapped() {
   const { year: yearParam } = useParams();
-  const year = Number(yearParam) || new Date().getFullYear();
+  const thisYear = new Date().getFullYear();
+  const year = Number(yearParam);
+  // Only real years: /wrapped/abc or /wrapped/1999 is a broken link, not a Wrapped.
+  const validYear = /^\d{4}$/.test(yearParam ?? "") && year >= 2024 && year <= thisYear;
   const navigate = useNavigate();
   const { index } = usePlaces();
   const data = useUserData((d) => d);
@@ -51,6 +55,13 @@ export default function Wrapped() {
     };
   }, []);
 
+  if (!validYear) {
+    return (
+      <div className="pb-nav">
+        <EmptyState icon="compass" title="Page not found" message="That Wrapped doesn't exist." action={{ label: "Your Wrapped", onClick: () => navigate(`/wrapped/${thisYear}`, { replace: true }) }} />
+      </div>
+    );
+  }
   if (!w) return null;
   const empty = w.outings === 0 && w.parties === 0;
 

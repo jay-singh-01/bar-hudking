@@ -348,7 +348,7 @@ See the split:`, billUrl);
                     aria-label="Name"
                   />
                   <button
-                    className={`chip text-[11px] ${p.fixed !== null ? "chip-on" : ""}`}
+                    aria-pressed={!!(p.fixed !== null)} className={`chip text-[11px] ${p.fixed !== null ? "chip-on" : ""}`}
                     onClick={() => setPerson(p.id, { fixed: p.fixed !== null ? null : Math.round(result.people.find((x) => x.id === p.id)?.share ?? 0) })}
                     title="Lock this person to an exact amount"
                   >
@@ -409,7 +409,7 @@ See the split:`, billUrl);
                 return (
                   <button
                     key={r}
-                    className={`chip text-[11px] ${all ? "chip-on" : ""}`}
+                    aria-pressed={!!(all)} className={`chip text-[11px] ${all ? "chip-on" : ""}`}
                     onClick={() => update((b) => ({ ...b, people: b.people.map((p) => ({ ...p, roles: all ? p.roles.filter((x) => x !== r) : [...new Set([...p.roles, r])] })) }))}
                   >
                     {KIND_META[r].person}
@@ -466,7 +466,7 @@ See the split:`, billUrl);
                               return (
                                 <button
                                   key={p.id}
-                                  className={`chip text-[11px] ${on ? "chip-on" : ""}`}
+                                  aria-pressed={!!(on)} className={`chip text-[11px] ${on ? "chip-on" : ""}`}
                                   onClick={() => setLine(l.id, { people: on ? l.people!.filter((x) => x !== p.id) : [...(l.people ?? []), p.id] })}
                                 >
                                   {p.name.split(" ")[0]}
@@ -553,7 +553,7 @@ See the split:`, billUrl);
             {bill.people.map((p) => (
               <button
                 key={p.id}
-                className={`chip text-xs ${payer?.id === p.id ? "chip-on" : ""}`}
+                aria-pressed={!!(payer?.id === p.id)} className={`chip text-xs ${payer?.id === p.id ? "chip-on" : ""}`}
                 onClick={() => update((b) => ({ ...b, people: b.people.map((q) => ({ ...q, paid: q.id === p.id ? result.total : 0 })) }))}
               >
                 {p.name.split(" ")[0]} paid it all

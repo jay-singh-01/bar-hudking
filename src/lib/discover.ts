@@ -360,18 +360,22 @@ export function setSearchCorpus(places: Place[]) {
 }
 
 /** Levenshtein distance, giving up early once it exceeds `max`. */
+/** Typo distance; swapping two neighbouring letters ("tiot" → "toit") counts as one. */
 export function editDistance(a: string, b: string, max: number): number {
   if (Math.abs(a.length - b.length) > max) return max + 1;
+  let prev2: number[] = [];
   let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
   for (let i = 1; i <= a.length; i++) {
     const cur = [i];
     let rowMin = i;
     for (let j = 1; j <= b.length; j++) {
-      const v = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      let v = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, prev2[j - 2] + 1);
       cur.push(v);
       if (v < rowMin) rowMin = v;
     }
     if (rowMin > max) return max + 1;
+    prev2 = prev;
     prev = cur;
   }
   return prev[b.length];
@@ -410,7 +414,8 @@ function compile(query: string): QueryWord[] {
 /** 0 = no match. Higher = better; name matches rank above description matches. */
 export function searchScore(p: Place, query: string): number {
   const words = compile(query);
-  if (!words.length) return 1;
+  // An empty query matches everything; one made only of symbols or emoji ("&", "🍺") matches nothing.
+  if (!words.length) return query.trim() ? 0 : 1;
   const x = indexed(p);
   let score = 0;
   for (const { word, exact, fuzzy } of words) {

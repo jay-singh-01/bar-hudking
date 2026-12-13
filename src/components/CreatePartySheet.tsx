@@ -187,7 +187,7 @@ export default function CreatePartySheet({
         <div className="mt-3 flex items-center gap-2">
           <input type="time" value={time} onChange={(e) => setTime(e.target.value)} className="input w-32" aria-label="Start time" />
           {["11:00", "13:00", "18:00", "20:00", "22:00"].map((t) => (
-            <button key={t} className={`chip ${time === t ? "chip-on" : ""}`} onClick={() => setTime(t)}>
+            <button key={t} aria-pressed={!!(time === t)} className={`chip ${time === t ? "chip-on" : ""}`} onClick={() => setTime(t)}>
               {timeLabel(t)}
             </button>
           ))}

@@ -66,8 +66,8 @@ export default function PartyDetail() {
         <PageHeader title="Party invite" back />
         <div className="px-4 pt-6">
           <div className="card p-6">
-            <h2 className="font-display text-2xl font-semibold">You've been invited</h2>
-            <p className="mt-1 mb-5 text-sm text-muted">Sign in to see the details and RSVP.</p>
+            <h2 className="font-display text-2xl font-semibold">Sign in to open this plan</h2>
+            <p className="mt-1 mb-5 text-sm text-muted">If you're on the guest list, you'll see the details and can RSVP.</p>
             <GoogleButton onClick={() => social().then((m) => m.signIn()).catch((e) => toast((e as Error).message))} />
           </div>
         </div>

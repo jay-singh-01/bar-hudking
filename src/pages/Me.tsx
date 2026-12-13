@@ -322,7 +322,7 @@ function SuperSuggestSettings() {
             </div>
             <div className="no-scrollbar mt-3 flex gap-1.5 overflow-x-auto">
               {SS_RADII.map((r) => (
-                <button key={r} className={`chip px-3 py-1.5 ${a.radiusKm === r ? "chip-on" : ""}`} onClick={() => update(a.id, { radiusKm: r })}>
+                <button key={r} aria-pressed={!!(a.radiusKm === r)} className={`chip px-3 py-1.5 ${a.radiusKm === r ? "chip-on" : ""}`} onClick={() => update(a.id, { radiusKm: r })}>
                   {r} km
                 </button>
               ))}
@@ -428,7 +428,7 @@ function Spots() {
               <p className="mb-2 text-sm font-semibold">Name</p>
               <div className="mb-2 flex gap-2">
                 {["Home", "Work", "Gym", "Friend's"].map((l) => (
-                  <button key={l} className={`chip ${label === l ? "chip-on" : ""}`} onClick={() => setLabel(l)}>
+                  <button key={l} aria-pressed={!!(label === l)} className={`chip ${label === l ? "chip-on" : ""}`} onClick={() => setLabel(l)}>
                     {l}
                   </button>
                 ))}
@@ -453,7 +453,7 @@ function Spots() {
               <p className="mb-2 text-sm font-semibold">How far are you happy to go?</p>
               <div className="flex gap-2">
                 {RADII.map((r) => (
-                  <button key={r} className={`chip flex-1 justify-center ${radius === r ? "chip-on" : ""}`} onClick={() => setRadius(r)}>
+                  <button key={r} aria-pressed={!!(radius === r)} className={`chip flex-1 justify-center ${radius === r ? "chip-on" : ""}`} onClick={() => setRadius(r)}>
                     {r} km
                   </button>
                 ))}

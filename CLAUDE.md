@@ -26,12 +26,19 @@ budget: everything must stay on free tiers.
   Friend chat: `chats/{a_b}` + messages (FriendChat page, `/chat/:uid`), both
   chats use `ChatBox`. Admin (`/admin`, owner email in `admin.ts` + rules)
   reads `accounts/{uid}` (written on sign-in), all parties and friendships.
-- **Sign-in**: Google (popup → redirect fallback) or passwordless email link
-  (`sendEmailLink` / `completeEmailLink` in social.ts; needs Email/Password →
-  Email link enabled in the Firebase console). `Onboarding.tsx` overlay on open:
-  sign in → name + @handle → install (beforeinstallprompt or iOS/Android steps)
-  → allow notifications; each step snoozes in localStorage
-  (`barhudking:onboard:*`). e2e pre-snoozes it except in its own test.
+- **Sign-in**: Google (popup → redirect fallback) or email + password
+  (`signInWithEmail` / `signUpWithEmail` / `resetPassword`). Email *links* are
+  capped at 5/day on Spark, so they're no longer offered (old links still finish
+  via `completeEmailLink`). Phone/SMS auth is Blaze-only — not used.
+  `Onboarding.tsx`: on the home page a full-screen flow (sign in → name +
+  @handle → install → notifications); when the visit *starts* on a shared link
+  (`ARRIVED_BY_LINK`) the page shows first and a half-height `LinkSheet` (✕)
+  offers sign-in + install. Steps snooze in localStorage (`barhudking:onboard:*`);
+  e2e pre-snoozes them except in its own tests.
+- **Offline**: `places.ts` saves its own copy of places.json to the
+  `places-data` cache (first visits happen before the SW controls the page) and
+  falls back to it when the network fails. `vite:preloadError` reloads once after
+  a deploy. Security + immutable-asset headers live in vercel.json / netlify.toml.
 - **Polls** (groups): `groups/{id}/polls/{p}` + a `kind: poll` message; `Polls.tsx`
   (CreatePollSheet, live PollCard via ChatBox `renderAttachment`). Members may
   only set `votes.<own uid>`; the creator can close.

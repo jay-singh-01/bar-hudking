@@ -31,7 +31,7 @@ export default function FavoriteButton({ placeId, className = "", iconClassName 
       }}
       aria-label={fav ? "Remove from favorites" : "Save to favorites"}
       aria-pressed={fav}
-      className={`relative flex items-center justify-center rounded-full transition active:scale-90 ${className}`}
+      className={`tap-expand relative flex items-center justify-center rounded-full transition active:scale-90 ${className}`}
     >
       {burst > 0 && <span key={burst} className="heart-burst" onAnimationEnd={() => setBurst(0)} />}
       <Icon

@@ -91,7 +91,7 @@ function Favorites() {
           <Icon name="dice" className="h-3.5 w-3.5" /> Pick one
         </button>
         {(["recent", "nearest", "rating"] as const).map((s) => (
-          <button key={s} className={`chip ${sortBy === s ? "chip-on" : ""}`} onClick={() => setSortBy(s)}>
+          <button key={s} aria-pressed={!!(sortBy === s)} className={`chip ${sortBy === s ? "chip-on" : ""}`} onClick={() => setSortBy(s)}>
             {s === "recent" ? "Recently saved" : s === "nearest" ? "Nearest" : "Top rated"}
           </button>
         ))}

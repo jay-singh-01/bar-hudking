@@ -1,6 +1,6 @@
 // First-open flow: sign in → name + @handle → install the app → allow notifications.
 // Every step can be skipped; a skipped step stays quiet for a few days.
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { useLocation } from "react-router-dom";
 import Logo from "./Logo";
@@ -37,9 +37,32 @@ function snooze(step: Snoozable) {
 // Invite and party links explain sign-in in context, so the overlay stays out of the way there.
 const QUIET_ROUTES = /^\/(add|party|admin)\b/;
 
-function Screen({ step, children, footer }: { step: number; children: ReactNode; footer?: ReactNode }) {
+// Someone who arrives through a shared link (a place, a bill…) sees that page
+// first, with a small sign-in / install sheet; the full welcome is for the home page.
+const ENTRY_PATH = typeof window !== "undefined" ? window.location.pathname : "/";
+const ARRIVED_BY_LINK = ENTRY_PATH !== "/" && !QUIET_ROUTES.test(ENTRY_PATH);
+let linkSheetClosed = false;
+
+/** Esc to dismiss, and focus moved into the dialog so keyboard users land in it. */
+function useDialogKeys(onEscape?: () => void) {
+  const ref = useRef<HTMLDivElement>(null);
+  const esc = useRef(onEscape);
+  esc.current = onEscape;
+  useEffect(() => {
+    ref.current?.focus({ preventScroll: true });
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") esc.current?.();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+  return ref;
+}
+
+function Screen({ step, label, onEscape, children, footer }: { step: number; label: string; onEscape?: () => void; children: ReactNode; footer?: ReactNode }) {
+  const ref = useDialogKeys(onEscape);
   return createPortal(
-    <div className="animate-fade-in fixed inset-0 z-[60] overflow-y-auto bg-bg" role="dialog" aria-modal="true">
+    <div ref={ref} tabIndex={-1} className="animate-fade-in fixed inset-0 z-[60] overflow-y-auto bg-bg outline-none" role="dialog" aria-modal="true" aria-label={label}>
       <div className="mx-auto flex min-h-full max-w-sm flex-col px-6" style={{ paddingTop: "calc(2.5rem + env(safe-area-inset-top))", paddingBottom: "calc(1.5rem + env(safe-area-inset-bottom))" }}>
         <div className="flex justify-center gap-1.5" aria-hidden="true">
           {[1, 2, 3, 4].map((n) => (
@@ -70,14 +93,36 @@ export default function Onboarding() {
     snooze(step);
     rerender((n) => n + 1);
   };
+  const installable = !isStandalone() && !wasInstalledNow() && !snoozed("install") && (canInstall || isIOS() || isAndroid());
 
   // Opened a sign-in link on a device that doesn't know the email yet.
   if (linkPending || linkError) return <ConfirmEmail error={linkError} />;
   if (QUIET_ROUTES.test(pathname) || status === "loading") return null;
 
+  // Came in through a shared link: a half-height sheet over the page, with a ✕.
+  if (ARRIVED_BY_LINK) {
+    if (status === "signed-in" && me && !me.handle) return <ProfileStep name={me.name} />;
+    if (linkSheetClosed) return null;
+    const wantSignIn = status === "signed-out" && !snoozed("signin");
+    if (!wantSignIn && !installable) return null;
+    return (
+      <LinkSheet
+        signIn={wantSignIn}
+        install={installable}
+        canPrompt={canInstall}
+        onClose={() => {
+          linkSheetClosed = true;
+          if (wantSignIn) snooze("signin");
+          if (installable) snooze("install");
+          rerender((n) => n + 1);
+        }}
+      />
+    );
+  }
+
   if (status === "signed-out" && !snoozed("signin")) {
     return (
-      <Screen step={1} footer={<button className="py-2 text-sm text-muted underline-offset-4 hover:underline" onClick={() => skip("signin")}>Not now — just browse</button>}>
+      <Screen step={1} label="Welcome to BarHudking — sign in" onEscape={() => skip("signin")} footer={<button className="py-2 text-sm text-muted underline-offset-4 hover:underline" onClick={() => skip("signin")}>Not now — just browse</button>}>
         <Logo className="mx-auto h-16 w-16" />
         <p className="eyebrow mt-6 text-brand">Welcome to BarHudking</p>
         <h1 className="font-display mt-2 text-[30px] leading-tight font-semibold">Bangalore’s best nights, with your crew.</h1>
@@ -97,7 +142,7 @@ export default function Onboarding() {
 
   // Install: offered to everyone not already in the app (signed in or just browsing).
   const profileDone = status !== "signed-in" || !!me?.handle;
-  if (profileDone && !isStandalone() && !wasInstalledNow() && !snoozed("install") && (canInstall || isIOS() || isAndroid())) {
+  if (profileDone && installable) {
     return <InstallStep canPrompt={canInstall} onDone={() => skip("install")} />;
   }
 
@@ -152,7 +197,7 @@ function ProfileStep({ name: initialName }: { name: string }) {
   }
 
   return (
-    <Screen step={2}>
+    <Screen step={2} label="Set up your profile">
       <p className="eyebrow text-brand">One quick thing</p>
       <h1 className="font-display mt-2 text-[28px] leading-tight font-semibold">How should friends find you?</h1>
       <p className="mt-2 text-sm text-muted">Your name and @handle are what friends see and search for.</p>
@@ -198,6 +243,8 @@ function NotifyStep({ status, onDone, onSkip }: { status: ReturnType<typeof useP
   return (
     <Screen
       step={4}
+      label="Turn on notifications"
+      onEscape={onSkip}
       footer={
         <button className="py-2 text-sm text-muted underline-offset-4 hover:underline" onClick={onSkip}>
           {iphone ? "Later" : "Not now"}
@@ -255,6 +302,8 @@ function ConfirmEmail({ error }: { error: string | null }) {
   return (
     <Screen
       step={1}
+      label="Finish signing in"
+      onEscape={() => setSocial({ emailLinkPending: false, emailLinkError: null })}
       footer={
         <button className="py-2 text-sm text-muted underline-offset-4 hover:underline" onClick={() => setSocial({ emailLinkPending: false, emailLinkError: null })}>
           Cancel
@@ -303,6 +352,8 @@ function InstallStep({ canPrompt, onDone }: { canPrompt: boolean; onDone: () => 
   return (
     <Screen
       step={3}
+      label="Install BarHudking"
+      onEscape={onDone}
       footer={
         <button className="py-2 text-sm text-muted underline-offset-4 hover:underline" onClick={onDone}>
           Not now
@@ -344,5 +395,101 @@ function InstallStep({ canPrompt, onDone }: { canPrompt: boolean; onDone: () => 
         </div>
       )}
     </Screen>
+  );
+}
+
+/**
+ * For people who open a shared link: the page stays visible and this sheet
+ * slides up over the bottom half, with a ✕ (or Esc) to dismiss it.
+ */
+function LinkSheet({ signIn, install, canPrompt, onClose }: { signIn: boolean; install: boolean; canPrompt: boolean; onClose: () => void }) {
+  const [shown, setShown] = useState(false);
+  const [closing, setClosing] = useState(false);
+  const [email, setEmail] = useState(false);
+  const [installing, setInstalling] = useState(false);
+  const close = () => {
+    setClosing(true);
+    setTimeout(onClose, 220);
+  };
+  const ref = useDialogKeys(close);
+
+  // Let the shared page show first.
+  useEffect(() => {
+    const t = setTimeout(() => setShown(true), 1200);
+    return () => clearTimeout(t);
+  }, []);
+  if (!shown) return null;
+
+  const ios = isIOS();
+  return createPortal(
+    <div
+      ref={ref}
+      tabIndex={-1}
+      className={`fixed inset-x-0 bottom-0 z-[60] mx-auto max-w-lg outline-none ${closing ? "animate-sheet-down" : "animate-sheet-up"}`}
+      role="dialog"
+      aria-modal="false"
+      aria-labelledby="link-sheet-title"
+    >
+      <div
+        className="max-h-[60vh] overflow-y-auto rounded-t-3xl border border-b-0 border-line bg-surface px-5 pt-4 shadow-[0_-12px_40px_rgba(0,0,0,0.28)]"
+        style={{ paddingBottom: "calc(1.25rem + env(safe-area-inset-bottom))" }}
+      >
+        <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-line" aria-hidden="true" />
+        <div className="flex items-start gap-3">
+          <Logo className="h-10 w-10 shrink-0" />
+          <div className="min-w-0 flex-1">
+            <h2 id="link-sheet-title" className="font-display text-xl leading-tight font-semibold">
+              {signIn ? "Plan this with your crew" : "Get the BarHudking app"}
+            </h2>
+            <p className="mt-1 text-sm text-muted">
+              {signIn ? "Sign in to save places, plan nights out, chat and split bills — free." : "One tap to open, full screen, works offline."}
+            </p>
+          </div>
+          <button className="-mt-1 -mr-2 flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-muted active:bg-surface-2" aria-label="Close" onClick={close}>
+            <Icon name="x" className="h-5 w-5" />
+          </button>
+        </div>
+
+        {signIn && (
+          <div className="mt-4 space-y-2">
+            <SignInWithGoogle />
+            {email ? (
+              <EmailSignIn compact />
+            ) : (
+              <button className="w-full py-2 text-center text-sm text-muted underline-offset-4 hover:underline" onClick={() => setEmail(true)}>
+                Use email instead
+              </button>
+            )}
+          </div>
+        )}
+
+        {install && (
+          <div className={signIn ? "mt-3 border-t border-line pt-3" : "mt-4"}>
+            {canPrompt ? (
+              <button
+                className={signIn ? "btn-ghost w-full" : "btn-primary w-full"}
+                disabled={installing}
+                onClick={() => {
+                  setInstalling(true);
+                  promptInstall()
+                    .then((r) => {
+                      if (r === "accepted") close();
+                    })
+                    .finally(() => setInstalling(false));
+                }}
+              >
+                <Icon name="download" className="h-4 w-4" /> {installing ? "Opening…" : "Install the app"}
+              </button>
+            ) : (
+              <p className="text-xs leading-relaxed text-muted">
+                <strong className="font-semibold text-ink">Install:</strong>{" "}
+                {ios ? "tap Share in Safari, then “Add to Home Screen”." : "open your browser menu (⋮), then “Install app” or “Add to Home screen”."}
+              </p>
+            )}
+          </div>
+        )}
+      </div>
+    </div>,
+    document.body,
   );
 }

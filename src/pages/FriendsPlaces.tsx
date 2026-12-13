@@ -56,7 +56,7 @@ function KindChips({ kind, onChange }: { kind: Kind; onChange: (k: Kind) => void
   return (
     <div className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 py-3">
       {KINDS.map((k) => (
-        <button key={k.id} className={`chip ${kind === k.id ? "chip-on" : ""}`} onClick={() => onChange(k.id)}>
+        <button key={k.id} aria-pressed={!!(kind === k.id)} className={`chip ${kind === k.id ? "chip-on" : ""}`} onClick={() => onChange(k.id)}>
           {k.label}
         </button>
       ))}

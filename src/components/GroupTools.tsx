@@ -150,10 +150,10 @@ export function GroupPicksSheet({ group, people, onPoll, onClose }: { group: Gro
         Picked for all of {group.name}: great places that fit {tasteCount > 1 ? `${tasteCount} people’s tastes` : "your taste"}, with a nudge for spots the crew already loves.
       </p>
       <div className="mt-3 flex gap-2">
-        <button className={`chip text-xs ${openNow ? "chip-on" : ""}`} onClick={() => setOpenNow(!openNow)}>
+        <button aria-pressed={!!(openNow)} className={`chip text-xs ${openNow ? "chip-on" : ""}`} onClick={() => setOpenNow(!openNow)}>
           Open now
         </button>
-        <button className={`chip text-xs ${drinks ? "chip-on" : ""}`} onClick={() => setDrinks(!drinks)}>
+        <button aria-pressed={!!(drinks)} className={`chip text-xs ${drinks ? "chip-on" : ""}`} onClick={() => setDrinks(!drinks)}>
           Bars & pubs
         </button>
       </div>

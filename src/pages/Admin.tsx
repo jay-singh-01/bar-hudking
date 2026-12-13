@@ -177,7 +177,7 @@ export default function Admin() {
                       ["name", "Name"],
                     ] as [Sort, string][]
                   ).map(([id, label]) => (
-                    <button key={id} className={`chip ${sort === id ? "chip-on" : ""}`} onClick={() => setSort(id)}>
+                    <button key={id} aria-pressed={!!(sort === id)} className={`chip ${sort === id ? "chip-on" : ""}`} onClick={() => setSort(id)}>
                       {label}
                     </button>
                   ))}

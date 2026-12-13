@@ -99,7 +99,7 @@ export default function VisitSheet({ place, visit, onClose }: VisitSheetProps) {
           />
           <div className="no-scrollbar mt-2 flex gap-2 overflow-x-auto">
             {COST_PRESETS.map((c) => (
-              <button key={c} type="button" onClick={() => setCost(String(c))} className={`chip ${cost === String(c) ? "chip-on" : ""}`}>
+              <button key={c} type="button" onClick={() => setCost(String(c))} aria-pressed={!!(cost === String(c))} className={`chip ${cost === String(c) ? "chip-on" : ""}`}>
                 ₹{c.toLocaleString("en-IN")}
               </button>
             ))}

@@ -141,7 +141,7 @@ function AddOfferSheet({ place, onClose }: { place: Place; onClose: () => void }
       <div className="space-y-4 py-4">
         <div className="flex gap-2">
           {(["happy-hour", "offer"] as const).map((k) => (
-            <button key={k} className={`chip ${kind === k ? "chip-on" : ""}`} onClick={() => setKind(k)}>
+            <button key={k} aria-pressed={!!(kind === k)} className={`chip ${kind === k ? "chip-on" : ""}`} onClick={() => setKind(k)}>
               {k === "happy-hour" ? "Happy hour" : "Offer / discount"}
             </button>
           ))}
@@ -157,7 +157,7 @@ function AddOfferSheet({ place, onClose }: { place: Place; onClose: () => void }
           <p className="eyebrow mb-2">Days (none = every day)</p>
           <div className="flex flex-wrap gap-1.5">
             {DAY_NAMES.map((d, i) => (
-              <button key={d} className={`chip text-xs ${days.includes(i) ? "chip-on" : ""}`} onClick={() => setDays(days.includes(i) ? days.filter((x) => x !== i) : [...days, i])}>
+              <button key={d} aria-pressed={!!(days.includes(i))} className={`chip text-xs ${days.includes(i) ? "chip-on" : ""}`} onClick={() => setDays(days.includes(i) ? days.filter((x) => x !== i) : [...days, i])}>
                 {d}
               </button>
             ))}
@@ -217,7 +217,7 @@ function AddEventSheet({ place, onClose }: { place: Place; onClose: () => void }
       <div className="space-y-4 py-4">
         <div className="flex flex-wrap gap-1.5">
           {EVENT_KINDS.map((k) => (
-            <button key={k.id} className={`chip text-xs ${kind === k.id ? "chip-on" : ""}`} onClick={() => setKind(k.id)}>
+            <button key={k.id} aria-pressed={!!(kind === k.id)} className={`chip text-xs ${kind === k.id ? "chip-on" : ""}`} onClick={() => setKind(k.id)}>
               {k.label}
             </button>
           ))}

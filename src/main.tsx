@@ -35,6 +35,20 @@ function hideSplash() {
 // surfaced by usePlaces() with a retry button, so the splash hides either way.
 loadPlaces().then(hideSplash, hideSplash);
 setTimeout(hideSplash, 6000);
+// After a deploy, a tab that stayed open may ask for a page chunk that no
+// longer exists. Reload once to pick up the new version instead of breaking.
+window.addEventListener("vite:preloadError", (e) => {
+  try {
+    const last = Number(sessionStorage.getItem("barhudking:chunkReload") ?? 0);
+    if (Date.now() - last < 30_000) return; // already tried: let the error show
+    sessionStorage.setItem("barhudking:chunkReload", String(Date.now()));
+  } catch {
+    // no storage: still try once
+  }
+  e.preventDefault();
+  window.location.reload();
+});
+
 initSync();
 initInstallPrompt();
 initTheme();

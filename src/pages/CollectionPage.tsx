@@ -46,7 +46,7 @@ export default function CollectionPage() {
 
       <div className="no-scrollbar flex gap-2 overflow-x-auto px-4 pb-4">
         <button
-          className={`chip ${nearOnly ? "chip-on" : ""}`}
+          aria-pressed={!!(nearOnly)} className={`chip ${nearOnly ? "chip-on" : ""}`}
           onClick={() => {
             if (!ctx.coords) requestLocation();
             setNearOnly(!nearOnly);
@@ -60,6 +60,7 @@ export default function CollectionPage() {
       </div>
 
       <div className="px-4">
+        <h2 className="sr-only">Places in {collection.title}</h2>
         {!index ? (
           <div className="flex flex-col gap-3">
             {Array.from({ length: 5 }, (_, i) => (

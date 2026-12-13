@@ -37,14 +37,43 @@ function buildIndex(file: PlacesFile): PlacesIndex {
 let cached: PlacesIndex | null = null;
 let inflight: Promise<PlacesIndex> | null = null;
 
+/** The catalogue from the network, or from the offline cache when the network fails. */
+async function fetchPlacesFile(): Promise<PlacesFile> {
+  try {
+    const res = await fetch("/data/places.json");
+    if (!res.ok) throw new Error(`Couldn't load places (HTTP ${res.status})`);
+    // On a first visit the service worker isn't in control yet, so it never
+    // sees this request. Keep our own copy (no second download) so the app
+    // still opens offline after a reload.
+    if (typeof caches !== "undefined") {
+      const copy = res.clone();
+      caches.open("places-data").then((c) => c.put("/data/places.json", copy), () => {});
+    }
+    return (await res.json()) as PlacesFile;
+  } catch (err) {
+    try {
+      const hit = typeof caches !== "undefined" ? await caches.match("/data/places.json", { ignoreSearch: true, ignoreVary: true }) : undefined;
+      if (hit) return (await hit.json()) as PlacesFile;
+    } catch {
+      // fall through to the original error
+    }
+    throw err;
+  }
+}
+
+/** Treat a day that runs from (about) midnight to (about) midnight as open 24 hours. */
+function normaliseHours(file: PlacesFile): PlacesFile {
+  for (const p of file.places) {
+    if (!p.hours) continue;
+    p.hours = p.hours.map((day) => (day.length === 1 && day[0][0] <= 5 && day[0][1] >= 1435 && day[0][1] < 1440 ? [[0, 1440]] : day)) as typeof p.hours;
+  }
+  return file;
+}
+
 export function loadPlaces(): Promise<PlacesIndex> {
   if (cached) return Promise.resolve(cached);
-  inflight ??= fetch("/data/places.json")
-    .then((res) => {
-      if (!res.ok) throw new Error(`Couldn't load places (HTTP ${res.status})`);
-      return res.json() as Promise<PlacesFile>;
-    })
-    .then((file) => (cached = buildIndex(file)))
+  inflight ??= fetchPlacesFile()
+    .then((file) => (cached = buildIndex(normaliseHours(file))))
     .catch((err) => {
       inflight = null;
       throw err;

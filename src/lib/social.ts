@@ -3,12 +3,16 @@
 // only when the web config is present. Data model + rules: firestore.rules.
 import { initializeApp } from "firebase/app";
 import {
+  createUserWithEmailAndPassword,
   getAuth,
   getRedirectResult,
   GoogleAuthProvider,
   isSignInWithEmailLink,
   onAuthStateChanged,
+  sendPasswordResetEmail,
   sendSignInLinkToEmail,
+  signInWithEmailAndPassword,
+  updateProfile,
   signInWithEmailLink,
   signInWithPopup,
   signInWithRedirect,
@@ -105,6 +109,10 @@ export function friendlyError(e: unknown): string {
   if (code.includes("operation-not-allowed"))
     return "Email sign-in isn't switched on yet (Firebase console → Authentication → Sign-in method → Email/Password → Email link).";
   if (code.includes("invalid-email")) return "That email address doesn't look right.";
+  if (code.includes("invalid-credential") || code.includes("wrong-password") || code.includes("user-not-found")) return "Wrong email or password.";
+  if (code.includes("email-already-in-use")) return "There's already an account with that email — sign in instead.";
+  if (code.includes("weak-password")) return "Use a password with at least 6 characters.";
+  if (code.includes("missing-password")) return "Enter your password.";
   if (code.includes("invalid-action-code") || code.includes("expired-action-code")) return "That sign-in link has expired or was already used — ask for a new one.";
   if (code.includes("quota-exceeded") || code.includes("too-many-requests")) return "Too many sign-in emails today — try again later, or continue with Google.";
   return (e as Error)?.message || "Something went wrong";
@@ -1458,4 +1466,37 @@ export async function addEvent(e: Pick<PlaceEvent, "placeId" | "placeName" | "ar
 export async function deleteEvent(id: string) {
   await deleteDoc(doc(db, "events", id));
   await loadCommunity();
+}
+
+// Email + password (free on every plan; the email *link* is capped at 5 a day on Spark).
+export async function signInWithEmail(email: string, password: string) {
+  try {
+    await signInWithEmailAndPassword(auth, email.trim().toLowerCase(), password);
+  } catch (e) {
+    throw new Error(friendlyError(e));
+  }
+}
+
+export async function signUpWithEmail(name: string, email: string, password: string) {
+  try {
+    // Saved locally first: the new profile document is created from it as soon as
+    // the account exists, whichever of these finishes first.
+    const clean = name.trim().slice(0, 40);
+    if (clean) setProfileName(clean);
+    const cred = await createUserWithEmailAndPassword(auth, email.trim().toLowerCase(), password);
+    if (clean) {
+      await updateProfile(cred.user, { displayName: clean });
+      await setDoc(doc(db, "users", cred.user.uid), { name: clean, updatedAt: serverTimestamp() }, { merge: true }).catch(() => {});
+    }
+  } catch (e) {
+    throw new Error(friendlyError(e));
+  }
+}
+
+export async function resetPassword(email: string) {
+  try {
+    await sendPasswordResetEmail(auth, email.trim().toLowerCase());
+  } catch (e) {
+    throw new Error(friendlyError(e));
+  }
 }

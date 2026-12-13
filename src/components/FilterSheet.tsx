@@ -179,12 +179,12 @@ export default function FilterSheet({ filters, onChange, onClose, index, resultC
         </div>
         <div className="mt-3 flex flex-wrap gap-2">
           {[800, 1500, 2500].map((b) => (
-            <button key={b} className={`chip ${filters.maxBudget === b ? "chip-on" : ""}`} onClick={() => set({ maxBudget: filters.maxBudget === b ? null : b })}>
+            <button key={b} aria-pressed={!!(filters.maxBudget === b)} className={`chip ${filters.maxBudget === b ? "chip-on" : ""}`} onClick={() => set({ maxBudget: filters.maxBudget === b ? null : b })}>
               Under {formatINR(b)}
             </button>
           ))}
           {usualSpend && (
-            <button className={`chip ${filters.maxBudget === usualSpend ? "chip-on" : ""}`} onClick={() => set({ maxBudget: usualSpend })}>
+            <button aria-pressed={!!(filters.maxBudget === usualSpend)} className={`chip ${filters.maxBudget === usualSpend ? "chip-on" : ""}`} onClick={() => set({ maxBudget: usualSpend })}>
               My usual · {formatINR(usualSpend)}
             </button>
           )}
@@ -194,13 +194,13 @@ export default function FilterSheet({ filters, onChange, onClose, index, resultC
 
       <Section title="Distance from you" hint={geo.status === "denied" ? "Location blocked" : geo.status === "loading" ? "Locating…" : undefined}>
         <div className="flex flex-wrap gap-2">
-          <button className={`chip ${filters.maxDistanceKm === null ? "chip-on" : ""}`} onClick={() => set({ maxDistanceKm: null })}>
+          <button aria-pressed={!!(filters.maxDistanceKm === null)} className={`chip ${filters.maxDistanceKm === null ? "chip-on" : ""}`} onClick={() => set({ maxDistanceKm: null })}>
             Any
           </button>
           {DISTANCES.map((km) => (
             <button
               key={km}
-              className={`chip ${filters.maxDistanceKm === km ? "chip-on" : ""}`}
+              aria-pressed={!!(filters.maxDistanceKm === km)} className={`chip ${filters.maxDistanceKm === km ? "chip-on" : ""}`}
               onClick={() => {
                 if (!geo.coords) requestLocation();
                 set({ maxDistanceKm: km });
@@ -214,11 +214,11 @@ export default function FilterSheet({ filters, onChange, onClose, index, resultC
 
       <Section title="Google rating">
         <div className="flex flex-wrap gap-2">
-          <button className={`chip ${filters.minRating === null ? "chip-on" : ""}`} onClick={() => set({ minRating: null })}>
+          <button aria-pressed={!!(filters.minRating === null)} className={`chip ${filters.minRating === null ? "chip-on" : ""}`} onClick={() => set({ minRating: null })}>
             Any
           </button>
           {RATINGS.map((r) => (
-            <button key={r} className={`chip ${filters.minRating === r ? "chip-on" : ""}`} onClick={() => set({ minRating: r })}>
+            <button key={r} aria-pressed={!!(filters.minRating === r)} className={`chip ${filters.minRating === r ? "chip-on" : ""}`} onClick={() => set({ minRating: r })}>
               {r.toFixed(1)}+
             </button>
           ))}
@@ -231,7 +231,7 @@ export default function FilterSheet({ filters, onChange, onClose, index, resultC
             {index.features.map((f) => (
               <button
                 key={f.name}
-                className={`chip ${filters.features.includes(f.name) ? "chip-on" : ""}`}
+                aria-pressed={!!(filters.features.includes(f.name))} className={`chip ${filters.features.includes(f.name) ? "chip-on" : ""}`}
                 onClick={() => set({ features: toggle(filters.features, f.name) })}
               >
                 {f.name}
@@ -246,7 +246,7 @@ export default function FilterSheet({ filters, onChange, onClose, index, resultC
           {cuisines.map((c) => (
             <button
               key={c.name}
-              className={`chip ${filters.cuisines.includes(c.name) ? "chip-on" : ""}`}
+              aria-pressed={!!(filters.cuisines.includes(c.name))} className={`chip ${filters.cuisines.includes(c.name) ? "chip-on" : ""}`}
               onClick={() => set({ cuisines: toggle(filters.cuisines, c.name) })}
             >
               {c.name} <span className="tabular opacity-50">{c.count}</span>
@@ -265,7 +265,7 @@ export default function FilterSheet({ filters, onChange, onClose, index, resultC
           {areas.map((a) => (
             <button
               key={a.name}
-              className={`chip ${filters.areas.includes(a.name) ? "chip-on" : ""}`}
+              aria-pressed={!!(filters.areas.includes(a.name))} className={`chip ${filters.areas.includes(a.name) ? "chip-on" : ""}`}
               onClick={() => set({ areas: toggle(filters.areas, a.name) })}
             >
               {a.name} <span className="tabular opacity-50">{a.count}</span>

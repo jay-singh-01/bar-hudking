@@ -115,7 +115,7 @@
   --brand: #a26624;
   --brand-2: #b4472f;
   --on-brand: #fffaf2;
-  --ok: #3d8455;
+  --ok: #2f7146; /* 5:1+ on paper (was #3d8455, 4.4:1) */
   --star: #b98327;
 }
 
@@ -346,6 +346,36 @@ body {
   color: white;
   font-size: 13px;
   font-weight: 600;
+}
+
+/* Keyboard focus: a clear brass ring (never shown for taps or clicks). */
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--brand) 60%, transparent);
+  outline-offset: 1px;
+}
+
+/* Bigger tap areas without changing the look: an invisible hit zone around
+   small controls (chips ~36px, hearts 28–32px) so they reach ~44px. */
+.chip:not(.super-chip),
+.tap-expand {
+  position: relative;
+}
+.chip:not(.super-chip)::after {
+  content: "";
+  position: absolute;
+  inset: -5px -2px;
+}
+.tap-expand::after {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  border-radius: 9999px;
 }
 
 /* No grey flash on tap (Android/iOS); our own press states replace it. */
