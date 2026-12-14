@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { emptyUserData, mergeUserData, coerceUserData } from "./store";
+import { emptyUserData, mergeUserData, coerceUserData, remapPlaceIds } from "./store";
 import { minutesUntilClose, openStatus, parseGoogleDay, parseOsmHours } from "./hours";
 import {
   EMPTY_FILTERS,
@@ -19,7 +19,7 @@ import { DEFAULT_SURPRISE, surprisePool } from "./surprise";
 import { parseSharedList, parseVoteLink } from "./share";
 import { priceForTwoFromRange, priceForTwoFromText, priceLevelFromSymbols } from "../../scripts/lib/price";
 import { nameSimilarity } from "../../scripts/lib/normalize";
-import { refineType, tidyName } from "../../scripts/lib/clean";
+import { fixNameCase, formatPhone, isGenericName, normalizeWebsite, refineType, stripNameExtras, tidyName } from "../../scripts/lib/clean";
 import type { Place, TimeRange } from "./types";
 
 const place = (over: Partial<Place>): Place => ({
@@ -90,6 +90,8 @@ describe("opening hours", () => {
 describe("prices", () => {
   it("turns Google per-person ranges into cost for two", () => {
     expect(priceForTwoFromRange("₹1,000–2,000")).toEqual([2000, 4000]);
+    expect(priceForTwoFromRange("₹1–200")).toEqual([200, 400]);
+    expect(priceForTwoFromRange("₹200–400")).toEqual([400, 800]);
     expect(priceLevelFromSymbols("₹₹₹")).toBe(3);
     expect(priceForTwoFromText("about ₹1,500 for two people")).toEqual([1500, 1500]);
     expect(priceForTwoFromText("₹500 per person")).toBeNull();
@@ -171,6 +173,8 @@ describe("data matching", () => {
   it("matches venue names across sources", () => {
     expect(nameSimilarity("Toit", "Toit Brewpub")).toBeGreaterThanOrEqual(0.67);
     expect(nameSimilarity("Toit", "Truffles")).toBeLessThan(0.5);
+    expect(nameSimilarity("ToyBoy", "Toy Boy")).toBe(1);
+    expect(nameSimilarity("Iron Hill Bengaluru", "Ironhill")).toBe(1);
   });
 });
 
@@ -206,6 +210,48 @@ describe("data clean-up", () => {
     expect(refineType(place({ type: "restaurant", name: "Republic of Noodles" }))).toBe("restaurant");
     expect(refineType(place({ type: "restaurant", name: "Barbeque Nation" }))).toBe("restaurant");
     expect(refineType(place({ type: "restaurant", name: "Skyline Bar & Kitchen" }))).toBe("bar");
+  });
+
+  it("drops branches, taglines and the city from names", () => {
+    expect(stripNameExtras("Mani's Dum Biryani - Indiranagar")).toBe("Mani's Dum Biryani");
+    expect(stripNameExtras("Masaledaar Desi Rasoi - Jayanagar - Pure Vegetarian")).toBe("Masaledaar Desi Rasoi");
+    expect(stripNameExtras("Copper + Cloves, Lavelle Road")).toBe("Copper + Cloves");
+    expect(stripNameExtras("Cosmo Dhaba ( Pure Vegeterian North Indian )")).toBe("Cosmo Dhaba");
+    expect(stripNameExtras("Ironhill Bengaluru")).toBe("Ironhill");
+    expect(stripNameExtras("Fifty-50")).toBe("Fifty-50");
+    expect(stripNameExtras("Salt, Pepper & More")).toBe("Salt, Pepper & More");
+    expect(stripNameExtras("Old Bangalore Cafe")).toBe("Old Bangalore Cafe");
+    expect(fixNameCase("three dots and a dash")).toBe("Three Dots and a Dash");
+    expect(fixNameCase("Aadhya hotel BAR")).toBe("Aadhya hotel Bar");
+    expect(isGenericName("Canteen")).toBe(true);
+    expect(isGenericName("Toit")).toBe(false);
+  });
+
+  it("formats phones and websites the same way", () => {
+    expect(formatPhone("09845012345")).toBe("+91 98450 12345");
+    expect(formatPhone("+91-80-4123-4567")).toBe("+91 80 4123 4567");
+    expect(formatPhone("080 41234567  +919845012345")).toBe("+91 80 4123 4567");
+    expect(formatPhone("cafe@example.com")).toBeUndefined();
+    expect(normalizeWebsite("www.toit.in")).toBe("https://www.toit.in");
+    expect(normalizeWebsite("http://toit.in/menu")).toBe("http://toit.in/menu");
+    expect(normalizeWebsite("Instagram @toit")).toBeUndefined();
+  });
+
+  it("moves saved data off merged place ids", () => {
+    const d = emptyUserData();
+    d.favorites.old = { placeId: "old", updatedAt: 1 };
+    d.notes.old = { placeId: "old", text: "ask for the patio", updatedAt: 1 };
+    d.visits.v1 = { id: "v1", placeId: "old", date: "2026-10-01", rating: 4, costForTwo: null, note: "", updatedAt: 1 };
+    d.lists.l1 = { id: "l1", name: "Weekend", emoji: "", placeIds: ["old", "new", "other"], createdAt: 1, updatedAt: 1 };
+    const out = remapPlaceIds(d, { old: "new" }, 5)!;
+    expect(out.favorites.new).toMatchObject({ placeId: "new", updatedAt: 5 });
+    expect(out.favorites.old.deleted).toBe(true);
+    expect(out.notes.new.text).toBe("ask for the patio");
+    expect(out.visits.v1.placeId).toBe("new");
+    expect(out.lists.l1.placeIds).toEqual(["new", "other"]);
+    expect(remapPlaceIds(out, { old: "new" })).toBeNull();
+    // Another device's stale copy loses to the move in the normal merge.
+    expect(mergeUserData(d, out).favorites.old.deleted).toBe(true);
   });
 });
 

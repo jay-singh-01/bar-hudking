@@ -56,6 +56,11 @@ export const AREAS: Area[] = [
   { name: "Uttarahalli", lat: 12.906, lng: 77.545, tier: "outer" },
   { name: "Kengeri", lat: 12.908, lng: 77.485, tier: "outer" },
   { name: "Nagarbhavi", lat: 12.96, lng: 77.51, tier: "outer" },
+  { name: "Varthur", lat: 12.94, lng: 77.745, tier: "outer" },
+  { name: "Dommasandra", lat: 12.885, lng: 77.75, tier: "outer" },
+  { name: "Sarjapura", lat: 12.86, lng: 77.78, tier: "outer" },
+  { name: "Jigani", lat: 12.83, lng: 77.59, tier: "outer" },
+  { name: "Jalahalli", lat: 13.06, lng: 77.52, tier: "outer" },
 ];
 
 // Rough bounding box for Greater Bangalore: south, west, north, east.

@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import type { Place, PlacesFile } from "./types";
 import { setSearchCorpus } from "./discover";
+import { setPlaceAliases } from "./store";
 
 export interface PlacesIndex {
   places: Place[];
@@ -23,9 +24,17 @@ function countBy(values: Iterable<string>) {
 function buildIndex(file: PlacesFile): PlacesIndex {
   const places = file.places;
   setSearchCorpus(places);
+  const byId = new Map(places.map((p) => [p.id, p]));
+  // Old ids of merged duplicates still open the place (shared links, friends' lists).
+  const aliases = file.aliases ?? {};
+  for (const [old, id] of Object.entries(aliases)) {
+    const p = byId.get(id);
+    if (p && !byId.has(old)) byId.set(old, p);
+  }
+  setPlaceAliases(aliases);
   return {
     places,
-    byId: new Map(places.map((p) => [p.id, p])),
+    byId,
     areas: countBy(places.flatMap((p) => (p.area ? [p.area] : []))),
     cuisines: countBy(places.flatMap((p) => p.cuisine ?? [])).filter((c) => c.count >= 3),
     features: countBy(places.flatMap((p) => p.features ?? [])).filter((c) => c.count >= 3),

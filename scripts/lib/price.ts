@@ -17,7 +17,8 @@ export function priceForTwoFromRange(raw: string | undefined): [number, number] 
   if (range) {
     const min = toNumber(range[1]);
     const max = toNumber(range[2]);
-    if (min > 0 && max >= min) return [min * 2, max * 2];
+    // "₹1–200" is Google's "up to ₹200"; read it as ₹100–200 a head, not ₹1.
+    if (min > 0 && max >= min) return [Math.max(min, Math.round(max / 100) * 50) * 2, max * 2];
   }
   const plus = raw.match(/₹\s?([\d,]+)\s*\+/);
   if (plus) {

@@ -95,7 +95,18 @@ URL into the app. Commit `public/photos/`.
 - Unmatched Google results become new places with a `g:<place_id>` id.
 - **Cost for two** is approximate. It uses, in order: Google's per-person
   price range × 2 (from `google_local`), an explicit "₹X for two" in the review snippet, or the
-  Google price level (₹–₹₹₹₹). The app labels it as approximate.
+  Google price level (₹–₹₹₹₹). The app labels it as approximate. Google's
+  "₹1–200" (meaning "up to ₹200") is read as ₹100–200 a head.
+- **Clean-up** (`scripts/lib/clean.ts`): names lose branch/tagline/city
+  suffixes ("Mani's Dum Biryani - Indiranagar" → "Mani's Dum Biryani"; the area
+  is shown anyway), all-lowercase names get title case, phones become
+  "+91 98450 12345" / "+91 80 4123 4567", websites get `https://`, and unrated
+  OSM placeholders ("Restaurant", "Canteen") are dropped. Names that differ only
+  in spacing ("ToyBoy" / "Toy Boy") count as the same venue.
+- **Ids stay valid**: when a rebuild merges a place into another, its old id
+  goes into `aliases` in places.json (old → current). The app opens old links
+  through it and moves people's favorites, visits and lists to the new id.
+  Aliases are read from the previous places.json, so rebuild over it.
 
 ## Other free / cheap ways to get ratings and reviews
 

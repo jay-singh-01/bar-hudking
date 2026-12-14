@@ -140,6 +140,51 @@ export function coerceUserData(raw: unknown): UserData | null {
   return base;
 }
 
+type ByPlace = Favorite | Note | Hidden;
+
+/**
+ * Points saved data at the current ids after a catalogue rebuild merged
+ * duplicate places (`aliases`: old id -> current id, from places.json). The
+ * old records are soft-deleted with a fresh timestamp so other devices pick
+ * the move up through the normal merge. Returns null when nothing changed.
+ */
+export function remapPlaceIds(d: UserData, aliases: Record<string, string>, now = Date.now()): UserData | null {
+  const to = (id: string) => aliases[id] ?? id;
+  let changed = false;
+  const next: UserData = { ...d };
+  for (const key of ["favorites", "notes", "hidden"] as const) {
+    const src = d[key] as Record<string, ByPlace>;
+    const out: Record<string, ByPlace> = { ...src };
+    for (const [id, r] of Object.entries(src)) {
+      const target = aliases[id];
+      if (!target || r.deleted) continue;
+      if (!out[target] || out[target].deleted) out[target] = { ...r, placeId: target, updatedAt: now };
+      out[id] = { ...r, deleted: true, updatedAt: now };
+      changed = true;
+    }
+    (next[key] as Record<string, ByPlace>) = out;
+  }
+  const visits = { ...d.visits };
+  for (const v of Object.values(d.visits)) {
+    if (v.deleted || !aliases[v.placeId]) continue;
+    visits[v.id] = { ...v, placeId: aliases[v.placeId], updatedAt: now };
+    changed = true;
+  }
+  next.visits = visits;
+  const moveIds = (ids: string[]) => [...new Set(ids.map(to))];
+  for (const key of ["lists", "plans"] as const) {
+    const out = { ...d[key] } as Record<string, PlaceList | Plan>;
+    for (const [id, r] of Object.entries(d[key] as Record<string, PlaceList | Plan>)) {
+      if (r.deleted || !r.placeIds.some((p) => aliases[p])) continue;
+      out[id] = { ...r, placeIds: moveIds(r.placeIds), updatedAt: now };
+      if ("votes" in r) (out[id] as Plan).votes = Object.fromEntries(Object.entries(r.votes).map(([who, p]) => [who, to(p)]));
+      changed = true;
+    }
+    (next[key] as Record<string, PlaceList | Plan>) = out;
+  }
+  return changed ? next : null;
+}
+
 // ---------------------------------------------------------------------------
 // Store
 // ---------------------------------------------------------------------------
@@ -187,6 +232,18 @@ export function replaceUserData(next: UserData) {
   state = next;
   persist();
   emit();
+  // Data from an older device may still use merged place ids.
+  const moved = remapPlaceIds(state, placeAliases);
+  if (moved) commit(moved);
+}
+
+let placeAliases: Record<string, string> = {};
+
+/** Called once the catalogue loads; moves any saved data off merged place ids. */
+export function setPlaceAliases(aliases: Record<string, string>) {
+  placeAliases = aliases;
+  const moved = remapPlaceIds(state, aliases);
+  if (moved) commit(moved);
 }
 
 export function subscribe(listener: () => void) {

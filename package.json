@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && tsx scripts/og-data.ts",
     "preview": "vite preview",
     "lint": "eslint .",
     "data:osm": "tsx scripts/data/fetch-osm.ts",

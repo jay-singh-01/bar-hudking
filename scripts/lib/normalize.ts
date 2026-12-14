@@ -2,7 +2,7 @@ import { AREAS } from "../../src/lib/areas";
 import { haversineKm } from "../../src/lib/geo";
 
 /** Max distance from an area's center for a place to be tagged with it. */
-const AREA_RADIUS_KM = 4;
+const AREA_RADIUS_KM = 5;
 
 export function nearestArea(lat: number, lng: number): string | null {
   let best: { name: string; d: number } | null = null;
@@ -33,6 +33,8 @@ export function nameTokens(name: string): string[] {
 export function nameSimilarity(a: string, b: string): number {
   const ta = new Set(nameTokens(a));
   const tb = new Set(nameTokens(b));
+  // "Toy Boy" / "ToyBoy", "Ironhill" / "Iron Hill": same name, different spacing.
+  if (ta.size && tb.size && [...ta].join("") === [...tb].join("")) return 1;
   if (!ta.size || !tb.size) {
     return a.trim().toLowerCase() === b.trim().toLowerCase() ? 1 : 0;
   }

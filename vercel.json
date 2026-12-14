@@ -1,6 +1,28 @@
 {
   "rewrites": [
     {
+      "source": "/:kind(place|collection|bill|add|party)/:id",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(WhatsApp|facebookexternalhit|Facebot|Twitterbot|TelegramBot|Slackbot|Discordbot|LinkedInBot|Googlebot|bingbot|Applebot|SkypeUriPreview|Pinterest|redditbot|Embedly|vkShare|Iframely|Snapchat|Mastodon|Bluesky|Google-InspectionTool).*"
+        }
+      ],
+      "destination": "/api/og?og_kind=:kind&og_id=:id"
+    },
+    {
+      "source": "/:kind(shared|vote)",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(WhatsApp|facebookexternalhit|Facebot|Twitterbot|TelegramBot|Slackbot|Discordbot|LinkedInBot|Googlebot|bingbot|Applebot|SkypeUriPreview|Pinterest|redditbot|Embedly|vkShare|Iframely|Snapchat|Mastodon|Bluesky|Google-InspectionTool).*"
+        }
+      ],
+      "destination": "/api/og?og_kind=:kind"
+    },
+    {
       "source": "/((?!api/).*)",
       "destination": "/index.html"
     }

@@ -88,6 +88,17 @@ budget: everything must stay on free tiers.
 - Pages: Discover, Map (Leaflet + supercluster, lazy), PlaceDetail, Saved
   (favorites/lists/plans/journal), Me, Collection, PlanPage + VotePage
   (link-based group voting, no backend), SharedList.
+- **Link previews**: preview bots (WhatsApp, Telegram, iMessage, Google...) get
+  page-specific og: tags. vercel.json rewrites /place, /collection, /bill, /add,
+  /party, /shared, /vote to `api/og.ts` ONLY for bot user agents (`has` header;
+  keep the list in step with `PREVIEW_BOTS` in `server/og.ts`), so people
+  still get static index.html. `server/og.ts` swaps the block between
+  `<!-- og:start -->`/`<!-- og:end -->` in index.html; data comes from
+  `dist/og.json` (written by `scripts/og-data.ts` at the end of `npm run
+  build`, not precached) and bills from Firestore REST (public get). Default
+  card: `public/og.png`. Netlify: `netlify/functions/og.mts` (all requests).
+- **Search in the URL**: Discover mirrors the search box to `?q=` (replace,
+  debounced); a `q` in the URL wins on load, so reload/back/shared links keep it.
 
 ## Design language (keep it)
 
@@ -105,11 +116,16 @@ response cached in `data/raw/`, never re-spent) → `data:photos` (downloads
 photos to `public/photos/g/*.webp`; Google photo links EXPIRE in weeks, so
 never ship Google URLs) → `data:build`. `data:credits` shows key balance.
 `--refresh-photos N` re-runs the N searches covering most photo-less places.
+`data:build` cleans names/phones/websites (`scripts/lib/clean.ts`) and merges
+duplicates; ids that disappear in a merge go into `places.json` `aliases`
+(old → current, carried forward from the previous file). The app resolves them
+in `byId` and `setPlaceAliases` moves saved data (`remapPlaceIds`), so never
+drop the aliases or build from scratch without the previous places.json.
 
 ## Checks before pushing
 
 `npm run typecheck && npm run lint && npm test && npm run build`, then
-`npx vite preview --port 4173` + `npm run e2e` (30 browser checks incl. no
+`npx vite preview --port 4173` + `npm run e2e` (41 browser checks incl. no
 broken images). CI (.github/workflows/ci.yml) runs lint/typecheck/test/build.
 
 ## Gotchas on this machine (Windows, Git Bash)

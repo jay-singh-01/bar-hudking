@@ -12,9 +12,9 @@ import type { Place, PlaceType, PlacesFile, PlaceReview } from "../../src/lib/ty
 import { parseGoogleWeek, parseOsmHours } from "../../src/lib/hours";
 import { haversineKm } from "../../src/lib/geo";
 import { BANGALORE_BBOX } from "../../src/lib/areas";
-import { nameSimilarity, nearestArea, normalizeCuisine } from "../lib/normalize";
+import { nameSimilarity, nameTokens, nearestArea, normalizeCuisine } from "../lib/normalize";
 import { priceForTwoFromRange, priceForTwoFromText, priceLevelFromSymbols } from "../lib/price";
-import { refineType, tidyName } from "../lib/clean";
+import { fixNameCase, formatPhone, isGenericName, normalizeWebsite, refineType, stripNameExtras, tidyName } from "../lib/clean";
 import { CACHE_DIRS, LOCAL_IMAGES_DIR, PHOTOS_DIR, type CachedQuery } from "../lib/searchapi";
 
 type Tags = Record<string, string>;
@@ -168,11 +168,16 @@ export function cleanName(name: string): string {
   return n.trim() || name;
 }
 
-/** OSM sometimes holds a clipped name ("Maison du"); prefer Google's fuller one when it extends it. */
+/**
+ * OSM sometimes holds a clipped name ("Maison du") or odd spacing ("ToyBoy",
+ * "Sana Di Ge"); prefer Google's, which matches the signage, in those cases.
+ */
 function betterName(base: string, google: string): string {
   const b = base.trim().toLowerCase();
   const g = google.trim().toLowerCase();
-  return g.length > b.length && g.startsWith(b) && google.length <= 48 ? google : base;
+  if (g.length > b.length && g.startsWith(b) && google.length <= 48) return google;
+  const squash = (n: string) => nameTokens(n).join("");
+  return squash(base) === squash(google) && squash(base) ? google : base;
 }
 
 /** Collects every string inside `extensions` / `service_options` etc. — the shape varies by listing. */
@@ -351,8 +356,15 @@ function stripEmpty(p: Place): Place {
 // Clean-up passes on the merged catalogue
 // ---------------------------------------------------------------------------
 
+/** Type from the full listing name first: "Ashva - Resto Bar" is a bar even once the name is just "Ashva". */
 function tidy(p: Place): Place {
-  return { ...p, name: tidyName(p.name), type: refineType(p) };
+  return {
+    ...p,
+    type: refineType(p),
+    name: fixNameCase(tidyName(stripNameExtras(p.name))),
+    phone: p.phone ? formatPhone(p.phone) : undefined,
+    website: p.website ? normalizeWebsite(p.website) : undefined,
+  };
 }
 
 function richness(p: Place): number {
@@ -364,7 +376,7 @@ function richness(p: Place): number {
  * or two Google listings for one spot). Merge pairs with near-identical names
  * within 120 m, keeping the richer record and filling its gaps.
  */
-function dedupe(all: Place[]): { kept: Place[]; merged: number } {
+function dedupe(all: Place[], aliases: Map<string, string>): { kept: Place[]; merged: number } {
   const order = [...all].sort((a, b) => richness(b) - richness(a));
   const grid = new Grid();
   const keptById = new Map<string, Place>();
@@ -373,6 +385,7 @@ function dedupe(all: Place[]): { kept: Place[]; merged: number } {
     const twin = grid.near(p.lat, p.lng).find((k) => haversineKm(k, p) <= 0.12 && nameSimilarity(k.name, p.name) >= 0.85);
     if (twin) {
       keptById.set(twin.id, fillGaps(keptById.get(twin.id)!, p));
+      aliases.set(p.id, twin.id);
       merged++;
       continue;
     }
@@ -382,7 +395,41 @@ function dedupe(all: Place[]): { kept: Place[]; merged: number } {
   return { kept: [...keptById.values()], merged };
 }
 
+/** The catalogue being replaced. Favorites, visits and lists point at its ids. */
+function previousCatalogue(): { ids: Set<string>; aliases: Record<string, string> } {
+  try {
+    const prev = JSON.parse(readFileSync("public/data/places.json", "utf8")) as PlacesFile;
+    return { ids: new Set(prev.places.map((p) => p.id)), aliases: prev.aliases ?? {} };
+  } catch {
+    return { ids: new Set(), aliases: {} };
+  }
+}
+
+/**
+ * Old id -> current id, for every id the app has ever shipped that a merge
+ * has since folded into another place. Earlier aliases are carried forward.
+ */
+function finalAliases(merges: Map<string, string>, prev: ReturnType<typeof previousCatalogue>, live: Set<string>) {
+  const resolve = (id: string) => {
+    for (let i = 0; i < 10 && !live.has(id); i++) {
+      const next = merges.get(id) ?? prev.aliases[id];
+      if (!next) return null;
+      id = next;
+    }
+    return live.has(id) ? id : null;
+  };
+  const out: Record<string, string> = {};
+  for (const old of [...prev.ids, ...Object.keys(prev.aliases)]) {
+    if (live.has(old)) continue;
+    const to = resolve(old);
+    if (to) out[old] = to;
+  }
+  return out;
+}
+
 function main() {
+  const prev = previousCatalogue();
+  const merges = new Map<string, string>();
   const places = new Map<string, Place>();
   const grid = new Grid();
 
@@ -453,6 +500,7 @@ function main() {
     const match = findMatch(grid, g, 0.25);
     if (match) {
       places.set(match.id, enrich(match, g));
+      merges.set(g.id, match.id);
       matched++;
     } else {
       places.set(g.id, g);
@@ -461,8 +509,10 @@ function main() {
     }
   }
 
-  const { kept, merged } = dedupe([...places.values()].map(tidy));
-  const list = kept.map(stripEmpty).sort((a, b) => a.id.localeCompare(b.id));
+  const { kept, merged } = dedupe([...places.values()].map(tidy), merges);
+  // Unrated OSM placeholders ("Restaurant", "Canteen") can't be found or recognised.
+  const named = kept.filter((p) => p.rating !== undefined || !isGenericName(p.name));
+  const list = named.map(stripEmpty).sort((a, b) => a.id.localeCompare(b.id));
   const out: PlacesFile = {
     generatedAt: new Date().toISOString(),
     attribution: [
@@ -470,6 +520,7 @@ function main() {
       ...(google.size ? ["Ratings, prices and photos from Google Maps via SearchApi"] : []),
     ],
     places: list,
+    aliases: finalAliases(merges, prev, new Set(list.map((p) => p.id))),
   };
   mkdirSync("public/data", { recursive: true });
   writeFileSync("public/data/places.json", JSON.stringify(out));
@@ -481,7 +532,9 @@ function main() {
   console.log(`Google results:        ${google.size} from ${files} cached queries (${matched} matched to OSM, ${added} new)`);
   console.log(`Photos:                ${photoStats.hosted} self-hosted, ${photoStats.thumb} small thumbnails, ${photoStats.none} none`);
   console.log(`Duplicates merged:     ${merged}`);
+  console.log(`Placeholder names:     ${kept.length - named.length} dropped`);
   console.log(`Total places:          ${list.length}`);
+  console.log(`  old ids redirected:  ${Object.keys(out.aliases ?? {}).length}`);
   console.log(`  with Google rating:  ${rated}`);
   console.log(`  with price for two:  ${priced}`);
   console.log(`  with hours:          ${list.filter((p) => p.hours).length}`);

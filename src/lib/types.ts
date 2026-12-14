@@ -57,4 +57,6 @@ export interface PlacesFile {
   generatedAt: string;
   attribution: string[];
   places: Place[];
+  /** Ids from earlier catalogues that now live under another id (merged duplicates). */
+  aliases?: Record<string, string>;
 }

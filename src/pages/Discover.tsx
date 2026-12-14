@@ -1,4 +1,4 @@
-import { useDeferredValue, useEffect, useMemo, useState, type ReactNode } from "react";
+import { useDeferredValue, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import Icon from "../components/Icon";
 import Logo from "../components/Logo";
@@ -115,6 +115,33 @@ export default function Discover() {
     // Runs once per incoming link.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [params]);
+
+  // The search lives in the URL (?q=) too, so a reload, the back button and a
+  // shared link all keep it. A query in the URL wins; typing writes it back
+  // (replace, debounced) without adding history entries.
+  const urlQuery = params.get("q");
+  const wroteQuery = useRef<string | null>(null);
+  useEffect(() => {
+    if (urlQuery === null || urlQuery === wroteQuery.current) return;
+    wroteQuery.current = urlQuery;
+    setFilters((f) => (f.query === urlQuery ? f : { ...f, query: urlQuery }));
+  }, [urlQuery, setFilters]);
+  useEffect(() => {
+    if ((urlQuery ?? "") === filters.query) return;
+    const t = setTimeout(() => {
+      wroteQuery.current = filters.query;
+      setParams(
+        (prev) => {
+          const next = new URLSearchParams(prev);
+          if (filters.query) next.set("q", filters.query);
+          else next.delete("q");
+          return next;
+        },
+        { replace: true },
+      );
+    }, 300);
+    return () => clearTimeout(t);
+  }, [filters.query, urlQuery, setParams]);
 
   const effectiveSort: SortKey = sort === "distance" && !ctx.coords ? "recommended" : sort;
   const filterCount = activeFilterCount(filters);

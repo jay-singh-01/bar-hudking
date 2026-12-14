@@ -631,6 +631,45 @@ await test("search: symbols match nothing, swapped letters still match, long tex
   expect(r.symbols === 0 && r.emoji === 0 && r.swapped && !r.overflow, JSON.stringify(r));
 });
 
+await test("search stays in the URL: shared link, reload, back, clear", async () => {
+  await go("/?q=toit");
+  const linked = await ev(`
+    await t.wait(() => t.qa('main a[href^="/place/"] h3').some((h) => /toit/i.test(h.textContent)));
+    return t.qa('input[type=search]')[0].value`);
+  await ev(`t.type(t.qa('input[type=search]')[0], "rooftop"); await t.sleep(900); return 1`);
+  const url = await ev(`return location.search`);
+  await go(`/${url}`);
+  const reloaded = await ev(`await t.wait(() => t.qa('main a[href^="/place/"]').length >= 1); return t.qa('input[type=search]')[0].value`);
+  await ev(`t.qa('main a[href^="/place/"]')[0].click(); await t.wait(() => location.pathname.startsWith("/place/")); history.back(); await t.wait(() => location.pathname === "/"); await t.sleep(600); return 1`);
+  const back = await ev(`return t.qa('input[type=search]')[0].value + " " + location.search`);
+  await ev(`t.type(t.qa('input[type=search]')[0], ""); await t.sleep(900); return 1`);
+  const cleared = await ev(`return location.search`);
+  const r = { linked, url, reloaded, back, cleared };
+  expect(linked === "toit" && url === "?q=rooftop" && reloaded === "rooftop" && back === "rooftop ?q=rooftop" && cleared === "", JSON.stringify(r));
+  return r;
+});
+
+await test("link previews: default card, and a place's own card for preview bots", async () => {
+  const { handleOg } = await import("../server/og.ts");
+  const card = async (path, ua = "WhatsApp/2.24.1 A") => {
+    const html = await (await handleOg(new URL(path, BASE), ua)).text();
+    const tag = (p) => html.match(new RegExp(`property="og:${p}" content="([^"]*)"`))?.[1];
+    return { title: tag("title"), image: tag("image"), tags: (html.match(/og:title/g) ?? []).length };
+  };
+  const place = await card(TOIT);
+  const collection = await card("/collection/rooftops");
+  const person = await card(TOIT, "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0)");
+  const image = place.image && (await fetch(place.image.replace(/^https?:\/\/[^/]+/, BASE))).headers.get("content-type");
+  const fallback = await ev(`return document.querySelector('meta[property="og:image"]')?.content`);
+  const r = { place, collection, person: person.title, image, fallback };
+  expect(
+    place.title === "Toit" && place.tags === 1 && /image/.test(image ?? "") &&
+      collection.title === "Rooftops · Bangalore" && /^BarHudking/.test(person.title ?? "") && /\/og\.png$/.test(fallback ?? ""),
+    JSON.stringify(r),
+  );
+  return { place: place.title, collection: collection.title, image };
+});
+
 await test("bad links and site files", async () => {
   await go("/wrapped/abc", 2500);
   const wrapped = await ev(`return !!t.byText("h2", "Page not found")`);

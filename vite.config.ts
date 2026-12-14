@@ -35,7 +35,7 @@ export default defineConfig({
         globPatterns: ["**/*.{js,css,html,svg,png,ico}"],
         // Place thumbnails are cached as they are viewed, not pre-downloaded.
         // The Firebase chunk is only fetched when accounts are configured and used.
-        globIgnores: ["photos/**", "assets/social-*.js"],
+        globIgnores: ["photos/**", "assets/social-*.js", "og.png"],
         navigateFallback: "/index.html",
         // Web Push handlers (notifications while the app is closed).
         importScripts: ["push-sw.js"],
