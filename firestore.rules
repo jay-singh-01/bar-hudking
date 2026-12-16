@@ -21,6 +21,11 @@ rules_version = '2';
 //   bills/{b}                 shared bill split {json, title, total, createdBy, updatedAt, updatedBy}
 // bills/{id}                 bill split {json, title, total, owner, editors[], groupId, createdAt, updatedAt, updatedBy}
 // chats/{a_b}                 friend chat {users:[a,b] sorted, lastAt, lastBy, lastText}; messages/{m} {uid, text, createdAt}
+// offers/{id}, events/{id}    community happy hours / events (public read)
+// limits/{uid}                {offerAt, eventAt} — time of the last post, for a 30-second cooldown
+//
+// Security notes (SECURITY.md): identity always comes from request.auth, never from a
+// field the client sends; every text field has a size cap; chat can't be deleted.
 service cloud.firestore {
   match /databases/{database}/documents {
     function signedIn() { return request.auth != null; }
@@ -45,7 +50,8 @@ service cloud.firestore {
             || (request.resource.data.upi is string && request.resource.data.upi.size() <= 80))
         && (request.resource.data.handle == null
             || getAfter(/databases/$(database)/documents/handles/$(request.resource.data.handle)).data.uid == uid);
-      allow delete: if false;
+      // Only by the person themselves (Me → Delete my account).
+      allow delete: if isMe(uid);
 
       match /private/{doc} {
         allow read, write: if isMe(uid);
@@ -89,14 +95,28 @@ service cloud.firestore {
         && request.resource.data.hostUid == request.auth.uid
         && request.auth.uid in request.resource.data.audience
         && request.resource.data.audience.size() <= 200
+        && request.resource.data.invitees.size() <= 200
         && request.resource.data.title is string
         && request.resource.data.title.size() <= 80
+        && request.resource.data.note is string
         && request.resource.data.note.size() <= 500
+        && request.resource.data.placeName.size() <= 120
+        && request.resource.data.hostName.size() <= 40
         && request.resource.data.startsAt is timestamp;
       // Host edits anything but the host; guests can only set their own RSVP.
       allow update: if signedIn() && (
         (request.auth.uid == resource.data.hostUid
-          && request.resource.data.hostUid == resource.data.hostUid)
+          && request.resource.data.hostUid == resource.data.hostUid
+          && request.resource.data.audience.size() <= 200
+          && request.resource.data.title.size() <= 80
+          && request.resource.data.note.size() <= 500)
+        // A guest can leave (removes only themselves) — e.g. an invite they didn't want.
+        || (request.auth.uid in resource.data.audience
+          && request.auth.uid != resource.data.hostUid
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['audience', 'invitees', 'rsvps'])
+          && request.resource.data.audience.toSet() == resource.data.audience.toSet().difference([request.auth.uid].toSet())
+          && request.resource.data.invitees.toSet() == resource.data.invitees.toSet().difference([request.auth.uid].toSet())
+          && request.resource.data.rsvps.diff(resource.data.rsvps).affectedKeys().hasOnly([request.auth.uid]))
         || (request.auth.uid in resource.data.audience
           && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['rsvps'])
           && request.resource.data.rsvps.diff(resource.data.rsvps).affectedKeys().hasOnly([request.auth.uid])
@@ -164,7 +184,12 @@ service cloud.firestore {
 
     match /accounts/{uid} {
       allow read: if isMe(uid) || isAdmin();
-      allow create, update: if isMe(uid);
+      allow create, update: if isMe(uid)
+        && request.resource.data.keys().hasOnly(['email', 'name', 'photo', 'createdAt', 'lastSeenAt', 'installed', 'platform', 'pushOn',
+                                                  'lastSignInAt', 'signInMethod'])
+        && (!('email' in request.resource.data) || request.resource.data.email == null
+            || request.resource.data.email == request.auth.token.email)
+        && (!('name' in request.resource.data) || (request.resource.data.name is string && request.resource.data.name.size() <= 40));
       allow delete: if isMe(uid) || isAdmin();
     }
 
@@ -327,27 +352,64 @@ service cloud.firestore {
     }
 
     // Community tips anyone can see: happy hours / offers and events at places.
+    // Rate limit: a post must be written in the same batch as limits/{uid}.<kind>At = now,
+    // and that field may only move forward 30 seconds after its previous value.
+    function posted(kind) {
+      return getAfter(/databases/$(database)/documents/limits/$(request.auth.uid)).data[kind] == request.time;
+    }
+
+    match /limits/{uid} {
+      function bumped(kind) {
+        return request.resource.data.diff(resource.data).affectedKeys().hasOnly([kind])
+          && request.resource.data[kind] == request.time
+          && (!(kind in resource.data) || resource.data[kind] < request.time - duration.value(30, 's'));
+      }
+      allow read: if isMe(uid);
+      allow create: if isMe(uid)
+        && request.resource.data.keys().hasOnly(['offerAt', 'eventAt'])
+        && request.resource.data.size() == 1
+        && request.resource.data.values()[0] == request.time;
+      allow update: if isMe(uid)
+        && request.resource.data.keys().hasOnly(['offerAt', 'eventAt'])
+        && (bumped('offerAt') || bumped('eventAt'));
+      allow delete: if isMe(uid);
+    }
+
     match /offers/{offerId} {
       allow read: if true;
       allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['placeId', 'kind', 'text', 'days', 'from', 'to', 'uid', 'name', 'createdAt'])
         && request.resource.data.uid == request.auth.uid
         && request.resource.data.placeId is string
+        && request.resource.data.placeId.size() <= 80
+        && request.resource.data.kind in ['happy-hour', 'offer']
         && request.resource.data.text is string
         && request.resource.data.text.size() > 0
         && request.resource.data.text.size() <= 160
-        && request.resource.data.days is list;
+        && request.resource.data.days is list
+        && request.resource.data.days.size() <= 7
+        && request.resource.data.name.size() <= 40
+        && request.resource.data.createdAt == request.time
+        && posted('offerAt');
       allow delete: if signedIn() && (resource.data.uid == request.auth.uid || isAdmin());
     }
 
     match /events/{eventId} {
       allow read: if true;
       allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['placeId', 'placeName', 'area', 'title', 'kind', 'startsAt', 'uid', 'name', 'createdAt'])
         && request.resource.data.uid == request.auth.uid
         && request.resource.data.placeId is string
+        && request.resource.data.placeId.size() <= 80
+        && request.resource.data.placeName.size() <= 120
         && request.resource.data.title is string
         && request.resource.data.title.size() > 0
         && request.resource.data.title.size() <= 80
-        && request.resource.data.startsAt is timestamp;
+        && request.resource.data.kind.size() <= 20
+        && request.resource.data.name.size() <= 40
+        && request.resource.data.startsAt is timestamp
+        && request.resource.data.createdAt == request.time
+        && posted('eventAt');
       allow delete: if signedIn() && (resource.data.uid == request.auth.uid || isAdmin());
     }
 

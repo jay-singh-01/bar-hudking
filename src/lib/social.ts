@@ -4,6 +4,7 @@
 import { initializeApp } from "firebase/app";
 import {
   createUserWithEmailAndPassword,
+  deleteUser,
   getAuth,
   getRedirectResult,
   GoogleAuthProvider,
@@ -38,7 +39,9 @@ import {
   Timestamp,
   updateDoc,
   where,
+  writeBatch,
   type DocumentData,
+  type Query,
   type Unsubscribe,
 } from "firebase/firestore";
 import { firebaseConfig } from "./firebase";
@@ -111,6 +114,7 @@ export function friendlyError(e: unknown): string {
   if (code.includes("invalid-email")) return "That email address doesn't look right.";
   if (code.includes("invalid-credential") || code.includes("wrong-password") || code.includes("user-not-found")) return "Wrong email or password.";
   if (code.includes("email-already-in-use")) return "There's already an account with that email — sign in instead.";
+  if (code.includes("requires-recent-login")) return "For your safety, sign out and sign in again, then try once more.";
   if (code.includes("weak-password")) return "Use a password with at least 6 characters.";
   if (code.includes("missing-password")) return "Enter your password.";
   if (code.includes("invalid-action-code") || code.includes("expired-action-code")) return "That sign-in link has expired or was already used — ask for a new one.";
@@ -153,7 +157,7 @@ export function start() {
     }
     uid = user.uid;
     setSocial({ status: "signed-in", email: user.email });
-    void recordAccount(user.uid, user.email, user.displayName, user.photoURL, user.metadata.creationTime);
+    void recordAccount(user.uid, user.email, user.displayName, user.photoURL, user.metadata.creationTime, user.metadata.lastSignInTime, user.providerData[0]?.providerId);
     listen(user.uid, user.displayName || nameFromEmail(user.email), user.photoURL);
     void syncNow().then(() => publishActivity());
     void refreshPush();
@@ -400,10 +404,10 @@ export async function createParty(p: NewParty): Promise<string> {
   const audience = [...new Set([my, ...invitees, ...(p.openToFriends ? s.friends.map((f) => f.uid) : [])])].slice(0, 200);
   const ref = await addDoc(collection(db, "parties"), {
     hostUid: my,
-    hostName: s.me?.name ?? "Someone",
+    hostName: (s.me?.name ?? "Someone").slice(0, 40),
     title: p.title.trim().slice(0, 80),
     placeId: p.placeId,
-    placeName: p.placeName,
+    placeName: p.placeName.slice(0, 120),
     area: p.area,
     startsAt: Timestamp.fromMillis(p.startsAt),
     note: p.note.trim().slice(0, 500),
@@ -426,6 +430,18 @@ export async function deleteParty(partyId: string) {
   // Chat messages are permanent; once the party is gone nobody can open them.
   await ping({ kind: "party-cancel", partyId });
   await deleteDoc(doc(db, "parties", partyId));
+}
+
+/** Take myself off a party's guest list (an invite I don't want). */
+export async function leaveParty(partyId: string) {
+  const my = me();
+  const p = getSocial().parties.find((x) => x.id === partyId) ?? (await fetchParty(partyId));
+  if (!p || p.hostUid === my) return;
+  await updateDoc(doc(db, "parties", partyId), {
+    audience: p.audience.filter((u) => u !== my),
+    invitees: p.invitees.filter((u) => u !== my),
+    [`rsvps.${my}`]: deleteField(),
+  });
 }
 
 /** One party by id (for links); null when it's gone or I'm not in its audience. */
@@ -623,7 +639,7 @@ export async function updateParty(partyId: string, p: NewParty) {
   await updateDoc(doc(db, "parties", partyId), {
     title: p.title.trim().slice(0, 80),
     placeId: p.placeId,
-    placeName: p.placeName,
+    placeName: p.placeName.slice(0, 120),
     area: p.area,
     startsAt: Timestamp.fromMillis(p.startsAt),
     note: p.note.trim().slice(0, 500),
@@ -692,7 +708,7 @@ export async function removePushSub(endpoint: string) {
 
 let accountRecorded = false;
 
-async function recordAccount(myUid: string, email: string | null, name: string | null, photo: string | null, created?: string) {
+async function recordAccount(myUid: string, email: string | null, name: string | null, photo: string | null, created?: string, lastSignIn?: string, method?: string) {
   if (accountRecorded) return;
   accountRecorded = true;
   const standalone = window.matchMedia?.("(display-mode: standalone)").matches || (navigator as { standalone?: boolean }).standalone === true;
@@ -706,6 +722,9 @@ async function recordAccount(myUid: string, email: string | null, name: string |
       photo: photo ?? null,
       createdAt: created ? Timestamp.fromDate(new Date(created)) : serverTimestamp(),
       lastSeenAt: serverTimestamp(),
+      // Sign-in log (O-01 style): when and how this account last signed in.
+      ...(lastSignIn ? { lastSignInAt: Timestamp.fromDate(new Date(lastSignIn)) } : {}),
+      signInMethod: method === "google.com" ? "Google" : method === "password" ? "Email" : (method ?? "").slice(0, 20),
       installed: standalone,
       platform,
     },
@@ -723,6 +742,8 @@ export interface AdminAccount {
   installed: boolean;
   pushOn: boolean;
   platform: string;
+  lastSignInAt: number | null;
+  signInMethod: string;
 }
 
 export interface AdminData {
@@ -753,6 +774,8 @@ export async function loadAdminData(): Promise<AdminData> {
         installed: !!x.installed,
         pushOn: !!x.pushOn,
         platform: x.platform ?? "",
+        lastSignInAt: ms(x.lastSignInAt),
+        signInMethod: x.signInMethod ?? "",
       };
     }),
     profiles: new Map(users.docs.map((d) => [d.id, toProfile(d.id, d.data())])),
@@ -1441,8 +1464,25 @@ export async function loadCommunity() {
   }
 }
 
+/**
+ * Community posts go in one batch with limits/{uid}.<kind>At = now; the rules
+ * refuse it if the last post was under 30 seconds ago (anti-spam).
+ */
+async function postCommunity(col: "offers" | "events", data: DocumentData) {
+  const my = me();
+  const batch = writeBatch(db);
+  batch.set(doc(collection(db, col)), { ...data, uid: my, name: (getSocial().me?.name ?? "Someone").slice(0, 40), createdAt: serverTimestamp() });
+  batch.set(doc(db, "limits", my), { [col === "offers" ? "offerAt" : "eventAt"]: serverTimestamp() }, { merge: true });
+  try {
+    await batch.commit();
+  } catch (e) {
+    if ((e as { code?: string }).code?.includes("permission-denied")) throw new Error("Slow down — wait 30 seconds between posts.");
+    throw e;
+  }
+}
+
 export async function addOffer(o: Pick<Offer, "placeId" | "kind" | "text" | "days" | "from" | "to">) {
-  await addDoc(collection(db, "offers"), { ...o, text: o.text.trim().slice(0, 160), uid: me(), name: getSocial().me?.name ?? "Someone", createdAt: serverTimestamp() });
+  await postCommunity("offers", { ...o, text: o.text.trim().slice(0, 160) });
   await loadCommunity();
 }
 
@@ -1452,14 +1492,7 @@ export async function deleteOffer(id: string) {
 }
 
 export async function addEvent(e: Pick<PlaceEvent, "placeId" | "placeName" | "area" | "title" | "kind" | "startsAt">) {
-  await addDoc(collection(db, "events"), {
-    ...e,
-    title: e.title.trim().slice(0, 80),
-    startsAt: Timestamp.fromMillis(e.startsAt),
-    uid: me(),
-    name: getSocial().me?.name ?? "Someone",
-    createdAt: serverTimestamp(),
-  });
+  await postCommunity("events", { ...e, placeName: e.placeName.slice(0, 120), title: e.title.trim().slice(0, 80), startsAt: Timestamp.fromMillis(e.startsAt) });
   await loadCommunity();
 }
 
@@ -1499,4 +1532,91 @@ export async function resetPassword(email: string) {
   } catch (e) {
     throw new Error(friendlyError(e));
   }
+}
+
+// ---------------------------------------------------------------------------
+// Your data rights (DPDP Act 2023): download everything, or delete the account.
+// ---------------------------------------------------------------------------
+
+const plain = (d: DocumentData | undefined) =>
+  d ? JSON.parse(JSON.stringify(d, (_k, v) => (v && typeof v === "object" && typeof v.toDate === "function" ? v.toDate().toISOString() : v))) : null;
+
+/** Everything the account holds about me, as one JSON object. */
+export async function exportMyData(): Promise<Record<string, unknown>> {
+  const my = me();
+  const get = (path: string[]) => getDoc(doc(db, path.join("/"))).then((s) => plain(s.data()), () => null);
+  const list = (q: Query<DocumentData>) => getDocs(q).then((s) => s.docs.map((d) => ({ id: d.id, ...plain(d.data()) })), () => []);
+  const [profile, account, shared, synced, friendships, offers, events, bills] = await Promise.all([
+    get(["users", my]),
+    get(["accounts", my]),
+    get(["shared", my]),
+    get(["users", my, "private", "data"]),
+    list(query(collection(db, "friendships"), where("users", "array-contains", my))),
+    list(query(collection(db, "offers"), where("uid", "==", my))),
+    list(query(collection(db, "events"), where("uid", "==", my))),
+    list(query(collection(db, "bills"), where("editors", "array-contains", my))),
+  ]);
+  const s = getSocial();
+  return {
+    uid: my,
+    email: s.email,
+    profile,
+    account,
+    sharedWithFriends: shared,
+    syncedData: synced?.json ? JSON.parse(synced.json as string) : null,
+    friendships,
+    parties: s.parties.map((p) => ({ ...p, startsAt: new Date(p.startsAt).toISOString() })),
+    groups: s.groups.map((g) => ({ id: g.id, name: g.name, members: g.members })),
+    offers,
+    events,
+    bills,
+  };
+}
+
+/**
+ * Delete the account: my profile, handle, synced data, push devices, what I
+ * share with friends, friendships, parties I host, my community posts, bills
+ * I own, my group memberships, then the sign-in itself. Chat messages are
+ * permanent records of a conversation and stay with the other people in it.
+ */
+export async function deleteMyAccount() {
+  const my = me();
+  const user = auth.currentUser;
+  if (!user) throw new Error("Sign in first");
+  // Firebase only deletes a sign-in made in the last few minutes; check first so
+  // we never remove the data and then fail on the account.
+  const last = Date.parse(user.metadata.lastSignInTime ?? "");
+  if (!last || Date.now() - last > 4 * 60 * 1000) {
+    throw new Error("For your safety, sign out and sign in again, then delete within 5 minutes.");
+  }
+  const s = getSocial();
+  const del = (ref: ReturnType<typeof doc>) => deleteDoc(ref).catch(() => {});
+  const docsOf = (q: Query<DocumentData>) => getDocs(q).then((r) => r.docs, () => []);
+
+  stopListeners();
+  const [friendships, offers, events, bills, push] = await Promise.all([
+    docsOf(query(collection(db, "friendships"), where("users", "array-contains", my))),
+    docsOf(query(collection(db, "offers"), where("uid", "==", my))),
+    docsOf(query(collection(db, "events"), where("uid", "==", my))),
+    docsOf(query(collection(db, "bills"), where("owner", "==", my))),
+    docsOf(query(collection(db, "users", my, "push"))),
+  ]);
+  await Promise.all([
+    ...[...friendships, ...offers, ...events, ...bills, ...push].map((d) => del(d.ref)),
+    ...s.parties.filter((p) => p.hostUid === my).map((p) => del(doc(db, "parties", p.id))),
+    ...s.parties.filter((p) => p.hostUid !== my).map((p) => leaveParty(p.id).catch(() => {})),
+    ...s.groups.map((g) => leaveGroup(g.id).catch(() => {})),
+    del(doc(db, "shared", my)),
+    del(doc(db, "users", my, "private", "data")),
+    del(doc(db, "limits", my)),
+    del(doc(db, "accounts", my)),
+    ...(s.me?.handle ? [del(doc(db, "handles", s.me.handle))] : []),
+  ]);
+  await del(doc(db, "users", my));
+  try {
+    await deleteUser(user);
+  } catch (e) {
+    throw new Error(friendlyError(e));
+  }
+  clearUserData();
 }

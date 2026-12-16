@@ -102,6 +102,10 @@ await send("Page.addScriptToEvaluateOnNewDocument", { source: HELPERS });
 await send("Page.addScriptToEvaluateOnNewDocument", {
   source: `try { if (!sessionStorage.getItem("e2e-onboard")) localStorage.setItem("barhudking:onboard:signin", String(Date.now())); } catch {}`,
 });
+// Anything the Content-Security-Policy blocks is collected (across page loads) and fails the run.
+await send("Page.addScriptToEvaluateOnNewDocument", {
+  source: `document.addEventListener("securitypolicyviolation", (e) => { try { const k = "e2e-csp"; const v = JSON.parse(sessionStorage.getItem(k) || "[]"); v.push(e.violatedDirective + " " + (e.blockedURI || "inline") + " @" + location.pathname); sessionStorage.setItem(k, JSON.stringify(v.slice(-20))); } catch {} });`,
+});
 await send("Emulation.setDeviceMetricsOverride", { width: 390, height: 844, deviceScaleFactor: 2, mobile: true });
 await send("Emulation.setTouchEmulationEnabled", { enabled: true });
 await send("Browser.grantPermissions", { permissions: ["geolocation"], origin: BASE }).catch(() => {});
@@ -681,6 +685,22 @@ await test("admin page is closed to everyone else", async () => {
   await go("/admin", 3000);
   const path = await ev(`await t.sleep(500); return location.pathname`);
   expect(path === "/me", path);
+});
+
+await test("privacy page, security.txt and security headers", async () => {
+  await go("/privacy", 2500);
+  const privacy = await ev(`await t.wait(() => t.byText("h2", "Your rights")); return !!t.byText("h2", "Your rights")`);
+  const txt = await ev(`const r = await fetch("/.well-known/security.txt"); const text = await r.text(); return /^Contact: https:/m.test(text) && /^Expires: /m.test(text)`);
+  const res = await fetch(BASE + "/");
+  const csp = res.headers.get("content-security-policy") ?? "";
+  const r = { privacy, txt, csp: /script-src 'self' 'sha256-/.test(csp), frame: res.headers.get("x-frame-options") };
+  expect(privacy && txt && r.csp && r.frame === "DENY", JSON.stringify(r));
+  return r;
+});
+
+await test("nothing was blocked by the Content-Security-Policy", async () => {
+  const v = await ev(`return sessionStorage.getItem("e2e-csp") || "[]"`);
+  expect(v === "[]", v);
 });
 
 await test("unknown route shows not-found", async () => {

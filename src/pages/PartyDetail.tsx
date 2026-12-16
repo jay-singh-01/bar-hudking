@@ -211,6 +211,23 @@ export default function PartyDetail() {
 
         {isHost && <RepeatParty party={party} />}
 
+        {!isHost && uid && party.audience.includes(uid) && (
+          <button
+            className="btn-ghost mt-8 w-full text-muted"
+            onClick={() => {
+              if (!window.confirm("Leave this plan? It disappears from your list and you stop getting its updates.")) return;
+              social()
+                .then((m) => m.leaveParty(party.id))
+                .then(() => {
+                  toast("You left the plan");
+                  navigate("/parties", { replace: true });
+                })
+                .catch((e) => toast((e as Error).message));
+            }}
+          >
+            <Icon name="logout" className="h-4 w-4" /> Leave this plan
+          </button>
+        )}
         {isHost && !past && (
           <button className="btn-ghost mt-8 w-full" onClick={() => setEditing(true)}>
             <Icon name="edit" className="h-4 w-4" /> Edit time, place or guests

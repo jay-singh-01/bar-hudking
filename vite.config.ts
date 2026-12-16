@@ -2,8 +2,17 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import { VitePWA } from "vite-plugin-pwa";
+import { readFileSync } from "node:fs";
+
+// `vite preview` serves the same security headers (CSP included) as production,
+// so the e2e run catches anything the policy would block.
+const vercel = JSON.parse(readFileSync(new URL("./vercel.json", import.meta.url), "utf8")) as {
+  headers: { source: string; headers: { key: string; value: string }[] }[];
+};
+const securityHeaders = Object.fromEntries((vercel.headers.find((h) => h.source === "/(.*)")?.headers ?? []).map((h) => [h.key, h.value]));
 
 export default defineConfig({
+  preview: { headers: securityHeaders },
   plugins: [
     react(),
     tailwindcss(),
@@ -39,7 +48,7 @@ export default defineConfig({
         navigateFallback: "/index.html",
         // Web Push handlers (notifications while the app is closed).
         importScripts: ["push-sw.js"],
-        navigateFallbackDenylist: [/^\/data\//, /^\/api\//],
+        navigateFallbackDenylist: [/^\/data\//, /^\/api\//, /^\/\.well-known\//],
         runtimeCaching: [
           {
             urlPattern: ({ url }) => /\/assets\/social-[\w-]+\.js$/.test(url.pathname),

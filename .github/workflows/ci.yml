@@ -1,5 +1,8 @@
 name: CI
 
+permissions:
+  contents: read
+
 on:
   push:
     branches: [main]
@@ -15,6 +18,10 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      # Known vulnerabilities in what ships to users fail the build; dev-only tooling
+      # is reported (Dependabot opens the fixes) but only critical ones fail it.
+      - run: npm audit --omit=dev --audit-level=high
+      - run: npm audit --audit-level=critical
       - run: npm run lint
       - run: npm run typecheck
       - run: npm test

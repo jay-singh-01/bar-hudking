@@ -97,6 +97,16 @@ budget: everything must stay on free tiers.
   `dist/og.json` (written by `scripts/og-data.ts` at the end of `npm run
   build`, not precached) and bills from Firestore REST (public get). Default
   card: `public/og.png`. Netlify: `netlify/functions/og.mts` (all requests).
+- **Security** (SECURITY.md, docs/incident-response.md): full CSP in vercel.json +
+  netlify.toml (same string; the inline theme script in index.html is allowed by
+  sha256 hash — index.html is LF via .gitattributes, edit it → update the hash;
+  `security.test.ts` checks). `vite preview` serves the same headers and e2e fails
+  on any CSP violation. `/api/notify` rate-limits per IP/uid (in memory) and only
+  pushes party/group invites to the caller's friends. Offers/events have a 30 s
+  cooldown via `limits/{uid}` written in the same batch. Guests can leave a party.
+  Me → Your data & privacy: download my data / delete account (`exportMyData`,
+  `deleteMyAccount`); policy at `/privacy`. `accounts` logs last sign-in + method.
+  CI: npm audit (prod high fails), TruffleHog secret scan, Dependabot.
 - **Search in the URL**: Discover mirrors the search box to `?q=` (replace,
   debounced); a `q` in the URL wins on load, so reload/back/shared links keep it.
 
@@ -125,8 +135,8 @@ drop the aliases or build from scratch without the previous places.json.
 ## Checks before pushing
 
 `npm run typecheck && npm run lint && npm test && npm run build`, then
-`npx vite preview --port 4173` + `npm run e2e` (41 browser checks incl. no
-broken images). CI (.github/workflows/ci.yml) runs lint/typecheck/test/build.
+`npx vite preview --port 4173` + `npm run e2e` (43 browser checks incl. no
+broken images and no CSP violations). CI (.github/workflows/ci.yml) runs lint/typecheck/test/build.
 
 ## Gotchas on this machine (Windows, Git Bash)
 
@@ -140,4 +150,5 @@ broken images). CI (.github/workflows/ci.yml) runs lint/typecheck/test/build.
 - No Python, no `gh` CLI. Headless Chrome is at
   `C:/Program Files/Google/Chrome/Application/chrome.exe` (used by e2e).
 - Git author for this repo: jay-singh-01 <rjaysingh490@gmail.com> (set in
-  repo config). Commits end with the Co-Authored-By line from the harness.
+  repo config; the owner wants this personal identity here). No Co-Authored-By
+  or Claude attribution lines in commits.

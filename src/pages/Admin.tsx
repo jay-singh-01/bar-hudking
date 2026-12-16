@@ -37,6 +37,8 @@ interface Person {
   installed: boolean;
   pushOn: boolean;
   platform: string;
+  lastSignInAt: number | null;
+  signInMethod: string;
   friends: number;
   hosted: Party[];
   joined: Party[];
@@ -94,6 +96,8 @@ export default function Admin() {
         installed: !!a?.installed,
         pushOn: !!a?.pushOn,
         platform: a?.platform ?? "",
+        lastSignInAt: a?.lastSignInAt ?? null,
+        signInMethod: a?.signInMethod ?? "",
         friends: friendCount.get(uid) ?? 0,
         hosted: data.parties.filter((x) => x.hostUid === uid),
         joined: data.parties.filter((x) => x.hostUid !== uid && x.rsvps[uid] === "going"),
@@ -198,6 +202,7 @@ export default function Admin() {
                             {p.installed && <span className="text-brand">· App</span>}
                             {p.pushOn && <span className="text-brand">· Push</span>}
                             {p.platform && <span>· {p.platform}</span>}
+                            {p.lastSignInAt && <span>· Signed in {ago(p.lastSignInAt)}{p.signInMethod ? ` via ${p.signInMethod}` : ""}</span>}
                           </span>
                         </span>
                         <span className="tabular text-right text-xs text-muted">

@@ -129,7 +129,11 @@ class Store {
   private async call(url: string, init: RequestInit = {}) {
     const res = await fetch(url, { ...init, headers: { authorization: `Bearer ${await accessToken(this.sa)}`, ...(init.headers ?? {}) } });
     if (res.status === 404) return null;
-    if (!res.ok) throw new HttpError(502, `Firestore ${res.status}: ${(await res.text()).slice(0, 200)}`);
+    if (!res.ok) {
+      // Details go to the function log, never to the caller.
+      console.error("firestore", res.status, (await res.text()).slice(0, 300));
+      throw new HttpError(502, "Upstream error — try again");
+    }
     return res.status === 204 ? {} : ((await res.json()) as Record<string, unknown>);
   }
   /** One document's fields, or null when it doesn't exist. */
@@ -142,6 +146,31 @@ class Store {
     const res = await this.call(`${this.base()}/${path}?pageSize=${pageSize}`);
     const docs = (res?.documents as { name: string; fields?: Record<string, Record<string, unknown>> }[]) ?? [];
     return docs.map((d) => ({ name: d.name, data: decodeFields(d.fields) }));
+  }
+  /** uids of the person's accepted friends (friendships where users contains uid). */
+  async friendsOf(uid: string): Promise<Set<string>> {
+    const res = await fetch(`${this.base()}:runQuery`, {
+      method: "POST",
+      headers: { authorization: `Bearer ${await accessToken(this.sa)}`, "content-type": "application/json" },
+      body: JSON.stringify({
+        structuredQuery: {
+          from: [{ collectionId: "friendships" }],
+          where: { fieldFilter: { field: { fieldPath: "users" }, op: "ARRAY_CONTAINS", value: { stringValue: uid } } },
+          limit: 1000,
+        },
+      }),
+    });
+    if (!res.ok) {
+      console.error("friends query", res.status, (await res.text()).slice(0, 300));
+      throw new HttpError(502, "Upstream error — try again");
+    }
+    const rows = (await res.json()) as { document?: { fields?: Record<string, Record<string, unknown>> } }[];
+    const out = new Set<string>();
+    for (const r of rows) {
+      const d = decodeFields(r.document?.fields);
+      if (d.status === "accepted") for (const u of (d.users as string[]) ?? []) if (u !== uid) out.add(u);
+    }
+    return out;
   }
   /** Delete by full resource name (as returned by list). */
   async remove(name: string) {
@@ -178,7 +207,9 @@ async function plan(store: Store, caller: string, b: Body): Promise<{ to: string
     const url = `/group/${b.groupId}`;
     if (b.kind === "group-add") {
       if (!((g.admins as string[]) ?? []).includes(caller)) throw new HttpError(403, "Only admins add people");
-      const to = b.members?.length ? others.filter((u) => b.members!.includes(u)) : others;
+      // Being added by a stranger never buzzes your phone (anti-spam).
+      const friends = await store.friendsOf(caller);
+      const to = (b.members?.length ? others.filter((u) => b.members!.includes(u)) : others).filter((u) => friends.has(u));
       return { to, push: { title: name, body: `${await nameOf(store, caller)} added you to the group`, url, tag: `group-${b.groupId}-add` } };
     }
     if (!b.messageId || b.messageId.includes("/")) throw new HttpError(400, "messageId required");
@@ -226,9 +257,12 @@ async function plan(store: Store, caller: string, b: Body): Promise<{ to: string
   const host = str(p.hostName);
 
   switch (b.kind) {
-    case "party-new":
+    case "party-new": {
       if (!isHost) throw new HttpError(403, "Only the host");
-      return { to: others, push: { title: `${host || "A friend"} invited you`, body: `${title} · ${place}, ${when(startsAt)}`, url, tag } };
+      // Invites only notify the host's friends: a stranger can't spam you by listing your uid.
+      const friends = await store.friendsOf(caller);
+      return { to: others.filter((u) => friends.has(u)), push: { title: `${host || "A friend"} invited you`, body: `${title} · ${place}, ${when(startsAt)}`, url, tag } };
+    }
     case "party-update":
       if (!isHost) throw new HttpError(403, "Only the host");
       return { to: interested, push: { title: `Plan changed: ${title}`, body: `Now ${when(startsAt)} at ${place}`, url, tag } };
@@ -289,6 +323,30 @@ async function deliver(store: Store, to: string[], push: Push) {
 }
 
 // ---------------------------------------------------------------------------
+// Rate limiting (free, in memory). Each warm function instance keeps a sliding
+// one-minute window per IP and per signed-in person. It's best effort — a cold
+// start resets it — but it stops a single client hammering the endpoint, which
+// is what a WAF rate rule would do for us on a paid plan.
+// ---------------------------------------------------------------------------
+
+const WINDOW_MS = 60_000;
+export const LIMITS = { ip: 60, user: 30 };
+const hits = new Map<string, number[]>();
+
+/** Record one hit for key; true when it's over max in the last minute. */
+export function limited(key: string, max: number, now = Date.now()): boolean {
+  const recent = (hits.get(key) ?? []).filter((t) => t > now - WINDOW_MS);
+  recent.push(now);
+  hits.set(key, recent);
+  if (hits.size > 5000) for (const [k, v] of hits) if (!v.some((t) => t > now - WINDOW_MS)) hits.delete(k);
+  return recent.length > max;
+}
+
+function clientIp(req: Request) {
+  return (req.headers.get("x-real-ip") ?? req.headers.get("x-forwarded-for")?.split(",")[0] ?? req.headers.get("x-nf-client-connection-ip") ?? "unknown").trim();
+}
+
+// ---------------------------------------------------------------------------
 // HTTP
 // ---------------------------------------------------------------------------
 
@@ -335,18 +393,29 @@ export async function handleNotify(req: Request): Promise<Response> {
     new Response(JSON.stringify(data), { status, headers: { "content-type": "application/json", "cache-control": "no-store" } });
   if (req.method === "GET") return json(200, await health());
   if (req.method !== "POST") return json(405, { error: "POST only" });
+  if (limited(`ip:${clientIp(req)}`, LIMITS.ip)) return json(429, { error: "Too many requests — slow down" });
   try {
     const token = (req.headers.get("authorization") ?? "").replace(/^Bearer\s+/i, "");
     if (!token) throw new HttpError(401, "Sign in first");
     const sa = serviceAccount();
     const caller = await verifyIdToken(token, sa.project_id);
+    if (limited(`uid:${caller}`, LIMITS.user)) throw new HttpError(429, "Too many requests — slow down");
     const store = new Store(sa);
-    const body = (await req.json()) as Body;
+    const text = await req.text();
+    if (text.length > 4000) throw new HttpError(413, "Request too large");
+    let body: Body;
+    try {
+      body = JSON.parse(text) as Body;
+    } catch {
+      throw new HttpError(400, "Bad request");
+    }
     const { to, push } = await plan(store, caller, body);
     const sent = to.length ? await deliver(store, to, push) : 0;
     return json(200, { ok: true, recipients: to.length, sent });
   } catch (e) {
-    const status = e instanceof HttpError ? e.status : 500;
-    return json(status, { error: (e as Error).message });
+    if (e instanceof HttpError) return json(e.status, { error: e.message });
+    // Unexpected: log the detail, tell the caller nothing about our internals.
+    console.error("notify", e);
+    return json(500, { error: "Something went wrong" });
   }
 }

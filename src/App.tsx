@@ -29,6 +29,7 @@ const GroupPage = lazy(() => import("./pages/GroupPage"));
 const SplitPage = lazy(() => import("./pages/SplitPage"));
 const BillView = lazy(() => import("./pages/BillView"));
 const Wrapped = lazy(() => import("./pages/Wrapped"));
+const Privacy = lazy(() => import("./pages/Privacy"));
 const FriendProfile = lazy(() => import("./pages/FriendsPlaces").then((m) => ({ default: m.FriendProfile })));
 const pageFallback = <div className="skeleton mx-4 mt-20 h-64 rounded-2xl" />;
 
@@ -77,6 +78,7 @@ export default function App() {
         <Route path="/wrapped/:year" element={<Suspense fallback={pageFallback}><Wrapped /></Suspense>} />
         <Route path="/bill/:id" element={<Suspense fallback={pageFallback}><BillView /></Suspense>} />
         <Route path="/split/:groupId/:billId" element={<Suspense fallback={pageFallback}><SplitPage /></Suspense>} />
+        <Route path="/privacy" element={<Suspense fallback={pageFallback}><Privacy /></Suspense>} />
         <Route path="/admin" element={<Suspense fallback={pageFallback}><Admin /></Suspense>} />
         <Route path="/add/:handle" element={<Suspense fallback={pageFallback}><AddFriend /></Suspense>} />
         <Route path="*" element={<EmptyState icon="compass" title="Page not found" message="That link doesn't go anywhere." />} />

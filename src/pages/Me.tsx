@@ -162,6 +162,7 @@ export default function Me() {
         <HiddenPlaces />
         <Account />
         <Backup />
+        <Privacy />
         <About />
       </div>
     </div>
@@ -633,6 +634,68 @@ function Backup() {
       >
         Erase all data on this device
       </button>
+    </Section>
+  );
+}
+
+/** DPDP rights: see, download or delete everything held about you. */
+function Privacy() {
+  const status = useSocial((s) => s.status);
+  const [busy, setBusy] = useState<"export" | "delete" | null>(null);
+  const signedIn = status === "signed-in";
+
+  async function exportAll() {
+    setBusy("export");
+    try {
+      const account = await social().then((m) => m.exportMyData());
+      const data = { exportedAt: new Date().toISOString(), onThisDevice: getUserData(), account };
+      const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: "application/json" }));
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `barhudking-my-data-${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      toast("Your data is downloaded");
+    } catch (e) {
+      toast((e as Error).message);
+    } finally {
+      setBusy(null);
+    }
+  }
+
+  async function deleteAll() {
+    if (!window.confirm("Delete your BarHudking account? Your profile, friends, plans you host, posts, bills and synced data are removed for good. Messages you sent stay in those chats.")) return;
+    if (window.prompt('Type DELETE to confirm') !== "DELETE") return;
+    setBusy("delete");
+    try {
+      await social().then((m) => m.deleteMyAccount());
+      toast("Your account and data are deleted");
+    } catch (e) {
+      toast((e as Error).message);
+    } finally {
+      setBusy(null);
+    }
+  }
+
+  return (
+    <Section id="privacy" title="Your data & privacy" sub="What we keep, why, and your right to a copy or to have it deleted.">
+      <div className="rounded-xl border border-line/70 bg-surface p-4">
+        <Link to="/privacy" className="flex items-center gap-2 text-sm font-semibold">
+          Privacy & data policy <Icon name="chevronRight" className="ml-auto h-4 w-4 text-faint" />
+        </Link>
+        {signedIn ? (
+          <div className="mt-3 grid grid-cols-2 gap-2">
+            <button className="btn-ghost py-2.5 text-xs" disabled={!!busy} onClick={exportAll}>
+              <Icon name="download" className="h-4 w-4" /> {busy === "export" ? "Collecting…" : "Download my data"}
+            </button>
+            <button className="btn-ghost py-2.5 text-xs text-rose-400" disabled={!!busy} onClick={deleteAll}>
+              <Icon name="trash" className="h-4 w-4" /> {busy === "delete" ? "Deleting…" : "Delete account"}
+            </button>
+          </div>
+        ) : (
+          <p className="mt-2 text-xs text-muted">Signed out, everything stays on this device — use Backup above for a copy, or erase it there.</p>
+        )}
+      </div>
     </Section>
   );
 }
