@@ -13,6 +13,25 @@ updates:
     groups:
       minor-and-patch:
         update-types: [minor, patch]
+    # Pinned on purpose: no automatic major upgrades for these (minor/patch still come).
+    # - web-push: v3 is the CommonJS build the Vercel push function needs (CLAUDE.md).
+    # - vite, @vitejs/plugin-react, vite-plugin-pwa, tailwind: the build stack moves
+    #   together and the service worker/offline mode needs a full e2e run to change.
+    ignore:
+      - dependency-name: web-push
+        update-types: [version-update:semver-major]
+      - dependency-name: jose
+        update-types: [version-update:semver-major]
+      - dependency-name: vite
+        update-types: [version-update:semver-major]
+      - dependency-name: "@vitejs/plugin-react"
+        update-types: [version-update:semver-major]
+      - dependency-name: vite-plugin-pwa
+        update-types: [version-update:semver-major]
+      - dependency-name: "@tailwindcss/vite"
+        update-types: [version-update:semver-major]
+      - dependency-name: tailwindcss
+        update-types: [version-update:semver-major]
   - package-ecosystem: github-actions
     directory: /
     schedule:
