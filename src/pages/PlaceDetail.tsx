@@ -86,8 +86,8 @@ function HeroPhoto({ place }: { place: Place }) {
     };
   }, []);
 
-  // Small inline thumbnails live in /photos/; full self-hosted photos in /photos/g/.
-  const lowRes = place.photo?.startsWith("/photos/") && !place.photo.startsWith("/photos/g/");
+  // Small inline thumbnails live in /photos/; full self-hosted photos in /photos/g/ (Google) and /photos/w/ (the venue's website).
+  const lowRes = place.photo?.startsWith("/photos/") && !/^\/photos\/[gw]\//.test(place.photo);
   return (
     <div ref={ref} className="absolute inset-0 will-change-transform">
       {lowRes ? (
@@ -360,6 +360,14 @@ export default function PlaceDetail() {
         )}
 
         {place.description && <p className="font-display mt-6 text-lg leading-relaxed text-ink/90 italic">{place.description}</p>}
+        {place.photoCredit && (
+          <p className="mt-3 text-xs text-muted">
+            Photo:{" "}
+            <a href={place.website ?? `https://${place.photoCredit}`} target="_blank" rel="noreferrer" className="underline decoration-line underline-offset-2">
+              {place.photoCredit}
+            </a>
+          </p>
+        )}
 
         {/* Your experience */}
         <div className="mt-6">

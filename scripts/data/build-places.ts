@@ -2,6 +2,8 @@
  * Builds public/data/places.json (the app's entire place catalogue) from:
  *   1. data/raw/osm.json            — OpenStreetMap base layer (npm run data:osm)
  *   2. data/raw/searchapi/*.json    — cached Google Maps enrichment (npm run data:enrich)
+ *   3. data/raw/overture.json       — Overture Maps: more venues, phones, websites (npm run data:overture)
+ *   4. data/raw/sites.json          — what venues say on their own websites (npm run data:crawl)
  *
  * Free and offline: no API calls. Safe to re-run any time.
  *
@@ -16,6 +18,8 @@ import { nameSimilarity, nameTokens, nearestArea, normalizeCuisine } from "../li
 import { priceForTwoFromRange, priceForTwoFromText, priceLevelFromSymbols } from "../lib/price";
 import { fixNameCase, formatPhone, isGenericName, normalizeWebsite, refineType, stripNameExtras, tidyName } from "../lib/clean";
 import { CACHE_DIRS, LOCAL_IMAGES_DIR, PHOTOS_DIR, type CachedQuery } from "../lib/searchapi";
+import { loadOverture, OvertureIndex, type OverturePlace } from "../lib/overture";
+import { cleanDescription, isHijacked, isHotelSite, ownSite, SITE_CACHE, SITE_PHOTOS_DIR, siteMatches, type SiteData } from "../lib/site";
 
 type Tags = Record<string, string>;
 interface OsmElement {
@@ -395,6 +399,139 @@ function dedupe(all: Place[], aliases: Map<string, string>): { kept: Place[]; me
   return { kept: [...keptById.values()], merged };
 }
 
+// ---------------------------------------------------------------------------
+// Overture + venues' own websites
+// ---------------------------------------------------------------------------
+
+const isThumbnail = (photo: string | undefined) => !!photo && !/^\/photos\/[gw]\//.test(photo);
+
+/** The crawled page for a website, if it was readable and really is this venue's. */
+function venueSite(name: string, website: string | undefined, sites: Record<string, SiteData>): SiteData | null {
+  const url = ownSite(website);
+  const site = url ? sites[url] : undefined;
+  return site?.status === "ok" && !isHijacked(site) && siteMatches(name, site) ? site : null;
+}
+
+/** Website images looked at and turned down (posters, logos, wrong subject): file -> place it was for. */
+const REJECTED_PHOTOS = JSON.parse(readFileSync("data/photo-reject.json", "utf8")) as Record<string, string>;
+
+function sitePhoto(site: SiteData): Pick<Place, "photo" | "photoCredit"> | null {
+  if (!site.photo || site.photo in REJECTED_PHOTOS || isHotelSite(site) || !existsSync(`${SITE_PHOTOS_DIR}/${site.photo}`)) return null;
+  return { photo: `/photos/w/${site.photo}`, photoCredit: new URL(site.url).hostname.replace(/^www\./, "") };
+}
+
+/** Fills a place's gaps from its website. Never overrides Google or OSM, except a tiny thumbnail. */
+function withSite(p: Place, site: SiteData): Place {
+  const hotel = isHotelSite(site);
+  return {
+    ...p,
+    ...(!p.photo || isThumbnail(p.photo) ? sitePhoto(site) : null),
+    website: p.website ?? site.url,
+    phone: p.phone ?? (hotel ? undefined : site.phone),
+    description: p.description ?? (hotel ? undefined : cleanDescription(site.description)),
+    hours: p.hours ?? (hotel ? undefined : site.hours),
+    cuisine: p.cuisine?.length ? p.cuisine : site.cuisine,
+    priceForTwo: p.priceForTwo ?? site.priceForTwo,
+    priceLevel: p.priceForTwo || site.priceForTwo ? p.priceLevel : (p.priceLevel ?? site.priceLevel),
+  };
+}
+
+/** Takeaway-only and shop categories the app isn't about. */
+const NOT_A_VENUE = /bakery|fast_food|sandwich|smoothie|juice|ice_cream|dessert|candy|food_stand|food_truck|cater|delivery|butcher|grocery|water|supplier|liquor|cafeteria|donut|bagel/;
+
+function overtureType(o: OverturePlace): PlaceType | null {
+  const c = o.category;
+  if (NOT_A_VENUE.test(c)) return null;
+  if (/brew/.test(c)) return "brewery";
+  if (/night_?club|dance_club/.test(c)) return "nightclub";
+  if (/pub$|gastropub/.test(c)) return "pub";
+  if (/(^|_)bar$|lounge|speakeasy/.test(c)) return "bar";
+  if (/cafe|coffee|tea_room/.test(c)) return "cafe";
+  return /restaurant|bistro|diner|steakhouse|food_and_drink/.test(c) ? "restaurant" : null;
+}
+
+/** Site builders and directories whose pages prove little about a venue. */
+const SHARED_HOST = /ueniweb|bio\.site|wikipedia|blogspot|inresto|cult\.fit/;
+
+/** A venue only Overture knows, if we're sure enough: likely to exist, with a live website that names it, mentions Bangalore and shows a photo. */
+function fromOverture(o: OverturePlace, sites: Record<string, SiteData>): Place | null {
+  const type = overtureType(o);
+  if (!type || o.confidence < 0.8 || o.status === "permanently_closed" || !inBangalore(o.lat, o.lng)) return null;
+  const name = cleanName(o.name);
+  const site = venueSite(name, o.websites[0], sites);
+  if (!site || !sitePhoto(site) || SHARED_HOST.test(site.url)) return null;
+  if (!/bengaluru|bangalore|blr/i.test([site.url, ...(site.names ?? []), site.description ?? ""].join(" "))) return null;
+  const cuisine = /^(\w+?)_restaurant$/.exec(o.category)?.[1];
+  const base: Place = {
+    id: `ov:${o.id}`,
+    name,
+    type,
+    lat: o.lat,
+    lng: o.lng,
+    area: nearestArea(o.lat, o.lng),
+    address: o.address,
+    cuisine: cuisine ? normalizeCuisine(cuisine)?.filter((c) => !NON_CUISINE.test(c)) : undefined,
+    phone: o.phones[0],
+  };
+  return withSite(base, site);
+}
+
+/** A photo on more places than this is a chain's brand image, not a picture of any one of them. */
+const MAX_SAME_PHOTO = 3;
+
+function addOpenData(list: Place[], merges: Map<string, string>) {
+  const overture = loadOverture();
+  const sites = existsSync(SITE_CACHE) ? (JSON.parse(readFileSync(SITE_CACHE, "utf8")) as Record<string, SiteData>) : {};
+  const index = new OvertureIndex(overture);
+  const grid = new Grid();
+  const hijacked: string[] = [];
+  const out = list.map((p) => {
+    // Every distinctive word of the shorter name has to match before we borrow a phone number.
+    const same = index.matches(p).filter((o) => nameTokens(o.name).length > 0 && nameSimilarity(p.name, o.name) === 1);
+    const site = [p.website, ...same.map((o) => o.websites[0])].map((w) => venueSite(p.name, w, sites)).find(Boolean);
+    const next = site ? withSite(p, site) : { ...p };
+    const own = ownSite(next.website);
+    if (own && sites[own] && isHijacked(sites[own])) {
+      next.website = undefined;
+      hijacked.push(`${p.name} (${own})`);
+    }
+    next.phone ??= same.find((o) => o.phones.length)?.phones[0];
+    grid.add(next);
+    return next;
+  });
+  const newcomers: Place[] = [];
+  const twins: [string, string][] = [];
+  for (const o of [...overture].sort((a, b) => b.confidence - a.confidence || a.id.localeCompare(b.id))) {
+    const p = fromOverture(o, sites);
+    if (!p) continue;
+    const known = findMatch(grid, p, 0.25);
+    if (known) {
+      twins.push([p.id, known.id]);
+      continue;
+    }
+    newcomers.push(p);
+    grid.add(p);
+  }
+  const uses = new Map<string, number>();
+  for (const p of [...out, ...newcomers]) if (p.photoCredit) uses.set(p.photo!, (uses.get(p.photo!) ?? 0) + 1);
+  const isBrandImage = (p: Place) => !!p.photoCredit && uses.get(p.photo!)! > MAX_SAME_PHOTO;
+  const added = newcomers.filter((p) => !isBrandImage(p));
+  const places = [...out.map((p, i) => (isBrandImage(p) ? { ...p, photo: list[i].photo, photoCredit: undefined } : p)), ...added];
+  const ids = new Set(places.map((p) => p.id));
+  for (const [from, to] of twins) if (ids.has(to)) merges.set(from, to);
+  if (hijacked.length) console.log(`Hijacked websites removed: ${hijacked.join(", ")}`);
+  return { places, added: added.length, used: overture.length > 0, sites: Object.values(sites).filter((s) => s.status === "ok").length };
+}
+
+/** Photos of websites no place uses any more. */
+function prunePhotos(list: Place[]): number {
+  if (!existsSync(SITE_PHOTOS_DIR)) return 0;
+  const used = new Set(list.map((p) => p.photo));
+  const unused = readdirSync(SITE_PHOTOS_DIR).filter((f) => !used.has(`/photos/w/${f}`));
+  if (process.argv.includes("--prune-photos")) for (const f of unused) rmSync(`${SITE_PHOTOS_DIR}/${f}`, { force: true });
+  return unused.length;
+}
+
 /** The catalogue being replaced. Favorites, visits and lists point at its ids. */
 function previousCatalogue(): { ids: Set<string>; aliases: Record<string, string> } {
   try {
@@ -473,7 +610,7 @@ function main() {
   // small thumbnail google_local returned inline, else no photo at all.
   // Thumbnails are re-copied each build; downloaded photos are never touched.
   mkdirSync("public/photos", { recursive: true });
-  for (const f of readdirSync("public/photos")) if (f !== "g") rmSync(`public/photos/${f}`, { force: true });
+  for (const f of readdirSync("public/photos")) if (f !== "g" && f !== "w") rmSync(`public/photos/${f}`, { force: true });
   const hosted = new Set(existsSync(PHOTOS_DIR) ? readdirSync(PHOTOS_DIR).map((f) => f.replace(/\.webp$/, "")) : []);
   const thumbs = new Map(existsSync(LOCAL_IMAGES_DIR) ? readdirSync(LOCAL_IMAGES_DIR).map((f) => [f.replace(/\.\w+$/, ""), f]) : []);
   const photoStats = { hosted: 0, thumb: 0, none: 0 };
@@ -509,7 +646,11 @@ function main() {
     }
   }
 
-  const { kept, merged } = dedupe([...places.values()].map(tidy), merges);
+  const deduped = dedupe([...places.values()].map(tidy), merges);
+  const merged = deduped.merged;
+  // 3 + 4. Overture and venue websites fill what's still missing and add venues neither OSM nor Google gave us.
+  const open = addOpenData(deduped.kept, merges);
+  const kept = open.places.map(tidy);
   // Unrated OSM placeholders ("Restaurant", "Canteen") can't be found or recognised.
   const named = kept.filter((p) => p.rating !== undefined || !isGenericName(p.name));
   const list = named.map(stripEmpty).sort((a, b) => a.id.localeCompare(b.id));
@@ -518,6 +659,8 @@ function main() {
     attribution: [
       "Place data © OpenStreetMap contributors (ODbL)",
       ...(google.size ? ["Ratings, prices and photos from Google Maps via SearchApi"] : []),
+      ...(open.used ? ["Extra places and contact details from Overture Maps Foundation, overturemaps.org"] : []),
+      ...(open.sites ? ["Some photos and descriptions from the venues' own websites, credited on each place"] : []),
     ],
     places: list,
     aliases: finalAliases(merges, prev, new Set(list.map((p) => p.id))),
@@ -532,11 +675,17 @@ function main() {
   console.log(`Google results:        ${google.size} from ${files} cached queries (${matched} matched to OSM, ${added} new)`);
   console.log(`Photos:                ${photoStats.hosted} self-hosted, ${photoStats.thumb} small thumbnails, ${photoStats.none} none`);
   console.log(`Duplicates merged:     ${merged}`);
+  console.log(`Venue websites read:   ${open.sites}; ${open.added} new places from Overture`);
+  console.log(`Website photos:        ${list.filter((p) => p.photoCredit).length} places; ${prunePhotos(list)} files unused (--prune-photos deletes them)`);
   console.log(`Placeholder names:     ${kept.length - named.length} dropped`);
   console.log(`Total places:          ${list.length}`);
   console.log(`  old ids redirected:  ${Object.keys(out.aliases ?? {}).length}`);
   console.log(`  with Google rating:  ${rated}`);
   console.log(`  with price for two:  ${priced}`);
+  console.log(`  with photo:          ${list.filter((p) => p.photo).length}`);
+  console.log(`  with description:    ${list.filter((p) => p.description).length}`);
+  console.log(`  with website:        ${list.filter((p) => p.website).length}`);
+  console.log(`  with phone:          ${list.filter((p) => p.phone).length}`);
   console.log(`  with hours:          ${list.filter((p) => p.hours).length}`);
   console.log(`Wrote public/data/places.json (${kb} KB)`);
 }

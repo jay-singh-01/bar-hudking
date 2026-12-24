@@ -5,9 +5,11 @@ here runs in the app or the deploy. You run it by hand when you want fresher
 data.
 
 ```
-data:osm  ──► data/raw/osm.json ──────────┐
-                                           ├──► data:build ──► public/data/places.json
-data:enrich ─► data/raw/searchapi/*.json ──┘
+data:osm ─────► data/raw/osm.json ────────┐
+data:enrich ──► data/raw/searchapi/*.json ┤
+data:overture ► data/raw/overture.json ───┼──► data:build ──► public/data/places.json
+data:crawl ───► data/raw/sites.json ──────┘
+                public/photos/w/*.webp
 ```
 
 ## 1. OpenStreetMap base layer — free
@@ -107,6 +109,48 @@ URL into the app. Commit `public/photos/`.
   goes into `aliases` in places.json (old → current). The app opens old links
   through it and moves people's favorites, visits and lists to the new id.
   Aliases are read from the previous places.json, so rebuild over it.
+
+## 3. Overture Maps — free
+
+```bash
+npm run data:overture
+```
+
+Open data from Meta, Microsoft, Foursquare and others, released monthly. Gives
+~21,000 food & drink places in Bangalore; we use the phones and websites, plus
+new venues. Only the slices covering Bangalore are downloaded (~40 MB of an
+800 MB file), and nothing if the release hasn't changed. Git-ignored, like OSM.
+No ratings or prices.
+
+## 4. Venues' own websites — free
+
+```bash
+npm run data:crawl                      # everything not read in the last 90 days
+npm run data:crawl -- --limit 100       # a quick batch
+npm run data:crawl -- --minutes 20      # stop after a while; the next run carries on
+```
+
+Reads the structured data (JSON-LD, Open Graph) sites publish for search engines
+and link previews: photo, description, hours, cuisine, phone, "for two" prices.
+
+- **Never crawled**: Zomato, Swiggy, Google, Instagram and other platforms
+  (`ownSite` in `scripts/lib/site.ts`), and any private-network address.
+- **Polite**: obeys robots.txt as `BarHudking`, one request at a time per site
+  with a pause. Results are cached in `data/raw/sites.json`: commit it.
+- **Photos** go to `public/photos/w/` after checks that drop logos, posters on
+  flat backgrounds and small images. Each shows a credit linking to the venue.
+- **data:build decides what's used**: the page must name the venue
+  (`siteMatches`), hotel sites are ignored for photos and text, and a website
+  only fills gaps. A venue only Overture knows is added (`ov:<id>`) when
+  Overture is ≥80% confident and its live website names it, mentions Bangalore and has a photo.
+  An image shared by more than 3 places is a brand image and isn't used.
+- **Hijacked domains** (expired, now gambling pages) are never used and their
+  links are removed; the build prints them.
+- **Look at new photos before shipping them.** Add posters, logos and wrong
+  subjects to `data/photo-reject.json` and build again.
+- A site is left alone for the rest of a run after 3 failures in a row;
+  `--retry-errors` tries failed pages again before the 90 days are up.
+- `npm run data:build -- --prune-photos` deletes website photos no place uses.
 
 ## Other free / cheap ways to get ratings and reviews
 

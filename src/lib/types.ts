@@ -22,7 +22,7 @@ export interface PlaceReview {
 }
 
 export interface Place {
-  /** Stable id: "osm:n123" / "osm:w123" for OSM-sourced, "g:<google id>" otherwise. */
+  /** Stable id: "osm:n123" / "osm:w123" for OSM-sourced, "g:<google id>" for Google, "ov:<id>" for Overture. */
   id: string;
   name: string;
   type: PlaceType;
@@ -44,6 +44,8 @@ export interface Place {
   /** 1-4, Google-style price level when no INR range is known. */
   priceLevel?: number;
   photo?: string;
+  /** Website the photo came from (host name), for venues' own photos. */
+  photoCredit?: string;
   googleId?: string;
   /** Table booking / reservation page, when Google lists one. */
   bookingUrl?: string;

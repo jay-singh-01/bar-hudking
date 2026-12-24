@@ -126,6 +126,11 @@ response cached in `data/raw/`, never re-spent) → `data:photos` (downloads
 photos to `public/photos/g/*.webp`; Google photo links EXPIRE in weeks, so
 never ship Google URLs) → `data:build`. `data:credits` shows key balance.
 `--refresh-photos N` re-runs the N searches covering most photo-less places.
+Open data: `data:overture` (Overture Maps, phones/websites/new venues `ov:<id>`)
+and `data:crawl` (venues' OWN websites → `data/raw/sites.json` +
+`public/photos/w/`, credited via `photoCredit`; parser + rules in
+`scripts/lib/site.ts`, tested in `src/lib/site.test.ts`). Never crawl Zomato,
+Swiggy, Google or social networks. Both only fill gaps in `data:build`.
 `data:build` cleans names/phones/websites (`scripts/lib/clean.ts`) and merges
 duplicates; ids that disappear in a merge go into `places.json` `aliases`
 (old → current, carried forward from the previous file). The app resolves them

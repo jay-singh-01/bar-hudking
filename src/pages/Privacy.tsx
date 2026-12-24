@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
 
-const UPDATED = "16 December 2026";
+const UPDATED = "24 December 2026";
 const REPORT_URL = "https://github.com/jay-singh-01/bar-hudking/security/advisories/new";
 
 function Block({ title, children }: { title: string; children: ReactNode }) {
@@ -88,6 +88,14 @@ export default function Privacy() {
               <strong>Withdraw consent</strong>: sign out, turn off notifications in your browser settings, or delete your account.
             </li>
           </ul>
+        </Block>
+
+        <Block title="If you run a venue">
+          <p>
+            Place details come from OpenStreetMap, Overture Maps and Google. Some photos and descriptions come from venues' own websites, credited with
+            a link on the place's page. Our crawler calls itself <strong>BarHudking</strong>, visits a site at most every few months and obeys
+            robots.txt: add "User-agent: BarHudking" and "Disallow: /" and your photo and text are dropped at the next refresh.
+          </p>
         </Block>
 
         <Block title="Security">
